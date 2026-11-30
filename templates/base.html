@@ -34,7 +34,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;0,6..72,700;1,6..72,400&family=Playfair+Display:wght@900&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/static/style.css?v={{ build_id }}">
-<script type="application/ld+json">{{ {"@context":"https://schema.org","@type":"NewsMediaOrganization","name":cfg.site_name,"url":base ~ "/","logo":{"@type":"ImageObject","url":base ~ "/static/icon-512.png","width":512,"height":512},"slogan":cfg.tagline,"email":cfg.publisher.email,"address":cfg.publisher.address,"parentOrganization":{"@type":"Organization","name":cfg.publisher.name,"taxID":cfg.publisher.nit},"publishingPrinciples":base ~ "/principios-editoriales/","correctionsPolicy":base ~ "/principios-editoriales/#rectificaciones"}|tojson_safe|safe }}</script>
+<script type="application/ld+json">{{ {"@context":"https://schema.org","@type":"NewsMediaOrganization","name":cfg.site_name,"url":base ~ "/","logo":{"@type":"ImageObject","url":base ~ "/static/icon-512.png","width":512,"height":512},"slogan":cfg.tagline,"publishingPrinciples":base ~ "/principios-editoriales/","correctionsPolicy":base ~ "/principios-editoriales/#rectificaciones"}|tojson_safe|safe }}</script>
 {% block head %}{% endblock %}
 <script>window.BLANC={{ public_cfg|tojson_safe|safe }};</script>
 </head>
@@ -105,7 +105,7 @@
       <div><h4>El diario</h4><a href="/quienes-somos/">Quiénes somos</a><a href="/principios-editoriales/">Principios editoriales</a><a href="/normas-de-participacion/">Normas de participación</a><a href="/contacto/">Contacto y rectificaciones</a><a href="/terminos/">Términos y condiciones</a><a href="/privacidad/">Privacidad</a><a href="/feed.xml">RSS</a></div>
     </div>
   </div>
-  <div class="wrap legal">© {{ now.year }} {{ cfg.site_name }} · Un medio de {{ cfg.publisher.name }} · NIT {{ cfg.publisher.nit }} · {{ cfg.publisher.address }} · <a href="mailto:{{ cfg.publisher.email }}">{{ cfg.publisher.email }}</a></div>
+  <div class="wrap legal">© {{ now.year }} {{ cfg.site_name }} · <a href="/contacto/">Contacto</a> · <a href="/terminos/">Términos</a> · <a href="/privacidad/">Privacidad</a></div>
 </footer>
 <script src="/static/app.js?v={{ build_id }}" defer></script>
 {% block scripts %}{% endblock %}

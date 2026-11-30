@@ -5,7 +5,7 @@ dek: "Un diario internacional hecho en Colombia. Ni de derechas ni de izquierdas
 description: "Blanc International es un diario internacional hecho en Colombia, independiente de partidos, centrado en datos verificados y en la transparencia del dinero público."
 ---
 
-**Blanc International** es un diario digital, gratuito y abierto, hecho en Colombia para lectores de todo el mundo. Lo publica **GUARDIANA GROUP S.A.S.**, sociedad colombiana con sede en Cartagena de Indias.
+**Blanc International** es un diario digital, independiente, gratuito y abierto, hecho en Colombia para lectores de todo el mundo.
 
 ## En qué creemos
 

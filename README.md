@@ -9,4 +9,4 @@ Diario internacional hecho en Colombia · https://blancinternational.co
 - `scripts/build.py` genera el sitio estático en `_site/` (sitemaps, mapa de noticias para Google, RSS, imágenes para compartir).
 - `supabase/schema.sql` base de datos de comentarios.
 
-Editor responsable: GUARDIANA GROUP S.A.S. · NIT 902.119.954-6 · Cartagena de Indias.
+Medio independiente hecho en Colombia.

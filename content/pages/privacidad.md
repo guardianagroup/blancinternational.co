@@ -5,7 +5,7 @@ dek: "Qué datos tratamos, para qué y cómo ejercer tus derechos."
 description: "Política de privacidad y tratamiento de datos de Blanc International (Ley 1581 de 2012)."
 ---
 
-**Responsable del tratamiento:** GUARDIANA GROUP S.A.S. (NIT 902.119.954-6), Torre Empresarial PRODEGI, Carrera 3 # 9-30, piso 18, Bocagrande, Cartagena de Indias, Colombia. Contacto: [hola@guardianagroup.com](mailto:hola@guardianagroup.com).
+**Responsable del tratamiento:** GUARDIANA GROUP S.A.S., Cartagena de Indias (Colombia). Contacto: [hola@guardianagroup.com](mailto:hola@guardianagroup.com).
 
 ## 1. Lectura
 

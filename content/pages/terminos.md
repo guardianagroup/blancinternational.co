@@ -5,7 +5,7 @@ dek: "Condiciones de uso de blancinternational.co."
 description: "Términos y condiciones de uso de Blanc International."
 ---
 
-**Responsable:** GUARDIANA GROUP S.A.S. (NIT 902.119.954-6), Torre Empresarial PRODEGI, Carrera 3 # 9-30, piso 18, Bocagrande, Cartagena de Indias, Colombia. Contacto: [hola@guardianagroup.com](mailto:hola@guardianagroup.com).
+**Responsable:** GUARDIANA GROUP S.A.S., Cartagena de Indias (Colombia). Contacto: [hola@guardianagroup.com](mailto:hola@guardianagroup.com).
 
 ## 1. Uso del sitio
 

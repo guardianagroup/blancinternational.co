@@ -1,6 +1,8 @@
 # Blanc International — guía de redacción
 
-Diario digital en https://blancinternational.co, editado por GUARDIANA GROUP S.A.S. (NIT 902.119.954-6), Cartagena de Indias. Todo se escribe en **español** (Colombia).
+Diario digital en https://blancinternational.co. Todo se escribe en **español** (Colombia).
+
+**Seguridad:** no publicar en la web ni en este repositorio direcciones, NIT, teléfonos ni nombres del equipo. En el pie solo va «© Blanc International · Contacto».
 
 ## Línea editorial (obligatoria)
 

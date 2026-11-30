@@ -9,8 +9,6 @@
   "description": "Diario internacional hecho en Colombia. Actualidad por países minuto a minuto, memoria de la corrupción, datos verificados y hallazgos de cada sección.",
   "publisher": {
     "name": "GUARDIANA GROUP S.A.S.",
-    "nit": "902.119.954-6",
-    "address": "Torre Empresarial PRODEGI, Carrera 3 # 9-30, piso 18, Bocagrande, Cartagena de Indias, Colombia",
     "email": "hola@guardianagroup.com"
   },
   "supabase": {
