@@ -1,98 +1,146 @@
 ---
-title: "Cuánto nos cuesta un congresista: $55 millones de sueldo, $87 millones para su equipo y camionetas blindadas"
-seo_title: "Cuánto gana un congresista en Colombia en 2026: sueldo, prima, UTL, escoltas y camionetas"
+title: 'Un congresista gana $55 millones al mes: 31 veces el salario mínimo'
+seo_title: 'Cuánto gana un congresista en Colombia en 2026: sueldo, prima, UTL, escoltas y camionetas'
 slug: cuanto-gana-un-congresista
 section: politica
-also: [colombia]
-kicker: "Los privilegios, con números"
-date: 2026-11-30T07:40:00-05:00
-dek: "El Gobierno intentó quitarles una prima de $18 millones al mes y el Consejo de Estado lo frenó. Un senador o representante cobra unos 31 salarios mínimos; en España, Francia o Reino Unido la relación ronda 4 a 6."
-description: "Cuánto gana un congresista en Colombia en 2026: unos $55,1 millones al mes, 31 salarios mínimos. Más UTL de hasta 50 salarios mínimos, camionetas blindadas y escoltas. Comparación con otros países y cómo se podría arreglar."
-cover: {number: "31×", unit: "el salario mínimo cobra un congresista", tone: red}
+also:
+- colombia
+kicker: Los privilegios, con números
+date: 2026-11-30 07:40:00-05:00
+dek: Comparado con el salario mínimo, es el sueldo de Congreso más alto de América Latina. Además, cada congresista puede gastar hasta $87 millones al mes en su equipo y tiene camionetas blindadas. Aquí está la cuenta completa.
+description: 'Cuánto gana un congresista en Colombia en 2026: unos $55,1 millones al mes, 31 salarios mínimos. Más UTL de hasta 50 salarios mínimos, camionetas blindadas y escoltas. Comparación con otros países y cómo se podría arreglar.'
+cover:
+  number: 31 veces
+  unit: el salario mínimo gana un congresista
+  tone: red
 facts:
-  - {n: "$55,1", u: "millones/mes", l: "remuneración de un congresista con la prima especial, que sigue vigente"}
-  - {n: "31", u: "salarios mínimos", l: "lo que gana en un mes; quien vive con el mínimo tarda más de dos años y medio en reunirlo"}
-  - {n: "$399.000", u: "millones", l: "gastó el Congreso en arrendar camionetas blindadas y vehículos entre 2022 y 2025"}
+- n: $55,1
+  u: millones al mes
+  l: gana un senador o representante, con todo incluido
+- n: '31'
+  u: salarios mínimos
+  l: Quien gana el mínimo tarda 2 años y 7 meses en reunir lo que un congresista recibe en un mes
+- n: $399.000
+  u: millones
+  l: gastó el Congreso en alquilar camionetas blindadas y carros entre 2022 y 2025
 sources:
-  - {name: "El País (Cali) — Congresistas mantendrán salario de más de $50 millones", url: "https://www.elpais.com.co/politica/congresistas-mantendran-salario-de-mas-de-50-millones-tras-decision-del-consejo-de-estado-1925.html"}
-  - {name: "Cambio — Consejo de Estado suspende el decreto que eliminaba la prima especial", url: "https://cambiocolombia.com/poder/articulo/2026/7/consejo-de-estado-suspende-temporalmente-el-decreto-que-eliminaba-la-prima-especial-de-servicios-de-los-congresistas"}
-  - {name: "Valora Analitik — Revive la prima de $18 millones", url: "https://www.valoraanalitik.com/?p=597506"}
-  - {name: "RTVC Noticias — La prima cuesta unos $62.000 millones al año", url: "https://www.rtvcnoticias.com/politica/consejo-de-estado-suspende-decreto-que-eliminaba-prima-congresistas-por-62-mil-millones-al"}
-  - {name: "Pulzo / El Colombiano — Desglose del salario: básico, gastos de representación y prima", url: "https://www.pulzo.com/nacion/salario-de-congresistas-en-colombia-asi-quedan-tras-la-reduccion-y-como-se-comparan-en-latinoamerica-PP5017785A"}
-  - {name: "Blu Radio — Salario mínimo 2026: $1.750.905", url: "https://lakalle.bluradio.com/noticias/nacion/esta-es-la-cifra-que-ganaran-los-nuevos-congresistas-en-colombia-asi-quedara-su-salario-rg10"}
-  - {name: "Cambio — Ránking de salarios de congresistas en América Latina (jul. 2026)", url: "https://cambiocolombia.com/poder/articulo/2026/7/salario-congresistas-colombianos-comparacion-america-latina"}
-  - {name: "Infobae / Cambio — $399.000 millones en camionetas blindadas (2022-2025)", url: "https://www.infobae.com/colombia/2025/03/09/esta-es-la-millonada-que-le-ha-costado-al-pais-mantener-la-seguridad-de-los-senadores-y-representantes-desde-2022-la-unp-es-la-gran-ganadora/"}
-  - {name: "Infobae — Contrato de esquemas para 108 senadores: $38.454 millones", url: "https://www.infobae.com/colombia/2024/12/24/el-alto-costo-de-los-esquemas-de-seguridad-para-los-congresistas-un-gasto-millonario-en-tiempos-de-austeridad/"}
-  - {name: "La Silla Vacía — Costo de los esquemas de protección de la UNP", url: "https://www.lasillavacia.com/?p=314363"}
-  - {name: "El País (Cali) — UNP revela costo del esquema de Juliana Guerrero", url: "https://www.elpais.com.co/colombia/unp-revela-el-costo-del-esquema-de-seguridad-que-tuvo-juliana-guerrero-condenada-por-titulos-falsos-2905.html"}
-  - {name: "El Colombiano — Brecha salarial de congresistas en Suramérica", url: "https://www.elcolombiano.com/colombia/politica/asi-ha-cambiado-la-brecha-entre-el-salario-de-los-congresistas-y-el-salario-minimo-en-los-ultimos-anos-GD21559528"}
-  - {name: "Las2orillas — Comparación con países de la OCDE", url: "https://www.las2orillas.co/?p=700521"}
-  - {name: "La República — Desde 1991 el sueldo de los congresistas subió más de 6.000 %", url: "https://www.larepublica.co/economia/con-aumento-salarial-congresistas-ganan-mas-que-el-promedio-de-gerentes-de-empresas-3853716"}
+- name: El País (Cali) — Congresistas mantendrán salario de más de $50 millones
+  url: https://www.elpais.com.co/politica/congresistas-mantendran-salario-de-mas-de-50-millones-tras-decision-del-consejo-de-estado-1925.html
+- name: Cambio — Consejo de Estado suspende el decreto que eliminaba la prima especial
+  url: https://cambiocolombia.com/poder/articulo/2026/7/consejo-de-estado-suspende-temporalmente-el-decreto-que-eliminaba-la-prima-especial-de-servicios-de-los-congresistas
+- name: Valora Analitik — Revive la prima de $18 millones
+  url: https://www.valoraanalitik.com/?p=597506
+- name: RTVC Noticias — La prima cuesta unos $62.000 millones al año
+  url: https://www.rtvcnoticias.com/politica/consejo-de-estado-suspende-decreto-que-eliminaba-prima-congresistas-por-62-mil-millones-al
+- name: 'Pulzo / El Colombiano — Desglose del salario: básico, gastos de representación y prima'
+  url: https://www.pulzo.com/nacion/salario-de-congresistas-en-colombia-asi-quedan-tras-la-reduccion-y-como-se-comparan-en-latinoamerica-PP5017785A
+- name: 'Blu Radio — Salario mínimo 2026: $1.750.905'
+  url: https://lakalle.bluradio.com/noticias/nacion/esta-es-la-cifra-que-ganaran-los-nuevos-congresistas-en-colombia-asi-quedara-su-salario-rg10
+- name: Cambio — Ránking de salarios de congresistas en América Latina (jul. 2026)
+  url: https://cambiocolombia.com/poder/articulo/2026/7/salario-congresistas-colombianos-comparacion-america-latina
+- name: Infobae / Cambio — $399.000 millones en camionetas blindadas (2022-2025)
+  url: https://www.infobae.com/colombia/2025/03/09/esta-es-la-millonada-que-le-ha-costado-al-pais-mantener-la-seguridad-de-los-senadores-y-representantes-desde-2022-la-unp-es-la-gran-ganadora/
+- name: 'Infobae — Contrato de esquemas para 108 senadores: $38.454 millones'
+  url: https://www.infobae.com/colombia/2024/12/24/el-alto-costo-de-los-esquemas-de-seguridad-para-los-congresistas-un-gasto-millonario-en-tiempos-de-austeridad/
+- name: La Silla Vacía — Costo de los esquemas de protección de la UNP
+  url: https://www.lasillavacia.com/?p=314363
+- name: El País (Cali) — UNP revela costo del esquema de Juliana Guerrero
+  url: https://www.elpais.com.co/colombia/unp-revela-el-costo-del-esquema-de-seguridad-que-tuvo-juliana-guerrero-condenada-por-titulos-falsos-2905.html
+- name: El Colombiano — Brecha salarial de congresistas en Suramérica
+  url: https://www.elcolombiano.com/colombia/politica/asi-ha-cambiado-la-brecha-entre-el-salario-de-los-congresistas-y-el-salario-minimo-en-los-ultimos-anos-GD21559528
+- name: Las2orillas — Comparación con países de la OCDE
+  url: https://www.las2orillas.co/?p=700521
+- name: La República — Desde 1991 el sueldo de los congresistas subió más de 6.000 %
+  url: https://www.larepublica.co/economia/con-aumento-salarial-congresistas-ganan-mas-que-el-promedio-de-gerentes-de-empresas-3853716
+simple:
+- Un congresista gana unos $55 millones al mes. Es 31 veces el salario mínimo.
+- El Gobierno intentó quitarle una parte del sueldo (unos $18 millones al mes), pero un tribunal lo frenó.
+- Además, cada congresista puede gastar hasta $87 millones al mes en su equipo, y tiene camionetas blindadas y escoltas.
+glosario:
+- t: Salario mínimo 2026
+  d: $1.750.905 al mes. Con el auxilio de transporte llega a $2.000.000.
+- t: Prima especial
+  d: Un pago extra de unos $18 millones al mes que reciben los congresistas, aparte del sueldo básico.
+- t: Consejo de Estado
+  d: El tribunal más alto para los asuntos del Estado. Revisa si las decisiones del Gobierno son legales.
+- t: Decreto
+  d: Una orden escrita del Gobierno.
+- t: UTL
+  d: 'Unidad de Trabajo Legislativo: el equipo de asesores de cada congresista. Lo paga el Estado.'
+- t: UNP
+  d: 'Unidad Nacional de Protección: la entidad que da escoltas y carros blindados a personas amenazadas.'
 ---
 
-Hagamos la cuenta que casi nadie hace completa. No solo el sueldo: todo lo que el país paga para que una persona ocupe una silla en el Capitolio.
+Casi nadie hace la cuenta completa. Aquí la hacemos: no solo el sueldo, sino todo lo que el país paga por cada silla del Congreso.
 
-## El sueldo: $55,1 millones al mes
+## 1. El sueldo: $55,1 millones al mes
 
-En enero de 2026 el Gobierno de Gustavo Petro expidió el **Decreto 030**, que eliminaba la llamada *prima especial de servicios* para los congresistas que se posesionaran el 20 de julio. Esa prima, creada en 2013 para reemplazar las antiguas primas de salud, localización y vivienda, valía unos **$16,9 millones al mes** en 2026 y, con los ajustes, cerca de $18 millones.
+Así se suma, cada mes:
 
-Cuatro días antes de la posesión, el **16 de julio**, la Sala de Conjueces del Consejo de Estado **suspendió provisionalmente** el decreto. Su argumento: los congresistas que ya la cobraban y los nuevos harían el mismo trabajo con sueldos distintos, lo que choca con el principio de «a igual trabajo, igual salario». La demanda de nulidad sigue en estudio.
-
-Resultado: el Congreso elegido en marzo cobra lo mismo que el anterior.
-
-| Concepto | Valor mensual aproximado |
+| Parte del pago | Cuánto es al mes |
 |---|---|
-| Asignación básica | $12,45 millones |
+| Sueldo básico | $12,45 millones |
 | Gastos de representación | $22,14 millones |
-| Prima especial de servicios | $16,9 – $18 millones |
-| **Total bruto** | **≈ $55,1 millones** |
-| Neto tras salud, pensión e impuestos | ≈ $32 millones |
+| Prima especial | entre $16,9 y $18 millones |
+| **Total** | **unos $55,1 millones** |
+| Lo que le queda después de salud, pensión e impuestos | unos $32 millones |
 
-Con un salario mínimo de **$1.750.905** en 2026, un congresista gana **31 mínimos al mes**. Quien vive con el mínimo necesita trabajar **dos años y siete meses** para juntar lo que un legislador recibe en treinta días. Si se hubiera aplicado el decreto, el Estado se habría ahorrado unos **$60.000 millones al año** solo en esa prima.
+**El salario mínimo de 2026 es $1.750.905.** Un congresista gana **31 salarios mínimos al mes**. Quien gana el mínimo tendría que trabajar **2 años y 7 meses** para reunir lo que un congresista recibe en 30 días.
 
-> [!dato] **En 1991** un congresista ganaba el equivalente a unos 14 salarios mínimos, según cálculos de La República. Hoy gana más del doble de mínimos. El sueldo del Congreso ha crecido mucho más rápido que el de la gente que lo elige.
+## 2. El Gobierno quiso bajarlo y un tribunal lo frenó
 
-## La oficina: hasta 50 salarios mínimos para su equipo
+- En enero de 2026, el Gobierno de Gustavo Petro firmó el **Decreto 030**. Quitaba la *prima especial* a los congresistas nuevos.
+- Esa prima vale unos **$18 millones al mes** por congresista.
+- El **16 de julio**, cuatro días antes de que llegara el nuevo Congreso, el **Consejo de Estado suspendió el decreto**, por ahora.
+- ¿Por qué? Porque congresistas que hacen el mismo trabajo iban a ganar distinto. El caso todavía no está decidido del todo.
 
-Cada congresista tiene además una **Unidad de Trabajo Legislativo (UTL)**, el equipo de asesores que él mismo contrata. La ley le permite gastar en ella hasta **50 salarios mínimos al mes**: con el mínimo de 2026, unos **$87,5 millones mensuales por congresista**. Es plata pública, pero la elección de quién trabaja allí es discrecional, y no son pocos los escándalos de UTL con familiares, cuotas de campaña o contratos que nadie ve trabajar.
+Resultado: el Congreso nuevo gana lo mismo que el anterior. Con el decreto, el país se habría ahorrado unos **$60.000 millones al año**.
 
-## La seguridad: camionetas blindadas y escoltas
+> [!dato] **Antes era mucho menos.** En 1991, un congresista ganaba unos 14 salarios mínimos, según La República. Hoy gana más del doble. El sueldo del Congreso ha subido mucho más rápido que el de la gente que lo elige.
 
-Por norma, los congresistas reciben esquema de la Unidad Nacional de Protección (UNP): camionetas blindadas, conductores y escoltas. Las cifras públicas:
+## 3. Su equipo: hasta $87,5 millones al mes
 
-- Entre **2022 y 2025**, el Congreso destinó **más de $399.000 millones** a arrendar camionetas blindadas y vehículos de alta gama para senadores, representantes y algunos funcionarios.
-- Solo el contrato de esquemas para los 108 senadores, vigente hasta junio de 2025, costaba **$38.454 millones**.
-- La UNP calculó en su momento que un esquema básico de camioneta, escolta y conductor cuesta en promedio unos **$29 millones al mes**.
-- En septiembre de 2026, el director de la UNP, Didier Blanco, contó en el Congreso que el esquema de Juliana Guerrero costó **$739 millones en cerca de 18 meses**, y que Rodrigo Londoño tiene 16 escoltas y seis camionetas blindadas.
+- Cada congresista tiene un equipo de asesores llamado **UTL**.
+- La ley le permite gastar hasta **50 salarios mínimos al mes** en ese equipo: unos **$87,5 millones**.
+- El congresista escoge a quién contrata. Por eso ha habido escándalos con familiares o amigos de campaña que casi no trabajan.
 
-Nadie discute que en Colombia hay congresistas amenazados de verdad. Lo que se discute es que la protección se reparta como un paquete fijo por cargo y no según el riesgo real de cada persona.
+## 4. Seguridad: camionetas blindadas y escoltas
 
-## ¿Es mucho? Comparado con otros países, sí
+La UNP les da a los congresistas camionetas blindadas, conductores y escoltas. Estos son los números públicos:
 
-La mejor forma de comparar no es en dólares, sino en **cuántos salarios mínimos de su propio país** gana un legislador:
+- Entre 2022 y 2025, el Congreso gastó **más de $399.000 millones** en alquilar camionetas blindadas y carros de lujo.
+- Solo el contrato para los 108 senadores costaba **$38.454 millones** (hasta junio de 2025).
+- Un esquema básico, con camioneta, escolta y conductor, cuesta unos **$29 millones al mes**, según la UNP.
+- En septiembre de 2026, el director de la UNP contó que la protección de Juliana Guerrero costó **$739 millones en unos 18 meses**. Y que Rodrigo Londoño tiene 16 escoltas y 6 camionetas blindadas.
 
-| País | Sueldo del legislador en salarios mínimos |
+Hay congresistas que de verdad están amenazados. Lo justo sería dar protección según el peligro real de cada persona, no por el cargo.
+
+## 5. ¿Es mucho? Comparado con otros países, sí
+
+La forma justa de comparar es contar **cuántos salarios mínimos de su propio país** gana cada congresista:
+
+| País | Salarios mínimos que gana un congresista |
 |---|---|
-| **Colombia (2026)** | **≈ 31** |
-| Brasil | ≈ 28 |
-| Chile | ≈ 20 |
-| Perú | ≈ 15 |
-| Uruguay | ≈ 15 |
-| Reino Unido | ≈ 6 |
-| Países Bajos | ≈ 5 |
-| Francia | ≈ 4 |
-| España | ≈ 4 |
+| **Colombia (2026)** | **unos 31** |
+| Brasil | unos 28 |
+| Chile | unos 20 |
+| Perú | unos 15 |
+| Uruguay | unos 15 |
+| Reino Unido | unos 6 |
+| Países Bajos | unos 5 |
+| Francia | unos 4 |
+| España | unos 4 |
 
-Las cifras de otros países son de comparaciones publicadas por El Colombiano y Las2orillas con datos de años anteriores; sirven para ver el orden de magnitud, no al decimal. En julio de 2026, Cambio volvió a hacer el ejercicio y Colombia quedó **primera en América Latina**.
+Los datos de otros países vienen de comparaciones de El Colombiano y Las2orillas, con cifras de años anteriores. Sirven para ver la diferencia, no el detalle exacto. En julio de 2026, la revista Cambio hizo la cuenta otra vez: **Colombia quedó primera en América Latina**.
 
 ## Cómo se podría arreglar
 
-Hay propuestas sobre la mesa desde hace años. Ninguna es de izquierda o de derecha; todas dependen de que el propio Congreso vote contra su bolsillo:
+Estas ideas no son de izquierda ni de derecha. Todas necesitan que el Congreso vote contra su propio bolsillo:
 
-1. **Atar el sueldo a un tope de salarios mínimos** (por ejemplo, 20 o 25), para que solo suba si sube el de todos.
-2. **Resolver de fondo la prima especial**: el Consejo de Estado tiene la última palabra sobre el Decreto 030.
-3. **Publicar en línea, al peso, cada UTL**: quién trabaja, cuánto gana y qué produce.
-4. **Esquemas de la UNP según riesgo evaluado**, no por cargo, con costo publicado por persona protegida.
-5. **Descuento automático por inasistencia** a plenarias y comisiones, como ya ocurre en otros parlamentos.
+1. **Poner un tope**: que el sueldo no pase de, por ejemplo, 20 o 25 salarios mínimos.
+2. **Decidir de una vez la prima especial** en el Consejo de Estado.
+3. **Publicar cada equipo (UTL) en internet**: quién trabaja, cuánto gana y qué hace.
+4. **Dar escoltas según el peligro real**, y publicar cuánto cuesta cada protección.
+5. **Descontar el día** al congresista que falte sin excusa.
 
-¿Cuál aplicarías tú primero? Dilo en los comentarios: aquí se vale opinar, siempre con respeto.
+¿Cuál harías tú primero? Dilo en los comentarios, con respeto.

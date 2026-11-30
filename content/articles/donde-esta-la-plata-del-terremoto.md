@@ -1,78 +1,153 @@
 ---
-title: "¿Dónde está la plata del terremoto? Las cuentas que el país todavía no conoce"
-seo_title: "¿Dónde está la plata del terremoto? Fundación de la primera dama, Fondo Milagro y damnificados"
+title: ¿Dónde está la plata del terremoto? Lo que se sabe y lo que nadie ha explicado
+seo_title: ¿Dónde está la plata del terremoto? Fundación de la primera dama, Fondo Milagro y damnificados
 slug: donde-esta-la-plata-del-terremoto
 section: colombia
-also: [politica]
-kicker: "En foco · Terremoto del 10 de agosto"
+also:
+- politica
+kicker: En foco · Terremoto del 10 de agosto
 featured: true
-date: 2026-11-30T06:30:00-05:00
-dek: "Tres meses y medio después del sismo de magnitud 7,4, la fundación de la primera dama declara $54.589 millones recaudados, el Fondo Milagro pagaba $765 millones al mes en nómina y 776.119 personas siguen registradas como afectadas."
-description: "La fundación de la primera dama recaudó $54.589 millones, el Fondo Milagro pagaba $765 millones al mes en sueldos y 776.119 personas siguen afectadas. Las cifras, los fallos y las preguntas sin respuesta."
-cover: {number: "$54.589 M", unit: "recaudó la fundación de la primera dama", tone: red}
+date: 2026-11-30 06:30:00-05:00
+dek: Murieron 331 personas y 776.119 resultaron afectadas. La fundación de la primera dama recogió $54.589 millones y el fondo del Gobierno pagaba $765 millones al mes en sueldos. Aquí están las cuentas, claras.
+description: La fundación de la primera dama recaudó $54.589 millones, el Fondo Milagro pagaba $765 millones al mes en sueldos y 776.119 personas siguen afectadas. Las cifras, los fallos y las preguntas sin respuesta.
+cover:
+  number: $54.589 millones
+  unit: recogió la fundación de la primera dama
+  tone: red
 facts:
-  - {n: "$54.589", u: "millones", l: "recaudados por la Fundación Colombia Luz y Sonrisas (su propio informe, 7 jul.–16 oct.)"}
-  - {n: "$765,6", u: "millones/mes", l: "costaba la nómina del Fondo Milagro antes de que el presidente la frenara"}
-  - {n: "776.119", u: "personas", l: "afectadas según el Registro Único de Damnificados (corte 3 nov.)"}
-  - {n: "331", u: "muertos", l: "dejó el sismo; aún hay 96 personas desaparecidas"}
+- n: $54.589
+  u: millones
+  l: recogió la fundación de la primera dama, según su propio informe
+- n: $765
+  u: millones al mes
+  l: costaban los sueldos del Fondo Milagro, el fondo del Gobierno para reconstruir
+- n: '776.119'
+  u: personas
+  l: afectadas por el terremoto (registro oficial del 3 de noviembre)
+- n: '331'
+  u: muertos
+  l: dejó el sismo. Todavía faltan 96 personas por encontrar
 sources:
-  - {name: "La Silla Vacía — Preguntas sobre la fundación de la primera dama para el terremoto", url: "https://www.lasillavacia.com/silla-nacional/preguntas-sobre-la-fundacion-de-la-primera-dama-para-el-terremoto/"}
-  - {name: "El Colombiano — Juez ordenó a la fundación rendir cuentas completas", url: "https://www.elcolombiano.com/colombia/fundacion-de-la-primera-dama-debe-entregar-detalles-sobre-donaciones-para-atender-el-terremoto-PH43229413"}
-  - {name: "La FM — La fundación reporta $54.589 millones", url: "https://www.lafm.com.co/politica/primera-dama-cuentas-fundacion-terremoto-reconstruccion-colombia-414216"}
-  - {name: "France 24 — Las donaciones del terremoto, bajo la lupa", url: "https://www.france24.com/es/am%C3%A9rica-latina/20261109-qu%C3%A9-pas%C3%B3-con-las-donaciones-del-terremoto-en-colombia-la-fundaci%C3%B3n-de-la-primera-dama-bajo-la-lupa"}
-  - {name: "Cambio — Presidencia contrató por $48 millones a una cofundadora de la fundación", url: "https://cambiocolombia.com/poder/articulo/2026/11/presidencia-contrato-por-48-millones-a-una-cofundadora-de-colombia-luz-y-sonrisas-la-fundacion-de-la-primera-dama"}
-  - {name: "Cuestión Pública — Colombia: luz, sonrisas y… contratos", url: "https://cuestionpublica.com/colombia-luz-sonrisas-y-contratos/"}
-  - {name: "Cambio — Renunció el gerente del Fondo Milagro", url: "https://cambiocolombia.com/poder/articulo/2026/11/renuncio-el-gerente-del-fondo-milagro-abelardo-de-la-espriella-asegura-que-el-se-la-solicito"}
-  - {name: "La Silla Vacía — La nómina del Fondo Milagro", url: "https://www.lasillavacia.com/?p=466547"}
-  - {name: "Asuntos Legales — Defensoría: faltan $50 billones para reconstruir", url: "https://www.asuntoslegales.com.co/actualidad/defensoria-alerta-que-faltan-50-billones-para-reconstruir-las-zonas-afectadas-por-el-terremoto-4521190"}
-  - {name: "El País (Cali) — Siguen 96 desaparecidos tres meses después", url: "https://www.elpais.com.co/colombia/se-mantiene-aun-en-96-la-cifra-de-desaparecidos-tras-tres-meses-del-terremoto-0855.html"}
-  - {name: "Noticias RCN — Balance a un mes: 331 fallecidos", url: "https://www.noticiasrcn.com/colombia/terremoto-del-10-de-agosto-este-es-el-balance-despues-de-un-mes-de-la-tragedia-1059597"}
-  - {name: "Blu Radio — Topes de vivienda VIS y VIP en 2026", url: "https://www.bluradio.com/economia/finanzas-personales/vivienda-vis-y-vip-en-2026-este-es-el-nuevo-valor-con-el-aumento-del-salario-minimo-so35"}
-reply: "Blanc International publicará íntegra la respuesta de la Fundación Colombia Luz y Sonrisas, de la Presidencia o del Fondo Milagro si deciden enviarla a redaccion@blancinternational.co. Hasta hoy, la fundación ha dicho que no maneja recursos públicos, que la primera dama no es servidora pública y que el dinero se reservó para la fase de reconstrucción."
+- name: La Silla Vacía — Preguntas sobre la fundación de la primera dama para el terremoto
+  url: https://www.lasillavacia.com/silla-nacional/preguntas-sobre-la-fundacion-de-la-primera-dama-para-el-terremoto/
+- name: El Colombiano — Juez ordenó a la fundación rendir cuentas completas
+  url: https://www.elcolombiano.com/colombia/fundacion-de-la-primera-dama-debe-entregar-detalles-sobre-donaciones-para-atender-el-terremoto-PH43229413
+- name: La FM — La fundación reporta $54.589 millones
+  url: https://www.lafm.com.co/politica/primera-dama-cuentas-fundacion-terremoto-reconstruccion-colombia-414216
+- name: France 24 — Las donaciones del terremoto, bajo la lupa
+  url: https://www.france24.com/es/am%C3%A9rica-latina/20261109-qu%C3%A9-pas%C3%B3-con-las-donaciones-del-terremoto-en-colombia-la-fundaci%C3%B3n-de-la-primera-dama-bajo-la-lupa
+- name: Cambio — Presidencia contrató por $48 millones a una cofundadora de la fundación
+  url: https://cambiocolombia.com/poder/articulo/2026/11/presidencia-contrato-por-48-millones-a-una-cofundadora-de-colombia-luz-y-sonrisas-la-fundacion-de-la-primera-dama
+- name: 'Cuestión Pública — Colombia: luz, sonrisas y… contratos'
+  url: https://cuestionpublica.com/colombia-luz-sonrisas-y-contratos/
+- name: Cambio — Renunció el gerente del Fondo Milagro
+  url: https://cambiocolombia.com/poder/articulo/2026/11/renuncio-el-gerente-del-fondo-milagro-abelardo-de-la-espriella-asegura-que-el-se-la-solicito
+- name: La Silla Vacía — La nómina del Fondo Milagro
+  url: https://www.lasillavacia.com/?p=466547
+- name: 'Asuntos Legales — Defensoría: faltan $50 billones para reconstruir'
+  url: https://www.asuntoslegales.com.co/actualidad/defensoria-alerta-que-faltan-50-billones-para-reconstruir-las-zonas-afectadas-por-el-terremoto-4521190
+- name: El País (Cali) — Siguen 96 desaparecidos tres meses después
+  url: https://www.elpais.com.co/colombia/se-mantiene-aun-en-96-la-cifra-de-desaparecidos-tras-tres-meses-del-terremoto-0855.html
+- name: 'Noticias RCN — Balance a un mes: 331 fallecidos'
+  url: https://www.noticiasrcn.com/colombia/terremoto-del-10-de-agosto-este-es-el-balance-despues-de-un-mes-de-la-tragedia-1059597
+- name: Blu Radio — Topes de vivienda VIS y VIP en 2026
+  url: https://www.bluradio.com/economia/finanzas-personales/vivienda-vis-y-vip-en-2026-este-es-el-nuevo-valor-con-el-aumento-del-salario-minimo-so35
+reply: Blanc International publicará íntegra la respuesta de la Fundación Colombia Luz y Sonrisas, de la Presidencia o del Fondo Milagro si deciden enviarla a redaccion@blancinternational.co. Hasta hoy, la fundación ha dicho que no maneja recursos públicos, que la primera dama no es servidora pública y que el dinero se reservó para la fase de reconstrucción.
+simple:
+- El 10 de agosto un terremoto mató a 331 personas y dejó 776.119 afectadas.
+- La fundación de la primera dama recogió $54.589 millones en donaciones. Hasta ahora tiene en su lista 35 casas nuevas.
+- El fondo del Gobierno para reconstruir pagaba $765 millones al mes en sueldos y no tenía donaciones. El presidente frenó esos sueldos.
+glosario:
+- t: Fundación
+  d: Organización privada que no busca ganancias. Recibe donaciones para una causa.
+- t: Tutela
+  d: Una acción ante un juez para proteger un derecho, por ejemplo el de recibir respuesta. El juez decide en pocos días.
+- t: Derecho de petición
+  d: Una carta formal para pedir información a una entidad. Está obligada a responder.
+- t: Fondo Milagro
+  d: Una cuenta especial del Gobierno, separada del resto, creada para pagar la reconstrucción.
+- t: Vivienda de interés prioritario (VIP)
+  d: La vivienda más barata que apoya el Estado. En 2026 cuesta como máximo $157,6 millones.
+- t: Secop
+  d: La página de internet donde el Estado publica sus contratos. Cualquiera la puede consultar.
 ---
 
-El lunes 10 de agosto, a las 7:34 de la mañana, un sismo de magnitud 7,4 con epicentro en San José del Palmar, Chocó, sacudió el occidente del país. Murieron 331 personas, otras 96 siguen desaparecidas y el Registro Único de Damnificados contaba, al 3 de noviembre, 363.791 familias afectadas: **776.119 personas**. Manizales, Pereira, Dosquebradas, Cali y el Chocó todavía demuelen edificios que quedaron en pie de milagro.
+## Qué pasó
 
-Colombia respondió como sabe hacerlo: donando. Empresas, familias y colombianos en el exterior mandaron dinero y toneladas de ayuda. Tres meses y medio después, la pregunta que más se repite en las calles de las zonas golpeadas es sencilla: **¿dónde está esa plata?**
+El lunes 10 de agosto, a las 7:34 de la mañana, tembló muy fuerte en el occidente del país. Fue un sismo de magnitud 7,4. El centro estuvo en San José del Palmar, Chocó.
 
-Esta es la respuesta, con lo que está documentado y con lo que nadie ha querido contar todavía.
+- Murieron **331 personas**.
+- Todavía faltan **96 personas** por encontrar.
+- Hay **776.119 personas afectadas**, de 363.791 familias (registro oficial al 3 de noviembre).
+
+Manizales, Pereira, Dosquebradas, Cali y el Chocó todavía tumban edificios que quedaron dañados.
+
+Los colombianos donaron mucha plata y mucha ayuda. Tres meses y medio después, la gente de las zonas afectadas hace una sola pregunta: **¿dónde está esa plata?**
 
 ## 1. La fundación de la primera dama: $54.589 millones
 
-Después del terremoto, el Gobierno autorizó a tres organizaciones a recibir donaciones privadas. Una de ellas era nueva: la **Fundación Colombia Luz y Sonrisas**, constituida el 7 de julio de 2026, un mes antes de la posesión presidencial, y cuya representante legal es **Ana Lucía Pineda, esposa del presidente Abelardo de la Espriella**. La Vicepresidencia difundió su cuenta como canal de recaudo y consulados del país presentaron la campaña *Colombia, un solo corazón* como una iniciativa del Gobierno.
+Después del terremoto, el Gobierno dejó que tres organizaciones recibieran donaciones. Una de ellas era nueva: la **Fundación Colombia Luz y Sonrisas**.
 
-Según su propio informe de gestión, que cubre del 7 de julio al 16 de octubre, la fundación **recibió, administró y canalizó $54.589.523.791**. Alrededor del 81 % vino de un solo aporte: el del Grupo Gilinski. También reporta 5.652 toneladas de ayuda en especie, entregadas a más de 48.000 personas en 80 municipios, y unos gastos de operación de apenas **$11.916.639**: el 0,02 % de lo recaudado.
+- Se creó el 7 de julio de 2026, un mes antes de que el presidente asumiera el cargo.
+- La dirige **Ana Lucía Pineda, esposa del presidente Abelardo de la Espriella**.
+- La Vicepresidencia y varios consulados la promovieron como si fuera una campaña del Gobierno.
 
-¿Y la plata? La primera dama explicó en Telecaribe que no se usó en la emergencia «porque las ayudas humanitarias fueron suficientes» y que la junta decidió reservarla para **reconstruir viviendas**. En la lista de 12 proyectos que publicó, la mayor parte del valor está en seis instituciones educativas y de salud en Cali, valoradas en $61.988 millones y ligadas a la donación de los Gilinski. En vivienda aparecen **35 casas nuevas y 2 mejoramientos**.
+Según su propio informe (del 7 de julio al 16 de octubre), la fundación **recibió $54.589.523.791**.
 
-> [!dato] **Para dimensionarlo.** Con los $54.589 millones se podrían pagar unas **346 viviendas de interés prioritario** al precio tope de 2026 ($157,6 millones cada una). La fundación lista 35. La diferencia no prueba que falte dinero: el resto está comprometido en colegios y centros de salud o sin ejecutar. Pero muestra por qué los damnificados preguntan.
+- Casi todo, el 81 %, lo dio una sola familia empresaria: los Gilinski.
+- Entregó 5.652 toneladas de ayuda, como comida, agua y ropa, a más de 48.000 personas en 80 municipios.
+- Dice que gastó solo **$11,9 millones** en funcionar.
 
-## 2. Un juez tuvo que ordenar que rindiera cuentas
+**¿Y la plata?** La primera dama dijo en Telecaribe que no se usó en la emergencia porque las ayudas fueron suficientes. Dice que se guardó para **reconstruir**.
 
-El 1 de octubre, el senador Alejandro Ocampo, del Pacto Histórico, le envió 20 preguntas a la fundación. No hubo respuesta a tiempo y presentó una tutela. El **5 de noviembre**, el Juzgado 126 Penal Municipal de Bogotá le dio la razón y ordenó a la fundación complementar la información: cuánto recibió, en qué y cuándo se va a gastar, si recibió aportes de contratistas del Estado, cómo se verifica el destino de la donación para Cali, y si lleva inventario de las donaciones en especie, con pérdidas o deterioros. El juez no la obligó a revelar los nombres de donantes que son personas naturales.
+La fundación publicó una lista de 12 proyectos. La mayor parte del dinero va a seis colegios y centros de salud en Cali ($61.988 millones), ligados a la donación de los Gilinski. En casas aparecen **35 casas nuevas y 2 arreglos**.
 
-La fundación respondió que las peticiones no procedían, aunque las contestó de manera voluntaria, que no maneja recursos públicos y que su representante, «aunque se la denomine primera dama», no es servidora pública. La DIAN, por su parte, dijo que está habilitada para recibir donaciones. Hay que decirlo claro: **hasta hoy no hay pruebas de un desvío**. Lo que hay es opacidad en un dinero que se pidió en nombre del país.
+> [!dato] **Para dimensionarlo.** Con $54.589 millones se pueden pagar unas **346 viviendas de interés prioritario**, las más baratas que apoya el Estado ($157,6 millones cada una). La fundación tiene 35 en su lista. Esto no prueba que falte plata: el resto está en colegios y centros de salud, o sin gastar. Pero explica por qué los damnificados preguntan.
 
-## 3. La cofundadora, contratista de Presidencia
+## 2. Un juez le ordenó rendir cuentas
 
-La senadora Jennifer Pedraza (Dignidad y Compromiso) reveló que el Departamento Administrativo de la Presidencia contrató por **$48.066.667** a **Erika Patricia Castillo Castillo**, una de las dos fundadoras de Colombia Luz y Sonrisas, para apoyar eventos de cooperación y ayuda humanitaria tras el terremoto. Según los documentos de Secop citados por Cuestión Pública, el contrato arrancó el 23 de septiembre y paga **$14 millones al mes** hasta el 31 de diciembre. Cambio calculó que esos honorarios superan en 46,8 % el máximo que la entidad había pagado antes por contratos parecidos. Al firmar, según Pedraza, Castillo declaró no tener conflicto de interés.
+- El 1 de octubre, el senador Alejandro Ocampo (Pacto Histórico) le hizo 20 preguntas a la fundación.
+- No le respondieron a tiempo. Entonces puso una **tutela** ante un juez.
+- El **5 de noviembre**, un juez de Bogotá le dio la razón. Ordenó a la fundación explicar cuánto recibió, en qué lo va a gastar y cuándo, si le donaron contratistas del Estado y qué pasó con la ayuda en especie.
+- El juez no la obligó a dar los nombres de las personas que donaron.
 
-La Silla Vacía documentó además que varias de las 32 coordinadoras regionales de la campaña de la fundación tienen vínculos con la campaña presidencial o con el Gobierno; entre ellas, la esposa del ministro de Vivienda y una funcionaria nombrada en septiembre en Prosperidad Social.
+La fundación responde que no maneja plata pública y que la primera dama no es funcionaria. La DIAN dice que sí está autorizada para recibir donaciones.
+
+Hay que decirlo claro: **hasta hoy no hay pruebas de que la plata se haya desviado**. Lo que hay es muy poca información sobre un dinero que se pidió en nombre de todo el país.
+
+## 3. Una de sus fundadoras trabaja para la Presidencia
+
+La senadora Jennifer Pedraza (Dignidad y Compromiso) lo denunció así:
+
+- La Presidencia contrató a **Erika Patricia Castillo Castillo**, una de las dos fundadoras de la fundación.
+- El contrato es por **$48.066.667**: unos **$14 millones al mes**, del 23 de septiembre al 31 de diciembre. Su trabajo es apoyar eventos de ayuda por el terremoto.
+- Según la revista Cambio, ese pago es 46,8 % más alto que lo que la Presidencia pagaba antes por trabajos parecidos.
+- Al firmar, ella declaró que no tenía conflicto de interés.
+
+La Silla Vacía encontró además que varias coordinadoras de la campaña de donaciones tienen relación con la campaña presidencial o con el Gobierno. Entre ellas está la esposa del ministro de Vivienda.
 
 ## 4. Fondo Milagro: $765 millones al mes en sueldos
 
-El otro gran canal es público. El **Fondo Milagro** es un patrimonio autónomo creado por el Ministerio de Hacienda para dirigir la reconstrucción. Un derecho de petición de la senadora Kamelia Zuluaga reveló que su nómina costaba **$765.641.454 al mes** para unas 26 personas, y que el gerente, Jaime Andrés Uribe Tamayo, ganaba **$39.441.454 mensuales**. Según su informe al Congreso, a esa fecha el fondo **no había recibido donaciones**. El alcalde de Pereira, Mauricio Salazar, resumió el ánimo de las regiones: dijo tener el presentimiento de que el fondo «no tiene plata».
+El **Fondo Milagro** es del Gobierno. Lo creó el Ministerio de Hacienda para dirigir la reconstrucción.
 
-El presidente De la Espriella ordenó reversar los salarios y el 13 de noviembre aceptó la renuncia de Uribe. Su reemplazo, el exministro de Vivienda Luis Felipe Henao, anunció que no cobrará sueldo.
+La senadora Kamelia Zuluaga pidió la información oficial. Esto le respondieron:
 
-> [!dato] **La cuenta que duele.** $765 millones al mes son **$9.188 millones al año**: el precio de unas **58 viviendas de interés prioritario**. En sueldos, antes de poner un solo ladrillo.
+- Los sueldos costaban **$765.641.454 al mes**, para unas 26 personas.
+- El gerente, Jaime Andrés Uribe Tamayo, ganaba **$39.441.454 al mes**.
+- El fondo **no había recibido donaciones**.
+
+El presidente ordenó bajar esos sueldos. El 13 de noviembre aceptó la renuncia del gerente. El nuevo gerente, el exministro Luis Felipe Henao, dice que trabajará **sin sueldo**.
+
+> [!dato] **La cuenta que duele.** $765 millones al mes son **$9.188 millones al año**. Con eso se pagan unas **58 viviendas de interés prioritario**. Y todo se iba en sueldos, antes de poner un solo ladrillo.
 
 ## 5. Lo que falta para reconstruir
 
-La Defensoría del Pueblo advirtió el 10 de noviembre que muchas familias no han podido acceder a subsidios de arriendo, salud, educación ni ayudas humanitarias, y que **faltan unos $50 billones** para reconstruir. Pereira calcula su propia factura en unos $10 billones y cinco años de obras.
+- La Defensoría del Pueblo dijo el 10 de noviembre que muchas familias no reciben ayuda para pagar arriendo, salud o colegio.
+- Calcula que **faltan unos $50 billones** para reconstruir todo.
+- Solo Pereira calcula que necesita unos $10 billones y cinco años de obras.
 
-## Las preguntas que siguen sin respuesta
+## Lo que todavía nadie ha respondido
 
-> [!pregunta] 1. ¿Cuánto de los $54.589 millones se ha ejecutado ya, en qué obras y con qué contratistas? 2. ¿Alguno de los donantes es contratista del Estado? 3. ¿Cuántas familias recibirán vivienda y cuándo? 4. ¿Quién autorizó la nómina del Fondo Milagro y cuánto alcanzó a pagarse? 5. ¿Por qué un fondo público para la emergencia más grave del siglo no tenía donaciones ni manual de contratación tres meses después?
+> [!pregunta] 1. ¿Cuánto de los $54.589 millones ya se gastó, en qué obras y con qué contratistas? 2. ¿Algún donante tiene contratos con el Estado? 3. ¿Cuántas familias tendrán casa y cuándo? 4. ¿Quién aprobó los sueldos del Fondo Milagro y cuánto se alcanzó a pagar? 5. ¿Por qué el fondo del Gobierno no tenía donaciones ni reglas de contratación tres meses después?
 
-Blanc International seguirá esta historia con cada dato nuevo. Si eres damnificado y no te ha llegado ayuda, cuéntalo en los comentarios: tu testimonio también es información.
+Seguiremos esta historia con cada dato nuevo. **¿Eres damnificado y no te ha llegado ayuda?** Cuéntalo en los comentarios. Tu testimonio también es información.

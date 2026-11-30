@@ -1,0 +1,70 @@
+{
+  "_nota": "Fotos de Wikimedia Commons con licencia libre. scripts/photos.py las descarga, las recorta a 16:9 y guarda la autoría y la licencia para el pie de foto.",
+  "photos": {
+    "donde-esta-la-plata-del-terremoto": {
+      "commons": "Manizales-Panoramica.jpg",
+      "caption": "Vista de Manizales, una de las ciudades golpeadas por el terremoto del 10 de agosto. Foto de archivo.",
+      "alt": "Vista panorámica de Manizales, con casas y edificios sobre las montañas"
+    },
+    "fondo-milagro-nomina-765-millones": {
+      "commons": "Panoramica Plaza Bolivar Pereira.JPG",
+      "caption": "Plaza de Bolívar de Pereira, una de las ciudades que esperan la reconstrucción. Foto de archivo.",
+      "alt": "Plaza de Bolívar de Pereira con palmas y edificios"
+    },
+    "cuanto-gana-un-congresista": {
+      "commons": "Capitolio Nacional de Colombia.JPG",
+      "caption": "El Capitolio Nacional, en Bogotá, sede del Congreso de la República.",
+      "alt": "Fachada con columnas del Capitolio Nacional de Colombia"
+    },
+    "congreso-gritos-insultos": {
+      "commons": "El Capitolio Nacional (Bogotá, Colombia) 1.jpg",
+      "caption": "El Capitolio Nacional al anochecer. Aquí sesionan el Senado y la Cámara.",
+      "alt": "Capitolio Nacional iluminado al anochecer, con la bandera de Colombia"
+    },
+    "adonde-va-cada-peso": {
+      "commons": "Casa de Nariño.jpg",
+      "caption": "La Casa de Nariño, sede de la Presidencia. El Gobierno propone el presupuesto y el Congreso lo aprueba.",
+      "alt": "Casa de Nariño vista desde arriba, con la bandera de Colombia"
+    },
+    "cuanto-nos-roba-la-corrupcion": {
+      "commons": "Palacio de Justicia de Colombia - BOGOTÁ - COLOMBIA.jpg",
+      "caption": "Palacio de Justicia, en Bogotá. Aquí funcionan las altas cortes del país.",
+      "alt": "Entrada del Palacio de Justicia de Colombia en Bogotá"
+    },
+    "memoria": {
+      "commons": "Plaza de Bolívar. Al fondo el palacio de justicia. Bogotá.JPG",
+      "caption": "Plaza de Bolívar, en Bogotá. Al fondo, el Palacio de Justicia.",
+      "alt": "Plaza de Bolívar con palomas y, al fondo, el Palacio de Justicia"
+    },
+    "bancos-usura-y-margenes": {
+      "commons": "Banco de la Republica.jpg",
+      "caption": "Sede del Banco de la República, en Bogotá.",
+      "alt": "Fachada del edificio del Banco de la República en Bogotá"
+    },
+    "discapacidad-colombia": {
+      "commons": "Accesibilidad en el transporte - afg4278.jpg",
+      "caption": "Una rampa permite subir con silla de ruedas a un vehículo. Imagen de referencia.",
+      "alt": "Silla de ruedas frente a la rampa de acceso de un vehículo"
+    },
+    "seleccion-colombia-mundial-2026": {
+      "commons": "Estadio Metropolitano de Baranquilla 2011.jpg",
+      "caption": "Estadio Metropolitano de Barranquilla, casa de la Selección Colombia. Foto de archivo.",
+      "alt": "Estadio Metropolitano de Barranquilla con hinchas en las tribunas"
+    },
+    "donde-deberia-estar": {
+      "commons": "CAÑO CRISTALES RÍO EN LA MACARENA META.jpg",
+      "caption": "Caño Cristales, en La Macarena (Meta), el río de los colores.",
+      "alt": "Río Caño Cristales con plantas rojas bajo el agua y selva alrededor"
+    },
+    "sabias-que": {
+      "commons": "Vista panorámica de Bogotá desde el Cerro de Monserrate.JPG",
+      "caption": "Bogotá vista desde el cerro de Monserrate.",
+      "alt": "Vista panorámica de Bogotá desde Monserrate"
+    },
+    "cinco-records-de-colombia": {
+      "commons": "Palmas de cera, cocora.jpg",
+      "caption": "Palmas de cera en el Valle de Cocora (Quindío). Pueden medir 60 metros.",
+      "alt": "Palmas de cera muy altas en las montañas verdes del Valle de Cocora"
+    }
+  }
+}

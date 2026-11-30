@@ -26,7 +26,11 @@ function boot() {
       if (/-b$/.test(key)) return;
       var n = parseInt(ul.getAttribute("data-n") || "10", 10);
       var list = filterItems(items, key).slice(0, n);
-      if (!list.length) return;
+      if (!list.length) {
+        var emp = ul.querySelector(".empty-live");
+        if (emp) emp.innerHTML = 'Todavía no hay titulares nuevos aquí. <a href="/ultima-hora/">Ver todo el minuto a minuto →</a>';
+        return;
+      }
       var prev = lastIds[key] || {};
       var first = !lastIds[key];
       var seen = {};

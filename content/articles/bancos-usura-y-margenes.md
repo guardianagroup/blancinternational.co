@@ -1,51 +1,99 @@
 ---
-title: "Los bancos ganan más y te prestan caro: la usura está en 28,34 % y el margen duplica al de Chile"
+title: 'Los bancos ganan mucho y te prestan caro: hasta 28 % de interés al año'
 slug: bancos-usura-y-margenes
 section: economia
-also: [colombia]
-kicker: "Tu bolsillo"
-date: 2026-11-30T08:40:00-05:00
-dek: "Las utilidades de la banca colombiana crecieron 71 % en 2025. El tope legal de interés para tarjetas y consumo ronda el 28 %, y el margen entre lo que pagan por tu ahorro y lo que cobran por prestarte es de los más altos de la región."
-description: "Tasa de usura en Colombia (28,34 % en noviembre de 2026), margen de intermediación frente a Chile y utilidades de los bancos. Lo que dicen los bancos y lo que deberías saber antes de endeudarte."
-cover: {number: "28,34 %", unit: "tasa de usura, noviembre de 2026", tone: blue}
+also:
+- colombia
+kicker: Tu bolsillo
+date: 2026-11-30 08:40:00-05:00
+dek: Las ganancias de los bancos en Colombia subieron 71 % en 2025. En una tarjeta de crédito te pueden cobrar hasta 28,34 % de interés al año. Te explicamos por qué y cómo pagar menos.
+description: Tasa de usura en Colombia (28,34 % en noviembre de 2026), margen de intermediación frente a Chile y utilidades de los bancos. Lo que dicen los bancos y lo que deberías saber antes de endeudarte.
+cover:
+  number: 28,34 %
+  unit: 'de interés al año: lo máximo que te pueden cobrar'
+  tone: blue
 facts:
-  - {n: "28,34 %", u: "E.A.", l: "tope legal para tarjetas y crédito de consumo en noviembre de 2026"}
-  - {n: "≈7 %", u: "vs ≈4 %", l: "margen de intermediación de Colombia frente a Chile (Banco de la República)"}
-  - {n: "+71 %", u: "", l: "crecimiento de las utilidades de la banca colombiana en 2025, en pesos (Felaban)"}
+- n: 28,34 %
+  u: al año
+  l: lo máximo que la ley deja cobrar en tarjetas y créditos de consumo (noviembre de 2026)
+- n: 7 %
+  u: frente a 4 % en Chile
+  l: diferencia entre lo que el banco te cobra y lo que te paga por ahorrar (Banco de la República)
+- n: +71 %
+  u: ''
+  l: subieron las ganancias de los bancos colombianos en 2025 (Felaban)
 sources:
-  - {name: "La República — Usura de 28,34 % en noviembre de 2026", url: "https://www.larepublica.co/finanzas/las-compras-con-tarjeta-saldran-mas-baratas-en-noviembre-con-la-tasa-de-usura-en-28-34-4515076"}
-  - {name: "Valora Analitik — Usura de 28,79 % en julio de 2026", url: "https://www.valoraanalitik.com/?p=593524"}
-  - {name: "Banco de la República — Descomposición del margen de intermediación en Colombia y Chile", url: "https://repositorio.banrep.gov.co/bitstreams/7408ecb0-ff16-42cb-809b-5250cf33d8c1/download"}
-  - {name: "Bloomberg Línea — Utilidades de la banca en Latinoamérica según Felaban", url: "https://www.bloomberglinea.com/economia/los-10-paises-de-latinoamerica-en-donde-los-bancos-generan-mas-utilidades-segun-felaban/"}
-  - {name: "Emol — Utilidad neta de la banca por país, 2024 y 2025", url: "https://www.emol.com/noticias/Economia/2026/07/28/1206885/chile-banca-ranking-utilidades.html"}
-  - {name: "El País (Cali) — Asobancaria: la renta de los bancos es del 40 %, la más alta de la OCDE (13 nov. 2026)", url: "https://www.elpais.com.co/economia/credito-informal-fraude-y-tributacion-el-diagnostico-de-asobancaria-sobre-la-economia-colombiana-1323.html"}
-  - {name: "Banco de la República — Rentabilidad de los establecimientos de crédito frente a la región", url: "https://repositorio.banrep.gov.co/bitstreams/88cf2dd0-4c99-48d2-8e3e-e97a922e2d3d/download"}
-  - {name: "La República — La URF revisará la metodología de la usura en 2027", url: "https://www.larepublica.co/economia/la-urf-revisara-la-metodologia-de-calculo-de-la-usura-en-2027-4521952"}
+- name: La República — Usura de 28,34 % en noviembre de 2026
+  url: https://www.larepublica.co/finanzas/las-compras-con-tarjeta-saldran-mas-baratas-en-noviembre-con-la-tasa-de-usura-en-28-34-4515076
+- name: Valora Analitik — Usura de 28,79 % en julio de 2026
+  url: https://www.valoraanalitik.com/?p=593524
+- name: Banco de la República — Descomposición del margen de intermediación en Colombia y Chile
+  url: https://repositorio.banrep.gov.co/bitstreams/7408ecb0-ff16-42cb-809b-5250cf33d8c1/download
+- name: Bloomberg Línea — Utilidades de la banca en Latinoamérica según Felaban
+  url: https://www.bloomberglinea.com/economia/los-10-paises-de-latinoamerica-en-donde-los-bancos-generan-mas-utilidades-segun-felaban/
+- name: Emol — Utilidad neta de la banca por país, 2024 y 2025
+  url: https://www.emol.com/noticias/Economia/2026/07/28/1206885/chile-banca-ranking-utilidades.html
+- name: 'El País (Cali) — Asobancaria: la renta de los bancos es del 40 %, la más alta de la OCDE (13 nov. 2026)'
+  url: https://www.elpais.com.co/economia/credito-informal-fraude-y-tributacion-el-diagnostico-de-asobancaria-sobre-la-economia-colombiana-1323.html
+- name: Banco de la República — Rentabilidad de los establecimientos de crédito frente a la región
+  url: https://repositorio.banrep.gov.co/bitstreams/88cf2dd0-4c99-48d2-8e3e-e97a922e2d3d/download
+- name: La República — La URF revisará la metodología de la usura en 2027
+  url: https://www.larepublica.co/economia/la-urf-revisara-la-metodologia-de-calculo-de-la-usura-en-2027-4521952
+simple:
+- Con una tarjeta de crédito te pueden cobrar hasta 28,34 % de interés al año. Es lo máximo que permite la ley.
+- Una deuda de $2 millones sin pagar te cuesta unos $567.000 al año solo en intereses.
+- Los bancos ganaron 71 % más en 2025. Ellos dicen que pagan muchos impuestos. Las dos cosas son ciertas.
+glosario:
+- t: Interés
+  d: Lo que pagas por usar plata prestada. Se dice en porcentaje al año.
+- t: Tasa de usura
+  d: Lo máximo que la ley deja cobrar de interés. Quien cobre más comete un delito.
+- t: Margen del banco
+  d: La diferencia entre lo que el banco te cobra por prestarte y lo que te paga por tu ahorro.
+- t: Compra de cartera
+  d: Cuando otro banco paga tu deuda cara y tú le pagas a él, con un interés más bajo.
+- t: Libranza
+  d: Un préstamo que se paga solo, con un descuento directo de tu sueldo o pensión.
 ---
 
-Si tienes una tarjeta de crédito en Colombia, el banco puede cobrarte legalmente hasta un **28,34 % efectivo anual** por las compras de noviembre de 2026. Ese es el techo, la **tasa de usura**, que se calcula como 1,5 veces el interés bancario corriente que certifica la Superintendencia Financiera. En julio estaba en 28,79 % y en agosto llegó a 29,66 %.
+Si tienes una tarjeta de crédito, el banco te puede cobrar hasta **28,34 % de interés al año** por lo que compres en noviembre de 2026. Ese es el máximo que permite la ley. Se llama **tasa de usura**.
 
-Para ponerlo en carne y hueso: una deuda de $2 millones en la tarjeta, sin pagar, cuesta cerca de **$567.000 al año** solo en intereses al tope de usura.
+- En julio estaba en 28,79 %.
+- En agosto llegó a 29,66 %.
+- La calcula cada mes la Superintendencia Financiera, la entidad que vigila a los bancos.
 
-## El margen: lo que te pagan vs. lo que te cobran
+> [!dato] **Para dimensionarlo.** Si debes **$2 millones** en la tarjeta y no los pagas, en un año te cobran unos **$567.000 solo de intereses**. Es casi un tercio de un salario mínimo.
 
-El **margen de intermediación** es la diferencia entre lo que el banco te paga por tu ahorro y lo que te cobra por prestarte. Un estudio del Banco de la República encontró que, en el pasado reciente, ese margen se ha mantenido **alrededor del 7 % en Colombia y del 4 % en Chile**, y que buena parte de la diferencia se explica por **costos laborales y administrativos** de los bancos colombianos.
+## Lo que te pagan y lo que te cobran
 
-## Las utilidades
+El banco gana con la diferencia entre lo que te cobra por prestarte y lo que te paga por tu ahorro. Eso se llama **margen**.
 
-Según la Federación Latinoamericana de Bancos (Felaban), la banca colombiana ganó **US$3.803 millones en 2025**, frente a US$1.888 millones en 2024: el mayor crecimiento de la región, **71 % en pesos**. Aun así, ganó menos que la de Chile (US$5.875 millones) y la de Perú (US$4.207 millones).
+- En Colombia, ese margen ha estado **alrededor del 7 %**.
+- En Chile, **alrededor del 4 %**.
+- Así lo encontró un estudio del Banco de la República. Dice que buena parte de la diferencia se debe a que los bancos colombianos gastan mucho en personal y en oficinas.
 
-## La otra cara (que también hay que contar)
+## Lo que ganaron los bancos
 
-> [!respuesta] Los bancos tienen sus argumentos. Asobancaria señala que pagan **40 % de impuesto de renta**, la tasa más alta para bancos en la OCDE. El Banco de la República ha mostrado que su rentabilidad sobre activos ha estado **por debajo** de la de Perú, México y Chile. Y la morosidad alta de los últimos años los obligó a provisionar más.
+Según Felaban, la federación de bancos de América Latina:
 
-Las dos cosas son ciertas a la vez: los bancos no son los más rentables de la región, **y** el colombiano de a pie paga uno de los créditos más caros. Ahí está el problema de fondo: un sistema caro de operar, con poca competencia real y una tasa de usura que, como techo, termina funcionando como precio.
+- Los bancos colombianos ganaron **US$3.803 millones en 2025**.
+- En 2024 habían ganado US$1.888 millones.
+- Fue la mayor subida de la región: **71 % más**, contado en pesos.
+- Aun así, ganaron menos que los bancos de Chile (US$5.875 millones) y de Perú (US$4.207 millones).
 
-## Lo que viene y lo que puedes hacer
+## La otra cara, que también hay que contar
 
-La Unidad de Regulación Financiera anunció que **revisará en 2027 la metodología** de la usura. Mientras tanto:
+> [!respuesta] Los bancos tienen sus razones. Asobancaria, el gremio de los bancos, dice que pagan **40 % de impuesto de renta**, la tasa más alta para bancos entre los países de la OCDE. El Banco de la República ha mostrado que sus ganancias, frente a lo que tienen, son **más bajas** que las de los bancos de Perú, México y Chile. Y como mucha gente dejó de pagar sus deudas, tuvieron que guardar más plata para cubrir pérdidas.
 
-1. **Compara la tasa real** de tu tarjeta con la usura: muchas cobran el tope.
-2. **Compra a una cuota** cuando puedas; varias entidades no cobran interés así.
-3. **Cambia deuda cara por barata**: las compras de cartera y los créditos de libranza suelen tener tasas mucho menores.
-4. **Pregunta por el costo total**, no por la cuota: seguros y cuotas de manejo también suman.
+Las dos cosas son ciertas a la vez: los bancos colombianos no son los que más ganan en la región, **y** el colombiano común paga uno de los créditos más caros. El problema de fondo: los bancos cuestan mucho de operar, hay poca competencia y la tasa máxima termina siendo la que casi todos cobran.
+
+## Lo que puedes hacer hoy
+
+La entidad que regula a los bancos anunció que **revisará en 2027 cómo se calcula la tasa máxima**. Mientras tanto:
+
+1. **Mira cuánto te cobra tu tarjeta.** Muchas cobran el máximo.
+2. **Compra a una sola cuota** cuando puedas. Varias tarjetas no cobran interés así.
+3. **Cambia una deuda cara por una barata.** La compra de cartera y los préstamos por libranza suelen tener intereses mucho más bajos.
+4. **Pregunta por el costo total**, no solo por la cuota. Los seguros y la cuota de manejo también suman.
+
+¿Cuánto te cobra tu tarjeta? Cuéntalo en los comentarios. Entre todos podemos ver quién cobra menos.

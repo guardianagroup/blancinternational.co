@@ -21,8 +21,10 @@ from email.utils import parsedate_to_datetime
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = os.path.join(ROOT, "data")
 UA = "Mozilla/5.0 (compatible; BlancInternationalBot/1.0; +https://blancinternational.co)"
-MAX_ITEMS = 400
+MAX_ITEMS = 900
 MAX_AGE_H = 72
+PER_SECTION = 90          # cupo por sección: que ninguna se quede vacía
+SLOW_AGE_H = {"curiosidades": 240, "cultura": 168, "ciencia": 168, "tecnologia": 120}
 
 SECTION_KEYWORDS = {
     "deportes": ["fútbol", "futbol", "gol", "liga", "selección", "seleccion", "copa", "partido", "tenis", "ciclismo", "nba", "f1", "fórmula 1", "betplay", "mundial"],
@@ -38,6 +40,8 @@ def log(*a):
 
 
 def get(url, timeout=20):
+    # Las direcciones con tildes (insólito, récord…) fallaban en silencio: se codifican
+    url = urllib.parse.quote(url, safe=":/?#[]@!$&'()*+,;=%~")
     req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "*/*"})
     with urllib.request.urlopen(req, timeout=timeout) as r:
         return r.read()
@@ -188,11 +192,20 @@ def fetch_feeds(cfg):
         if d > now + timedelta(minutes=10):
             d = now
             it["date"] = d.isoformat()
-        if now - d > timedelta(hours=MAX_AGE_H):
+        if now - d > timedelta(hours=SLOW_AGE_H.get(it.get("section"), MAX_AGE_H)):
             continue
         it["id"] = k
         seen[k] = it
-    allitems = sorted(seen.values(), key=lambda x: x["date"], reverse=True)[:MAX_ITEMS]
+    ordered = sorted(seen.values(), key=lambda x: x["date"], reverse=True)
+    count, allitems = {}, []
+    for it in ordered:
+        sec = it.get("section", "mundo")
+        if count.get(sec, 0) >= PER_SECTION:
+            continue
+        count[sec] = count.get(sec, 0) + 1
+        allitems.append(it)
+    allitems = allitems[:MAX_ITEMS]
+    log("Por sección:", count)
     out = {"updated": now.isoformat(), "sources_ok": ok, "sources_total": len(feeds), "items": allitems}
     json.dump(out, open(os.path.join(DATA, "live.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=0)
     log(f"Titulares guardados: {len(allitems)} ({ok}/{len(feeds)} fuentes)")

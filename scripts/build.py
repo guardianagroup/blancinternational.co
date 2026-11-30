@@ -276,6 +276,15 @@ def main():
         shutil.copy(f, OUT)
 
     articles = load_articles()
+    # Fotos (las descarga scripts/photos.py en GitHub Actions)
+    pman = os.path.join(ROOT, "static", "img", "photos.json")
+    photos = json.load(open(pman, encoding="utf-8")) if os.path.exists(pman) else {}
+    for a in articles:
+        ph = photos.get(a["slug"])
+        if ph and os.path.exists(os.path.join(ROOT, "static", "img", f"{a['slug']}-1600.webp")):
+            base = f"/static/img/{a['slug']}"
+            a["photo"] = dict(ph, src=f"{base}-1024.webp", big=f"{base}-1600.webp", small=f"{base}-640.webp",
+                              srcset=f"{base}-640.webp 640w, {base}-1024.webp 1024w, {base}-1600.webp 1600w")
     pages = load_pages()
     live = load_json("live.json", {"items": [], "updated": None})
     markets = load_json("markets.json", {})

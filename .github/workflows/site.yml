@@ -25,6 +25,15 @@ jobs:
       - name: Leer agencias, divisas y comentarios
         run: python scripts/fetch_live.py
         continue-on-error: true
+      - name: Recordar las fotos ya descargadas
+        uses: actions/cache@v4
+        with:
+          path: static/img
+          key: fotos-${{ hashFiles('data/photos.json') }}-v1
+          restore-keys: fotos-
+      - name: Fotos de las noticias (Wikimedia Commons)
+        run: python scripts/photos.py
+        continue-on-error: true
       - name: Fuentes en el propio dominio
         run: python scripts/fonts.py
         continue-on-error: true

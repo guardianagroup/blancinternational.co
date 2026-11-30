@@ -14,6 +14,22 @@ Diario digital en https://blancinternational.co. Todo se escribe en **español**
 - **Derechos de autor**: nunca copiar párrafos de otros medios. Todo se reescribe con palabras propias. Como máximo una cita corta (menos de 15 palabras) por fuente.
 - Estilo atrapante pero veraz: titular claro con la cifra clave, `dek` con los 2 o 3 datos más fuertes, cajas «¿Sabías que…?» o «Para dimensionarlo» que traduzcan las cifras a cosas cotidianas (viviendas, hospitales, salarios mínimos, pesos por colombiano). Cerrar con una pregunta que invite a comentar.
 
+## Lenguaje sencillo (obligatorio)
+
+Escribimos para que nos entienda **un niño de 10 años y una persona de 90**, sin dejar de ser profesionales.
+
+- Frases cortas: una idea por frase, máximo unas 20 palabras.
+- Palabras de todos los días. Si hay que usar un término técnico (tutela, UTL, fallo fiscal, CONPES, usura…), se explica la primera vez y se añade al `glosario`.
+- Nada de abreviaturas en cifras: «$54.589 millones», no «$54.589 M»; «billones», no «B»; «31 veces», no «31×».
+- Titular directo con la cifra clave, redondeada si ayuda («$55 millones al mes», «2 de cada 10»).
+- Listas con viñetas para enumerar datos; tablas solo si se entienden de un vistazo.
+- Cada artículo lleva `simple`: 3 frases de «En pocas palabras» que resumen lo esencial.
+- Traducir las cifras a cosas cotidianas: viviendas, salarios mínimos, pesos por colombiano.
+
+## Fotos
+
+Cada artículo debe tener foto. Se añade en `data/photos.json` con el nombre exacto de un archivo de **Wikimedia Commons** con licencia libre (CC BY, CC BY-SA, CC0 o dominio público), un pie (`caption`) y un texto alternativo (`alt`). GitHub Actions la descarga, la recorta a 16:9 y pone autor y licencia en el pie. Nunca usar fotos de otros medios ni de agencias, ni retratos de personas reales: mejor lugares, edificios y objetos. Si la foto no es del hecho, el pie dice «Foto de archivo» o «Imagen de referencia».
+
 ## Formato de artículo
 
 Archivo `content/articles/<slug>.md`:
@@ -34,6 +50,12 @@ facts:                        # 2 a 4 cifras clave (opcional)
 sources:
   - {name: "Medio — titular", url: "https://..."}
 reply: "Opcional: la versión de la persona o entidad mencionada."
+simple:                       # «En pocas palabras»: 3 frases cortas (obligatorio)
+  - "Frase 1."
+  - "Frase 2."
+  - "Frase 3."
+glosario:                     # palabras difíciles explicadas (recomendado)
+  - {t: "Tutela", d: "Una acción ante un juez para proteger un derecho."}
 ---
 
 Cuerpo en Markdown. Usa subtítulos ##, tablas y cajas:

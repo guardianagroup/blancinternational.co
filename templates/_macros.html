@@ -1,6 +1,7 @@
 {% macro cover(a, cls='') -%}
 {% set c = a.cover or {} %}
-<a class="cover t-{{ c.tone or 'blue' }} {{ cls }}" href="{{ a.url }}" aria-hidden="true" tabindex="-1">
+<a class="cover t-{{ c.tone or 'blue' }}{{ ' photo' if a.photo }} {{ cls }}" href="{{ a.url }}" aria-hidden="true" tabindex="-1">
+  {% if a.photo %}<img src="{{ a.photo.small }}" srcset="{{ a.photo.srcset }}" sizes="(max-width: 640px) 100vw, (max-width: 980px) 50vw, 400px" width="640" height="360" alt="" loading="lazy" decoding="async">{% endif %}
   {% if c.number %}<span class="cn">{{ c.number }}</span><span class="cu">{{ c.unit }}</span>{% else %}<span class="cn" style="font-size:26px">{{ a.kicker or 'Blanc' }}</span>{% endif %}
 </a>
 {%- endmacro %}
@@ -20,7 +21,7 @@
   {% for it in items[:n] %}
   <li data-id="{{ it.id }}"><span class="h">{{ it.hora }}</span><span class="s">{{ it.source }}</span><a class="t" href="{{ it.link }}" target="_blank" rel="noopener nofollow">{{ it.title }}</a></li>
   {% else %}
-  <li class="empty-live">Conectando con las agencias… los titulares aparecen aquí en cuanto se publican.</li>
+  <li class="empty-live">Cargando los últimos titulares…</li>
   {% endfor %}
 </ul>
 {%- endmacro %}

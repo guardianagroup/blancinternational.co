@@ -1,45 +1,73 @@
 ---
-title: "Gritos, insultos y quórum roto: el Congreso que pagamos a $55 millones por silla"
+title: 'Gritos, insultos y sesiones perdidas: el Congreso que pagamos a $55 millones por silla'
 slug: congreso-gritos-insultos
 section: politica
-also: [colombia]
-kicker: "El Congreso por dentro"
-date: 2026-11-30T08:25:00-05:00
-dek: "Expulsiones, peleas a gritos, bancadas que se levantan para impedir votaciones. Un repaso de lo que pasó en el Capitolio en 2026, de todos los bandos, mientras el país espera reformas."
-description: "Peleas, insultos y quórum roto en el Congreso de Colombia en 2026: los episodios documentados, de todos los partidos, y lo que cuestan las sesiones que no producen nada."
-cover: {number: "$55 M", unit: "por congresista al mes", tone: gold}
+also:
+- colombia
+kicker: El Congreso por dentro
+date: 2026-11-30 08:25:00-05:00
+dek: En 2026 hubo peleas a gritos, insultos y grupos de congresistas que se salieron del salón para que no se pudiera votar. Pasó con todos los partidos. Y lo pagamos todos.
+description: 'Peleas, insultos y quórum roto en el Congreso de Colombia en 2026: los episodios documentados, de todos los partidos, y lo que cuestan las sesiones que no producen nada.'
+cover:
+  number: $55 millones
+  unit: gana cada congresista al mes
+  tone: gold
 sources:
-  - {name: "Vanguardia — Gritos y reclamos terminaron con la salida de Matador del Senado (29 oct. 2026)", url: "https://www.vanguardia.com/colombia/2026/10/29/gritos-y-reclamos-en-el-senado-terminaron-con-la-salida-de-matador-del-recinto-del-congreso/"}
-  - {name: "El Colombiano — Quién es Matador y qué pasó en el Senado", url: "https://www.elcolombiano.com/inicio/quien-es-matador-senado-esposa-politica-FM42933053"}
-  - {name: "Infobae — Ruptura de quórum y enfrentamiento Cabal-Jaimes (6 may. 2026)", url: "https://www.infobae.com/colombia/2026/05/06/debate-de-bonos-escolares-termina-en-pelea-maria-fernanda-cabal-y-sandra-jaimes-se-enfrentan-tras-ruptura-de-quorum-en-el-senado/"}
-  - {name: "Prensa Senado — Tensión entre Iván Cepeda y Ciro Ramírez (15 abr. 2026)", url: "https://www.senado.gov.co/index.php/el-senado/noticias/7268-proyecto-que-reconoce-garantias-minimas-a-contratistas-del-estado-fue-aprobado-en-segundo-debate"}
-  - {name: "Vanguardia — «Cobarde y misógino»: choque entre Cepeda, Valencia y Jota Pe Hernández (18 mar. 2026)", url: "https://www.vanguardia.com/colombia/2026/03/18/cobarde-y-misogino-fuerte-enfrentamiento-entre-ivan-cepeda-paloma-valencia-y-jota-pe-hjoernandez/"}
-  - {name: "Prensa Senado — 73 senadores no volverán al Congreso (16 jun. 2026)", url: "https://senado.gov.co/index.php/el-senado/noticias?start=36"}
-  - {name: "El País (Cali) — Congresistas mantienen salario de más de $50 millones", url: "https://www.elpais.com.co/politica/congresistas-mantendran-salario-de-mas-de-50-millones-tras-decision-del-consejo-de-estado-1925.html"}
+- name: Vanguardia — Gritos y reclamos terminaron con la salida de Matador del Senado (29 oct. 2026)
+  url: https://www.vanguardia.com/colombia/2026/10/29/gritos-y-reclamos-en-el-senado-terminaron-con-la-salida-de-matador-del-recinto-del-congreso/
+- name: El Colombiano — Quién es Matador y qué pasó en el Senado
+  url: https://www.elcolombiano.com/inicio/quien-es-matador-senado-esposa-politica-FM42933053
+- name: Infobae — Ruptura de quórum y enfrentamiento Cabal-Jaimes (6 may. 2026)
+  url: https://www.infobae.com/colombia/2026/05/06/debate-de-bonos-escolares-termina-en-pelea-maria-fernanda-cabal-y-sandra-jaimes-se-enfrentan-tras-ruptura-de-quorum-en-el-senado/
+- name: Prensa Senado — Tensión entre Iván Cepeda y Ciro Ramírez (15 abr. 2026)
+  url: https://www.senado.gov.co/index.php/el-senado/noticias/7268-proyecto-que-reconoce-garantias-minimas-a-contratistas-del-estado-fue-aprobado-en-segundo-debate
+- name: 'Vanguardia — «Cobarde y misógino»: choque entre Cepeda, Valencia y Jota Pe Hernández (18 mar. 2026)'
+  url: https://www.vanguardia.com/colombia/2026/03/18/cobarde-y-misogino-fuerte-enfrentamiento-entre-ivan-cepeda-paloma-valencia-y-jota-pe-hjoernandez/
+- name: Prensa Senado — 73 senadores no volverán al Congreso (16 jun. 2026)
+  url: https://senado.gov.co/index.php/el-senado/noticias?start=36
+- name: El País (Cali) — Congresistas mantienen salario de más de $50 millones
+  url: https://www.elpais.com.co/politica/congresistas-mantendran-salario-de-mas-de-50-millones-tras-decision-del-consejo-de-estado-1925.html
+simple:
+- En 2026 hubo varias sesiones del Congreso con gritos e insultos. Pasó con políticos de todos los partidos.
+- A veces un partido se sale del salón para que no se pueda votar. Eso se llama romper el quórum.
+- Los sueldos de los congresistas cuestan unos $16.000 millones al mes. Cada sesión perdida también la pagamos todos.
+glosario:
+- t: Quórum
+  d: El número mínimo de congresistas que deben estar presentes para poder votar.
+- t: Plenaria
+  d: La reunión de todos los senadores, o de todos los representantes, para votar las leyes.
+- t: Bancada
+  d: El grupo de congresistas de un mismo partido.
 ---
 
-Un Congreso que discute fuerte es sano. Un Congreso que se insulta, se levanta para no votar o convierte la plenaria en tarima electoral es otra cosa. Estos son algunos episodios documentados de 2026. Los hay de todos los bandos, porque el problema no es de un partido: es de una forma de hacer política.
+Que el Congreso discuta fuerte es sano. Que se insulte, que se salga del salón para no votar o que convierta las sesiones en campaña política es otra cosa.
+
+Estos son algunos episodios de 2026, con fecha. Los hay de todos los partidos, porque el problema no es de un bando: es una forma de hacer política.
 
 ## 18 de marzo: «cobarde y misógino»
 
-En plena campaña presidencial, la plenaria del Senado terminó en un cruce de insultos y acusaciones de corrupción entre Iván Cepeda, Paloma Valencia y Jota Pe Hernández. Cepeda reclamó que se estaba usando el Congreso para hacer campaña sucia.
+En plena campaña para presidente, la sesión del Senado terminó en insultos y acusaciones de corrupción entre Iván Cepeda, Paloma Valencia y Jota Pe Hernández. Cepeda se quejó de que estaban usando el Congreso para hacer campaña sucia.
 
 ## 15 de abril: Cepeda contra Ciro Ramírez
 
-Otra sesión marcada por el choque entre el entonces candidato Iván Cepeda y el senador Ciro Ramírez, del Centro Democrático, en medio de la votación de proyectos. La propia oficina de prensa del Senado lo registró como el momento de mayor tensión de la jornada.
+Otra sesión con choque fuerte, esta vez entre Iván Cepeda, entonces candidato, y el senador Ciro Ramírez, del Centro Democrático, en medio de las votaciones. La oficina de prensa del Senado lo registró como el momento más tenso del día.
 
-## 6 de mayo: el quórum roto
+## 6 de mayo: se salieron para que no hubiera votación
 
-Durante el debate del bono escolar, la bancada del Pacto Histórico se retiró del recinto para impedir la votación. Sin quórum, se levantó la sesión. Afuera, María Fernanda Cabal (Centro Democrático) y Sandra Jaimes (Pacto Histórico) terminaron discutiendo a gritos.
+Se discutía el bono escolar. Los congresistas del Pacto Histórico se salieron del salón para impedir la votación. Sin el número mínimo de congresistas (el **quórum**), la sesión se cerró. Afuera, María Fernanda Cabal (Centro Democrático) y Sandra Jaimes (Pacto Histórico) terminaron discutiendo a gritos.
 
-## 29 de octubre: el Congreso nuevo, la misma escena
+## 29 de octubre: Congreso nuevo, misma escena
 
-Con el Congreso elegido en marzo ya posesionado, la visita del caricaturista Julio César González, *Matador*, terminó con gritos de congresistas de varias bancadas que le impidieron hablar, recordándole su pasado con denuncias de violencia de género y sus insultos a la primera dama. El presidente del Senado, Honorio Henríquez, tuvo que llamar al orden y advertir sanciones.
+Ya con el Congreso elegido en marzo, llegó de visita el caricaturista Julio César González, *Matador*. Congresistas de varios partidos le gritaron y no lo dejaron hablar. Le recordaban denuncias de violencia contra mujeres y sus insultos a la primera dama. El presidente del Senado, Honorio Henríquez, tuvo que pedir orden y advertir sanciones.
 
-> [!dato] **Lo que cuesta una sesión perdida.** Con unos 290 congresistas a cerca de $55 millones al mes cada uno, el país paga del orden de **$16.000 millones mensuales** solo en sus sueldos, sin contar equipos de trabajo, camionetas ni escoltas. Cada plenaria que se levanta sin decidir nada también la pagamos todos. [Así se reparte lo que cuesta un congresista](/politica/cuanto-gana-un-congresista/).
+> [!dato] **Lo que cuesta una sesión perdida.** Hay unos 290 congresistas y cada uno gana unos $55 millones al mes. Solo en sueldos, el país paga unos **$16.000 millones al mes**, sin contar sus equipos, camionetas y escoltas. Cada sesión que se cierra sin decidir nada también la pagamos todos. [Así se suma lo que cuesta un congresista](/politica/cuanto-gana-un-congresista/).
 
 ## Lo que pedimos
 
-No pedimos un Congreso callado: pedimos uno que trabaje. Que se publique la asistencia y las votaciones de cada congresista en tiempo real, que haya descuentos por ausencia injustificada y que los partidos sancionen a quienes rompen el quórum como táctica, sean del lado que sean.
+No pedimos un Congreso callado. Pedimos uno que trabaje:
 
-¿Qué debería cambiar primero en el Congreso? Opina abajo, con argumentos.
+1. **Publicar en internet**, al momento, quién asistió y cómo votó cada congresista.
+2. **Descontar el día** a quien falte sin excusa.
+3. **Que los partidos sancionen** a quien se salga para romper el quórum, sea del lado que sea.
+
+¿Qué debería cambiar primero en el Congreso? Opina en los comentarios, con argumentos.

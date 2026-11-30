@@ -9,7 +9,8 @@
   <div class="home-top">
     {% if hero %}
     <article class="hero">
-      <div class="hero-text">
+      <div class="hero-text{{ ' has-photo' if hero.photo }}">
+        {% if hero.photo %}<img class="hero-bg" src="{{ hero.photo.src }}" srcset="{{ hero.photo.srcset }}" sizes="(max-width: 980px) 100vw, 700px" width="1024" height="576" alt="" fetchpriority="high" decoding="async">{% endif %}
         <span class="kicker" style="color:#f08a6d">{{ hero.kicker or 'En foco' }}</span>
         <h2 class="hero-title"><a href="{{ hero.url }}">{{ hero.title }}</a></h2>
         <p class="dek">{{ hero.dek }}</p>
