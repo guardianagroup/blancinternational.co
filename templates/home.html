@@ -1,7 +1,7 @@
 {% extends "base.html" %}
 {% from "_macros.html" import card, live_list, sabia, cover %}
 {% block head %}
-<script type="application/ld+json">{{ {"@context":"https://schema.org","@type":"WebSite","@id":base ~ "/#website","name":cfg.site_name,"alternateName":["Blanc","Blanc International Colombia","blancinternational.co"],"url":base ~ "/","inLanguage":"es-CO","publisher":{"@id":base ~ "/#org"},"potentialAction":{"@type":"SearchAction","target":base ~ "/buscar/?q={q}","query-input":"required name=q"}}|tojson_safe|safe }}</script>
+<script type="application/ld+json">{{ {"@context":"https://schema.org","@type":"WebSite","@id":base ~ "/#website","name":cfg.site_name,"alternateName":["Blanc","Blanc International Colombia","blancinternational.co"],"url":base ~ "/","inLanguage":"es-CO","publisher":{"@id":base ~ "/#org"}}|tojson_safe|safe }}</script>
 {% endblock %}
 {% block main %}
 <div class="flag-line"></div>

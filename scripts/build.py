@@ -122,7 +122,7 @@ def load_pages():
     return pages
 
 
-OG_V = "2"
+OG_V = "3"
 
 
 def make_og(a, fonts_dir, out_path, generic=False):
@@ -197,12 +197,15 @@ def make_og(a, fonts_dir, out_path, generic=False):
         sx = x0 + bb[2] + 14
         d.rectangle([sx, y0 + bb[3] - sq, sx + sq, y0 + bb[3]], fill=RED)
         spaced("INTERNATIONAL", F("LiberationSans-Bold.ttf", 25), W / 2, 126 + hh + 26, 13, INK)
-        d.rectangle([W / 2 - 60, 126 + hh + 78, W / 2 + 60, 126 + hh + 81], fill=RED)
-        ft = F("Lora-Italic-Variable.ttf", 36)
+        fi = F("Lora-Italic-Variable.ttf", 40)
+        tg = "el diario incómodo"
+        d.text(((W - d.textlength(tg, font=fi)) / 2, 126 + hh + 70), tg, font=fi, fill=RED)
+        d.rectangle([W / 2 - 50, 126 + hh + 132, W / 2 + 50, 126 + hh + 134], fill=INK)
+        ft = F("Lora-Italic-Variable.ttf", 30)
         tag = a.get("title", "")
         for i, ln in enumerate(wrap(tag, ft, 980)[:2]):
             lw = d.textlength(ln, font=ft)
-            d.text(((W - lw) / 2, 126 + hh + 104 + i * 48), ln, font=ft, fill=INK2)
+            d.text(((W - lw) / 2, 126 + hh + 150 + i * 40), ln, font=ft, fill=INK2)
         band("NOTICIAS DE COLOMBIA Y DEL MUNDO · MINUTO A MINUTO", "blancinternational.co")
     else:
         # Cabecera
@@ -314,7 +317,8 @@ def main():
     css = re.sub(r"\s*([{};:,>])\s*", r"\1", css).replace(";}", "}")
     fonts_css, fonts_preload = "", []
     fdir = os.path.join(ROOT, "static", "fonts")
-    if os.path.exists(os.path.join(fdir, "fonts.css")):
+    finfo = json.load(open(os.path.join(fdir, "fonts.json"))) if os.path.exists(os.path.join(fdir, "fonts.json")) else {}
+    if finfo.get("ok") and os.path.exists(os.path.join(fdir, "fonts.css")):
         fonts_css = re.sub(r"\s*\n\s*", "", open(os.path.join(fdir, "fonts.css"), encoding="utf-8").read())
         fonts_preload = json.load(open(os.path.join(fdir, "fonts.json"))).get("preload", [])[:3]
     common = dict(cfg=cfg, sections=cfg["sections"], base=BASE, now=now, today=fecha_larga(now),
@@ -343,7 +347,7 @@ def main():
 
     write("/", "home.html", hero=hero, articles=rest, colombia=colombia_arts, live=items[:14],
           live_by=live_by, by_section=by_section, casos=casos, sabias=sabias,
-          title=f"{cfg['site_name']} · Noticias de Colombia y del mundo, minuto a minuto",
+          title=f"{cfg['site_name']}, el diario incómodo · Noticias de Colombia y del mundo",
           description=cfg["description"])
 
     write("/colombia/", "colombia.html", articles=colombia_arts, live=live_co[:40], casos=casos, sabias=sabias,

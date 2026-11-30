@@ -34,6 +34,11 @@ jobs:
       - name: Fotos de las noticias (Wikimedia Commons)
         run: python scripts/photos.py
         continue-on-error: true
+      - name: Recordar las fuentes ya descargadas
+        uses: actions/cache@v4
+        with:
+          path: static/fonts
+          key: fuentes-${{ hashFiles('config.json') }}-v2
       - name: Fuentes en el propio dominio
         run: python scripts/fonts.py
         continue-on-error: true

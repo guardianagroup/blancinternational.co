@@ -17,6 +17,8 @@ jobs:
           B=https://blancinternational.co
           shot portada-pc 1366,5200 $B/
           shot portada-movil 390,9000 $B/
+          shot portada-tablet 820,7000 $B/
+          shot noticia-tablet 820,4500 $B/politica/cuanto-gana-un-congresista/
           shot colombia-pc 1366,4200 $B/colombia/
           shot seccion-pc 1366,2600 $B/curiosidades/
           shot noticia-movil 390,7000 $B/colombia/donde-esta-la-plata-del-terremoto/

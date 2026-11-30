@@ -9,6 +9,7 @@ import json
 import os
 import re
 import sys
+import time
 import urllib.request
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -26,11 +27,41 @@ def get(url):
         return r.read()
 
 
+NEEDED = {("Inter", "normal"), ("Newsreader", "normal"), ("Newsreader", "italic"), ("Playfair Display", "normal")}
+
+
+def complete(blocks):
+    have = set()
+    for subset, block in blocks:
+        if subset != "latin":
+            continue
+        fam = re.search(r"font-family:\s*'([^']+)'", block)
+        sty = re.search(r"font-style:\s*(\w+)", block)
+        if fam and sty:
+            have.add((fam.group(1), sty.group(1)))
+    return NEEDED <= have
+
+
 def main():
-    css = get(URL).decode("utf-8")
-    blocks = re.findall(r"/\*\s*([\w-]+)\s*\*/\s*(@font-face\s*\{[^}]*\})", css)
-    if not blocks:
-        raise SystemExit("Google Fonts no devolvió bloques @font-face")
+    # Si ya hay un juego completo guardado (caché de GitHub), no se descarga nada
+    if os.path.exists(os.path.join(OUT, "fonts.json")):
+        info = json.load(open(os.path.join(OUT, "fonts.json")))
+        if info.get("ok") and info.get("url") == URL and all(os.path.exists(os.path.join(ROOT, f.lstrip("/"))) for f in info.get("all", [])):
+            print("Fuentes locales: reutilizadas de la caché.")
+            return
+    blocks = []
+    for intento in range(4):
+        css = get(URL).decode("utf-8")
+        blocks = re.findall(r"/\*\s*([\w-]+)\s*\*/\s*(@font-face\s*\{[^}]*\})", css)
+        if complete(blocks):
+            break
+        time.sleep(5)
+    if not complete(blocks):
+        # Incompleto: se borra lo local para que build.py use Google Fonts (mejor que letras rotas)
+        for f in ("fonts.css", "fonts.json"):
+            if os.path.exists(os.path.join(OUT, f)):
+                os.remove(os.path.join(OUT, f))
+        raise SystemExit("Google Fonts devolvió un juego incompleto; se usará el enlace de Google")
     os.makedirs(OUT, exist_ok=True)
     saved, out_css, preload = {}, [], []
     for subset, block in blocks:
@@ -54,7 +85,8 @@ def main():
         if subset == "latin" and style == "normal" and fam in ("Inter", "Newsreader") and local not in preload:
             preload.append(local)
     open(os.path.join(OUT, "fonts.css"), "w", encoding="utf-8").write("\n".join(out_css))
-    json.dump({"preload": preload, "files": len(saved)}, open(os.path.join(OUT, "fonts.json"), "w"))
+    json.dump({"ok": True, "url": URL, "preload": preload, "files": len(saved), "all": sorted(set(saved.values()))},
+              open(os.path.join(OUT, "fonts.json"), "w"))
     print(f"Fuentes locales: {len(saved)} archivos, {len(out_css)} reglas, precarga {len(preload)}.")
 
 
