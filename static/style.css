@@ -188,8 +188,8 @@ img{max-width:100%;height:auto}
 .reply-note{font-size:14px;color:var(--ink2);background:#f1f8f4;border-radius:4px;padding:12px 16px;margin-top:18px}
 .share-bar{display:flex;flex-wrap:wrap;gap:8px;margin:24px 0}
 .share-bar a,.share-bar button{display:inline-flex;align-items:center;gap:6px;font-family:var(--sans);font-size:13.5px;font-weight:600;border-radius:999px;padding:8px 14px;border:1px solid var(--rule);background:#fff;color:var(--ink);cursor:pointer}
-.share-bar .wa{background:#25d366;border-color:#25d366;color:#fff}
-.share-bar .wa:hover{background:#1ebe5a;color:#fff}
+.share-bar .wa{background:#117a43;border-color:#117a43;color:#fff}
+.share-bar .wa:hover{background:#0c6234;color:#fff}
 .related{max-width:1040px;margin:40px auto 0;padding:0 20px}
 
 /* Comentarios */
