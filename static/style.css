@@ -295,7 +295,8 @@ img{max-width:100%;height:auto}
   .logo-word{font-size:50px}
   .logo-sub{font-size:10.5px;letter-spacing:.5em;padding-left:.5em;margin-top:6px}
   .logo-tag{font-size:14px;margin-top:6px}
-  .mast-in{grid-template-columns:auto 1fr auto;padding:12px 16px}
+  .mast-in{grid-template-columns:44px minmax(0,1fr) 44px;padding:14px 12px 12px}
+  .mast-in .logo{justify-self:center;text-align:center}
   .since [data-since-text]{display:none}
   .tool span{display:none}
   .wrap{padding:0 16px}
@@ -425,3 +426,8 @@ html[data-theme="dark"] .theme-btn .i-sun{display:block}
 }
 
 .art-cover .fu{font-family:var(--sans);font-size:14.5px;font-weight:600;color:#d5dde8;margin-top:4px}
+
+/* Sin recuadro azul al tocar en el móvil; el contorno solo aparece al navegar con teclado */
+a,button,summary,[role="button"]{-webkit-tap-highlight-color:transparent}
+:focus:not(:focus-visible){outline:none}
+.logo:focus-visible,a:focus-visible,button:focus-visible{outline:2px solid var(--red);outline-offset:3px;border-radius:4px}
