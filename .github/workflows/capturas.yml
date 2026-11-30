@@ -1,0 +1,29 @@
+name: Capturas de la web
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  capturas:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Capturar páginas en ordenador y móvil
+        run: |
+          mkdir -p capturas
+          shot () { google-chrome --headless=new --no-sandbox --disable-gpu --hide-scrollbars --blink-settings=preferredColorScheme=1 --window-size=$2 --virtual-time-budget=8000 --screenshot=capturas/$1.png "$3" || true; }
+          B=https://blancinternational.co
+          shot portada-pc 1366,5200 $B/
+          shot portada-movil 390,9000 $B/
+          shot colombia-pc 1366,4200 $B/colombia/
+          shot seccion-pc 1366,2600 $B/curiosidades/
+          shot noticia-movil 390,7000 $B/colombia/donde-esta-la-plata-del-terremoto/
+          shot noticia-pc 1366,4200 $B/politica/cuanto-gana-un-congresista/
+          ls -la capturas
+      - uses: actions/upload-artifact@v4
+        with:
+          name: capturas
+          path: capturas
+          retention-days: 3
