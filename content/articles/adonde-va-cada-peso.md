@@ -7,6 +7,7 @@ also:
 - economia
 - politica
 kicker: Transparencia · Presupuesto 2027
+temas: [presupuesto]
 date: 2026-11-30 08:10:00-05:00
 dek: El Estado tendrá $634,9 billones para gastar en 2027. De cada 100 pesos, 62 se van en hacer funcionar el Estado, 23 en pagar deudas y solo 15 en obras nuevas.
 description: 'El Presupuesto General de la Nación 2027 ($634,9 billones) explicado en 100 pesos: cuánto va a deuda, educación, salud, defensa e inversión, y cuánto se pierde por corrupción.'

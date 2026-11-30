@@ -3,6 +3,7 @@ title: "Duterte se declara no culpable en La Haya: lo juzgan por 84 asesinatos d
 slug: duterte-juicio-corte-penal-internacional
 section: mundo
 kicker: "Justicia internacional"
+temas: [justicia]
 date: 2026-11-30T13:05:00-05:00
 dek: "El expresidente de Filipinas, de 81 años, enfrenta tres cargos de crímenes de lesa humanidad. La Policía de su país reconoce más de 6.000 muertos en la campaña antidrogas; organizaciones de derechos humanos hablan de hasta 30.000."
 description: "Empezó en la Corte Penal Internacional el juicio contra Rodrigo Duterte, expresidente de Filipinas, por crímenes de lesa humanidad en su guerra contra las drogas. Se declaró no culpable. Cargos, cifras, defensa y lo que viene."

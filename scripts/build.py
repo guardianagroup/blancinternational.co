@@ -288,6 +288,16 @@ def main():
             base = f"/static/img/{a['slug']}"
             a["photo"] = dict(ph, src=f"{base}-1024.webp", big=f"{base}-1600.webp", small=f"{base}-640.webp",
                               srcset=f"{base}-640.webp 640w, {base}-1024.webp 1024w, {base}-1600.webp 1600w")
+    # Temas: páginas que reúnen todo lo publicado sobre un mismo asunto (ayudan a posicionar en Google)
+    TEMAS = load_json("temas.json", {}).get("temas", {})
+    by_tema = {}
+    for a in articles:
+        for t in a.get("temas") or []:
+            if t in TEMAS:
+                by_tema.setdefault(t, []).append(a)
+    by_tema = {t: arts for t, arts in by_tema.items() if len(arts) >= 2}
+    for a in articles:
+        a["temas_info"] = [{"slug": t, "name": TEMAS[t]["name"]} for t in (a.get("temas") or []) if t in by_tema]
     pages = load_pages()
     live = load_json("live.json", {"items": [], "updated": None})
     markets = load_json("markets.json", {})
@@ -370,6 +380,11 @@ def main():
               live=live_by.get(s["slug"], [])[:60],
               title=f"{SEO_TITLES.get(s['slug'], s['name'])} · Blanc International", description=s["desc"])
 
+    for t, arts in by_tema.items():
+        info = TEMAS[t]
+        write(f"/tema/{t}/", "section.html", section={"slug": f"tema/{t}", "name": info["name"], "desc": info["desc"], "label": "Tema"},
+              articles=arts, live=[], title=f"{info['name']}: todas las noticias · Blanc International", description=info["desc"])
+
     # Edición España
     ES = {"slug": "espana", "name": "España",
           "desc": "Lo que pasa en España, contado claro y con datos: política, economía, sociedad y deporte."}
@@ -430,6 +445,7 @@ def main():
 
     # Sitemaps
     urls = [("/", now), ("/colombia/", now), ("/espana/", now), ("/ultima-hora/", now)] + [(f"/{s['slug']}/", now) for s in cfg["sections"] if s["slug"] != "colombia"]
+    urls += [(f"/tema/{t}/", max(a["updated"] for a in arts)) for t, arts in by_tema.items()]
     urls += [(a["url"], a["updated"]) for a in articles] + [(p["url"], None) for p in pages]
     sm = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
     for u, d in urls:

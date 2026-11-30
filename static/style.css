@@ -532,3 +532,8 @@ a,button,summary,[role="button"]{-webkit-tap-highlight-color:transparent}
 .reto-final{margin-top:18px;padding-top:16px;border-top:1px solid var(--rule)}
 .reto-final p{margin:0 0 12px;font-family:var(--serif);font-size:24px;font-weight:700}
 @media (max-width:640px){.reto{padding:18px 16px}.reto-list{grid-template-columns:1fr}.reto-head h2{font-size:24px}}
+/* Temas: enlaces a las páginas que reúnen todo sobre un asunto */
+.temas{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:26px 0 8px;font-family:var(--sans)}
+.temas span{font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-right:4px}
+.temas a{font-size:14px;font-weight:700;padding:7px 13px;border-radius:999px;border:1px solid var(--rule);background:var(--card);color:var(--ink)}
+.temas a:hover{border-color:var(--ink)}

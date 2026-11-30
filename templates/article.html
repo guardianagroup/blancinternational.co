@@ -31,6 +31,7 @@
   {% block after_body %}{% endblock %}
   {% if a.glosario %}<section class="glos" aria-label="Palabras que conviene entender"><h2>Palabras que conviene entender</h2><dl>{% for g in a.glosario %}<div><dt>{{ g.t }}</dt><dd>{{ g.d }}</dd></div>{% endfor %}</dl></section>{% endif %}
   {% if a.reply %}<div class="reply-note"><b>Derecho de respuesta.</b> {{ a.reply }}</div>{% endif %}
+  {% if a.temas_info %}<nav class="temas" aria-label="Más sobre estos temas"><span>Más sobre</span>{% for t in a.temas_info %}<a href="/tema/{{ t.slug }}/">{{ t.name }}</a>{% endfor %}</nav>{% endif %}
   {{ share(a.abs_url, a.title) }}
   {% if a.sources %}
   <section class="sources"><h2>Fuentes</h2><ol>{% for s in a.sources %}<li>{% if s.url %}<a href="{{ s.url }}" target="_blank" rel="noopener">{{ s.name }}</a>{% else %}{{ s.name }}{% endif %}{% if s.note %} — {{ s.note }}{% endif %}</li>{% endfor %}</ol>

@@ -5,6 +5,7 @@ section: colombia
 also:
 - politica
 kicker: Reconstrucción
+temas: [terremoto, presupuesto]
 date: 2026-11-30 07:05:00-05:00
 dek: Es el fondo del Gobierno para reconstruir tras el terremoto. Su gerente ganaba $39,4 millones al mes. Renunció el 13 de noviembre y el nuevo gerente dice que trabajará sin sueldo.
 description: El Fondo Milagro pagaba $765,6 millones al mes en nómina a unas 26 personas y $39,4 millones a su gerente. El presidente De la Espriella ordenó reversar los salarios y aceptó la renuncia.

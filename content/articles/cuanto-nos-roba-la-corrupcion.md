@@ -6,6 +6,7 @@ also:
 - politica
 - economia
 kicker: Memoria del saqueo
+temas: [corrupcion, presupuesto]
 date: 2026-11-30 06:50:00-05:00
 dek: 'Es un cálculo aproximado, no una cuenta exacta. Lo que sí está contado caso por caso: entre 2016 y 2022 se perdieron $21,28 billones en 1.243 casos. Y solo se recuperaron $9,08 billones.'
 description: 'Cuánto cuesta la corrupción en Colombia: la estimación de $50 billones al año de la Contraloría, los $21,28 billones documentados por Transparencia por Colombia y qué se podría hacer con ese dinero.'

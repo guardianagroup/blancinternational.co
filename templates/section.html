@@ -5,13 +5,13 @@
 {% endblock %}
 {% block main %}
 <div class="wrap">
-  <header class="sec-hero"><span class="kicker">Sección</span><h1>{{ section.name }}</h1><p>{{ section.desc }}</p></header>
+  <header class="sec-hero"><span class="kicker">{{ section.label or 'Sección' }}</span><h1>{{ section.name }}</h1><p>{{ section.desc }}</p></header>
   <div class="cols">
     <div>
       {% if articles %}<div class="grid {{ 'solo' if articles|length == 1 else 'g2' }} top3" style="margin-bottom:30px">{% for a in articles[:4] %}{{ card(a, big=loop.first) }}{% endfor %}</div>
       {% if articles[4:] %}<ul class="headlines cols2" style="margin-bottom:30px">{% for a in articles[4:] %}{{ headline(a) }}{% endfor %}</ul>{% endif %}{% endif %}
-      <div class="sec-head" style="margin-top:0"><h2 class="h-sec" style="font-size:22px">Lo último en {{ section.name }}</h2></div>
-      {{ live_list(live, section.slug, 40) }}
+      {% if not section.label %}<div class="sec-head" style="margin-top:0"><h2 class="h-sec" style="font-size:22px">Lo último en {{ section.name }}</h2></div>
+      {{ live_list(live, section.slug, 40) }}{% endif %}
     </div>
     <aside class="minuto">
       <h2>Minuto a minuto <span class="live-dot"></span></h2>

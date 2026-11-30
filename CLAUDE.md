@@ -35,6 +35,18 @@ Somos un diario de nueva generación: el lector participa.
 - La respuesta correcta debe estar verificada y aparecer en el cuerpo de la nota. Las opciones falsas deben ser creíbles, no absurdas.
 - Cerrar siempre con una pregunta concreta que invite a comentar.
 
+## Google y buscadores (crecimiento orgánico)
+
+Cada nota debe poder encontrarse buscando en Google lo que la gente escribe de verdad.
+
+- `slug` con las palabras que se buscan: `cuanto-gana-un-congresista`, no `nota-congreso-3`.
+- Si el titular pasa de unos 65 caracteres, añade `seo_title`: versión corta con la palabra clave al principio («Megacárceles de De la Espriella: siguen sin terrenos ni plata»).
+- `description` responde la pregunta del lector en 1 o 2 frases, con la cifra clave.
+- `temas`: 1 a 3 claves de `data/temas.json` (terremoto, presupuesto, congreso, corrupcion, justicia). Si un asunto se repite y no tiene tema, créalo allí. Cada tema con 2 o más notas tiene su página `/tema/<clave>/`.
+- Dentro del texto, enlaza 1 o 2 notas anteriores del diario relacionadas («Lee también…»).
+- Si una nota anterior queda desactualizada, actualízala con `updated:` y el dato nuevo, en vez de repetir la misma historia.
+- La web avisa sola a Google (sitemaps) y a Bing y otros buscadores (IndexNow) cada vez que se publica.
+
 ## Fotos
 
 Las noticias principales (la de portada y las primeras de cada sección) **siempre** van con foto, como en los diarios serios. La portada muestra el segundo nivel solo con titular, así que la foto nunca se puede saltar en una nota nueva.
@@ -53,6 +65,8 @@ slug: slug-en-minusculas-con-guiones
 section: colombia            # colombia | politica | mundo | economia | deportes | tecnologia | ciencia | curiosidades | cultura
 also: [politica]             # otras secciones donde aparece (opcional)
 kicker: "Etiqueta del tema"
+temas: [presupuesto]         # 1 a 3 claves de data/temas.json
+seo_title: "Opcional: titular corto para Google"
 date: 2026-12-01T06:50:00-05:00   # hora de Bogotá, ISO
 dek: "Subtítulo de 1 o 2 frases con los datos más fuertes."
 description: "Descripción para Google, máximo unos 300 caracteres."

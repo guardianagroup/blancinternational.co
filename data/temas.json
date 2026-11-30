@@ -1,0 +1,10 @@
+{
+  "_nota": "Temas: cada uno genera la página /tema/<clave>/ cuando tiene al menos 2 artículos. En cada artículo se ponen 1 a 3 claves en `temas`.",
+  "temas": {
+    "terremoto": {"name": "Terremoto y reconstrucción", "desc": "Todo sobre el terremoto del 10 de agosto de 2026: la plata de la reconstrucción, el Fondo Milagro y lo que falta por explicar."},
+    "presupuesto": {"name": "Presupuesto y plata pública", "desc": "Adónde va el dinero de los impuestos en Colombia, explicado con cifras y fuentes, y qué se habría podido hacer con él."},
+    "congreso": {"name": "Congreso", "desc": "Cuánto cuesta, qué hace y qué deja de hacer el Congreso de Colombia, con datos verificados."},
+    "corrupcion": {"name": "Corrupción", "desc": "Los casos de corrupción en Colombia, de todos los gobiernos y partidos, con su estado judicial real: condena, juicio o investigación."},
+    "justicia": {"name": "Justicia", "desc": "Juicios, condenas, investigaciones y cárceles: en qué van los casos que importan, sin adelantar culpas."}
+  }
+}

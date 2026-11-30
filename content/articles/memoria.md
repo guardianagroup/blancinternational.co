@@ -8,6 +8,7 @@ section: colombia
 also:
 - politica
 kicker: Especial · Memoria del saqueo
+temas: [corrupcion, justicia]
 wide: true
 date: 2026-11-30 06:00:00-05:00
 dek: Saludcoop, Agro Ingreso Seguro, el carrusel de Bogotá, Odebrecht, Reficar, Hidroituango, Centros Poblados y la UNGRD. Casos de todos los gobiernos y de todos los partidos, con sus cifras y en qué va cada uno.

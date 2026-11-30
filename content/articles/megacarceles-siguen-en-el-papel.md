@@ -4,6 +4,7 @@ slug: megacarceles-siguen-en-el-papel
 section: colombia
 also: [politica]
 kicker: "Promesas contra realidad"
+temas: [justicia, presupuesto]
 date: 2026-11-30T12:55:00-05:00
 dek: "El Ministerio de Justicia admite que ningún proyecto de cárcel está aprobado. Mientras tanto, hay 102.949 presos para 81.025 cupos, y la cárcel Renacer, contratada en 2019, todavía no abre."
 description: "El Gobierno De la Espriella prometió 10 megacárceles, pero el Ministerio de Justicia reconoce que no hay proyecto aprobado, terrenos ni financiación. Las cárceles tienen 27 % de hacinamiento y las obras heredadas llevan años de retraso."
