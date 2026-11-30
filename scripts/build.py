@@ -320,7 +320,16 @@ def main():
     finfo = json.load(open(os.path.join(fdir, "fonts.json"))) if os.path.exists(os.path.join(fdir, "fonts.json")) else {}
     if finfo.get("ok") and os.path.exists(os.path.join(fdir, "fonts.css")):
         fonts_css = re.sub(r"\s*\n\s*", "", open(os.path.join(fdir, "fonts.css"), encoding="utf-8").read())
-        fonts_preload = json.load(open(os.path.join(fdir, "fonts.json"))).get("preload", [])[:3]
+        fonts_css = fonts_css.replace("font-display: swap", "font-display: optional").replace("font-display:swap", "font-display:optional")
+        fonts_preload = []
+        for blk in re.findall(r"@font-face\s*\{[^}]*\}", fonts_css):
+            fam = re.search(r"font-family:\s*'([^']+)'", blk)
+            sty = re.search(r"font-style:\s*(\w+)", blk)
+            url = re.search(r"url\((/static/fonts/[^)]+)\)", blk)
+            latin = "U+0000-00FF" in blk
+            if fam and sty and url and latin and sty.group(1) == "normal" and fam.group(1) in ("Inter", "Newsreader", "Playfair Display"):
+                if url.group(1) not in fonts_preload:
+                    fonts_preload.append(url.group(1))
     common = dict(cfg=cfg, sections=cfg["sections"], base=BASE, now=now, today=fecha_larga(now),
                   markets=markets, public_cfg=public_cfg, live_updated=live.get("updated"),
                   build_id=now.strftime("%Y%m%d%H%M"), inline_css=css, fonts_css=fonts_css,
@@ -361,6 +370,30 @@ def main():
               live=live_by.get(s["slug"], [])[:60],
               title=f"{SEO_TITLES.get(s['slug'], s['name'])} · Blanc International", description=s["desc"])
 
+    # Edición España
+    ES = {"slug": "espana", "name": "España",
+          "desc": "Lo que pasa en España, contado claro y con datos: política, economía, sociedad y deporte."}
+    live_es = [i for i in items if i.get("country") == "es" or i.get("section") == "espana"]
+    def es_kw(words):
+        out = []
+        for i in live_es:
+            low = " " + i["title"].lower() + " "
+            if any(w in low for w in words):
+                out.append(i)
+        return out
+    es_blocks = [
+        {"key": "pol", "name": "Política", "items": es_kw([" pp ", "psoe", "vox", "feijóo", "sánchez", "gobierno", "congreso", "senado",
+                                                            "elecciones", "ministr", "investidura", "sumar", "junts", "erc", "podemos", "moncloa"])},
+        {"key": "eco", "name": "Economía y bolsillo", "items": es_kw(["econom", "paro", "empleo", "ibex", "bolsa", "precio", "vivienda", "alquiler",
+                                                                       "inflación", "ipc", "banco", "salario", "pensi", "hacienda", "impuesto", "luz"])},
+        {"key": "dep", "name": "Deportes", "items": es_kw(["real madrid", "barça", "barcelona", "atlético", "laliga", "liga", "fútbol", "alcaraz",
+                                                           "nadal", "champions", "selección", "baloncesto", "fórmula 1", "gol"])},
+    ]
+    es_blocks = [b for b in es_blocks if b["items"]]
+    write("/espana/", "espana.html", section=ES, articles=by_section("espana"), live=live_es[:60], blocks=es_blocks,
+          title="España hoy: política, economía y deporte, al minuto · Blanc International",
+          description="Noticias de España al minuto y explicadas claro: política, economía, sociedad y deporte. Edición España de Blanc International.")
+
     write("/ultima-hora/", "live.html", live=items, title="Minuto a minuto · Última hora · Blanc International",
           description="Cronología de titulares de Colombia y el mundo, actualizada automáticamente cada pocos minutos.")
 
@@ -396,7 +429,7 @@ def main():
     make_og({"title": cfg["tagline"]}, fonts_dir, os.path.join(OUT, "og", f"blanc-v{OG_V}.png"), generic=True)
 
     # Sitemaps
-    urls = [("/", now), ("/colombia/", now), ("/ultima-hora/", now)] + [(f"/{s['slug']}/", now) for s in cfg["sections"] if s["slug"] != "colombia"]
+    urls = [("/", now), ("/colombia/", now), ("/espana/", now), ("/ultima-hora/", now)] + [(f"/{s['slug']}/", now) for s in cfg["sections"] if s["slug"] != "colombia"]
     urls += [(a["url"], a["updated"]) for a in articles] + [(p["url"], None) for p in pages]
     sm = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
     for u, d in urls:

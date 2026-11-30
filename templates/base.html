@@ -51,8 +51,9 @@
     <span class="today">{{ today }}</span>
     <div class="topbar-right">
       <nav class="edition" aria-label="Edición">
-        <a href="/" class="{{ 'on' if path != '/colombia/' else '' }}">Internacional</a>
+        <a href="/" class="{{ 'on' if path not in ('/colombia/', '/espana/') else '' }}">Internacional</a>
         <a href="/colombia/" class="{{ 'on' if path == '/colombia/' else '' }}">Colombia</a>
+        <a href="/espana/" class="{{ 'on' if path == '/espana/' else '' }}">España</a>
       </nav>
       <button type="button" class="theme-btn" data-theme-toggle aria-label="Cambiar entre modo día y modo noche" title="Modo día / modo noche">
         <svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>

@@ -18,6 +18,7 @@ function boot() {
   function filterItems(items, key) {
     if (key === "all") return items;
     if (key === "co") return items.filter(function (i) { return i.country === "co" || i.section === "colombia"; });
+    if (key === "es") return items.filter(function (i) { return i.country === "es" || i.section === "espana"; });
     return items.filter(function (i) { return i.section === key; });
   }
   function renderLive(items) {
@@ -33,6 +34,15 @@ function boot() {
       }
       var prev = lastIds[key] || {};
       var first = !lastIds[key];
+      // ¿Lo que ya se ve es lo mismo? Entonces no se toca nada (evita saltos al recargar)
+      var shown = Array.prototype.map.call(ul.querySelectorAll("li[data-id]"), function (li) { return li.getAttribute("data-id"); });
+      var same = shown.length >= list.length && list.every(function (i, k) { return shown[k] === i.id; });
+      if (same) { var s0 = {}; list.forEach(function (i) { s0[i.id] = 1; }); lastIds[key] = s0; return; }
+      // Si la lista ya tenía titulares, su altura se mantiene: lo nuevo entra sin mover la página
+      if (shown.length >= 3 && !ul.style.height) {
+        ul.style.height = ul.offsetHeight + "px";
+        ul.classList.add("locked");
+      }
       var seen = {};
       ul.innerHTML = list.map(function (i) {
         seen[i.id] = 1;
