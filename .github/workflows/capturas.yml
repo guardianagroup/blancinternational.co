@@ -21,6 +21,9 @@ jobs:
           shot noticia-tablet 820,4500 $B/politica/cuanto-gana-un-congresista/
           shot colombia-pc 1366,4200 $B/colombia/
           shot seccion-pc 1366,2600 $B/curiosidades/
+          shot espana-pc 1366,3200 $B/espana/
+          shot espana-movil 390,6000 $B/espana/
+          shot espana-noticia-movil 390,3000 $B/mundo/elecciones-espana-29n/
           shot noticia-movil 390,7000 $B/colombia/donde-esta-la-plata-del-terremoto/
           shot noticia-pc 1366,4200 $B/politica/cuanto-gana-un-congresista/
           ls -la capturas
