@@ -474,6 +474,8 @@ def main():
     rss.append("</channel></rss>")
     open(os.path.join(OUT, "feed.xml"), "w", encoding="utf-8").write("\n".join(rss))
 
+    # Versión de la edición: el modo aplicación la consulta para recargarse solo cuando hay algo nuevo
+    json.dump({"build": now.strftime("%Y%m%d%H%M")}, open(os.path.join(OUT, "version.json"), "w"))
     open(os.path.join(OUT, "robots.txt"), "w").write(
         f"User-agent: *\nAllow: /\n\nSitemap: {BASE}/sitemap.xml\nSitemap: {BASE}/news-sitemap.xml\n")
     open(os.path.join(OUT, "CNAME"), "w").write(BASE.replace("https://", "") + "\n")

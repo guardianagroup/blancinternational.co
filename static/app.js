@@ -175,7 +175,7 @@ function boot() {
 
   /* ---------- App instalable ---------- */
   if ("serviceWorker" in navigator) {
-    window.addEventListener("load", function () { navigator.serviceWorker.register("/sw.js").catch(function () {}); });
+    window.addEventListener("load", function () { navigator.serviceWorker.register("/sw.js", { updateViaCache: "none" }).then(function (reg) { document.addEventListener("visibilitychange", function () { if (!document.hidden) { try { reg.update(); } catch (e) {} } }); }).catch(function () {}); });
   }
   var deferred = null;
   var standalone = window.matchMedia("(display-mode: standalone)").matches || window.navigator.standalone;
@@ -281,3 +281,34 @@ document.addEventListener("click", function (e) {
   ta.focus();
   try { ta.setSelectionRange(ta.value.length, ta.value.length); } catch (err) {}
 });
+
+/* Modo aplicación (y pestañas que se quedan abiertas): al volver, si hay una edición más nueva,
+   la portada y las secciones se recargan solas. Los artículos no, para no perder la lectura. */
+(function () {
+  var meta = document.querySelector('meta[name="blanc-build"]');
+  if (!meta) return;
+  var mine = meta.content, hiddenAt = 0, busy = false;
+  if (/[?&]r=\d+/.test(location.search)) {
+    try { history.replaceState(null, "", location.pathname + location.hash); } catch (e) {}
+  }
+  function check() {
+    if (busy || (navigator.onLine === false)) return;
+    busy = true;
+    fetch("/version.json?t=" + Date.now(), { cache: "no-store" })
+      .then(function (r) { return r.ok ? r.json() : null; })
+      .then(function (v) {
+        busy = false;
+        if (!v || !v.build || v.build === mine) return;
+        var p = location.pathname.split("/").filter(Boolean);
+        if (p.length <= 1 || p[0] === "tema") location.replace(location.pathname + "?r=" + Date.now() + location.hash);
+      })
+      .catch(function () { busy = false; });
+  }
+  document.addEventListener("visibilitychange", function () {
+    if (document.hidden) { hiddenAt = Date.now(); return; }
+    if (hiddenAt && Date.now() - hiddenAt > 45000) check();
+  });
+  window.addEventListener("pageshow", function (e) { if (e.persisted) check(); });
+  window.addEventListener("focus", function () { if (hiddenAt && Date.now() - hiddenAt > 45000) check(); });
+  if (window.matchMedia && matchMedia("(display-mode: standalone)").matches || navigator.standalone) check();
+})();
