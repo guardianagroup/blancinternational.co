@@ -1,5 +1,5 @@
 /* Blanc International · interacción del diario */
-(function () {
+function boot() {
   "use strict";
   var B = window.BLANC || {};
   var $ = function (s, r) { return (r || document).querySelector(s); };
@@ -186,4 +186,5 @@
     $("[data-go]", tip).style.display = "none";
     setTimeout(function () { tip.classList.add("show"); }, 9000);
   }
-})();
+}
+if (document.prerendering) { document.addEventListener("prerenderingchange", boot, { once: true }); } else { boot(); }

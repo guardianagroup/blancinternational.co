@@ -25,6 +25,9 @@ jobs:
       - name: Leer agencias, divisas y comentarios
         run: python scripts/fetch_live.py
         continue-on-error: true
+      - name: Fuentes en el propio dominio
+        run: python scripts/fonts.py
+        continue-on-error: true
       - name: Generar el diario
         run: python scripts/build.py
       - uses: actions/configure-pages@v5

@@ -1,7 +1,7 @@
 {% extends "base.html" %}
 {% from "_macros.html" import card, live_list, sabia, cover %}
 {% block head %}
-<script type="application/ld+json">{{ {"@context":"https://schema.org","@type":"WebSite","name":cfg.site_name,"url":base ~ "/","inLanguage":"es-CO","potentialAction":{"@type":"SearchAction","target":base ~ "/buscar/?q={q}","query-input":"required name=q"}}|tojson_safe|safe }}</script>
+<script type="application/ld+json">{{ {"@context":"https://schema.org","@type":"WebSite","@id":base ~ "/#website","name":cfg.site_name,"alternateName":["Blanc","Blanc International Colombia","blancinternational.co"],"url":base ~ "/","inLanguage":"es-CO","publisher":{"@id":base ~ "/#org"},"potentialAction":{"@type":"SearchAction","target":base ~ "/buscar/?q={q}","query-input":"required name=q"}}|tojson_safe|safe }}</script>
 {% endblock %}
 {% block main %}
 <div class="flag-line"></div>
@@ -11,7 +11,7 @@
     <article class="hero">
       <div class="hero-text">
         <span class="kicker" style="color:#f08a6d">{{ hero.kicker or 'En foco' }}</span>
-        <h1><a href="{{ hero.url }}">{{ hero.title }}</a></h1>
+        <h2 class="hero-title"><a href="{{ hero.url }}">{{ hero.title }}</a></h2>
         <p class="dek">{{ hero.dek }}</p>
         <span class="meta">Redacción Blanc · {{ hero.date|fecha_corta }} · Datos verificados con {{ hero.sources|length }} fuentes</span>
       </div>

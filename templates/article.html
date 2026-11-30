@@ -4,11 +4,13 @@
 <meta property="article:published_time" content="{{ a.date|iso }}">
 <meta property="article:modified_time" content="{{ a.updated|iso }}">
 <meta property="article:section" content="{{ a.kicker or a.section }}">
-<script type="application/ld+json">{{ {"@context":"https://schema.org","@type":"NewsArticle","headline":a.title[:110],"description":a.description,"datePublished":a.date|iso,"dateModified":a.updated|iso,"inLanguage":"es-CO","mainEntityOfPage":{"@type":"WebPage","@id":a.abs_url},"image":[base ~ a.og],"articleSection":a.kicker or a.section,"isAccessibleForFree":true,"author":{"@type":"Organization","name":"Redacción Blanc","url":base ~ "/quienes-somos/"},"publisher":{"@type":"NewsMediaOrganization","name":cfg.site_name,"logo":{"@type":"ImageObject","url":base ~ "/static/icon-512.png"}},"citation":(a.sources or [])|map(attribute='url')|list}|tojson_safe|safe }}</script>
-<script type="application/ld+json">{{ {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Portada","item":base ~ "/"},{"@type":"ListItem","position":2,"name":(cfg.sections|selectattr('slug','equalto',a.section)|map(attribute='name')|first) or a.section,"item":base ~ "/" ~ a.section ~ "/"},{"@type":"ListItem","position":3,"name":a.title}]}|tojson_safe|safe }}</script>
+<script type="application/ld+json">{{ {"@context":"https://schema.org","@type":"NewsArticle","headline":a.title[:110],"description":a.description,"datePublished":a.date|iso,"dateModified":a.updated|iso,"inLanguage":"es-CO","mainEntityOfPage":{"@type":"WebPage","@id":a.abs_url},"image":[base ~ a.og],"articleSection":a.kicker or a.section,"isAccessibleForFree":true,"url":a.abs_url,"author":{"@type":"Organization","name":"Redacción Blanc","url":base ~ "/quienes-somos/"},"publisher":{"@type":"NewsMediaOrganization","@id":base ~ "/#org","name":cfg.site_name,"logo":{"@type":"ImageObject","url":base ~ "/static/icon-512.png","width":512,"height":512}},"isPartOf":{"@type":"WebSite","@id":base ~ "/#website","name":cfg.site_name,"url":base ~ "/"},"citation":(a.sources or [])|map(attribute='url')|list}|tojson_safe|safe }}</script>
+<script type="application/ld+json">{{ {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Portada","item":base ~ "/"},{"@type":"ListItem","position":2,"name":section_name,"item":base ~ "/" ~ a.section ~ "/"},{"@type":"ListItem","position":3,"name":a.title}]}|tojson_safe|safe }}</script>
+<link rel="preconnect" href="{{ cfg.supabase.url }}" crossorigin>
 {% endblock %}
 {% block main %}
 <article class="art {{ 'art-wide' if a.wide }}">
+  <nav class="crumbs" aria-label="Estás en"><a href="/">Portada</a><span aria-hidden="true">›</span><a href="/{{ a.section }}/">{{ section_name }}</a></nav>
   <span class="kicker">{{ a.kicker or 'Blanc' }}</span>
   <h1>{{ a.title }}</h1>
   {% if a.dek %}<p class="dek">{{ a.dek }}</p>{% endif %}

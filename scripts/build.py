@@ -254,6 +254,18 @@ def make_og(a, fonts_dir, out_path, generic=False):
     return True
 
 
+SEO_TITLES = {
+    "politica": "Política de Colombia hoy: Congreso, Gobierno y elecciones",
+    "mundo": "Noticias del mundo hoy: lo que pasa en cada país",
+    "economia": "Economía y bolsa: dólar, TRM, bancos y bolsillo",
+    "deportes": "Deportes: Selección Colombia, fútbol y ciclismo",
+    "tecnologia": "Tecnología: inteligencia artificial, internet y seguridad",
+    "ciencia": "Ciencia y avances: descubrimientos, salud y espacio",
+    "curiosidades": "Curiosidades: datos sorprendentes y verificados",
+    "cultura": "Cultura: libros, cine, música y arte",
+}
+
+
 def main():
     now = datetime.now(BOG)
     if os.path.exists(OUT):
@@ -286,9 +298,21 @@ def main():
     env.filters.update(fecha_larga=fecha_larga, fecha_corta=fecha_corta, hora=hora, iso=iso, miles=miles,
                        tojson_safe=lambda v: json.dumps(v, ensure_ascii=False).replace("</", "<\\/"))
     public_cfg = {"base": BASE, "supabase": cfg.get("supabase", {}), "site": cfg["site_name"]}
+    # Velocidad: CSS en línea (sin petición extra) y fuentes servidas desde el propio dominio
+    css = open(os.path.join(ROOT, "static", "style.css"), encoding="utf-8").read()
+    css = re.sub(r"/\*.*?\*/", "", css, flags=re.S)
+    css = re.sub(r"\s*\n\s*", "", css)
+    css = re.sub(r"\s*([{};:,>])\s*", r"\1", css).replace(";}", "}")
+    fonts_css, fonts_preload = "", []
+    fdir = os.path.join(ROOT, "static", "fonts")
+    if os.path.exists(os.path.join(fdir, "fonts.css")):
+        fonts_css = re.sub(r"\s*\n\s*", "", open(os.path.join(fdir, "fonts.css"), encoding="utf-8").read())
+        fonts_preload = json.load(open(os.path.join(fdir, "fonts.json"))).get("preload", [])[:3]
     common = dict(cfg=cfg, sections=cfg["sections"], base=BASE, now=now, today=fecha_larga(now),
                   markets=markets, public_cfg=public_cfg, live_updated=live.get("updated"),
-                  build_id=now.strftime("%Y%m%d%H%M"))
+                  build_id=now.strftime("%Y%m%d%H%M"), inline_css=css, fonts_css=fonts_css,
+                  fonts_preload=fonts_preload, fonts_url=cfg.get("fonts_url", ""),
+                  robots="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1")
 
     def by_section(slug):
         return [a for a in articles if slug in a["sections_all"]]
@@ -322,7 +346,7 @@ def main():
             continue
         write(f"/{s['slug']}/", "section.html", section=s, articles=by_section(s["slug"]),
               live=live_by.get(s["slug"], [])[:60],
-              title=f"{s['name']} · Blanc International", description=s["desc"])
+              title=f"{SEO_TITLES.get(s['slug'], s['name'])} · Blanc International", description=s["desc"])
 
     write("/ultima-hora/", "live.html", live=items, title="Minuto a minuto · Última hora · Blanc International",
           description="Cronología de titulares de Colombia y el mundo, actualizada automáticamente cada pocos minutos.")
@@ -333,14 +357,17 @@ def main():
         write(a["url"], tpl, a=a, related=related, comments=comments.get(a["slug"], []),
               casos=casos, latam=latam, sabias=sabias, live=live_co[:12],
               title=f"{a.get('seo_title') or a['title']} · Blanc International", description=a["description"],
-              og_image=BASE + a["og"], og_type="article")
+              og_image=BASE + a["og"], og_type="article",
+              section_name=SECTIONS.get(a["section"], {}).get("name", a["section"]))
 
     for p in pages:
         write(p["url"], "page.html", p=p, title=f"{p['title']} · Blanc International", description=p.get("description", ""),
               comments=comments.get(p["slug"], []))
 
-    write("/buscar/", "search.html", title="Buscar · Blanc International", description="Busca en Blanc International.")
-    write("/404.html", "404.html", title="Página no encontrada · Blanc International", description="", canonical=BASE + "/")
+    write("/buscar/", "search.html", title="Buscar · Blanc International", description="Busca en Blanc International.",
+          robots="noindex, follow")
+    write("/404.html", "404.html", title="Página no encontrada · Blanc International", description="", canonical=BASE + "/",
+          robots="noindex, follow")
 
     # Datos para el navegador
     os.makedirs(os.path.join(OUT, "data"), exist_ok=True)
@@ -357,10 +384,11 @@ def main():
 
     # Sitemaps
     urls = [("/", now), ("/colombia/", now), ("/ultima-hora/", now)] + [(f"/{s['slug']}/", now) for s in cfg["sections"] if s["slug"] != "colombia"]
-    urls += [(a["url"], a["updated"]) for a in articles] + [(p["url"], now) for p in pages]
+    urls += [(a["url"], a["updated"]) for a in articles] + [(p["url"], None) for p in pages]
     sm = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
     for u, d in urls:
-        sm.append(f"<url><loc>{xesc(BASE + u)}</loc><lastmod>{iso(d)}</lastmod></url>")
+        lm = f"<lastmod>{iso(d)}</lastmod>" if d else ""
+        sm.append(f"<url><loc>{xesc(BASE + u)}</loc>{lm}</url>")
     sm.append("</urlset>")
     open(os.path.join(OUT, "sitemap.xml"), "w", encoding="utf-8").write("\n".join(sm))
 

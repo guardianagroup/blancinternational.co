@@ -6,7 +6,7 @@
 <title>{{ title }}</title>
 <meta name="description" content="{{ description }}">
 <link rel="canonical" href="{{ canonical }}">
-<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<meta name="robots" content="{{ robots }}">
 <meta name="theme-color" content="#ffffff">
 <meta property="og:site_name" content="{{ cfg.site_name }}">
 <meta property="og:locale" content="es_CO">
@@ -21,7 +21,9 @@
 <meta name="twitter:title" content="{{ title }}">
 <meta name="twitter:description" content="{{ description }}">
 <meta name="twitter:image" content="{{ og_image|default(base ~ '/og/blanc-v2.png') }}">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="icon" href="/static/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/static/icon-192.png" sizes="192x192" type="image/png">
 <link rel="apple-touch-icon" href="/static/apple-touch-icon.png">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
@@ -30,11 +32,13 @@
 <meta name="application-name" content="Blanc">
 <link rel="manifest" href="/static/manifest.webmanifest">
 <link rel="alternate" type="application/rss+xml" title="Blanc International" href="{{ base }}/feed.xml">
-<link rel="preconnect" href="https://fonts.googleapis.com">
+{% if fonts_css %}{% for f in fonts_preload %}<link rel="preload" href="{{ f }}" as="font" type="font/woff2" crossorigin>
+{% endfor %}<style>{{ fonts_css|safe }}</style>
+{% else %}<link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;0,6..72,700;1,6..72,400&family=Playfair+Display:wght@900&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/static/style.css?v={{ build_id }}">
-<script type="application/ld+json">{{ {"@context":"https://schema.org","@type":"NewsMediaOrganization","name":cfg.site_name,"url":base ~ "/","logo":{"@type":"ImageObject","url":base ~ "/static/icon-512.png","width":512,"height":512},"slogan":cfg.tagline,"publishingPrinciples":base ~ "/principios-editoriales/","correctionsPolicy":base ~ "/principios-editoriales/#rectificaciones"}|tojson_safe|safe }}</script>
+<link href="{{ fonts_url }}" rel="stylesheet">
+{% endif %}<style>{{ inline_css|safe }}</style>
+<script type="application/ld+json">{{ {"@context":"https://schema.org","@type":"NewsMediaOrganization","@id":base ~ "/#org","name":cfg.site_name,"alternateName":"Blanc","url":base ~ "/","logo":{"@type":"ImageObject","url":base ~ "/static/icon-512.png","width":512,"height":512},"image":base ~ "/og/blanc-v2.png","email":cfg.publisher.email,"slogan":cfg.tagline,"foundingDate":"2026","areaServed":"CO","knowsLanguage":"es","publishingPrinciples":base ~ "/principios-editoriales/","correctionsPolicy":base ~ "/principios-editoriales/#rectificaciones","actionableFeedbackPolicy":base ~ "/contacto/","ownershipFundingInfo":base ~ "/quienes-somos/","masthead":base ~ "/quienes-somos/"}|tojson_safe|safe }}</script>
 {% block head %}{% endblock %}
 <script>window.BLANC={{ public_cfg|tojson_safe|safe }};</script>
 </head>
@@ -61,10 +65,10 @@
 <header class="masthead">
   <div class="wrap mast-in">
     <a class="since" href="/ultima-hora/" data-since><span class="dot"></span><span data-since-text>Minuto a minuto</span></a>
-    <a class="logo" href="/" aria-label="Blanc International, portada">
+    {% if path == '/' %}<h1 class="logo-h1">{% endif %}<a class="logo" href="/" aria-label="Blanc International, portada">
       <span class="logo-word">BLANC</span>
-      <span class="logo-sub">INTERNATIONAL</span>
-    </a>
+      <span class="logo-sub">INTERNATIONAL</span>{% if path == '/' %}<span class="sr"> · Noticias de Colombia y del mundo, minuto a minuto</span>{% endif %}
+    </a>{% if path == '/' %}</h1>{% endif %}
     <div class="mast-tools">
       <a href="/buscar/" class="tool" aria-label="Buscar"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><span>Buscar</span></a>
     </div>
@@ -108,6 +112,7 @@
   <div class="wrap legal">© {{ now.year }} {{ cfg.site_name }} · <a href="/contacto/">Contacto</a> · <a href="/terminos/">Términos</a> · <a href="/privacidad/">Privacidad</a></div>
 </footer>
 <script src="/static/app.js?v={{ build_id }}" defer></script>
+<script type="speculationrules">{"prerender":[{"where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":"/data/*"}},{"not":{"href_matches":"/*.xml"}},{"not":{"selector_matches":"[rel~=nofollow]"}}]},"eagerness":"moderate"}]}</script>
 {% block scripts %}{% endblock %}
 </body>
 </html>
