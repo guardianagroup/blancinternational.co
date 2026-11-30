@@ -64,7 +64,7 @@
 </div>
 <header class="masthead">
   <div class="wrap mast-in">
-    <a class="since" href="/ultima-hora/" data-since><span class="dot"></span><span data-since-text>Minuto a minuto</span></a>
+    <a class="since" href="/ultima-hora/" data-since aria-label="Minuto a minuto: última hora"><span class="dot"></span><span data-since-text>Minuto a minuto</span></a>
     {% if path == '/' %}<h1 class="logo-h1">{% endif %}<a class="logo" href="/" aria-label="Blanc International, portada">
       <span class="logo-word">BLANC</span>
       <span class="logo-sub">INTERNATIONAL</span>{% if path == '/' %}<span class="sr"> · Noticias de Colombia y del mundo, minuto a minuto</span>{% endif %}
@@ -104,9 +104,9 @@
       <p class="foot-motto">{{ cfg.tagline }} De la lógica, del corazón y del bien hacer de la gente.</p>
     </div>
     <div class="foot-cols">
-      <div><h4>Secciones</h4>{% for s in sections %}<a href="/{{ s.slug }}/">{{ s.name }}</a>{% endfor %}</div>
-      <div><h4>Colombia</h4><a href="/colombia/memoria/">Memoria del saqueo</a><a href="/colombia/donde-esta-la-plata-del-terremoto/">La plata del terremoto</a><a href="/colombia/donde-deberia-estar/">Dónde debería estar Colombia</a><a href="/colombia/sabias-que/">¿Sabías que…?</a><a href="/ultima-hora/">Minuto a minuto</a></div>
-      <div><h4>El diario</h4><a href="/quienes-somos/">Quiénes somos</a><a href="/principios-editoriales/">Principios editoriales</a><a href="/normas-de-participacion/">Normas de participación</a><a href="/contacto/">Contacto y rectificaciones</a><a href="/terminos/">Términos y condiciones</a><a href="/privacidad/">Privacidad</a><a href="/feed.xml">RSS</a></div>
+      <div><h2 class="foot-h">Secciones</h2>{% for s in sections %}<a href="/{{ s.slug }}/">{{ s.name }}</a>{% endfor %}</div>
+      <div><h2 class="foot-h">Colombia</h2><a href="/colombia/memoria/">Memoria del saqueo</a><a href="/colombia/donde-esta-la-plata-del-terremoto/">La plata del terremoto</a><a href="/colombia/donde-deberia-estar/">Dónde debería estar Colombia</a><a href="/colombia/sabias-que/">¿Sabías que…?</a><a href="/ultima-hora/">Minuto a minuto</a></div>
+      <div><h2 class="foot-h">El diario</h2><a href="/quienes-somos/">Quiénes somos</a><a href="/principios-editoriales/">Principios editoriales</a><a href="/normas-de-participacion/">Normas de participación</a><a href="/contacto/">Contacto y rectificaciones</a><a href="/terminos/">Términos y condiciones</a><a href="/privacidad/">Privacidad</a><a href="/feed.xml">RSS</a></div>
     </div>
   </div>
   <div class="wrap legal">© {{ now.year }} {{ cfg.site_name }} · <a href="/contacto/">Contacto</a> · <a href="/terminos/">Términos</a> · <a href="/privacidad/">Privacidad</a></div>

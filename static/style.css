@@ -37,11 +37,11 @@ img{max-width:100%;height:auto}
 .logo-word{font-family:var(--mast);font-weight:900;font-size:64px;letter-spacing:-1px}
 .logo-word.small{font-size:38px}
 .logo-sub{font-family:var(--sans);font-weight:700;font-size:11px;letter-spacing:.42em;margin-top:6px;padding-left:.42em}
-.since{display:flex;align-items:center;gap:8px;font-size:13px;color:var(--muted)}
+.since{display:flex;align-items:center;gap:8px;font-size:13px;color:var(--muted);min-height:44px;min-width:44px}
 .since .dot,.live-dot{width:8px;height:8px;border-radius:50%;background:var(--red);display:inline-block;box-shadow:0 0 0 0 rgba(200,64,42,.6);animation:pulse 2s infinite}
 @keyframes pulse{0%{box-shadow:0 0 0 0 rgba(200,64,42,.55)}70%{box-shadow:0 0 0 8px rgba(200,64,42,0)}100%{box-shadow:0 0 0 0 rgba(200,64,42,0)}}
 .mast-tools{display:flex;justify-content:flex-end;gap:14px}
-.tool{display:flex;align-items:center;gap:6px;font-size:13px;color:var(--muted)}
+.tool{display:flex;align-items:center;justify-content:center;gap:6px;font-size:13px;color:var(--muted);min-height:44px;min-width:44px}
 .install-btn{display:none;align-items:center;gap:6px;font-size:13px;font-weight:600;border:1px solid var(--ink);border-radius:999px;padding:5px 12px;background:#fff;color:var(--ink);cursor:pointer}
 .install-btn.show{display:inline-flex}
 .mainnav{border-top:1px solid var(--rule);border-bottom:2px solid var(--ink)}
@@ -265,9 +265,10 @@ img{max-width:100%;height:auto}
 .foot-brand .logo-word{color:#fff}
 .foot-motto{font-family:var(--serif);font-size:17px;line-height:1.45;color:#dfe5ec;max-width:340px}
 .foot-cols{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
-.foot-cols h4{color:#fff;font-size:12px;letter-spacing:.1em;text-transform:uppercase;margin:0 0 10px}
+.foot-cols .foot-h{font-family:var(--sans);font-weight:700;color:#fff;font-size:12px;letter-spacing:.1em;text-transform:uppercase;margin:0 0 10px}
 .foot-cols a{display:block;font-size:14px;padding:3px 0}
 .legal{border-top:1px solid rgba(255,255,255,.12);margin-top:30px;padding-top:16px;font-size:12px;color:#8e9bab}
+.legal a{text-decoration:underline;text-underline-offset:2px;display:inline-block;padding:6px 2px}
 
 /* App instalable */
 .install-tip{position:fixed;left:12px;right:12px;bottom:12px;z-index:50;background:var(--ink);color:#fff;border-radius:12px;padding:14px 16px;display:none;gap:12px;align-items:center;box-shadow:0 12px 40px rgba(0,0,0,.3);font-size:14px;max-width:520px;margin:0 auto}
