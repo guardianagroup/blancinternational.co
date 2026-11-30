@@ -24,6 +24,11 @@
       </div>
     </article>
     {% endif %}
+    {% if segunda %}
+    <section class="segunda" aria-label="También es noticia">
+      <div class="grid solo">{{ card(segunda) }}</div>
+    </section>
+    {% endif %}
     <aside class="minuto">
       <h2>Minuto a minuto <span class="live-dot"></span></h2>
       <div class="signal"><span data-live-status>Señal activa · se actualiza sola</span></div>
@@ -32,13 +37,7 @@
     </aside>
   </div>
 
-  {% if segunda %}
-  <section class="segunda" aria-label="También es noticia">
-    <div class="grid solo">{{ card(segunda) }}</div>
-  </section>
-  {% endif %}
-
-  {% set reto = (([hero] if hero else []) + ([segunda] if segunda else []) + articles)|selectattr('adivina')|list %}
+  {% set reto = (([hero] if hero else []) + otras)|selectattr('adivina')|list %}
   {% if reto %}{% set reto = reto[:5] %}
   <section class="reto" data-reto data-total="{{ reto|length }}" data-url="{{ base }}/">
     <div class="reto-head"><span class="kicker">El reto de hoy</span><h2>¿Cuánto sabes de lo que pasó hoy?</h2><p>{{ reto|length }} preguntas sobre las noticias del día. Responde, mira tu puntaje y reta a tus amigos.</p></div>

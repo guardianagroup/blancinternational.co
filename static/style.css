@@ -540,6 +540,13 @@ a,button,summary,[role="button"]{-webkit-tap-highlight-color:transparent}
 .temas a:hover{border-color:var(--ink)}
 
 /* Segunda noticia: justo debajo de la apertura, ancha, con foto */
-.segunda{margin:30px 0 6px;padding-top:22px;border-top:3px solid var(--ink)}
+.segunda{margin:0;padding-top:22px;border-top:3px solid var(--ink)}
+/* PC: apertura y minuto a minuto arriba, la segunda a todo el ancho debajo.
+   Móvil y tableta: apertura, segunda y luego minuto a minuto (orden del HTML). */
+@media (min-width:981px){
+  .home-top>.hero{grid-column:1;grid-row:1}
+  .home-top>.minuto{grid-column:2;grid-row:1}
+  .home-top>.segunda{grid-column:1/-1;grid-row:2}
+}
 .segunda .card h3{font-size:32px;line-height:1.12}
 @media (max-width:640px){.segunda .card h3{font-size:25px}}

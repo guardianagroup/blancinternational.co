@@ -366,7 +366,8 @@ def main():
     rest = [a for a in articles if a is not hero and a is not segunda]
     colombia_arts = by_section("colombia")
 
-    write("/", "home.html", hero=hero, segunda=segunda, articles=rest, colombia=colombia_arts, live=items[:14],
+    write("/", "home.html", hero=hero, segunda=segunda, articles=rest,
+          otras=[a for a in articles if a is not hero], colombia=colombia_arts, live=items[:14],
           live_by=live_by, by_section=by_section, casos=casos, sabias=sabias,
           title=f"{cfg['site_name']}, el diario incómodo · Noticias de Colombia y del mundo",
           description=cfg["description"])
