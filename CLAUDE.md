@@ -2,7 +2,7 @@
 
 Diario digital en https://blancinternational.co. Todo se escribe en **español** (Colombia).
 
-**Seguridad:** no publicar en la web ni en este repositorio direcciones, NIT, teléfonos ni nombres del equipo. En el pie solo va «© Blanc International · Contacto».
+**Seguridad:** no publicar en la web ni en este repositorio direcciones, NIT, teléfonos ni nombres del equipo. En el pie solo va «© Blanc International · Contacto». El único correo del diario es **redaccion@blancinternational.co** (para derecho de respuesta, rectificaciones y denuncias); no usar ningún otro.
 
 ## Línea editorial (obligatoria)
 

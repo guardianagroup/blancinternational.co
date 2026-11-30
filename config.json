@@ -9,7 +9,7 @@
   "description": "Diario internacional hecho en Colombia. Actualidad por países minuto a minuto, memoria de la corrupción, datos verificados y hallazgos de cada sección.",
   "publisher": {
     "name": "GUARDIANA GROUP S.A.S.",
-    "email": "hola@guardianagroup.com"
+    "email": "redaccion@blancinternational.co"
   },
   "supabase": {
     "url": "https://sctqstiykwynhzlhbvdu.supabase.co",

@@ -23,7 +23,7 @@ Criticamos a todos los gobiernos y a todos los partidos con la misma vara. Si un
 
 ## 5. Derecho de respuesta {#respuesta}
 
-Cualquier persona o entidad mencionada puede enviarnos su versión a [hola@guardianagroup.com](mailto:hola@guardianagroup.com). La publicamos íntegra, junto al artículo, en un plazo razonable.
+Cualquier persona o entidad mencionada puede enviarnos su versión a [redaccion@blancinternational.co](mailto:redaccion@blancinternational.co). La publicamos íntegra, junto al artículo, en un plazo razonable.
 
 ## 6. Rectificaciones {#rectificaciones}
 

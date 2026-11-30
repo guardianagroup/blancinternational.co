@@ -5,7 +5,7 @@ dek: "Condiciones de uso de blancinternational.co."
 description: "Términos y condiciones de uso de Blanc International."
 ---
 
-**Responsable:** GUARDIANA GROUP S.A.S., Cartagena de Indias (Colombia). Contacto: [hola@guardianagroup.com](mailto:hola@guardianagroup.com).
+**Responsable:** GUARDIANA GROUP S.A.S., Cartagena de Indias (Colombia). Contacto: [redaccion@blancinternational.co](mailto:redaccion@blancinternational.co).
 
 ## 1. Uso del sitio
 

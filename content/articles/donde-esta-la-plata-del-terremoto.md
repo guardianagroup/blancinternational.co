@@ -28,7 +28,7 @@ sources:
   - {name: "El País (Cali) — Siguen 96 desaparecidos tres meses después", url: "https://www.elpais.com.co/colombia/se-mantiene-aun-en-96-la-cifra-de-desaparecidos-tras-tres-meses-del-terremoto-0855.html"}
   - {name: "Noticias RCN — Balance a un mes: 331 fallecidos", url: "https://www.noticiasrcn.com/colombia/terremoto-del-10-de-agosto-este-es-el-balance-despues-de-un-mes-de-la-tragedia-1059597"}
   - {name: "Blu Radio — Topes de vivienda VIS y VIP en 2026", url: "https://www.bluradio.com/economia/finanzas-personales/vivienda-vis-y-vip-en-2026-este-es-el-nuevo-valor-con-el-aumento-del-salario-minimo-so35"}
-reply: "Blanc International publicará íntegra la respuesta de la Fundación Colombia Luz y Sonrisas, de la Presidencia o del Fondo Milagro si deciden enviarla a hola@guardianagroup.com. Hasta hoy, la fundación ha dicho que no maneja recursos públicos, que la primera dama no es servidora pública y que el dinero se reservó para la fase de reconstrucción."
+reply: "Blanc International publicará íntegra la respuesta de la Fundación Colombia Luz y Sonrisas, de la Presidencia o del Fondo Milagro si deciden enviarla a redaccion@blancinternational.co. Hasta hoy, la fundación ha dicho que no maneja recursos públicos, que la primera dama no es servidora pública y que el dinero se reservó para la fase de reconstrucción."
 ---
 
 El lunes 10 de agosto, a las 7:34 de la mañana, un sismo de magnitud 7,4 con epicentro en San José del Palmar, Chocó, sacudió el occidente del país. Murieron 331 personas, otras 96 siguen desaparecidas y el Registro Único de Damnificados contaba, al 3 de noviembre, 363.791 familias afectadas: **776.119 personas**. Manizales, Pereira, Dosquebradas, Cali y el Chocó todavía demuelen edificios que quedaron en pie de milagro.

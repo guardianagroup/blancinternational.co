@@ -23,4 +23,4 @@ No somos de derechas ni de izquierdas. Somos de **las cosas bien hechas**, de la
 
 Nuestra redacción combina periodistas y herramientas de inteligencia artificial supervisadas, que buscan, contrastan y redactan bajo nuestros [principios editoriales](/principios-editoriales/). Cuando nos equivocamos, lo corregimos a la vista.
 
-Contacto: [hola@guardianagroup.com](mailto:hola@guardianagroup.com).
+Contacto: [redaccion@blancinternational.co](mailto:redaccion@blancinternational.co).
