@@ -4,7 +4,7 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: read
+  contents: write
 
 jobs:
   capturas:
@@ -22,8 +22,11 @@ jobs:
           shot noticia-movil 390,7000 $B/colombia/donde-esta-la-plata-del-terremoto/
           shot noticia-pc 1366,4200 $B/politica/cuanto-gana-un-congresista/
           ls -la capturas
-      - uses: actions/upload-artifact@v4
-        with:
-          name: capturas
-          path: capturas
-          retention-days: 3
+      - name: Guardar las capturas en la rama «capturas»
+        run: |
+          cd capturas
+          git init -q -b capturas
+          git config user.name "Blanc International"
+          git config user.email "redaccion@blancinternational.co"
+          git add -A && git commit -q -m "Capturas $(date -u +%Y-%m-%dT%H:%MZ)"
+          git push -q -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" capturas
