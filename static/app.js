@@ -85,7 +85,9 @@
   var sbOn = !!(sb.url && sb.anon_key);
   function sbFetch(path, opts) {
     opts = opts || {};
-    opts.headers = Object.assign({ apikey: sb.anon_key, Authorization: "Bearer " + sb.anon_key, "Content-Type": "application/json" }, opts.headers || {});
+    var h = { apikey: sb.anon_key, "Content-Type": "application/json" };
+    if (/^eyJ/.test(sb.anon_key)) h.Authorization = "Bearer " + sb.anon_key;
+    opts.headers = Object.assign(h, opts.headers || {});
     return fetch(sb.url.replace(/\/$/, "") + path, opts).then(function (r) { if (!r.ok) return r.text().then(function (t) { throw new Error(t || r.status); }); return r.status === 204 ? null : r.json(); });
   }
   function renderComments(box, rows) {
@@ -134,8 +136,8 @@
       var btn = $("button[type=submit]", form); btn.disabled = true; msg.textContent = "Publicando…";
       store.set("blanc_name", name);
       sbFetch("/rest/v1/rpc/post_comment", { method: "POST", body: JSON.stringify({ p_slug: slug, p_name: name, p_body: body, p_parent: replyTo }) })
-        .then(function () { form.body.value = ""; replyTo = null; msg.textContent = "¡Publicado! Gracias por participar."; load(); })
-        .catch(function (err) { msg.textContent = /rapido|rate/i.test(String(err)) ? "Espera un minuto antes de volver a comentar." : (/moderaci/i.test(String(err)) ? "Tu comentario quedó en revisión por su lenguaje." : "No se pudo publicar. Inténtalo de nuevo."); })
+        .then(function (st) { form.body.value = ""; replyTo = null; msg.textContent = st === "revision" ? "Gracias. Tu comentario quedó en revisión por su lenguaje o sus enlaces." : "¡Publicado! Gracias por participar."; load(); })
+        .catch(function (err) { msg.textContent = /rapido|rate/i.test(String(err)) ? "Espera un minuto antes de volver a comentar." : (/vacio/i.test(String(err)) ? "Escribe tu nombre y un comentario." : "No se pudo publicar. Inténtalo de nuevo."); })
         .then(function () { btn.disabled = false; });
     });
   });

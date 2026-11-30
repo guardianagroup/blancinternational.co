@@ -244,7 +244,10 @@ def fetch_comments(cfg):
         return
     try:
         q = f"{url.rstrip('/')}/rest/v1/comments?select=id,slug,parent_id,name,body,created_at&approved=eq.true&order=created_at.asc&limit=5000"
-        req = urllib.request.Request(q, headers={"apikey": key, "Authorization": f"Bearer {key}", "User-Agent": UA})
+        hdr = {"apikey": key, "User-Agent": UA}
+        if key.startswith("eyJ"):
+            hdr["Authorization"] = f"Bearer {key}"
+        req = urllib.request.Request(q, headers=hdr)
         rows = json.loads(urllib.request.urlopen(req, timeout=20).read())
         by = {}
         for r in rows:

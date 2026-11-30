@@ -1,5 +1,5 @@
 /* Blanc International · service worker: abre rápido y funciona sin conexión */
-const V = "blanc-v1";
+const V = "blanc-v2";
 const SHELL = ["/", "/static/style.css", "/static/app.js", "/static/icon-192.png", "/static/favicon.svg", "/ultima-hora/"];
 self.addEventListener("install", e => { e.waitUntil(caches.open(V).then(c => c.addAll(SHELL)).then(() => self.skipWaiting())); });
 self.addEventListener("activate", e => { e.waitUntil(caches.keys().then(k => Promise.all(k.filter(x => x !== V).map(x => caches.delete(x)))).then(() => self.clients.claim())); });

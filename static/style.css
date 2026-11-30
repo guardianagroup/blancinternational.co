@@ -76,10 +76,10 @@ img{max-width:100%;height:auto}
 .tag.gold{background:#fbf1d6;color:#7a5a00}
 
 /* Portada */
-.home-top{display:grid;grid-template-columns:minmax(0,2.1fr) minmax(0,1fr);gap:32px;margin-top:26px}
+.home-top{display:grid;grid-template-columns:minmax(0,2.1fr) minmax(0,1fr);gap:32px;margin-top:26px;align-items:start}
 .hero{background:var(--ink);color:#fff;border-radius:4px;overflow:hidden;position:relative;display:grid;grid-template-columns:1.15fr .85fr;min-height:430px}
 .hero a:hover{color:#fff}
-.hero-text{padding:38px 36px;display:flex;flex-direction:column;justify-content:flex-end}
+.hero-text{padding:38px 36px;display:flex;flex-direction:column;justify-content:center}
 .hero h1{font-family:var(--serif);font-weight:600;font-size:44px;line-height:1.05;letter-spacing:-.6px;margin:14px 0 14px}
 .hero .dek{color:#d8dee7;font-size:18px}
 .hero .meta{color:#9fb0c4;margin-top:14px}
