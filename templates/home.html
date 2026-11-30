@@ -32,7 +32,13 @@
     </aside>
   </div>
 
-  {% set reto = (([hero] if hero else []) + articles)|selectattr('adivina')|list %}
+  {% if segunda %}
+  <section class="segunda" aria-label="También es noticia">
+    <div class="grid solo">{{ card(segunda) }}</div>
+  </section>
+  {% endif %}
+
+  {% set reto = (([hero] if hero else []) + ([segunda] if segunda else []) + articles)|selectattr('adivina')|list %}
   {% if reto %}{% set reto = reto[:5] %}
   <section class="reto" data-reto data-total="{{ reto|length }}" data-url="{{ base }}/">
     <div class="reto-head"><span class="kicker">El reto de hoy</span><h2>¿Cuánto sabes de lo que pasó hoy?</h2><p>{{ reto|length }} preguntas sobre las noticias del día. Responde, mira tu puntaje y reta a tus amigos.</p></div>
@@ -72,8 +78,8 @@
 <section class="co-band">
   <div class="wrap">
     <div class="sec-head"><h2 class="h-sec">Colombia</h2><a class="more" href="/colombia/">Toda la edición Colombia →</a></div>
-    {% set ns = namespace(shown=[hero.slug] if hero else []) %}
-    {% set col = colombia|reject('sameas', hero)|list %}
+    {% set ns = namespace(shown=([hero.slug] if hero else []) + ([segunda.slug] if segunda else [])) %}
+    {% set col = colombia|reject('sameas', hero)|reject('sameas', segunda)|list %}
     {# Primer nivel: con foto. Segundo nivel: solo titulares. #}
     <div class="grid g3 top3">
       {% for a in col[:3] %}{{ card(a, big=loop.first) }}{% set _ = ns.shown.append(a.slug) %}{% endfor %}

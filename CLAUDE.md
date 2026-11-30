@@ -95,7 +95,7 @@ Cuerpo en Markdown. Usa subtítulos ##, tablas y cajas:
 > [!respuesta] Lo que dice la otra parte…
 ```
 
-`featured: true` pone el artículo como noticia principal de portada (solo uno a la vez: quítaselo al anterior).
+`featured: true` pone el artículo como noticia principal de portada (solo uno a la vez). Al poner una apertura nueva, la anterior **no desaparece**: a esa le quitas `featured` y le pones `segunda: true`, y así se ve justo debajo, como en los diarios. Solo puede haber una `segunda`: quítasela a la que la tuviera antes.
 
 ## Datos de referencia verificados (actualizar si cambian)
 

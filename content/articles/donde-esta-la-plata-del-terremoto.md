@@ -70,6 +70,7 @@ glosario:
   d: La vivienda más barata que apoya el Estado. En 2026 cuesta como máximo $157,6 millones.
 - t: Secop
   d: La página de internet donde el Estado publica sus contratos. Cualquiera la puede consultar.
+segunda: true
 ---
 
 ## Qué pasó

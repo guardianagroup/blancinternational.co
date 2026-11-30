@@ -538,3 +538,8 @@ a,button,summary,[role="button"]{-webkit-tap-highlight-color:transparent}
 .temas span{font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-right:4px}
 .temas a{font-size:14px;font-weight:700;padding:7px 13px;border-radius:999px;border:1px solid var(--rule);background:var(--card);color:var(--ink)}
 .temas a:hover{border-color:var(--ink)}
+
+/* Segunda noticia: justo debajo de la apertura, ancha, con foto */
+.segunda{margin:30px 0 6px;padding-top:22px;border-top:3px solid var(--ink)}
+.segunda .card h3{font-size:32px;line-height:1.12}
+@media (max-width:640px){.segunda .card h3{font-size:25px}}
