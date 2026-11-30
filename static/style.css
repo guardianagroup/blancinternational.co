@@ -298,6 +298,7 @@ img{max-width:100%;height:auto}
   .wrap.mast-in{grid-template-columns:44px minmax(0,1fr) 44px;padding:10px 12px 8px}
   .mast-in .logo{justify-self:center;text-align:center}
   .since [data-since-text]{display:none}
+  .mast-in .since{visibility:hidden}
   .tool span{display:none}
   .wrap{padding:0 16px}
   .hero .hero-title{font-size:32px}
