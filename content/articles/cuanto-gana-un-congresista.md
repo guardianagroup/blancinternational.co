@@ -17,7 +17,7 @@ sources:
   - {name: "El País (Cali) — Congresistas mantendrán salario de más de $50 millones", url: "https://www.elpais.com.co/politica/congresistas-mantendran-salario-de-mas-de-50-millones-tras-decision-del-consejo-de-estado-1925.html"}
   - {name: "Cambio — Consejo de Estado suspende el decreto que eliminaba la prima especial", url: "https://cambiocolombia.com/poder/articulo/2026/7/consejo-de-estado-suspende-temporalmente-el-decreto-que-eliminaba-la-prima-especial-de-servicios-de-los-congresistas"}
   - {name: "Valora Analitik — Revive la prima de $18 millones", url: "https://www.valoraanalitik.com/?p=597506"}
-  - {name: "Diario del Sur — La prima cuesta unos $62.000 millones al año", url: "https://www.diariodelsur.com.co/consejo-de-estado-suspende-el-decreto-que-eliminaba-una-prima-a-congresistas-estimada-en-62-000-millones-al-ano/"}
+  - {name: "RTVC Noticias — La prima cuesta unos $62.000 millones al año", url: "https://www.rtvcnoticias.com/politica/consejo-de-estado-suspende-decreto-que-eliminaba-prima-congresistas-por-62-mil-millones-al"}
   - {name: "Pulzo / El Colombiano — Desglose del salario: básico, gastos de representación y prima", url: "https://www.pulzo.com/nacion/salario-de-congresistas-en-colombia-asi-quedan-tras-la-reduccion-y-como-se-comparan-en-latinoamerica-PP5017785A"}
   - {name: "Blu Radio — Salario mínimo 2026: $1.750.905", url: "https://lakalle.bluradio.com/noticias/nacion/esta-es-la-cifra-que-ganaran-los-nuevos-congresistas-en-colombia-asi-quedara-su-salario-rg10"}
   - {name: "Cambio — Ránking de salarios de congresistas en América Latina (jul. 2026)", url: "https://cambiocolombia.com/poder/articulo/2026/7/salario-congresistas-colombianos-comparacion-america-latina"}

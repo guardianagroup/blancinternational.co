@@ -18,7 +18,7 @@ sources:
   - {name: "Banco de la República — Descomposición del margen de intermediación en Colombia y Chile", url: "https://repositorio.banrep.gov.co/bitstreams/7408ecb0-ff16-42cb-809b-5250cf33d8c1/download"}
   - {name: "Bloomberg Línea — Utilidades de la banca en Latinoamérica según Felaban", url: "https://www.bloomberglinea.com/economia/los-10-paises-de-latinoamerica-en-donde-los-bancos-generan-mas-utilidades-segun-felaban/"}
   - {name: "Emol — Utilidad neta de la banca por país, 2024 y 2025", url: "https://www.emol.com/noticias/Economia/2026/07/28/1206885/chile-banca-ranking-utilidades.html"}
-  - {name: "Asobancaria — Carga tributaria de los bancos (40 % de renta)", url: "https://www.asobancaria.com/wp-content/uploads/2025/09/banca1491.pdf"}
+  - {name: "El País (Cali) — Asobancaria: la renta de los bancos es del 40 %, la más alta de la OCDE (13 nov. 2026)", url: "https://www.elpais.com.co/economia/credito-informal-fraude-y-tributacion-el-diagnostico-de-asobancaria-sobre-la-economia-colombiana-1323.html"}
   - {name: "Banco de la República — Rentabilidad de los establecimientos de crédito frente a la región", url: "https://repositorio.banrep.gov.co/bitstreams/88cf2dd0-4c99-48d2-8e3e-e97a922e2d3d/download"}
   - {name: "La República — La URF revisará la metodología de la usura en 2027", url: "https://www.larepublica.co/economia/la-urf-revisara-la-metodologia-de-calculo-de-la-usura-en-2027-4521952"}
 ---

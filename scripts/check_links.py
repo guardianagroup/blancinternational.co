@@ -26,6 +26,7 @@ class NoRedirect(urllib.request.HTTPRedirectHandler):
 
 
 def fetch(url, method="GET", follow=True, timeout=25):
+    url = urllib.parse.quote(url, safe=":/?#[]@!$&'()*+,;=%~")  # tildes y eñes en la dirección
     req = urllib.request.Request(url, method=method, headers={
         "User-Agent": UA, "Accept": "text/html,application/xhtml+xml,*/*;q=0.8",
         "Accept-Language": "es-CO,es;q=0.9,cs;q=0.8,en;q=0.7"})

@@ -188,3 +188,31 @@ function boot() {
   }
 }
 if (document.prerendering) { document.addEventListener("prerenderingchange", boot, { once: true }); } else { boot(); }
+
+/* Modo día / noche */
+(function () {
+  var root = document.documentElement, KEY = "blanc-tema";
+  var meta = document.querySelector('meta[name="theme-color"]');
+  function apply(t) {
+    root.setAttribute("data-theme", t);
+    if (meta) meta.setAttribute("content", t === "dark" ? "#0e141b" : "#ffffff");
+    var lab = document.querySelectorAll("[data-theme-label]");
+    for (var i = 0; i < lab.length; i++) lab[i].textContent = t === "dark" ? "Día" : "Noche";
+    var b = document.querySelectorAll("[data-theme-toggle]");
+    for (var j = 0; j < b.length; j++) b[j].setAttribute("aria-pressed", t === "dark" ? "true" : "false");
+  }
+  function current() { return root.getAttribute("data-theme") === "dark" ? "dark" : "light"; }
+  apply(current());
+  document.addEventListener("click", function (e) {
+    var btn = e.target.closest && e.target.closest("[data-theme-toggle]");
+    if (!btn) return;
+    var t = current() === "dark" ? "light" : "dark";
+    try { localStorage.setItem(KEY, t); } catch (err) {}
+    apply(t);
+  });
+  try {
+    var mq = matchMedia("(prefers-color-scheme: dark)");
+    var onChange = function (ev) { var saved = null; try { saved = localStorage.getItem(KEY); } catch (err) {} if (!saved) apply(ev.matches ? "dark" : "light"); };
+    if (mq.addEventListener) mq.addEventListener("change", onChange); else if (mq.addListener) mq.addListener(onChange);
+  } catch (err) {}
+})();
