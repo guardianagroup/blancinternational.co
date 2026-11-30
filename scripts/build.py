@@ -101,7 +101,7 @@ def load_articles():
         a["sections_all"] = [a["section"]] + [s for s in a.get("also", []) if s != a["section"]]
         a["url"] = a.get("url") or f"/{a['section']}/{a['slug']}/"
         a["abs_url"] = BASE + a["url"]
-        a["og"] = f"/og/{a['slug']}.png"
+        a["og"] = f"/og/{a['slug']}-v{OG_V}.png"
         words = len(re.findall(r"\w+", m.group(2)))
         a["read_min"] = max(2, round(words / 220))
         a.setdefault("description", a.get("dek", "")[:300])
@@ -122,63 +122,133 @@ def load_pages():
     return pages
 
 
+OG_V = "2"
+
+
 def make_og(a, fonts_dir, out_path, generic=False):
+    """Imagen para compartir (WhatsApp, X, Facebook): 1200x630, blanca y sobria."""
     try:
         from PIL import Image, ImageDraw, ImageFont
     except Exception:
         return False
     W, H = 1200, 630
-    img = Image.new("RGB", (W, H), (19, 28, 40))
+    INK, INK2, RED, MUTED = (19, 28, 40), (43, 55, 71), (200, 64, 42), (93, 104, 120)
+    img = Image.new("RGB", (W, H), (255, 255, 255))
     d = ImageDraw.Draw(img)
-    serif_b = os.path.join(fonts_dir, "DejaVuSerif-Bold.ttf")
-    serif = os.path.join(fonts_dir, "Lora-Variable.ttf")
 
-    def font(p, size, bold=False):
+    def F(name, size, var=None):
         try:
-            f = ImageFont.truetype(p, size)
-            if bold and "Variable" in p:
+            f = ImageFont.truetype(os.path.join(fonts_dir, name), size)
+            if var:
                 try:
-                    f.set_variation_by_name("Bold")
+                    f.set_variation_by_name(var)
                 except Exception:
                     pass
             return f
         except Exception:
             return ImageFont.load_default()
 
-    accent = (214, 84, 56)
-    d.rectangle([0, 0, W, 10], fill=accent)
-    d.text((60, 44), "BLANC", font=font(serif_b, 46), fill=(255, 255, 255))
-    d.text((60, 100), "INTERNATIONAL", font=font(serif_b, 15), fill=(160, 172, 188))
-    cover = a.get("cover") or {}
-    kicker = (a.get("kicker") or SECTIONS.get(a.get("section", ""), {}).get("name", "")).upper()
-    d.text((60, 160), kicker, font=font(serif_b, 22), fill=accent)
-    y = 200
-    if cover.get("number") and not generic:
-        d.text((60, y), str(cover["number"]), font=font(serif_b, 120), fill=(255, 255, 255))
-        y += 140
-        if cover.get("unit"):
-            d.text((64, y), cover["unit"], font=font(serif, 30, True), fill=(220, 226, 234))
-            y += 52
-    title = a.get("title", "")
-    f = font(serif, 44 if len(title) < 80 else 38, True)
-    words, lines, cur = title.split(), [], ""
-    maxw = W - 120
-    for w in words:
-        t = (cur + " " + w).strip()
-        if d.textlength(t, font=f) <= maxw:
-            cur = t
-        else:
+    def spaced(text, font, cx, y, track, fill):
+        widths = [d.textlength(ch, font=font) for ch in text]
+        total = sum(widths) + track * (len(text) - 1)
+        x = cx - total / 2
+        for ch, w in zip(text, widths):
+            d.text((x, y), ch, font=font, fill=fill)
+            x += w + track
+
+    def wrap(text, font, maxw):
+        words, lines, cur = text.split(), [], ""
+        for w in words:
+            t = (cur + " " + w).strip()
+            if d.textlength(t, font=font) <= maxw:
+                cur = t
+            else:
+                if cur:
+                    lines.append(cur)
+                cur = w
+        if cur:
             lines.append(cur)
-            cur = w
-    if cur:
-        lines.append(cur)
-    max_lines = 3 if y > 300 else 4
-    lines = lines[:max_lines]
-    y = max(y + 6, H - 60 - len(lines) * 54)
-    for ln in lines:
-        d.text((60, y), ln, font=f, fill=(255, 255, 255))
-        y += 54
-    d.text((W - 330, 52), "blancinternational.co", font=font(serif, 22), fill=(160, 172, 188))
+        return lines
+
+    def band(left, right):
+        d.rectangle([0, H - 84, W, H], fill=INK)
+        flag = [(242, 194, 48), (31, 78, 156), (200, 32, 47)]
+        d.rectangle([0, H - 90, W // 2, H - 84], fill=flag[0])
+        d.rectangle([W // 2, H - 90, W * 3 // 4, H - 84], fill=flag[1])
+        d.rectangle([W * 3 // 4, H - 90, W, H - 84], fill=flag[2])
+        fb = F("LiberationSans-Bold.ttf", 21)
+        fr = F("LiberationSans-Regular.ttf", 22)
+        d.text((56, H - 56), left, font=fb, fill=(255, 255, 255))
+        rw = d.textlength(right, font=fr)
+        d.text((W - 56 - rw, H - 56), right, font=fr, fill=(190, 200, 212))
+
+    d.rectangle([0, 0, W, 8], fill=RED)
+    serif = "FreeSerifBold.ttf"
+
+    if generic:
+        fm = F(serif, 200)
+        word = "BLANC"
+        bb = d.textbbox((0, 0), word, font=fm)
+        ww, hh = bb[2] - bb[0], bb[3] - bb[1]
+        sq = 26
+        x0 = (W - ww - sq - 16) / 2 - bb[0]
+        y0 = 126 - bb[1]
+        d.text((x0, y0), word, font=fm, fill=INK)
+        sx = x0 + bb[2] + 14
+        d.rectangle([sx, y0 + bb[3] - sq, sx + sq, y0 + bb[3]], fill=RED)
+        spaced("INTERNATIONAL", F("LiberationSans-Bold.ttf", 25), W / 2, 126 + hh + 26, 13, INK)
+        d.rectangle([W / 2 - 60, 126 + hh + 78, W / 2 + 60, 126 + hh + 81], fill=RED)
+        ft = F("Lora-Italic-Variable.ttf", 36)
+        tag = a.get("title", "")
+        for i, ln in enumerate(wrap(tag, ft, 980)[:2]):
+            lw = d.textlength(ln, font=ft)
+            d.text(((W - lw) / 2, 126 + hh + 104 + i * 48), ln, font=ft, fill=INK2)
+        band("NOTICIAS DE COLOMBIA Y DEL MUNDO · MINUTO A MINUTO", "blancinternational.co")
+    else:
+        # Cabecera
+        fl = F(serif, 54)
+        bb = d.textbbox((0, 0), "BLANC", font=fl)
+        d.text((56 - bb[0], 40 - bb[1]), "BLANC", font=fl, fill=INK)
+        sx = 56 + (bb[2] - bb[0]) + 8
+        d.rectangle([sx, 40 + (bb[3] - bb[1]) - 11, sx + 11, 40 + (bb[3] - bb[1])], fill=RED)
+        d.text((58, 40 + (bb[3] - bb[1]) + 10), "I N T E R N A T I O N A L", font=F("LiberationSans-Bold.ttf", 12), fill=INK)
+        sec = SECTIONS.get(a.get("section", ""), {}).get("name", "").upper()
+        fs = F("LiberationSans-Bold.ttf", 20)
+        sw = d.textlength(sec, font=fs)
+        d.text((W - 56 - sw, 52), sec, font=fs, fill=RED)
+        d.rectangle([56, 128, W - 56, 130], fill=INK)
+        cover = a.get("cover") or {}
+        has_fig = bool(cover.get("number"))
+        text_w = 700 if has_fig else W - 112
+        # Titular ajustado
+        title = a.get("title", "")
+        for size in (62, 56, 50, 46, 42, 38):
+            ft = F("Lora-Variable.ttf", size, "Bold")
+            lines = wrap(title, ft, text_w)
+            if len(lines) <= 5 and len(lines) * size * 1.18 <= 330:
+                break
+        lines = lines[:5]
+        y = 160
+        for ln in lines:
+            d.text((56, y), ln, font=ft, fill=INK)
+            y += int(size * 1.18)
+        if has_fig:
+            bx0, by0, bx1, by1 = 790, 160, W - 56, 470
+            d.rectangle([bx0, by0, bx1, by1], fill=INK)
+            d.rectangle([bx0, by0, bx0 + 6, by1], fill=RED)
+            num = str(cover["number"])
+            for ns in (84, 76, 68, 60, 52, 46, 40):
+                fnum = F(serif, ns)
+                if d.textlength(num, font=fnum) <= (bx1 - bx0 - 50):
+                    break
+            d.text((bx0 + 28, by0 + 48), num, font=fnum, fill=(255, 255, 255))
+            fu = F("LiberationSans-Regular.ttf", 22)
+            uy = by0 + 48 + ns + 26
+            for ln in wrap(str(cover.get("unit", "")), fu, bx1 - bx0 - 56)[:4]:
+                d.text((bx0 + 28, uy), ln, font=fu, fill=(205, 213, 224))
+                uy += 30
+        kicker = (a.get("kicker") or "").upper()
+        band(kicker[:60], "blancinternational.co")
     os.makedirs(os.path.dirname(out_path), exist_ok=True)
     img.save(out_path, "PNG", optimize=True)
     return True
@@ -280,10 +350,10 @@ def main():
     json.dump(idx, open(os.path.join(OUT, "data", "search.json"), "w", encoding="utf-8"), ensure_ascii=False)
 
     # Imágenes para compartir
-    fonts_dir = os.path.join(ROOT, "static", "fonts")
+    fonts_dir = os.path.join(ROOT, "assets", "fonts")
     for a in articles:
         make_og(a, fonts_dir, os.path.join(OUT, a["og"].strip("/")))
-    make_og({"title": cfg["tagline"], "kicker": "Diario internacional hecho en Colombia"}, fonts_dir, os.path.join(OUT, "og", "blanc.png"), generic=True)
+    make_og({"title": cfg["tagline"]}, fonts_dir, os.path.join(OUT, "og", f"blanc-v{OG_V}.png"), generic=True)
 
     # Sitemaps
     urls = [("/", now), ("/colombia/", now), ("/ultima-hora/", now)] + [(f"/{s['slug']}/", now) for s in cfg["sections"] if s["slug"] != "colombia"]

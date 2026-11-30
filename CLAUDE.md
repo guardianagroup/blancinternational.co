@@ -1,63 +1,63 @@
-# Blanc International — newsroom guide
+# Blanc International — guía de redacción
 
-Digital newspaper at https://blancinternational.co, published by GUARDIANA GROUP S.A.S. (NIT 902.119.954-6), Cartagena de Indias. Everything is written in **Spanish** (Colombia).
+Diario digital en https://blancinternational.co, editado por GUARDIANA GROUP S.A.S. (NIT 902.119.954-6), Cartagena de Indias. Todo se escribe en **español** (Colombia).
 
-## Editorial line (mandatory)
+## Línea editorial (obligatoria)
 
-- **Neither right nor left**: about things done well, logic, heart and people doing the right thing. Criticise every government and every party with the same yardstick. If a story hits one side, look for the other side's cases too.
-- **Data before opinion.** Every figure carries a source, linked in `sources`. Nothing from memory: everything checked online on the day.
-- **Colombia first**: politics, public money, corruption (past and present), what the money could have been used for, privileges, the budget, the earthquake and the reconstruction, the economy, banking, sport. Then the world: politics, economy and markets, technology, science and breakthroughs, curiosities, culture.
-- **Presumption of innocence**: always distinguish conviction / fiscal ruling / trial / investigation / allegation. Use «presunto» when appropriate. Never call someone a thief or a criminal without a conviction.
-- **Right of reply**: in stories about specific people or entities, include what they said (`reply` field or a `> [!respuesta]` box).
-- **Copyright**: never copy paragraphs from other outlets. Rewrite everything in your own words. At most one short quote (< 15 words) per source.
-- Gripping but truthful style: clear headline with the key figure, `dek` with the 2–3 most powerful facts, «¿Sabías que…?» or «Para dimensionarlo» boxes that translate figures into everyday things (homes, hospitals, minimum wages, pesos per Colombian). End with a question that invites people to comment.
+- **Ni de derechas ni de izquierdas**: de las cosas bien hechas, de la lógica, del corazón y del bien hacer de la gente. Se critica a todos los gobiernos y a todos los partidos con la misma vara. Si una noticia golpea a un bando, se buscan también los casos del otro.
+- **Datos antes que opiniones.** Cada cifra lleva su fuente, enlazada en `sources`. Nada de memoria: todo se verifica en internet el mismo día.
+- **Colombia primero**: política, dinero público, corrupción (pasada y actual), qué se habría podido hacer con ese dinero, privilegios, presupuesto, el terremoto y la reconstrucción, economía, banca, deporte. Después el mundo: política, economía y bolsa, tecnología, ciencia y avances, curiosidades, cultura.
+- **Presunción de inocencia**: distinguir siempre condena / fallo fiscal / juicio / investigación / denuncia. Usar «presunto» cuando corresponda. Nunca llamar ladrón o delincuente a nadie sin condena.
+- **Derecho de respuesta**: en notas sobre personas o entidades concretas, incluir lo que dijeron (campo `reply` o caja `> [!respuesta]`).
+- **Derechos de autor**: nunca copiar párrafos de otros medios. Todo se reescribe con palabras propias. Como máximo una cita corta (menos de 15 palabras) por fuente.
+- Estilo atrapante pero veraz: titular claro con la cifra clave, `dek` con los 2 o 3 datos más fuertes, cajas «¿Sabías que…?» o «Para dimensionarlo» que traduzcan las cifras a cosas cotidianas (viviendas, hospitales, salarios mínimos, pesos por colombiano). Cerrar con una pregunta que invite a comentar.
 
-## Article format
+## Formato de artículo
 
-File `content/articles/<slug>.md`:
+Archivo `content/articles/<slug>.md`:
 
 ```markdown
 ---
-title: "Headline with the key figure"
-slug: slug-in-lowercase-with-hyphens
+title: "Titular con la cifra clave"
+slug: slug-en-minusculas-con-guiones
 section: colombia            # colombia | politica | mundo | economia | deportes | tecnologia | ciencia | curiosidades | cultura
-also: [politica]             # other sections where it appears (optional)
-kicker: "Topic label"
-date: 2026-12-01T06:50:00-05:00   # Bogotá time, ISO
-dek: "Subheadline of 1–2 sentences with the strongest facts."
-description: "SEO description, max ~300 characters."
-cover: {number: "$54.589 M", unit: "short text", tone: red}   # tone: red | blue | gold | green
-facts:                        # 2–4 key figures (optional)
-  - {n: "776.119", u: "personas", l: "explanation and source"}
+also: [politica]             # otras secciones donde aparece (opcional)
+kicker: "Etiqueta del tema"
+date: 2026-12-01T06:50:00-05:00   # hora de Bogotá, ISO
+dek: "Subtítulo de 1 o 2 frases con los datos más fuertes."
+description: "Descripción para Google, máximo unos 300 caracteres."
+cover: {number: "$54.589 M", unit: "texto corto", tone: red}   # tone: red | blue | gold | green
+facts:                        # 2 a 4 cifras clave (opcional)
+  - {n: "776.119", u: "personas", l: "explicación y fuente"}
 sources:
-  - {name: "Outlet — headline", url: "https://..."}
-reply: "Optional: the version given by the person or entity mentioned."
+  - {name: "Medio — titular", url: "https://..."}
+reply: "Opcional: la versión de la persona o entidad mencionada."
 ---
 
-Body in Markdown. Use ## subheadings, tables and boxes:
+Cuerpo en Markdown. Usa subtítulos ##, tablas y cajas:
 > [!dato] **Para dimensionarlo.** …
-> [!pregunta] Open questions…
-> [!respuesta] What the other side says…
+> [!pregunta] Preguntas abiertas…
+> [!respuesta] Lo que dice la otra parte…
 ```
 
-`featured: true` puts the article as the main cover story (only one at a time: remove it from the previous one).
+`featured: true` pone el artículo como noticia principal de portada (solo uno a la vez: quítaselo al anterior).
 
-## Verified reference data (update if it changes)
+## Datos de referencia verificados (actualizar si cambian)
 
-- 2026 minimum wage: $1.750.905 (+ transport allowance = $2.000.000). 2026 VIP ceiling: $157.581.450.
-- Congress: ≈ $55,1 million/month (special bonus in force following the Council of State suspension of Decree 030, 16 Jul 2026). UTL: up to 50 minimum wages/month.
-- 2027 budget: $634,9 billion (approved 20 Oct 2026): operating costs $396 bn, debt $144 bn, investment $94,8 bn.
-- Estimated corruption (Contraloría): ~$50 billion/year (estimate, not a measurement).
-- 10 Aug 2026 earthquake: magnitude 7.4, 331 dead, 776.119 affected (RUD, 3 Nov).
+- Salario mínimo 2026: $1.750.905 (+ auxilio de transporte = $2.000.000). Tope VIP 2026: $157.581.450.
+- Congreso: ≈ $55,1 millones/mes (prima especial vigente tras la suspensión del Decreto 030 por el Consejo de Estado, 16 jul. 2026). UTL: hasta 50 salarios mínimos/mes.
+- Presupuesto 2027: $634,9 billones (aprobado el 20 oct. 2026): funcionamiento $396 billones, deuda $144 billones, inversión $94,8 billones.
+- Corrupción estimada (Contraloría): ~$50 billones/año (estimación, no medición).
+- Terremoto del 10 ago. 2026: magnitud 7,4, 331 muertos, 776.119 afectados (RUD, 3 nov.).
 
-## Data and specials
+## Datos y especiales
 
-- `data/casos.json`: memoria del saqueo (`/colombia/memoria/`). Add cases with sources and real status.
-- `data/sabias.json`: «¿Sabías que…?» cards. Each one with source and URL. The text continues the question: «…?».
-- `data/feeds.json`: RSS sources for the minute by minute (headline + outlet + link only).
+- `data/casos.json`: memoria del saqueo (`/colombia/memoria/`). Añadir casos con fuentes y su estado real.
+- `data/sabias.json`: tarjetas «¿Sabías que…?». Cada una con fuente y URL. El texto continúa la pregunta: «…?».
+- `data/feeds.json`: fuentes RSS del minuto a minuto (solo titular + medio + enlace).
 
-## Publishing
+## Publicar
 
-1. `pip install jinja2 markdown pyyaml pillow` if missing, and `python3 scripts/build.py` to check that it builds without errors.
-2. Commit in Spanish and `git push` to `main`. GitHub Actions publishes in 1–2 minutes and regenerates `sitemap.xml` and `news-sitemap.xml` (Google reads them on its own).
-3. Do not touch `config.json` (Supabase keys and settings) or the domain's DNS.
+1. `pip install jinja2 markdown pyyaml pillow` si faltan, y `python3 scripts/build.py` para comprobar que genera sin errores.
+2. Commit en español y `git push` a `main`. GitHub Actions publica en 1 o 2 minutos y regenera `sitemap.xml` y `news-sitemap.xml` (Google los lee solo).
+3. No tocar `config.json` (claves y ajustes de Supabase) ni el DNS del dominio.
