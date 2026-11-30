@@ -41,7 +41,7 @@
   function f(n,d){return n.toLocaleString('es-CO',{maximumFractionDigits:d||0})}
   function run(){
     var v=parseFloat((inp.value||'').replace(/[^0-9]/g,''))||parseFloat(sel.value);
-    var r=[['viviendas de interés prioritario',f(v/VIP)],['pesos para cada damnificado del terremoto','$'+f(v/DAM)],['pesos para cada colombiano','$'+f(v/POB)],['% de la reconstrucción pendiente',f(v/REC*100,1)+' %']];
+    var r=[['viviendas de interés prioritario',f(v/VIP)],['pesos para cada damnificado del terremoto','$'+f(v/DAM)],['pesos para cada colombiano','$'+f(v/POB)],['de la reconstrucción pendiente',f(v/REC*100,1)+' %']];
     out.innerHTML=r.map(function(x){return '<div class="o"><div class="on">'+x[1]+'</div><div class="ol">'+x[0]+'</div></div>'}).join('');
   }
   sel.addEventListener('change',function(){inp.value='';run()});inp.addEventListener('input',run);run();
