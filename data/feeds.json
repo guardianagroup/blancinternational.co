@@ -1,0 +1,182 @@
+{
+ "note": "Fuentes que se leen automáticamente cada pocos minutos. Solo se muestran titular, medio y hora, con enlace a la noticia original.",
+ "feeds": [
+  {
+   "id": "usgs",
+   "source": "USGS · Sismos M4.5+",
+   "url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/4.5_day.atom",
+   "section": "mundo",
+   "tag": "sismo"
+  },
+  {
+   "id": "gn-co-sismo",
+   "source": "Google Noticias",
+   "url": "https://news.google.com/rss/search?q=(sismo+OR+temblor+OR+terremoto)+Colombia+when:1d&hl=es-419&gl=CO&ceid=CO:es-419",
+   "section": "colombia",
+   "tag": "sismo"
+  },
+  {
+   "id": "gn-co",
+   "source": "Google Noticias Colombia",
+   "url": "https://news.google.com/rss/headlines/section/topic/NATION?hl=es-419&gl=CO&ceid=CO:es-419",
+   "section": "colombia"
+  },
+  {
+   "id": "gn-co-pol",
+   "source": "Google Noticias",
+   "url": "https://news.google.com/rss/search?q=Colombia+(Congreso+OR+Senado+OR+Gobierno+OR+presidente)+when:1d&hl=es-419&gl=CO&ceid=CO:es-419",
+   "section": "politica",
+   "country": "co"
+  },
+  {
+   "id": "gn-co-corr",
+   "source": "Google Noticias",
+   "url": "https://news.google.com/rss/search?q=Colombia+(corrupci%C3%B3n+OR+Contralor%C3%ADa+OR+Fiscal%C3%ADa+OR+Procuradur%C3%ADa)+when:1d&hl=es-419&gl=CO&ceid=CO:es-419",
+   "section": "colombia",
+   "tag": "corrupcion"
+  },
+  {
+   "id": "gn-co-terremoto",
+   "source": "Google Noticias",
+   "url": "https://news.google.com/rss/search?q=(%22Fondo+Milagro%22+OR+terremoto+OR+reconstrucci%C3%B3n+OR+damnificados)+Colombia+when:2d&hl=es-419&gl=CO&ceid=CO:es-419",
+   "section": "colombia",
+   "tag": "terremoto"
+  },
+  {
+   "id": "gn-co-dep",
+   "source": "Google Noticias",
+   "url": "https://news.google.com/rss/search?q=(%22Liga+BetPlay%22+OR+%22Selecci%C3%B3n+Colombia%22+OR+ciclismo+colombiano)+when:1d&hl=es-419&gl=CO&ceid=CO:es-419",
+   "section": "deportes",
+   "country": "co"
+  },
+  {
+   "id": "gn-co-eco",
+   "source": "Google Noticias",
+   "url": "https://news.google.com/rss/search?q=Colombia+(d%C3%B3lar+OR+bancos+OR+econom%C3%ADa+OR+empleo+OR+inflaci%C3%B3n)+when:1d&hl=es-419&gl=CO&ceid=CO:es-419",
+   "section": "economia",
+   "country": "co"
+  },
+  {
+   "id": "gn-world",
+   "source": "Google Noticias",
+   "url": "https://news.google.com/rss/headlines/section/topic/WORLD?hl=es-419&gl=CO&ceid=CO:es-419",
+   "section": "mundo"
+  },
+  {
+   "id": "gn-business",
+   "source": "Google Noticias",
+   "url": "https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=es-419&gl=CO&ceid=CO:es-419",
+   "section": "economia"
+  },
+  {
+   "id": "gn-tech",
+   "source": "Google Noticias",
+   "url": "https://news.google.com/rss/headlines/section/topic/TECHNOLOGY?hl=es-419&gl=CO&ceid=CO:es-419",
+   "section": "tecnologia"
+  },
+  {
+   "id": "gn-science",
+   "source": "Google Noticias",
+   "url": "https://news.google.com/rss/headlines/section/topic/SCIENCE?hl=es-419&gl=CO&ceid=CO:es-419",
+   "section": "ciencia"
+  },
+  {
+   "id": "gn-health",
+   "source": "Google Noticias",
+   "url": "https://news.google.com/rss/headlines/section/topic/HEALTH?hl=es-419&gl=CO&ceid=CO:es-419",
+   "section": "ciencia"
+  },
+  {
+   "id": "gn-sports",
+   "source": "Google Noticias",
+   "url": "https://news.google.com/rss/headlines/section/topic/SPORTS?hl=es-419&gl=CO&ceid=CO:es-419",
+   "section": "deportes"
+  },
+  {
+   "id": "gn-ent",
+   "source": "Google Noticias",
+   "url": "https://news.google.com/rss/headlines/section/topic/ENTERTAINMENT?hl=es-419&gl=CO&ceid=CO:es-419",
+   "section": "cultura"
+  },
+  {
+   "id": "gn-curious",
+   "source": "Google Noticias",
+   "url": "https://news.google.com/rss/search?q=(curioso+OR+insólito+OR+descubren+OR+récord+mundial)+when:2d&hl=es-419&gl=CO&ceid=CO:es-419",
+   "section": "curiosidades"
+  },
+  {
+   "id": "lasilla",
+   "source": "La Silla Vacía",
+   "url": "https://www.lasillavacia.com/feed/",
+   "section": "politica",
+   "country": "co"
+  },
+  {
+   "id": "cuestion",
+   "source": "Cuestión Pública",
+   "url": "https://cuestionpublica.com/feed/",
+   "section": "colombia",
+   "tag": "corrupcion"
+  },
+  {
+   "id": "espectador",
+   "source": "El Espectador",
+   "url": "https://www.elespectador.com/arc/outboundfeeds/rss/?outputType=xml",
+   "section": "colombia"
+  },
+  {
+   "id": "semana",
+   "source": "Semana",
+   "url": "https://www.semana.com/arc/outboundfeeds/rss/?outputType=xml",
+   "section": "colombia"
+  },
+  {
+   "id": "eltiempo",
+   "source": "El Tiempo",
+   "url": "https://www.eltiempo.com/rss/colombia.xml",
+   "section": "colombia"
+  },
+  {
+   "id": "elpais",
+   "source": "El País",
+   "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/portada",
+   "section": "mundo"
+  },
+  {
+   "id": "bbc",
+   "source": "BBC Mundo",
+   "url": "https://feeds.bbci.co.uk/mundo/rss.xml",
+   "section": "mundo"
+  },
+  {
+   "id": "dw",
+   "source": "DW",
+   "url": "https://rss.dw.com/xml/rss-sp-all",
+   "section": "mundo"
+  },
+  {
+   "id": "f24",
+   "source": "France 24",
+   "url": "https://www.france24.com/es/rss",
+   "section": "mundo"
+  },
+  {
+   "id": "onu",
+   "source": "Noticias ONU",
+   "url": "https://news.un.org/feed/subscribe/es/news/all/rss.xml",
+   "section": "mundo"
+  },
+  {
+   "id": "sinc",
+   "source": "Agencia SINC",
+   "url": "https://www.agenciasinc.es/var/ezwebin_site/storage/rss/rss_portada.xml",
+   "section": "ciencia"
+  },
+  {
+   "id": "xataka",
+   "source": "Xataka",
+   "url": "https://www.xataka.com/feedburner.xml",
+   "section": "tecnologia"
+  }
+ ]
+}

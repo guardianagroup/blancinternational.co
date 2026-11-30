@@ -1,0 +1,5 @@
+{% extends "article.html" %}
+{% from "_macros.html" import sabia %}
+{% block after_body %}
+<div class="sabias" style="margin-top:20px">{% for s in sabias['items'] %}{{ sabia(s, base) }}{% endfor %}</div>
+{% endblock %}

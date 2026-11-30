@@ -1,0 +1,87 @@
+{% extends "base.html" %}
+{% from "_macros.html" import card, live_list, sabia, cover %}
+{% block head %}
+<script type="application/ld+json">{{ {"@context":"https://schema.org","@type":"WebSite","name":cfg.site_name,"url":base ~ "/","inLanguage":"es-CO","potentialAction":{"@type":"SearchAction","target":base ~ "/buscar/?q={q}","query-input":"required name=q"}}|tojson_safe|safe }}</script>
+{% endblock %}
+{% block main %}
+<div class="flag-line"></div>
+<div class="wrap">
+  <div class="home-top">
+    {% if hero %}
+    <article class="hero">
+      <div class="hero-text">
+        <span class="kicker" style="color:#f08a6d">{{ hero.kicker or 'En foco' }}</span>
+        <h1><a href="{{ hero.url }}">{{ hero.title }}</a></h1>
+        <p class="dek">{{ hero.dek }}</p>
+        <span class="meta">Redacción Blanc · {{ hero.date|fecha_corta }} · Datos verificados con {{ hero.sources|length }} fuentes</span>
+      </div>
+      <div class="hero-data">
+        {% for f in (hero.facts or [])[:3] %}
+        <div class="hd-row"><div class="hd-num">{{ f.n }}{% if f.u %} <small>{{ f.u }}</small>{% endif %}</div><div class="hd-lab">{{ f.l }}</div></div>
+        {% endfor %}
+        <a class="btn" href="{{ hero.url }}" style="align-self:flex-start;background:#fff;color:#131c28">Leer la investigación →</a>
+      </div>
+    </article>
+    {% endif %}
+    <aside class="minuto">
+      <h2>Minuto a minuto <span class="live-dot"></span></h2>
+      <div class="signal"><span data-live-status>Señal activa · se actualiza sola</span></div>
+      {{ live_list(live, 'all', 9) }}
+      <a class="live-more" href="/ultima-hora/">Ver cronología completa →</a>
+    </aside>
+  </div>
+
+  <section class="counter" data-counter data-rate="1585489" aria-live="off">
+    <div>
+      <span class="kicker">El contador del saqueo</span>
+      <div class="big" data-counter-value>$0</div>
+      <p>es lo que la corrupción le ha costado a Colombia <b>desde que abriste esta página</b>, según la estimación de la Contraloría ($50 billones al año).</p>
+      <span class="note">Estimación oficial citada por la Contraloría y la Auditoría General; no es una medición exacta. <a href="/colombia/cuanto-nos-roba-la-corrupcion/">Cómo se calcula y qué se sabe de verdad →</a></span>
+    </div>
+    <div class="eq">
+      <b>$50 billones</b>al año equivalen a casi toda la reconstrucción del terremoto, que la Defensoría calcula en unos $50 a $54 billones.
+      <div style="margin-top:10px"><a class="btn ghost" href="/colombia/memoria/">Ver la memoria del saqueo</a></div>
+    </div>
+  </section>
+
+  {% if sabias['items'] %}
+  <div class="sec-head"><h2 class="h-sec">¿Sabías que…?</h2><a class="more" href="/colombia/sabias-que/">Todos los datos →</a></div>
+  <div class="sabias">{% for s in sabias['items'][:3] %}{{ sabia(s, base) }}{% endfor %}</div>
+  {% endif %}
+</div>
+
+<section class="co-band">
+  <div class="wrap">
+    <div class="sec-head"><h2 class="h-sec">Colombia</h2><a class="more" href="/colombia/">Toda la edición Colombia →</a></div>
+    <div class="grid g3">
+      {% for a in colombia if a is not sameas hero %}{% if loop.index <= 6 %}{{ card(a, big=loop.first) }}{% endif %}{% endfor %}
+    </div>
+    <div class="secblock" style="margin-top:30px">
+      <div>
+        <div class="sec-head" style="margin-top:0"><h2 class="h-sec" style="font-size:22px">Memoria del saqueo</h2><a class="more" href="/colombia/memoria/">Todos los casos →</a></div>
+        <ul class="headlines">
+          {% for c in casos.casos[:6] %}<li><a href="/colombia/memoria/#{{ c.id }}">{{ c.nombre }} · {{ c.monto_txt }}</a><span class="s">{{ c.periodo }} · {{ c.estado_corto }}</span></li>{% endfor %}
+        </ul>
+      </div>
+      <div>
+        <div class="sec-head" style="margin-top:0"><h2 class="h-sec" style="font-size:22px">Última hora Colombia</h2><a class="more" href="/colombia/">Más →</a></div>
+        {{ live_list(live_by.get('colombia', []), 'co', 8) }}
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="wrap">
+  {% for s in sections if s.slug != 'colombia' %}
+  {% set own = by_section(s.slug) %}
+  <div class="sec-head"><h2 class="h-sec">{{ s.name }}</h2><a class="more" href="/{{ s.slug }}/">Ver sección →</a></div>
+  <div class="secblock">
+    <div>
+      {% if own %}<div class="grid g2">{% for a in own[:2] %}{{ card(a) }}{% endfor %}</div>
+      {% else %}{{ live_list(live_by.get(s.slug, []), s.slug, 6) }}{% endif %}
+    </div>
+    <div>{{ live_list(live_by.get(s.slug, [])[(0 if own else 6):], s.slug ~ '-b', 6) }}</div>
+  </div>
+  {% endfor %}
+</div>
+{% endblock %}

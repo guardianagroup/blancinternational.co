@@ -1,0 +1,20 @@
+{% extends "base.html" %}
+{% from "_macros.html" import card, live_list %}
+{% block main %}
+<div class="wrap">
+  <header class="sec-hero"><span class="kicker">Sección</span><h1>{{ section.name }}</h1><p>{{ section.desc }}</p></header>
+  <div class="cols">
+    <div>
+      {% if articles %}<div class="grid g2" style="margin-bottom:30px">{% for a in articles %}{{ card(a, big=loop.first) }}{% endfor %}</div>{% endif %}
+      <div class="sec-head" style="margin-top:0"><h2 class="h-sec" style="font-size:22px">Lo último en {{ section.name }}</h2></div>
+      {{ live_list(live, section.slug, 40) }}
+    </div>
+    <aside class="minuto">
+      <h2>Minuto a minuto <span class="live-dot"></span></h2>
+      <div class="signal">Todas las secciones</div>
+      <ul class="live-list" data-live="all" data-n="12"><li class="empty-live">Cargando…</li></ul>
+      <a class="live-more" href="/ultima-hora/">Cronología completa →</a>
+    </aside>
+  </div>
+</div>
+{% endblock %}

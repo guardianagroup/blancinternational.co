@@ -1,0 +1,44 @@
+{
+  "site_name": "Blanc International",
+  "short_name": "Blanc",
+  "base_url": "https://blancinternational.co",
+  "language": "es",
+  "locale": "es_CO",
+  "timezone": "America/Bogota",
+  "tagline": "Ni de derechas ni de izquierdas: de las cosas bien hechas.",
+  "description": "Diario internacional hecho en Colombia. Actualidad por países minuto a minuto, memoria de la corrupción, datos verificados y hallazgos de cada sección.",
+  "publisher": {
+    "name": "GUARDIANA GROUP S.A.S.",
+    "nit": "902.119.954-6",
+    "address": "Torre Empresarial PRODEGI, Carrera 3 # 9-30, piso 18, Bocagrande, Cartagena de Indias, Colombia",
+    "email": "hola@guardianagroup.com"
+  },
+  "supabase": {
+    "url": "",
+    "anon_key": ""
+  },
+  "sections": [
+    {"slug": "colombia", "name": "Colombia", "desc": "Política, memoria de la corrupción, economía, regiones y deporte del país que nos vio nacer."},
+    {"slug": "politica", "name": "Política", "desc": "Poder, Congreso, gobiernos y elecciones en Colombia y el mundo."},
+    {"slug": "mundo", "name": "Mundo", "desc": "Lo que pasa en cada país, contado con contexto."},
+    {"slug": "economia", "name": "Economía y bolsa", "desc": "Mercados, bancos, empleo y el bolsillo de la gente."},
+    {"slug": "deportes", "name": "Deportes", "desc": "Fútbol colombiano, Selección, ciclismo y el deporte mundial."},
+    {"slug": "tecnologia", "name": "Tecnología", "desc": "Inteligencia artificial, internet, seguridad y los aparatos que cambian la vida."},
+    {"slug": "ciencia", "name": "Ciencia y avances", "desc": "Descubrimientos, salud, espacio y los avances que importan."},
+    {"slug": "curiosidades", "name": "Curiosidades", "desc": "Historias reales que nadie te ha contado así."},
+    {"slug": "cultura", "name": "Cultura", "desc": "Libros, cine, música, arte y patrimonio."}
+  ],
+  "colombia_subsections": [
+    {"slug": "memoria", "name": "Memoria del saqueo"},
+    {"slug": "terremoto", "name": "¿Dónde está la plata del terremoto?"},
+    {"slug": "donde-deberia-estar", "name": "Dónde debería estar Colombia"},
+    {"slug": "sabias-que", "name": "¿Sabías que…?"}
+  ],
+  "languages": [
+    {"code": "en", "name": "English"},
+    {"code": "pt", "name": "Português"},
+    {"code": "fr", "name": "Français"},
+    {"code": "de", "name": "Deutsch"},
+    {"code": "it", "name": "Italiano"}
+  ]
+}

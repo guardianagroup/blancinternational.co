@@ -1,0 +1,127 @@
+{
+  "nota": "Cifras tomadas de fallos de la Contraloría, la Corte Suprema, el Consejo de Estado, la Fiscalía y de medios que los citan. Distinguimos siempre entre condena, fallo fiscal, juicio en curso e investigación.",
+  "casos": [
+    {
+      "id": "ungrd",
+      "nombre": "UNGRD: los carrotanques de La Guajira",
+      "periodo": "2023–2024",
+      "gobierno": "Gobierno de Gustavo Petro",
+      "monto": 46800000000,
+      "monto_txt": "$46.800 millones",
+      "monto_nota": "valor del contrato de 40 carrotanques; la presunta comisión ilegal fue de $5.342 millones",
+      "estado_corto": "En juicio",
+      "estado": [["Juicio en curso", "gold"], ["Condenas a exdirectivos", "red"]],
+      "texto": "La Unidad para la Gestión del Riesgo contrató 40 carrotanques para llevar agua a La Guajira. Según la acusación, de ese contrato salieron sobornos para congresistas a cambio de apoyar reformas del Gobierno: $3.000 millones para Iván Name, entonces presidente del Senado, y $1.000 millones para Andrés Calle, presidente de la Cámara. El exsubdirector Sneyder Pinilla ya fue condenado. Name y Calle siguen en juicio ante la Corte Suprema, pero salieron de La Picota el 15 de octubre de 2026 por vencimiento de términos: pasó un año desde la acusación sin que empezara la audiencia.",
+      "fuentes": [["Blu Radio", "https://www.bluradio.com/judicial/caso-ungrd-andres-calle-e-ivan-name-quedan-en-libertad-por-vencimiento-de-terminos-rg10"], ["Corte Suprema de Justicia", "https://cortesuprema.gov.co/la-sala-especial-de-primera-instancia-concedio-la-libertad-provisional-a-ivan-name-y-andres-calle-por-vencimiento-de-terminos/"], ["El País", "https://www.elpais.com.co/judicial/caso-ungrd-ivan-name-y-andres-calle-quedaron-en-libertad-por-vencimiento-de-terminos-seguiran-en-juicio-1630.html"], ["Vanguardia", "https://www.vanguardia.com/politica/2026/10/09/ivan-name-y-andres-calle-quedaran-en-libertad-por-vencimiento-de-terminos-esta-es-la-decision-de-la-corte-suprema/"]]
+    },
+    {
+      "id": "centros-poblados",
+      "nombre": "Centros Poblados: el internet que nunca llegó",
+      "periodo": "2020–2021",
+      "gobierno": "Gobierno de Iván Duque",
+      "monto": 70000000000,
+      "monto_txt": "$70.000 millones",
+      "monto_nota": "anticipo girado por MinTIC; según el ministerio, solo se habían recuperado algo más de $2.000 millones",
+      "estado_corto": "Condenas parciales",
+      "estado": [["Condenas", "red"], ["Dinero sin recuperar", "gold"]],
+      "texto": "MinTIC adjudicó a la unión temporal Centros Poblados un contrato para llevar internet a escuelas rurales y le giró un anticipo de $70.000 millones respaldado con garantías bancarias falsas. Las escuelas siguieron sin conexión. Hay condenas, entre ellas la de Juan José Laverde (cuatro años) y la de Jorge Enrique López, y el proceso salpicó a Emilio Tapia, ya condenado antes por el carrusel de Bogotá. El dinero, en su gran mayoría, sigue sin aparecer.",
+      "fuentes": [["Radio Nacional", "https://radionacional.co/actualidad/judicial/quien-es-el-primer-condenado-por-el-caso-centros-poblados-de-mintic"], ["Portafolio", "https://www.portafolio.co/economia/gobierno/siguen-sin-recuperarse-los-70-000-millones-del-escandalo-de-centros-poblados-600018"], ["Noticias Caracol", "https://www.noticiascaracol.com/colombia/emilio-tapia-fue-capturado-por-caso-mintic"]]
+    },
+    {
+      "id": "hidroituango",
+      "nombre": "Hidroituango: la contingencia que pagaron las aseguradoras",
+      "periodo": "2018–2022",
+      "gobierno": "EPM · Gobernación de Antioquia y Alcaldía de Medellín",
+      "monto": 4300000000000,
+      "monto_txt": "$4,3 billones",
+      "monto_nota": "daño fiscal declarado por la Contraloría en 2021; lo resarcieron las aseguradoras",
+      "estado_corto": "Fallo fiscal resarcido",
+      "estado": [["Fallo fiscal", "red"], ["Pagado por aseguradoras", "green"]],
+      "texto": "La Contraloría declaró en 2021 responsables fiscales a 26 personas y empresas por un daño de $4,3 billones en Hidroituango: $3,1 billones por la destrucción de valor del proyecto y $1,1 billones de lucro cesante. En 2022 dio el daño por reparado porque las aseguradoras pagaron $4,34 billones a EPM. Ninguno de los 26 responsables pagó de su bolsillo. Es un caso de mala gestión fiscal, no una condena penal por corrupción.",
+      "fuentes": [["Contraloría (comunicado)", "https://www.ambitojuridico.com/sites/default/files/2022-01/comunicadoContraloriadeclarareparadodanopatrimonial%20Hidroituango-22.pdf"], ["El Colombiano", "https://www.elcolombiano.com/antioquia/pago-de-seguros-termino-proceso-de-responsabilidad-fiscal-por-hidroituango-DE16470650"], ["El Heraldo", "https://www.elheraldo.co/colombia/2021/11/26/caso-hidroituango-contraloria-confirma-fallo-fiscal-por-4-3-billones-868473/"]]
+    },
+    {
+      "id": "reficar",
+      "nombre": "Reficar: la refinería más cara",
+      "periodo": "2009–2015",
+      "gobierno": "Gobiernos de Álvaro Uribe y Juan Manuel Santos (Ecopetrol)",
+      "monto": 2900000000000,
+      "monto_txt": "$2,9 billones",
+      "monto_nota": "fallo fiscal de la Contraloría (2021), luego anulado por el Tribunal de Cundinamarca; la Contraloría apeló",
+      "estado_corto": "Fallo anulado, en apelación",
+      "estado": [["Fallo fiscal anulado", "gold"], ["En apelación", "gold"]],
+      "texto": "La ampliación de la Refinería de Cartagena se disparó en costos. En 2021 la Contraloría dictó el que llamó el mayor fallo fiscal de la historia: $2,9 billones contra exdirectivos, miembros de junta y contratistas. Después, el Tribunal Administrativo de Cundinamarca anuló ese fallo al considerar que no se probó el daño, y la Contraloría anunció que apelaría. Hoy la cifra está en disputa judicial: la incluimos porque el debate sobre los sobrecostos sigue abierto, no como una condena.",
+      "fuentes": [["El Tiempo", "https://www.eltiempo.com/justicia/investigacion/contraloria-profiere-fallo-por-detrimento-patrimonial-en-reficar-583864"], ["El Tiempo (Contraloría apelará)", "https://www.eltiempo.com/justicia/investigacion/atencion-contraloria-apelara-fallo-del-tribunal-que-tumbo-billonaria-sancion-por-caso-reficar-3408010"], ["Portafolio", "https://www.portafolio.co/economia/gobierno/reficar-cae-nuevo-presunto-detrimento-patrimonial-por-942-mil-millones-620323"]]
+    },
+    {
+      "id": "odebrecht",
+      "nombre": "Odebrecht y la Ruta del Sol II",
+      "periodo": "2009–2015",
+      "gobierno": "Gobiernos de Álvaro Uribe y Juan Manuel Santos",
+      "monto": 84105000000,
+      "monto_txt": "$84.105 millones",
+      "monto_nota": "sobornos por la Ruta del Sol II según la Fiscalía; Odebrecht reconoció ante EE. UU. US$11,1 millones en Colombia",
+      "estado_corto": "Condenas",
+      "estado": [["Condenas", "red"], ["Procesos abiertos", "gold"]],
+      "texto": "La constructora brasileña pagó sobornos para quedarse con la Ruta del Sol II, adjudicada en enero de 2010, y con una adición posterior para la vía Ocaña–Gamarra. El exviceministro de Transporte Gabriel García Morales fue condenado por exigir US$6,5 millones. El dinero de Odebrecht también tocó a las campañas presidenciales de 2014 de los dos bandos, y hubo condenados en ambos lados.",
+      "fuentes": [["El Heraldo (Fiscalía: $84.105 millones)", "https://www.elheraldo.co/colombia/los-sobornos-de-odebrecht-llegan-84000-millones-385939"], ["Noticias Caracol", "https://www.noticiascaracol.com/colombia/unos-84-mil-millones-en-sobornos-habria-pagado-odebrecht-para-quedarse-con-contratos-en-colombia"], ["El Tiempo", "https://www.eltiempo.com/justicia/cortes/exviceministro-sera-el-primer-condenado-por-sobornos-de-odebrecht-45762"], ["Las2orillas", "https://www.las2orillas.co/?p=796344"]]
+    },
+    {
+      "id": "carrusel",
+      "nombre": "El carrusel de la contratación de Bogotá",
+      "periodo": "2008–2011",
+      "gobierno": "Alcaldía de Samuel Moreno (Polo Democrático)",
+      "monto": null,
+      "monto_txt": "penas de más de 39 años",
+      "monto_nota": "suma de condenas de Samuel Moreno según El Tiempo",
+      "estado_corto": "Condenas",
+      "estado": [["Condenas", "red"]],
+      "texto": "Contratistas, concejales y funcionarios se repartieron comisiones por obras de Bogotá, con la calle 26 como símbolo. El exalcalde Samuel Moreno acumula penas que superan los 39 años. El contratista Julio Gómez recibió 10 años tras negociar con la Fiscalía y el exconcejal Hipólito Moreno, seis años y medio.",
+      "fuentes": [["El Tiempo", "https://www.eltiempo.com/justicia/cortes/andres-felipe-arias-un-caso-que-dividio-al-pais-la-politica-y-a-las-cortes-498800"], ["La Silla Vacía", "https://www.lasillavacia.com/?p=38963"]]
+    },
+    {
+      "id": "agro-ingreso-seguro",
+      "nombre": "Agro Ingreso Seguro: subsidios para los que no eran",
+      "periodo": "2007–2009",
+      "gobierno": "Gobierno de Álvaro Uribe",
+      "monto": null,
+      "monto_txt": "17 años de condena",
+      "monto_nota": "pena del exministro Andrés Felipe Arias, ratificada en 2023",
+      "estado_corto": "Condena en firme",
+      "estado": [["Condena en firme", "red"]],
+      "texto": "Los subsidios de riego que debían llegar a pequeños campesinos terminaron, en parte, en manos de grandes propietarios que fraccionaron sus predios para recibir más. La Corte Suprema condenó en 2014 al exministro de Agricultura Andrés Felipe Arias y en 2023 ratificó la pena de 17 años y 5 meses. Arias sostiene que es inocente; desde enero de 2024 tiene libertad condicional.",
+      "fuentes": [["Corte Suprema de Justicia", "https://cortesuprema.gov.co/corte/index.php/2023/02/03/corte-suprema-confirma-condena-contra-exministro-de-agricultura-andres-felipe-arias/"], ["Noticias RCN", "https://www.noticiasrcn.com/colombia/caso-del-exministro-andres-felipe-arias-por-corrupcion-462653"]]
+    },
+    {
+      "id": "saludcoop",
+      "nombre": "Saludcoop: la plata de la salud",
+      "periodo": "1998–2010",
+      "gobierno": "EPS privada con recursos públicos de la salud",
+      "monto": 1400000000000,
+      "monto_txt": "$1,4 billones",
+      "monto_nota": "fallo fiscal de la Contraloría (2013), confirmado por el Consejo de Estado en 2025",
+      "estado_corto": "Fallo en firme",
+      "estado": [["Fallo fiscal en firme", "red"], ["Condena penal", "red"]],
+      "texto": "La EPS Saludcoop usó recursos del sistema de salud, que son públicos, para fines que no eran atender pacientes: clínicas propias, inversiones y gastos de la cooperativa. La Contraloría ordenó en 2013 a su expresidente Carlos Palacino y a otros directivos devolver $1,4 billones, y el Consejo de Estado dejó en firme ese fallo en 2025. Palacino también fue condenado penalmente, y la ADRES inició el cobro coactivo.",
+      "fuentes": [["Cambio", "https://cambiocolombia.com/poder/articulo/2025/7/consejo-de-estado-ratifica-fallo-contra-carlos-palacino-por-caso-saludcoop-debera-pagara-14"], ["El Heraldo", "https://www.elheraldo.co/colombia/2025/07/01/consejo-de-estado-confirma-responsabilidad-fiscal-de-ex-presidente-de-saludcoop-por-14-billones/"], ["Portafolio (cobro coactivo)", "https://www.portafolio.co/economia/finanzas/adres-inicia-cobro-coactivo-a-expresidente-de-saludcoop-por-mas-de-289-000-millones-636691"]]
+    }
+  ],
+  "lupa": [
+    {
+      "id": "fundacion-primera-dama",
+      "nombre": "La fundación de la primera dama y las donaciones del terremoto",
+      "periodo": "2026",
+      "gobierno": "Gobierno de Abelardo de la Espriella",
+      "texto": "No hay condena ni investigación penal: hay preguntas sin responder y un juez que ordenó rendir cuentas completas. Lo contamos en detalle.",
+      "url": "/colombia/donde-esta-la-plata-del-terremoto/"
+    },
+    {
+      "id": "fondo-milagro",
+      "nombre": "Fondo Milagro: una nómina de $765 millones al mes",
+      "periodo": "2026",
+      "gobierno": "Gobierno de Abelardo de la Espriella",
+      "texto": "El presidente ordenó reversar los sueldos y aceptó la renuncia del gerente. No es un caso penal: es una pregunta sobre prioridades.",
+      "url": "/colombia/fondo-milagro-nomina-765-millones/"
+    }
+  ]
+}

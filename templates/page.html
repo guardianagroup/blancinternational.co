@@ -1,0 +1,11 @@
+{% extends "base.html" %}
+{% from "_macros.html" import comments_block %}
+{% block main %}
+<article class="art">
+  <span class="kicker">Blanc International</span>
+  <h1>{{ p.title }}</h1>
+  {% if p.dek %}<p class="dek">{{ p.dek }}</p>{% endif %}
+  <div class="body">{{ p.body|safe }}</div>
+</article>
+{% if p.comments %}{{ comments_block(p.slug, p.title, comments) }}{% endif %}
+{% endblock %}

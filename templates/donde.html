@@ -1,0 +1,38 @@
+{% extends "article.html" %}
+{% block after_body %}
+<div class="panel" data-sim>
+  <h3>Simulador: ¿dónde estaría Colombia?</h3>
+  <p class="help">Mueve los controles. El simulador supone que, sin corrupción y con mejor gestión, Colombia habría crecido algunos puntos más cada año. Es un ejercicio ilustrativo, no una predicción: el efecto real es incierto.</p>
+  <div class="sim-grid">
+    <div><label>Crecimiento extra al año sin corrupción ni despilfarro: <b data-g-out>1,0</b> puntos</label><input type="range" min="0.25" max="2.5" step="0.25" value="1" data-g></div>
+    <div><label>Durante cuántos años: <b data-y-out>30</b></label><input type="range" min="10" max="40" step="1" value="30" data-y></div>
+  </div>
+  <p class="sim-result" data-sim-result></p>
+  <ol class="rank" data-rank></ol>
+  <p class="help" style="margin-top:12px">Datos: PIB por habitante 2026 proyectado por el FMI ({{ latam.fuente }}). Los demás países se mantienen fijos para comparar.</p>
+</div>
+<script>window.LATAM={{ latam.paises|tojson_safe|safe }};</script>
+{% endblock %}
+{% block scripts %}
+<script>
+(function(){
+  var P=window.LATAM||[],g=document.querySelector('[data-g]'),y=document.querySelector('[data-y]');
+  var go=document.querySelector('[data-g-out]'),yo=document.querySelector('[data-y-out]'),res=document.querySelector('[data-sim-result]'),rank=document.querySelector('[data-rank]');
+  var co=P.filter(function(p){return p[0]==='Colombia'})[0][1];
+  function f(n){return 'US$'+Math.round(n).toLocaleString('es-CO')}
+  function run(){
+    var gg=parseFloat(g.value),yy=parseInt(y.value,10);
+    go.textContent=gg.toLocaleString('es-CO',{minimumFractionDigits:1});yo.textContent=yy;
+    var hyp=co*Math.pow(1+gg/100,yy);
+    var list=P.filter(function(p){return p[0]!=='Colombia'}).map(function(p){return {n:p[0],v:p[1]}});
+    list.push({n:'Colombia real',v:co,c:'co'});list.push({n:'Colombia sin saqueo',v:hyp,c:'hyp'});
+    list.sort(function(a,b){return b.v-a.v});
+    var max=list[0].v,pos=list.findIndex(function(x){return x.c==='hyp'})+1,real=list.findIndex(function(x){return x.c==='co'})+1;
+    var passed=list.filter(function(x){return !x.c&&x.v<hyp&&x.v>co}).map(function(x){return x.n});
+    res.innerHTML='Con <b>'+gg.toLocaleString('es-CO')+' puntos</b> más de crecimiento durante <b>'+yy+' años</b>, cada colombiano produciría unos <b>'+f(hyp)+'</b> al año en lugar de '+f(co)+'. '+(passed.length?'Colombia habría superado a <b>'+passed.join(', ')+'</b>.':'Aún no superaría a ningún país de la lista.');
+    rank.innerHTML=list.map(function(x,i){return '<li class="'+(x.c||'')+'"><span>'+(i+1)+'</span><span>'+x.n+'</span><span>'+f(x.v)+'</span><span class="bar"><i style="width:'+(x.v/max*100).toFixed(1)+'%"></i></span></li>'}).join('');
+  }
+  g.addEventListener('input',run);y.addEventListener('input',run);run();
+})();
+</script>
+{% endblock %}

@@ -1,0 +1,70 @@
+{% macro cover(a, cls='') -%}
+{% set c = a.cover or {} %}
+<a class="cover t-{{ c.tone or 'blue' }} {{ cls }}" href="{{ a.url }}" aria-hidden="true" tabindex="-1">
+  {% if c.number %}<span class="cn">{{ c.number }}</span><span class="cu">{{ c.unit }}</span>{% else %}<span class="cn" style="font-size:26px">{{ a.kicker or 'Blanc' }}</span>{% endif %}
+</a>
+{%- endmacro %}
+
+{% macro card(a, big=False, show_cover=True) -%}
+<article class="card{{ ' big' if big }}">
+  {% if show_cover %}{{ cover(a) }}{% endif %}
+  <span class="kicker">{{ a.kicker or 'Blanc' }}</span>
+  <h3><a href="{{ a.url }}">{{ a.title }}</a></h3>
+  {% if a.dek %}<p>{{ a.dek }}</p>{% endif %}
+  <span class="meta">{{ a.date|fecha_corta }} · {{ a.read_min }} min</span>
+</article>
+{%- endmacro %}
+
+{% macro live_list(items, key='all', n=10) -%}
+<ul class="live-list" data-live="{{ key }}" data-n="{{ n }}">
+  {% for it in items[:n] %}
+  <li data-id="{{ it.id }}"><span class="h">{{ it.hora }}</span><span class="s">{{ it.source }}</span><a class="t" href="{{ it.link }}" target="_blank" rel="noopener nofollow">{{ it.title }}</a></li>
+  {% else %}
+  <li class="empty-live">Conectando con las agencias… los titulares aparecen aquí en cuanto se publican.</li>
+  {% endfor %}
+</ul>
+{%- endmacro %}
+
+{% macro share(url, title) -%}
+<div class="share-bar" data-share data-url="{{ url }}" data-title="{{ title }}">
+  <a class="wa" href="https://wa.me/?text={{ (title ~ ' ' ~ url)|urlencode }}" target="_blank" rel="noopener">WhatsApp</a>
+  <a href="https://twitter.com/intent/tweet?url={{ url|urlencode }}&text={{ title|urlencode }}" target="_blank" rel="noopener">X</a>
+  <a href="https://www.facebook.com/sharer/sharer.php?u={{ url|urlencode }}" target="_blank" rel="noopener">Facebook</a>
+  <a href="https://t.me/share/url?url={{ url|urlencode }}&text={{ title|urlencode }}" target="_blank" rel="noopener">Telegram</a>
+  <button type="button" data-copy>Copiar enlace</button>
+</div>
+{%- endmacro %}
+
+{% macro comments_block(slug, title, comments) -%}
+<section class="comments" id="comentarios" data-comments="{{ slug }}" data-title="{{ title }}">
+  <h2>Comentarios <span class="c-count" data-ccount>{{ comments|length if comments else '' }}</span></h2>
+  <p class="c-intro">Opina con respeto y con argumentos. Aquí se discuten ideas, no se insulta a personas. <a href="/normas-de-participacion/">Normas de participación</a>.</p>
+  <form class="c-form" data-cform autocomplete="on">
+    <input name="name" maxlength="60" placeholder="Tu nombre o apodo" required>
+    <textarea name="body" maxlength="2000" placeholder="¿Qué opinas? ¿Qué harías tú con ese dinero?" required></textarea>
+    <input class="hp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+    <div class="row"><span class="c-msg" data-cmsg>Sin registro. Tu comentario se publica al instante.</span><button class="btn" type="submit">Publicar comentario</button></div>
+  </form>
+  <ul class="c-list" data-clist>
+    {% for c in comments if not c.parent_id %}
+    <li class="c-item" id="c-{{ c.id }}"><span class="who">{{ c.name }}</span><span class="when">{{ c.created_at[:10] }}</span><div class="txt">{{ c.body }}</div>
+      {% set kids = comments|selectattr('parent_id','equalto',c.id)|list %}
+      {% if kids %}<ul class="c-list">{% for k in kids %}<li class="c-item"><span class="who">{{ k.name }}</span><span class="when">{{ k.created_at[:10] }}</span><div class="txt">{{ k.body }}</div></li>{% endfor %}</ul>{% endif %}
+    </li>
+    {% endfor %}
+  </ul>
+</section>
+{%- endmacro %}
+
+{% macro sabia(s, base) -%}
+<div class="sab" id="{{ s.id }}">
+  <span class="q">¿Sabías que…?</span>
+  {% if s.n %}<span class="n">{{ s.n }}</span>{% endif %}
+  <p>{{ s.text }}</p>
+  <span class="src">Fuente: {% if s.url %}<a href="{{ s.url }}" target="_blank" rel="noopener">{{ s.src }}</a>{% else %}{{ s.src }}{% endif %}</span>
+  <div class="share">
+    <a href="https://wa.me/?text={{ ('¿Sabías que ' ~ s.text ~ ' ' ~ base ~ '/colombia/sabias-que/#' ~ s.id)|urlencode }}" target="_blank" rel="noopener">Compartir por WhatsApp</a>
+    <a href="https://twitter.com/intent/tweet?text={{ ('¿Sabías que ' ~ s.text)|truncate(220)|urlencode }}&url={{ (base ~ '/colombia/sabias-que/#' ~ s.id)|urlencode }}" target="_blank" rel="noopener">X</a>
+  </div>
+</div>
+{%- endmacro %}

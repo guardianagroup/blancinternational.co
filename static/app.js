@@ -1,0 +1,187 @@
+/* Blanc International · interacción del diario */
+(function () {
+  "use strict";
+  var B = window.BLANC || {};
+  var $ = function (s, r) { return (r || document).querySelector(s); };
+  var $$ = function (s, r) { return Array.prototype.slice.call((r || document).querySelectorAll(s)); };
+  var fmtCOP = function (n) { return "$" + Math.round(n).toLocaleString("es-CO"); };
+  var store = {
+    get: function (k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+    set: function (k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+  };
+  function esc(s) { return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]; }); }
+  function hhmm(iso) { var d = new Date(iso); return d.toLocaleTimeString("es-CO", { hour: "2-digit", minute: "2-digit", hour12: false, timeZone: "America/Bogota" }); }
+
+  /* ---------- Minuto a minuto en vivo ---------- */
+  var liveLists = $$("[data-live]");
+  var lastIds = {};
+  function filterItems(items, key) {
+    if (key === "all") return items;
+    if (key === "co") return items.filter(function (i) { return i.country === "co" || i.section === "colombia"; });
+    return items.filter(function (i) { return i.section === key; });
+  }
+  function renderLive(items) {
+    liveLists.forEach(function (ul) {
+      var key = ul.getAttribute("data-live");
+      if (/-b$/.test(key)) return;
+      var n = parseInt(ul.getAttribute("data-n") || "10", 10);
+      var list = filterItems(items, key).slice(0, n);
+      if (!list.length) return;
+      var prev = lastIds[key] || {};
+      var first = !lastIds[key];
+      var seen = {};
+      ul.innerHTML = list.map(function (i) {
+        seen[i.id] = 1;
+        var isNew = !first && !prev[i.id];
+        return '<li data-id="' + esc(i.id) + '"' + (isNew ? ' class="new"' : "") + '><span class="h">' + hhmm(i.date) + '</span><span class="s">' + esc(i.source) + '</span><a class="t" href="' + esc(i.link) + '" target="_blank" rel="noopener nofollow">' + esc(i.title) + "</a></li>";
+      }).join("");
+      lastIds[key] = seen;
+    });
+  }
+  function pollLive() {
+    fetch("/data/live.json?t=" + Date.now(), { cache: "no-store" }).then(function (r) { return r.json(); }).then(function (j) {
+      var items = j.items || [];
+      renderLive(items);
+      var st = $$("[data-live-status]");
+      if (j.updated) st.forEach(function (s) { s.textContent = "Señal activa · actualizado a las " + hhmm(j.updated); });
+      sinceLastVisit(items);
+    }).catch(function () {});
+  }
+  if (liveLists.length) { pollLive(); setInterval(pollLive, 90000); }
+
+  /* ---------- Desde tu última visita ---------- */
+  function sinceLastVisit(items) {
+    var el = $("[data-since-text]");
+    if (!el || !items.length) return;
+    var last = parseInt(store.get("blanc_last") || "0", 10);
+    if (last) {
+      var n = items.filter(function (i) { return new Date(i.date).getTime() > last; }).length;
+      if (n > 0) el.textContent = n + " noticias desde tu última visita";
+    }
+    if (!window.__blancSet) { window.__blancSet = 1; setTimeout(function () { store.set("blanc_last", String(Date.now())); }, 15000); }
+  }
+
+  /* ---------- Contador del saqueo ---------- */
+  $$("[data-counter]").forEach(function (box) {
+    var rate = parseFloat(box.getAttribute("data-rate") || "0");
+    var out = $("[data-counter-value]", box);
+    var t0 = performance.now();
+    function tick() { out.textContent = fmtCOP((performance.now() - t0) / 1000 * rate); requestAnimationFrame(tick); }
+    requestAnimationFrame(tick);
+  });
+
+  /* ---------- Compartir ---------- */
+  $$("[data-copy]").forEach(function (b) {
+    b.addEventListener("click", function () {
+      var url = b.closest("[data-share]").getAttribute("data-url");
+      var title = b.closest("[data-share]").getAttribute("data-title");
+      if (navigator.share) { navigator.share({ title: title, url: url }).catch(function () {}); return; }
+      (navigator.clipboard ? navigator.clipboard.writeText(url) : Promise.reject()).then(function () { b.textContent = "¡Enlace copiado!"; }, function () { prompt("Copia el enlace:", url); });
+    });
+  });
+
+  /* ---------- Comentarios (Supabase) ---------- */
+  var sb = B.supabase || {};
+  var sbOn = !!(sb.url && sb.anon_key);
+  function sbFetch(path, opts) {
+    opts = opts || {};
+    opts.headers = Object.assign({ apikey: sb.anon_key, Authorization: "Bearer " + sb.anon_key, "Content-Type": "application/json" }, opts.headers || {});
+    return fetch(sb.url.replace(/\/$/, "") + path, opts).then(function (r) { if (!r.ok) return r.text().then(function (t) { throw new Error(t || r.status); }); return r.status === 204 ? null : r.json(); });
+  }
+  function renderComments(box, rows) {
+    var list = $("[data-clist]", box);
+    var top = rows.filter(function (c) { return !c.parent_id; });
+    var kids = {};
+    rows.forEach(function (c) { if (c.parent_id) (kids[c.parent_id] = kids[c.parent_id] || []).push(c); });
+    function one(c, canReply) {
+      var d = new Date(c.created_at);
+      var when = d.toLocaleDateString("es-CO", { day: "numeric", month: "short", year: "numeric" }) + " · " + hhmm(c.created_at);
+      var h = '<li class="c-item" id="c-' + esc(c.id) + '"><span class="who">' + esc(c.name) + '</span><span class="when">' + when + '</span><div class="txt">' + esc(c.body) + "</div>" +
+        '<div class="acts">' + (canReply ? '<button type="button" data-reply="' + esc(c.id) + '">Responder</button>' : "") + '<button type="button" data-report="' + esc(c.id) + '">Reportar</button></div>';
+      var k = kids[c.id] || [];
+      if (k.length) h += '<ul class="c-list">' + k.map(function (x) { return one(x, false); }).join("") + "</ul>";
+      return h + "</li>";
+    }
+    list.innerHTML = top.slice().reverse().map(function (c) { return one(c, true); }).join("");
+    var cnt = $("[data-ccount]", box); if (cnt) cnt.textContent = rows.length ? "(" + rows.length + ")" : "";
+  }
+  $$("[data-comments]").forEach(function (box) {
+    var slug = box.getAttribute("data-comments");
+    var form = $("[data-cform]", box), msg = $("[data-cmsg]", box);
+    var replyTo = null;
+    var saved = store.get("blanc_name"); if (saved) form.name.value = saved;
+    if (!sbOn) {
+      msg.textContent = "Los comentarios se están activando. Vuelve en unos minutos.";
+      $$("input,textarea,button", form).forEach(function (e) { e.disabled = true; });
+      return;
+    }
+    function load() {
+      sbFetch("/rest/v1/comments?select=id,slug,parent_id,name,body,created_at&slug=eq." + encodeURIComponent(slug) + "&approved=eq.true&order=created_at.asc&limit=500")
+        .then(function (rows) { renderComments(box, rows || []); }).catch(function () {});
+    }
+    load();
+    box.addEventListener("click", function (e) {
+      var r = e.target.getAttribute("data-reply");
+      if (r) { replyTo = r; form.body.focus(); msg.textContent = "Respondiendo a un comentario · "; var c = document.createElement("button"); c.type = "button"; c.textContent = "cancelar"; c.style.cssText = "background:none;border:0;color:#c8402a;cursor:pointer;padding:0"; c.onclick = function () { replyTo = null; msg.textContent = "Sin registro. Tu comentario se publica al instante."; }; msg.appendChild(c); }
+      var rep = e.target.getAttribute("data-report");
+      if (rep) { sbFetch("/rest/v1/rpc/report_comment", { method: "POST", body: JSON.stringify({ p_id: rep }) }).then(function () { e.target.textContent = "Reportado. Gracias."; }, function () { e.target.textContent = "Reportado"; }); }
+    });
+    form.addEventListener("submit", function (e) {
+      e.preventDefault();
+      var name = form.name.value.trim(), body = form.body.value.trim();
+      if (form.website.value) return;
+      if (name.length < 2 || body.length < 3) { msg.textContent = "Escribe tu nombre y un comentario."; return; }
+      var btn = $("button[type=submit]", form); btn.disabled = true; msg.textContent = "Publicando…";
+      store.set("blanc_name", name);
+      sbFetch("/rest/v1/rpc/post_comment", { method: "POST", body: JSON.stringify({ p_slug: slug, p_name: name, p_body: body, p_parent: replyTo }) })
+        .then(function () { form.body.value = ""; replyTo = null; msg.textContent = "¡Publicado! Gracias por participar."; load(); })
+        .catch(function (err) { msg.textContent = /rapido|rate/i.test(String(err)) ? "Espera un minuto antes de volver a comentar." : (/moderaci/i.test(String(err)) ? "Tu comentario quedó en revisión por su lenguaje." : "No se pudo publicar. Inténtalo de nuevo."); })
+        .then(function () { btn.disabled = false; });
+    });
+  });
+
+  /* ---------- Buscador ---------- */
+  var sIn = $("[data-search]");
+  if (sIn) {
+    var res = $("[data-search-results]"), idx = [];
+    var q0 = new URLSearchParams(location.search).get("q"); if (q0) sIn.value = q0;
+    var norm = function (s) { return (s || "").toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, ""); };
+    var run = function () {
+      var q = norm(sIn.value.trim());
+      if (!q) { res.innerHTML = ""; return; }
+      var words = q.split(/\s+/);
+      var hits = idx.filter(function (a) { var t = norm(a.t + " " + a.d + " " + a.s); return words.every(function (w) { return t.indexOf(w) > -1; }); });
+      res.innerHTML = hits.length ? hits.map(function (a) { return '<li><a href="' + a.u + '">' + esc(a.t) + '</a><span class="s">' + esc(a.s) + " · " + esc(a.f) + "</span></li>"; }).join("") : '<li class="empty-live">Sin resultados. Prueba otra palabra.</li>';
+    };
+    fetch("/data/search.json").then(function (r) { return r.json(); }).then(function (j) { idx = j; run(); });
+    sIn.addEventListener("input", run);
+  }
+
+  /* ---------- App instalable ---------- */
+  if ("serviceWorker" in navigator) {
+    window.addEventListener("load", function () { navigator.serviceWorker.register("/sw.js").catch(function () {}); });
+  }
+  var deferred = null;
+  var standalone = window.matchMedia("(display-mode: standalone)").matches || window.navigator.standalone;
+  var tip = document.createElement("div");
+  tip.className = "install-tip";
+  tip.innerHTML = '<img src="/static/icon-192.png" alt=""><div><b>Blanc en tu pantalla de inicio</b><br><span data-tiptext>Instálalo como una app: abre al instante y sin barra del navegador.</span></div><button class="go" type="button" data-go>Instalar</button><button class="x" type="button" aria-label="Cerrar">×</button>';
+  document.body.appendChild(tip);
+  $(".x", tip).onclick = function () { tip.classList.remove("show"); store.set("blanc_tip", String(Date.now())); };
+  var dismissed = parseInt(store.get("blanc_tip") || "0", 10);
+  var canShow = !standalone && (Date.now() - dismissed > 3 * 864e5);
+  window.addEventListener("beforeinstallprompt", function (e) {
+    e.preventDefault(); deferred = e;
+    if (canShow) setTimeout(function () { tip.classList.add("show"); }, 8000);
+  });
+  $("[data-go]", tip).onclick = function () {
+    if (deferred) { deferred.prompt(); deferred.userChoice.finally(function () { tip.classList.remove("show"); deferred = null; }); }
+    else { tip.classList.remove("show"); }
+  };
+  var isIOS = /iphone|ipad|ipod/i.test(navigator.userAgent) && !window.MSStream;
+  if (isIOS && canShow) {
+    $("[data-tiptext]", tip).innerHTML = 'Toca <b>Compartir</b> <span aria-hidden="true">⬆︎</span> y luego <b>«Añadir a pantalla de inicio»</b>.';
+    $("[data-go]", tip).style.display = "none";
+    setTimeout(function () { tip.classList.add("show"); }, 9000);
+  }
+})();

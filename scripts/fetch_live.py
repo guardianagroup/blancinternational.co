@@ -1,0 +1,263 @@
+#!/usr/bin/env python3
+"""Lee las fuentes RSS, las divisas y los comentarios, y deja todo en data/.
+
+Se ejecuta en GitHub Actions cada pocos minutos. Si una fuente falla, se salta
+y el resto sigue. Solo se guarda titular, medio, hora y enlace (nunca el texto
+de la noticia ajena).
+"""
+import json
+import os
+import re
+import sys
+import time
+import hashlib
+import html
+import urllib.request
+import urllib.parse
+import xml.etree.ElementTree as ET
+from datetime import datetime, timezone, timedelta
+from email.utils import parsedate_to_datetime
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+DATA = os.path.join(ROOT, "data")
+UA = "Mozilla/5.0 (compatible; BlancInternationalBot/1.0; +https://blancinternational.co)"
+MAX_ITEMS = 400
+MAX_AGE_H = 72
+
+SECTION_KEYWORDS = {
+    "deportes": ["fútbol", "futbol", "gol", "liga", "selección", "seleccion", "copa", "partido", "tenis", "ciclismo", "nba", "f1", "fórmula 1", "betplay", "mundial"],
+    "economia": ["dólar", "dolar", "bolsa", "inflación", "inflacion", "banco", "petróleo", "petroleo", "acciones", "economía", "economia", "empleo", "tasa", "fmi", "pib"],
+    "tecnologia": ["inteligencia artificial", " ia ", "openai", "google", "apple", "microsoft", "chip", "ciberataque", "app", "software", "robot"],
+    "ciencia": ["científicos", "cientificos", "nasa", "estudio", "descubren", "espacio", "salud", "vacuna", "planeta", "telescopio"],
+    "politica": ["presidente", "congreso", "senado", "gobierno", "ministro", "elecciones", "partido", "ley", "corte"],
+}
+
+
+def log(*a):
+    print(*a, file=sys.stderr)
+
+
+def get(url, timeout=20):
+    req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "*/*"})
+    with urllib.request.urlopen(req, timeout=timeout) as r:
+        return r.read()
+
+
+def text(el):
+    if el is None:
+        return ""
+    return "".join(el.itertext()).strip()
+
+
+def strip_ns(tag):
+    return tag.split("}", 1)[-1] if "}" in tag else tag
+
+
+def parse_date(s):
+    if not s:
+        return None
+    s = s.strip()
+    try:
+        d = parsedate_to_datetime(s)
+        if d.tzinfo is None:
+            d = d.replace(tzinfo=timezone.utc)
+        return d.astimezone(timezone.utc)
+    except Exception:
+        pass
+    try:
+        s2 = s.replace("Z", "+00:00")
+        d = datetime.fromisoformat(s2)
+        if d.tzinfo is None:
+            d = d.replace(tzinfo=timezone.utc)
+        return d.astimezone(timezone.utc)
+    except Exception:
+        return None
+
+
+def clean_title(t):
+    t = html.unescape(re.sub(r"<[^>]+>", "", t or "")).strip()
+    t = re.sub(r"\s+", " ", t)
+    return t
+
+
+def parse_feed(raw, feed):
+    items = []
+    root = ET.fromstring(raw)
+    nodes = [n for n in root.iter() if strip_ns(n.tag) in ("item", "entry")]
+    for n in nodes:
+        title = link = date = src = ""
+        for c in n:
+            tag = strip_ns(c.tag)
+            if tag == "title":
+                title = text(c)
+            elif tag == "link":
+                link = c.get("href") or text(c) or link
+            elif tag in ("pubDate", "published", "updated", "date") and not date:
+                date = text(c)
+            elif tag == "source":
+                src = text(c)
+        title = clean_title(title)
+        if not title or not link:
+            continue
+        source = feed["source"]
+        # Google Noticias: "Titular - Medio"
+        if "news.google.com" in feed["url"]:
+            if src:
+                source = src
+                if title.endswith(" - " + src):
+                    title = title[: -(len(src) + 3)]
+            elif " - " in title:
+                title, source = title.rsplit(" - ", 1)
+        d = parse_date(date) or datetime.now(timezone.utc)
+        items.append({
+            "title": title.strip(),
+            "link": link.strip(),
+            "source": source.strip(),
+            "date": d.isoformat(),
+            "section": feed.get("section", "mundo"),
+            "country": feed.get("country", "co" if feed.get("section") == "colombia" else "intl"),
+            "tag": feed.get("tag", ""),
+            "feed": feed["id"],
+        })
+    return items
+
+
+def norm_key(title):
+    t = title.lower()
+    t = re.sub(r"[^a-z0-9áéíóúñü ]", "", t)
+    t = re.sub(r"\s+", " ", t).strip()
+    return hashlib.sha1(t[:90].encode()).hexdigest()[:16]
+
+
+def refine_section(it):
+    """Las fuentes generales se reparten por sección según palabras clave."""
+    if it["feed"] in ("gn-co", "espectador", "semana", "eltiempo", "elpais", "bbc", "dw", "f24"):
+        low = " " + it["title"].lower() + " "
+        for sec, kws in SECTION_KEYWORDS.items():
+            if any(k in low for k in kws):
+                if sec in ("deportes", "economia", "tecnologia", "ciencia"):
+                    it["section"] = sec
+                    break
+                if sec == "politica" and it["country"] == "co":
+                    it["section"] = "politica"
+                    break
+    return it
+
+
+def load_previous(base_url):
+    path = os.path.join(DATA, "live.json")
+    prev = []
+    if os.path.exists(path):
+        try:
+            prev = json.load(open(path, encoding="utf-8")).get("items", [])
+        except Exception:
+            prev = []
+    if not prev and base_url:
+        try:
+            prev = json.loads(get(base_url.rstrip("/") + "/data/live.json", 15)).get("items", [])
+            log("Historial anterior recuperado:", len(prev))
+        except Exception as e:
+            log("Sin historial anterior:", e)
+    return prev
+
+
+def fetch_feeds(cfg):
+    feeds = json.load(open(os.path.join(DATA, "feeds.json"), encoding="utf-8"))["feeds"]
+    items = []
+    ok = 0
+    for f in feeds:
+        try:
+            raw = get(f["url"])
+            got = parse_feed(raw, f)
+            if f["id"] == "usgs":
+                for i in got:
+                    i["title"] = "Sismo " + i["title"].replace(" of ", " de ")
+            items.extend(refine_section(i) for i in got[:40])
+            ok += 1
+            log(f"OK  {f['id']}: {len(got)}")
+        except Exception as e:
+            log(f"ERR {f['id']}: {e}")
+    prev = load_previous(cfg.get("base_url"))
+    now = datetime.now(timezone.utc)
+    seen = {}
+    for it in items + prev:
+        k = norm_key(it["title"])
+        if k in seen:
+            continue
+        d = parse_date(it["date"]) or now
+        if d > now + timedelta(minutes=10):
+            d = now
+            it["date"] = d.isoformat()
+        if now - d > timedelta(hours=MAX_AGE_H):
+            continue
+        it["id"] = k
+        seen[k] = it
+    allitems = sorted(seen.values(), key=lambda x: x["date"], reverse=True)[:MAX_ITEMS]
+    out = {"updated": now.isoformat(), "sources_ok": ok, "sources_total": len(feeds), "items": allitems}
+    json.dump(out, open(os.path.join(DATA, "live.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=0)
+    log(f"Titulares guardados: {len(allitems)} ({ok}/{len(feeds)} fuentes)")
+
+
+def fetch_markets():
+    out = {"updated": datetime.now(timezone.utc).isoformat()}
+    try:
+        raw = get("https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml")
+        root = ET.fromstring(raw)
+        rates = {}
+        day = ""
+        for c in root.iter():
+            if strip_ns(c.tag) == "Cube":
+                if c.get("time"):
+                    day = c.get("time")
+                if c.get("currency"):
+                    rates[c.get("currency")] = float(c.get("rate"))
+        out["ecb"] = {"date": day, "rates": {k: rates[k] for k in ("USD", "GBP", "BRL", "MXN", "JPY", "CHF", "CNY") if k in rates}}
+    except Exception as e:
+        log("ERR BCE:", e)
+    try:
+        q = urllib.parse.quote("vigenciadesde DESC")
+        raw = get(f"https://www.datos.gov.co/resource/32sa-8pi3.json?$order={q}&$limit=2")
+        rows = json.loads(raw)
+        if rows:
+            out["trm"] = {"value": float(rows[0]["valor"]), "since": rows[0].get("vigenciadesde", "")[:10],
+                          "prev": float(rows[1]["valor"]) if len(rows) > 1 else None}
+    except Exception as e:
+        log("ERR TRM:", e)
+    old = {}
+    p = os.path.join(DATA, "markets.json")
+    if os.path.exists(p):
+        try:
+            old = json.load(open(p, encoding="utf-8"))
+        except Exception:
+            old = {}
+    for k in ("ecb", "trm"):
+        if k not in out and k in old:
+            out[k] = old[k]
+    json.dump(out, open(p, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+
+
+def fetch_comments(cfg):
+    sb = cfg.get("supabase") or {}
+    url, key = sb.get("url"), sb.get("anon_key")
+    if not url or not key:
+        log("Comentarios: Supabase sin configurar")
+        return
+    try:
+        q = f"{url.rstrip('/')}/rest/v1/comments?select=id,slug,parent_id,name,body,created_at&approved=eq.true&order=created_at.asc&limit=5000"
+        req = urllib.request.Request(q, headers={"apikey": key, "Authorization": f"Bearer {key}", "User-Agent": UA})
+        rows = json.loads(urllib.request.urlopen(req, timeout=20).read())
+        by = {}
+        for r in rows:
+            by.setdefault(r["slug"], []).append(r)
+        json.dump({"updated": datetime.now(timezone.utc).isoformat(), "by_slug": by},
+                  open(os.path.join(DATA, "comments.json"), "w", encoding="utf-8"), ensure_ascii=False)
+        log("Comentarios:", len(rows))
+    except Exception as e:
+        log("ERR comentarios:", e)
+
+
+if __name__ == "__main__":
+    cfg = json.load(open(os.path.join(ROOT, "config.json"), encoding="utf-8"))
+    fetch_feeds(cfg)
+    fetch_markets()
+    fetch_comments(cfg)

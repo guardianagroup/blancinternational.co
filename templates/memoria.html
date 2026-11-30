@@ -1,0 +1,50 @@
+{% extends "article.html" %}
+{% block after_body %}
+<div class="panel" data-calc>
+  <h3>¿Qué se hubiera hecho con esa plata?</h3>
+  <p class="help">Elige un caso o escribe una cifra. Las equivalencias usan precios oficiales de 2026.</p>
+  <div class="sim-grid">
+    <div><label for="calc-case">Caso</label>
+      <select id="calc-case" data-calc-case>
+        {% for c in casos.casos if c.monto %}<option value="{{ c.monto }}">{{ c.nombre }} · {{ c.monto_txt }}</option>{% endfor %}
+        <option value="50000000000000">Corrupción estimada de un año · $50 billones</option>
+        <option value="54589523791">Recaudo de la fundación de la primera dama · $54.589 millones</option>
+        <option value="9187697448">Nómina de un año del Fondo Milagro · $9.188 millones</option>
+      </select></div>
+    <div><label for="calc-amt">O escribe un monto en pesos</label><input id="calc-amt" data-calc-amt inputmode="numeric" placeholder="Ej: 70000000000" style="font:inherit;padding:9px 10px;border:1px solid var(--rule);border-radius:6px;width:100%"></div>
+  </div>
+  <div class="calc-out" data-calc-out></div>
+  <p class="help" style="margin-top:12px">Referencias: vivienda de interés prioritario a precio tope 2026 ($157.581.450, Blu Radio); damnificados del terremoto (776.119, RUD); población aproximada de 53 millones; reconstrucción pendiente de unos $50 billones (Defensoría).</p>
+</div>
+<ol class="timeline">
+  {% for c in casos.casos %}
+  <li class="case" id="{{ c.id }}">
+    <span class="yr">{{ c.periodo }} · {{ c.gobierno }}</span>
+    <h3>{{ c.nombre }}</h3>
+    <div class="amt">{{ c.monto_txt }}<small>{{ c.monto_nota }}</small></div>
+    <div class="status">{% for s in c.estado %}<span class="tag {{ s[1] }}">{{ s[0] }}</span>{% endfor %}</div>
+    <p>{{ c.texto }}</p>
+    <div class="srcs">Fuentes: {% for f in c.fuentes %}<a href="{{ f[1] }}" target="_blank" rel="noopener">{{ f[0] }}</a>{{ ', ' if not loop.last }}{% endfor %}</div>
+  </li>
+  {% endfor %}
+</ol>
+<h2 class="h-sec" style="font-size:26px;margin-top:10px">En la lupa hoy (sin condena ni investigación penal)</h2>
+<div class="grid g2" style="margin-top:14px">
+  {% for l in casos.lupa %}<a class="panel" style="margin:0;display:block" href="{{ l.url }}"><span class="kicker">{{ l.periodo }} · {{ l.gobierno }}</span><h3 style="margin-top:6px">{{ l.nombre }}</h3><p class="help" style="margin:0">{{ l.texto }}</p></a>{% endfor %}
+</div>
+{% endblock %}
+{% block scripts %}
+<script>
+(function(){
+  var sel=document.querySelector('[data-calc-case]'),inp=document.querySelector('[data-calc-amt]'),out=document.querySelector('[data-calc-out]');
+  var VIP=157581450,DAM=776119,POB=53000000,REC=50e12;
+  function f(n,d){return n.toLocaleString('es-CO',{maximumFractionDigits:d||0})}
+  function run(){
+    var v=parseFloat((inp.value||'').replace(/[^0-9]/g,''))||parseFloat(sel.value);
+    var r=[['viviendas de interés prioritario',f(v/VIP)],['pesos para cada damnificado del terremoto','$'+f(v/DAM)],['pesos para cada colombiano','$'+f(v/POB)],['% de la reconstrucción pendiente',f(v/REC*100,1)+' %']];
+    out.innerHTML=r.map(function(x){return '<div class="o"><div class="on">'+x[1]+'</div><div class="ol">'+x[0]+'</div></div>'}).join('');
+  }
+  sel.addEventListener('change',function(){inp.value='';run()});inp.addEventListener('input',run);run();
+})();
+</script>
+{% endblock %}

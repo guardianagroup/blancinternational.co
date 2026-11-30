@@ -1,0 +1,40 @@
+{% extends "base.html" %}
+{% from "_macros.html" import card, live_list, sabia %}
+{% block main %}
+<div class="flag-line"></div>
+<div class="wrap">
+  <header class="sec-hero">
+    <span class="kicker">Edición Colombia</span>
+    <h1>Colombia</h1>
+    <p>Un país riquísimo que vive como si fuera pobre. Aquí contamos qué pasa, adónde va la plata pública y qué se hizo mal, con datos, fuentes y sin colores políticos.</p>
+    <nav class="subnav">
+      <a href="/colombia/memoria/">Memoria del saqueo</a>
+      <a href="/colombia/donde-esta-la-plata-del-terremoto/">¿Dónde está la plata del terremoto?</a>
+      <a href="/colombia/donde-deberia-estar/">Dónde debería estar Colombia</a>
+      <a href="/colombia/sabias-que/">¿Sabías que…?</a>
+      <a href="/politica/">Política</a>
+      <a href="/deportes/">Deportes</a>
+    </nav>
+  </header>
+  <section class="counter" data-counter data-rate="1585489">
+    <div><span class="kicker">El contador del saqueo</span><div class="big" data-counter-value>$0</div>
+      <p>le ha costado la corrupción a Colombia desde que abriste esta página, según la estimación de la Contraloría.</p>
+      <span class="note"><a href="/colombia/cuanto-nos-roba-la-corrupcion/">Qué se sabe y qué no de esa cifra →</a></span></div>
+    <div class="eq"><b>{{ casos.casos|length }} casos</b>en la memoria del saqueo, de todos los gobiernos y todos los partidos. <div style="margin-top:10px"><a class="btn ghost" href="/colombia/memoria/">Recordarlos todos</a></div></div>
+  </section>
+  <div class="cols">
+    <div>
+      <div class="grid g2">{% for a in articles %}{{ card(a, big=loop.first) }}{% endfor %}</div>
+    </div>
+    <aside class="minuto">
+      <h2>Última hora Colombia <span class="live-dot"></span></h2>
+      <div class="signal">Titulares de los medios colombianos, al minuto</div>
+      {{ live_list(live, 'co', 25) }}
+    </aside>
+  </div>
+  {% if sabias['items'] %}
+  <div class="sec-head"><h2 class="h-sec">¿Sabías que…?</h2><a class="more" href="/colombia/sabias-que/">Todos →</a></div>
+  <div class="sabias">{% for s in sabias['items'][:6] %}{{ sabia(s, base) }}{% endfor %}</div>
+  {% endif %}
+</div>
+{% endblock %}

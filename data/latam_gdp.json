@@ -1,0 +1,8 @@
+{
+  "fuente": "FMI, Perspectivas de la Economía Mundial, proyección 2026 (PIB per cápita nominal en dólares), según Portafolio",
+  "url": "https://www.portafolio.co/economia/crecimiento/los-paises-mas-ricos-de-america-latina-para-el-2026-segun-su-pib-per-capita-como-le-ira-a-colombia-488973",
+  "paises": [
+    ["Uruguay", 26041], ["Panamá", 20754], ["Costa Rica", 20134], ["Chile", 17876], ["México", 15111],
+    ["Argentina", 13895], ["República Dominicana", 12605], ["Brasil", 10709], ["Cuba", 9541], ["Perú", 9398], ["Colombia", 8644]
+  ]
+}
