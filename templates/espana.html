@@ -12,7 +12,7 @@
     <p>{{ section.desc }}</p>
   </header>
   {% if articles %}
-  <div class="grid g3 es-top">{% for a in articles[:3] %}{{ card(a, big=loop.first) }}{% endfor %}</div>
+  <div class="grid es-top {{ 'solo' if articles|length == 1 else ('g2' if articles|length == 2 else 'g3') }}">{% for a in articles[:3] %}{{ card(a, big=loop.first) }}{% endfor %}</div>
   {% endif %}
   <div class="cols">
     <div>

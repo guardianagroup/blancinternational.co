@@ -8,7 +8,7 @@
   <header class="sec-hero"><span class="kicker">Sección</span><h1>{{ section.name }}</h1><p>{{ section.desc }}</p></header>
   <div class="cols">
     <div>
-      {% if articles %}<div class="grid g2" style="margin-bottom:30px">{% for a in articles %}{{ card(a, big=loop.first) }}{% endfor %}</div>{% endif %}
+      {% if articles %}<div class="grid {{ 'solo' if articles|length == 1 else 'g2' }}" style="margin-bottom:30px">{% for a in articles %}{{ card(a, big=loop.first) }}{% endfor %}</div>{% endif %}
       <div class="sec-head" style="margin-top:0"><h2 class="h-sec" style="font-size:22px">Lo último en {{ section.name }}</h2></div>
       {{ live_list(live, section.slug, 40) }}
     </div>

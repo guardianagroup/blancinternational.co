@@ -445,3 +445,16 @@ a,button,summary,[role="button"]{-webkit-tap-highlight-color:transparent}
 .live-list.locked{overflow:hidden;-webkit-mask-image:linear-gradient(#000 85%,transparent);mask-image:linear-gradient(#000 85%,transparent)}
 /* Fotos: hueco reservado y aparición suave */
 .cover.photo img,.art-photo img,.hero-bg{background:#1b2633}
+
+/* Una sola noticia: tarjeta ancha (foto a la izquierda, texto a la derecha), sin huecos */
+.grid.solo{grid-template-columns:1fr}
+@media (min-width:641px){
+  .grid.solo .card{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);grid-template-rows:1fr auto auto auto auto 1fr;column-gap:28px;row-gap:8px}
+  .grid.solo .card>.cover{grid-column:1;grid-row:1/-1;aspect-ratio:auto;height:100%;min-height:340px}
+  .grid.solo .card>*:not(.cover){grid-column:2;min-width:0}
+  .grid.solo .card>.kicker{grid-row:2}
+  .grid.solo .card>h3{grid-row:3}
+  .grid.solo .card>p{grid-row:4}
+  .grid.solo .card>.meta{grid-row:5}
+  .grid.solo .card h3{font-size:30px}
+}
