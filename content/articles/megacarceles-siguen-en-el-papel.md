@@ -20,6 +20,11 @@ sources:
   - {name: "Portafolio — Renacer: lo que se sabe de la megacárcel de 1.974 cupos", url: "https://portafolio.co/economia/gobierno/renacer-esto-se-sabe-de-la-megacarcel-de-1-974-cupos-que-de-la-espriella-busca-poner-en-marcha-503678"}
   - {name: "El Colombiano — El empalme del INPEC: hacinamiento y déficit de guardianes", url: "https://www.elcolombiano.com/colombia/empalme-impec-carceles-colombia-gobierno-petro-hacinamiento-deficit-guardianes-306-irregularidades-ED39096839"}
 reply: "El ministro de Justicia, Iván Cancino, ha dicho que el plan está en etapa de planeación y que se pagaría con alianzas entre el Estado y empresas privadas (APP). Si el Ministerio quiere ampliar su respuesta, la publicaremos completa."
+adivina:
+  pregunta: "En las cárceles del INPEC, ¿cuántos presos hay por cada 4 cupos?"
+  opciones: ["3", "4", "Casi 5", "8"]
+  correcta: 2
+  explica: "Casi 5: había 102.949 presos para 81.025 cupos en marzo de 2026, según el informe de empalme del INPEC."
 simple:
   - "El presidente Abelardo de la Espriella prometió construir 10 megacárceles."
   - "El Ministerio de Justicia reconoce que todavía no hay ningún proyecto aprobado: ni terrenos, ni diseños, ni plata."

@@ -238,3 +238,46 @@ document.addEventListener("click", function (e) {
   var ref = document.referrer || "";
   if (ref.indexOf(location.origin) === 0 && history.length > 1) { e.preventDefault(); history.back(); }
 });
+
+/* «¿Adivinas?»: el lector responde antes de leer y ve la respuesta con su explicación */
+document.addEventListener("click", function (e) {
+  var b = e.target.closest && e.target.closest("[data-quiz] button[data-i]");
+  if (!b) return;
+  var q = b.closest("[data-quiz]");
+  if (q.classList.contains("done")) return;
+  var ok = +q.getAttribute("data-ok"), i = +b.getAttribute("data-i");
+  q.classList.add("done");
+  Array.prototype.forEach.call(q.querySelectorAll("button[data-i]"), function (x) {
+    var j = +x.getAttribute("data-i");
+    x.disabled = true;
+    if (j === ok) x.classList.add("ok"); else if (x === b) x.classList.add("bad");
+  });
+  var r = q.querySelector("[data-res]");
+  r.textContent = i === ok ? "¡Acertaste!" : "No era esa. La respuesta correcta está en verde.";
+  r.hidden = false;
+  q.querySelector("[data-exp]").hidden = false;
+  var s = q.querySelector("[data-qshare]"); if (s) s.hidden = false;
+  q.classList.add(i === ok ? "right" : "wrong");
+  /* El reto de hoy: al terminar todas las preguntas, puntaje y botón para retar a los amigos */
+  var R = q.closest("[data-reto]");
+  if (!R) return;
+  var total = +R.getAttribute("data-total"), done = R.querySelectorAll("[data-quiz].done").length;
+  if (done < total) return;
+  var right = R.querySelectorAll("[data-quiz].right").length;
+  var msg = right === total ? "¡Perfecto! " : (right * 2 >= total ? "¡Bien! " : "Mañana hay revancha. ");
+  R.querySelector("[data-reto-score]").textContent = msg + "Acertaste " + right + " de " + total + ".";
+  var url = R.getAttribute("data-url");
+  R.querySelector("[data-reto-share]").href = "https://wa.me/?text=" + encodeURIComponent("Saqué " + right + " de " + total + " en el reto de hoy de Blanc International. ¿Me ganas? " + url);
+  R.querySelector("[data-reto-res]").hidden = false;
+});
+
+/* Ideas para empezar un comentario: un toque y el lector solo tiene que terminar la frase */
+document.addEventListener("click", function (e) {
+  var b = e.target.closest && e.target.closest("[data-cstart]");
+  if (!b) return;
+  var f = b.closest("form"), ta = f && f.querySelector("textarea");
+  if (!ta) return;
+  ta.value = b.getAttribute("data-cstart");
+  ta.focus();
+  try { ta.setSelectionRange(ta.value.length, ta.value.length); } catch (err) {}
+});

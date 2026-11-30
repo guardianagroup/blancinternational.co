@@ -477,3 +477,58 @@ a,button,summary,[role="button"]{-webkit-tap-highlight-color:transparent}
 .case .amt small{display:block;margin:6px 0 0;line-height:1.45;font-family:var(--sans)}
 .case .srcs{margin-top:10px;line-height:1.6}
 .case h3{line-height:1.2;margin-bottom:10px}
+
+/* Jerarquía como en los diarios serios: foto limpia arriba, titulares solos abajo */
+.cover.photo::before{display:none}
+.headlines .hl{padding:14px 0}
+.headlines .hl .kicker{display:block;font-size:11px;margin-bottom:6px}
+.headlines .hl a{display:block;font-size:19px;line-height:1.25}
+.headlines .hl .s{margin-top:6px}
+.headlines.cols2{margin-top:24px}
+@media (min-width:641px){
+  .headlines.cols2{column-count:2;column-gap:32px}
+  .headlines.cols2 li{break-inside:avoid}
+}
+/* Móvil: la primera noticia con foto grande; las siguientes con foto pequeña al lado del titular */
+@media (max-width:640px){
+  .top3 .card:not(:first-child){display:grid;grid-template-columns:minmax(0,1fr) 116px;column-gap:14px;row-gap:6px;align-items:start;border-top:1px solid var(--rule);padding-top:16px}
+  .top3 .card:not(:first-child)>.cover{grid-column:2;grid-row:1/span 3;aspect-ratio:4/3;padding:8px;border-radius:3px}
+  .top3 .card:not(:first-child)>*:not(.cover){grid-column:1}
+  .top3 .card:not(:first-child)>p{display:none}
+  .top3 .card:not(:first-child) h3{font-size:19px;margin-top:0}
+  .top3 .card:not(:first-child) .cover .cn{font-size:20px}
+  .top3 .card:not(:first-child) .cover .cu{display:none}
+  .top3{gap:18px}
+}
+
+/* Interacción: «¿Adivinas?» e ideas para comentar */
+.quiz{margin:6px 0 24px;border-radius:8px;padding:18px 20px;background:var(--soft);border:1px solid var(--rule);font-family:var(--sans)}
+.quiz-h{margin:0 0 10px;font-family:var(--serif);font-size:22px;line-height:1.2}
+.quiz-h span{display:block;margin-top:4px;font-family:var(--sans);font-size:13px;font-weight:600;color:var(--muted)}
+.quiz-q{margin:0 0 14px;font-size:18px;line-height:1.4;font-weight:600;color:var(--ink)}
+.quiz-opts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.quiz-opts button{font:inherit;font-size:17px;font-weight:700;padding:12px 10px;border-radius:8px;border:2px solid var(--rule);background:var(--card);color:var(--ink);cursor:pointer;text-align:center}
+.quiz-opts button:hover:not(:disabled){border-color:var(--ink)}
+.quiz-opts button.ok{border-color:var(--green);background:rgba(31,138,84,.14)}
+.quiz-opts button.bad{border-color:var(--red);background:rgba(200,60,40,.12)}
+.quiz-opts button:disabled{cursor:default}
+.quiz-res{margin:14px 0 6px;font-weight:800;font-size:17px}
+.quiz-exp{margin:0 0 12px;font-size:16px;line-height:1.5;color:var(--ink2)}
+.quiz-share{display:inline-block;font-weight:700;font-size:14px;padding:9px 14px;border-radius:999px;background:#1f8a54;color:#fff}
+.c-starts{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 10px}
+.c-starts button{font:inherit;font-family:var(--sans);font-size:13.5px;font-weight:600;padding:7px 12px;border-radius:999px;border:1px solid var(--rule);background:var(--card);color:var(--ink2);cursor:pointer}
+.c-starts button:hover{border-color:var(--ink);color:var(--ink)}
+/* El reto de hoy (portada) */
+.reto{margin-top:30px;border:2px solid var(--ink);border-radius:10px;padding:22px 24px;background:var(--card)}
+.reto-head h2{font-family:var(--serif);font-size:28px;line-height:1.15;margin:10px 0 8px}
+.reto-head p{margin:0 0 16px;color:var(--ink2);font-size:15.5px;line-height:1.5}
+.reto-list{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.quiz.mini{margin:0;padding:16px}
+.quiz.mini .quiz-q{font-size:16.5px;display:flex;gap:10px;align-items:flex-start}
+.reto-n{flex:0 0 26px;height:26px;border-radius:50%;background:var(--ink);color:var(--paper);display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:800;margin-top:1px}
+.quiz.mini .quiz-opts button{font-size:15px;padding:10px 8px}
+.quiz.mini .quiz-exp{font-size:14.5px;margin-bottom:0}
+.quiz.mini .quiz-exp a{font-weight:700;text-decoration:underline;text-underline-offset:2px}
+.reto-final{margin-top:18px;padding-top:16px;border-top:1px solid var(--rule)}
+.reto-final p{margin:0 0 12px;font-family:var(--serif);font-size:24px;font-weight:700}
+@media (max-width:640px){.reto{padding:18px 16px}.reto-list{grid-template-columns:1fr}.reto-head h2{font-size:24px}}

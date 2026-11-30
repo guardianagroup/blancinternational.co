@@ -16,6 +16,11 @@ sources:
   - {name: "La Nación (AFP) — Duterte se declara no culpable ante la Corte Penal Internacional", url: "https://www.nacion.com/el-mundo/rodrigo-duterte-se-declara-no-culpable-ante-la/L3WEXWOIZNAMFD6HLMAAJOSDWM/story/"}
   - {name: "Unitel (AFP) — Duterte se declara no culpable en el arranque de su juicio", url: "https://unitel.bo/noticias/agencias/el-expresidente-filipino-duterte-se-declara-no-culpable-en-el-arranque-de-su-juicio-ante-la-cpi-JO25183813"}
 reply: "La defensa, a cargo del abogado británico Peter Haynes, dice que no hubo un ataque amplio ni una política del Estado para matar, y que por eso no son crímenes de lesa humanidad. También alega que la salud de Duterte no le deja defenderse bien. Un panel independiente concluyó que sí puede enfrentar el juicio."
+adivina:
+  pregunta: "¿Cuántos asesinatos incluye la acusación contra el expresidente filipino Rodrigo Duterte?"
+  opciones: ["12", "84", "6.000", "30.000"]
+  correcta: 1
+  explica: "84 asesinatos y 2 intentos. La Fiscalía dice que son solo una muestra: la propia Policía filipina reconoce más de 6.000 muertos."
 simple:
   - "Rodrigo Duterte, expresidente de Filipinas, empezó a ser juzgado en la Corte Penal Internacional, en La Haya."
   - "Lo acusan de estar detrás de asesinatos en su campaña contra las drogas. Él dice que no es culpable."

@@ -1,8 +1,8 @@
 {% macro cover(a, cls='') -%}
 {% set c = a.cover or {} %}
 <a class="cover t-{{ c.tone or 'blue' }}{{ ' photo' if a.photo }} {{ cls }}" href="{{ a.url }}" aria-hidden="true" tabindex="-1">
-  {% if a.photo %}<img src="{{ a.photo.small }}" srcset="{{ a.photo.srcset }}" sizes="(max-width: 640px) 100vw, (max-width: 980px) 50vw, 400px" width="640" height="360" alt="" loading="lazy" decoding="async">{% endif %}
-  {% if c.number %}<span class="cn">{{ c.number }}</span><span class="cu">{{ c.unit }}</span>{% else %}<span class="cn" style="font-size:26px">{{ a.kicker or 'Blanc' }}</span>{% endif %}
+  {% if a.photo %}<img src="{{ a.photo.small }}" srcset="{{ a.photo.srcset }}" sizes="(max-width: 640px) 100vw, (max-width: 980px) 50vw, 400px" width="640" height="360" alt="{{ a.photo.alt or '' }}" loading="lazy" decoding="async">
+  {% elif c.number %}<span class="cn">{{ c.number }}</span><span class="cu">{{ c.unit }}</span>{% else %}<span class="cn" style="font-size:26px">{{ a.kicker or 'Blanc' }}</span>{% endif %}
 </a>
 {%- endmacro %}
 
@@ -14,6 +14,11 @@
   {% if a.dek %}<p>{{ a.dek }}</p>{% endif %}
   <span class="meta">{{ a.date|fecha_corta }} · {{ a.read_min }} min</span>
 </article>
+{%- endmacro %}
+
+{# Noticia de segundo nivel: solo titular, sin foto (como en los diarios serios) #}
+{% macro headline(a) -%}
+<li class="hl"><span class="kicker plain">{{ a.kicker or 'Blanc' }}</span><a href="{{ a.url }}">{{ a.title }}</a><span class="s">{{ a.date|fecha_corta }} · {{ a.read_min }} min</span></li>
 {%- endmacro %}
 
 {% macro live_list(items, key='all', n=10) -%}
@@ -42,6 +47,7 @@
   <p class="c-intro">Opina con respeto y con argumentos. Aquí se discuten ideas, no se insulta a personas. <a href="/normas-de-participacion/">Normas de participación</a>.</p>
   <form class="c-form" data-cform autocomplete="on">
     <input name="name" maxlength="60" placeholder="Tu nombre o apodo" required>
+    <div class="c-starts" aria-label="Ideas para empezar tu comentario">{% for s in ['Estoy de acuerdo porque', 'No estoy de acuerdo porque', 'Con esa plata yo haría', 'Tengo una pregunta:'] %}<button type="button" data-cstart="{{ s }} ">{{ s }}…</button>{% endfor %}</div>
     <textarea name="body" maxlength="2000" placeholder="¿Qué opinas? ¿Qué harías tú con ese dinero?" required></textarea>
     <input class="hp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
     <div class="row"><span class="c-msg" data-cmsg>Sin registro. Tu comentario se publica al instante.</span><button class="btn" type="submit">Publicar comentario</button></div>

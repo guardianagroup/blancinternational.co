@@ -1,5 +1,5 @@
 {% extends "base.html" %}
-{% from "_macros.html" import card, live_list, sabia, cover %}
+{% from "_macros.html" import card, live_list, sabia, cover, headline %}
 {% block head %}
 <script type="application/ld+json">{{ {"@context":"https://schema.org","@type":"WebSite","@id":base ~ "/#website","name":cfg.site_name,"alternateName":["Blanc","Blanc International Colombia","blancinternational.co"],"url":base ~ "/","inLanguage":"es-CO","publisher":{"@id":base ~ "/#org"}}|tojson_safe|safe }}</script>
 {% endblock %}
@@ -32,6 +32,24 @@
     </aside>
   </div>
 
+  {% set reto = (([hero] if hero else []) + articles)|selectattr('adivina')|list %}
+  {% if reto %}{% set reto = reto[:5] %}
+  <section class="reto" data-reto data-total="{{ reto|length }}" data-url="{{ base }}/">
+    <div class="reto-head"><span class="kicker">El reto de hoy</span><h2>¿Cuánto sabes de lo que pasó hoy?</h2><p>{{ reto|length }} preguntas sobre las noticias del día. Responde, mira tu puntaje y reta a tus amigos.</p></div>
+    <ol class="reto-list">
+      {% for a in reto %}{% set q = a.adivina %}
+      <li class="quiz mini" data-quiz data-ok="{{ q.correcta }}">
+        <p class="quiz-q"><span class="reto-n">{{ loop.index }}</span>{{ q.pregunta }}</p>
+        <div class="quiz-opts">{% for o in q.opciones %}<button type="button" data-i="{{ loop.index0 }}">{{ o }}</button>{% endfor %}</div>
+        <p class="quiz-res" data-res hidden></p>
+        <p class="quiz-exp" data-exp hidden>{{ q.explica }} <a href="{{ a.url }}">Lee la noticia →</a></p>
+      </li>
+      {% endfor %}
+    </ol>
+    <div class="reto-final" data-reto-res hidden><p data-reto-score></p><a class="quiz-share" data-reto-share href="https://wa.me/" target="_blank" rel="noopener">Reta a tus amigos por WhatsApp</a></div>
+  </section>
+  {% endif %}
+
   <section class="counter" data-counter data-rate="1585489" aria-live="off">
     <div>
       <span class="kicker">El contador del saqueo</span>
@@ -55,9 +73,12 @@
   <div class="wrap">
     <div class="sec-head"><h2 class="h-sec">Colombia</h2><a class="more" href="/colombia/">Toda la edición Colombia →</a></div>
     {% set ns = namespace(shown=[hero.slug] if hero else []) %}
-    <div class="grid g3">
-      {% for a in colombia if a is not sameas hero %}{% if loop.index <= 6 %}{{ card(a, big=loop.first) }}{% set _ = ns.shown.append(a.slug) %}{% endif %}{% endfor %}
+    {% set col = colombia|reject('sameas', hero)|list %}
+    {# Primer nivel: con foto. Segundo nivel: solo titulares. #}
+    <div class="grid g3 top3">
+      {% for a in col[:3] %}{{ card(a, big=loop.first) }}{% set _ = ns.shown.append(a.slug) %}{% endfor %}
     </div>
+    {% if col[3:9] %}<ul class="headlines cols2">{% for a in col[3:9] %}{{ headline(a) }}{% set _ = ns.shown.append(a.slug) %}{% endfor %}</ul>{% endif %}
     <div class="secblock" style="margin-top:30px">
       <div>
         <div class="sec-head" style="margin-top:0"><h2 class="h-sec" style="font-size:22px">Memoria del saqueo</h2><a class="more" href="/colombia/memoria/">Todos los casos →</a></div>
@@ -79,7 +100,8 @@
   <div class="sec-head"><h2 class="h-sec">{{ s.name }}</h2><a class="more" href="/{{ s.slug }}/">Ver sección →</a></div>
   <div class="secblock">
     <div>
-      {% if own %}<div class="grid g2">{% for a in own[:2] %}{{ card(a) }}{% set _ = ns.shown.append(a.slug) %}{% endfor %}</div>
+      {% if own %}<div class="grid solo">{{ card(own[0]) }}{% set _ = ns.shown.append(own[0].slug) %}</div>
+      {% if own[1:3] %}<ul class="headlines">{% for a in own[1:3] %}{{ headline(a) }}{% set _ = ns.shown.append(a.slug) %}{% endfor %}</ul>{% endif %}
       {% else %}{{ live_list(live_by.get(s.slug, []), s.slug, 6) }}{% endif %}
     </div>
     <div class="fit">{{ live_list(live_by.get(s.slug, [])[(0 if own else 6):], s.slug ~ '-b', 8) }}</div>

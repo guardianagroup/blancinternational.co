@@ -1,5 +1,5 @@
 {% extends "base.html" %}
-{% from "_macros.html" import card, live_list %}
+{% from "_macros.html" import card, live_list, headline %}
 {% block head %}
 <script type="application/ld+json">{{ {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Portada","item":base ~ "/"},{"@type":"ListItem","position":2,"name":section.name,"item":base ~ "/" ~ section.slug ~ "/"}]}|tojson_safe|safe }}</script>
 {% endblock %}
@@ -8,7 +8,8 @@
   <header class="sec-hero"><span class="kicker">Sección</span><h1>{{ section.name }}</h1><p>{{ section.desc }}</p></header>
   <div class="cols">
     <div>
-      {% if articles %}<div class="grid {{ 'solo' if articles|length == 1 else 'g2' }}" style="margin-bottom:30px">{% for a in articles %}{{ card(a, big=loop.first) }}{% endfor %}</div>{% endif %}
+      {% if articles %}<div class="grid {{ 'solo' if articles|length == 1 else 'g2' }} top3" style="margin-bottom:30px">{% for a in articles[:4] %}{{ card(a, big=loop.first) }}{% endfor %}</div>
+      {% if articles[4:] %}<ul class="headlines cols2" style="margin-bottom:30px">{% for a in articles[4:] %}{{ headline(a) }}{% endfor %}</ul>{% endif %}{% endif %}
       <div class="sec-head" style="margin-top:0"><h2 class="h-sec" style="font-size:22px">Lo último en {{ section.name }}</h2></div>
       {{ live_list(live, section.slug, 40) }}
     </div>

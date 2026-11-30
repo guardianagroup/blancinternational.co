@@ -23,6 +23,11 @@ sources:
   - {name: "Vanguardia — Condenan a Moreno a 8 años y a Hurtado a 14 años de prisión", url: "https://www.vanguardia.com/colombia/2015/04/30/condenan-a-moreno-a-ocho-anos-y-a-hurtado-a-14-anos-de-prision/"}
   - {name: "Blu Radio — En firme la condena por las chuzadas", url: "https://www.bluradio.com/judicial/en-firme-condena-contra-maria-del-pilar-hurtado-y-bernardo-moreno-por-chuzadas-rg10"}
 reply: "Jorge Lemus, exdirector de la DNI, dice que Grecia era la operación de rutina que se activa antes de cada elección y niega seguimientos. René Guarín, su sucesor, dice que no pidió ni avaló la operación. No encontramos una respuesta de Gustavo Petro sobre estos documentos. Si él o cualquiera de los mencionados nos escribe a redaccion@blancinternational.co, publicaremos su versión completa."
+adivina:
+  pregunta: "Por espiar a magistrados, periodistas y opositores en 2007 y 2008, ¿cuántos años de cárcel recibió la exdirectora del DAS?"
+  opciones: ["Ninguno", "4 años", "8 años", "14 años"]
+  correcta: 3
+  explica: "14 años. La Corte Suprema la condenó en 2015 y confirmó la condena en mayo de 2025. Por la Operación Grecia, en cambio, todavía no se conoce ninguna imputación."
 simple:
   - "Un periódico publicó papeles internos de la DNI, la agencia de inteligencia del Estado, de la época del gobierno de Gustavo Petro."
   - "Según esos papeles, se habría planeado desacreditar las elecciones y presionar al registrador para que renunciara."

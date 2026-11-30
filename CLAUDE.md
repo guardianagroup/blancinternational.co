@@ -12,6 +12,7 @@ Diario digital en https://blancinternational.co. Todo se escribe en **español**
 - **Presunción de inocencia**: distinguir siempre condena / fallo fiscal / juicio / investigación / denuncia. Usar «presunto» cuando corresponda. Nunca llamar ladrón o delincuente a nadie sin condena.
 - **Derecho de respuesta**: en notas sobre personas o entidades concretas, incluir lo que dijeron (campo `reply` o caja `> [!respuesta]`).
 - **Derechos de autor**: nunca copiar párrafos de otros medios. Todo se reescribe con palabras propias. Como máximo una cita corta (menos de 15 palabras) por fuente.
+- **Nunca una noticia plana o aburrida.** Cada nota necesita un gancho: qué se habría podido hacer con esa plata, comparaciones que sorprendan, el antes y el después, lo que nadie está contando, el dato que el lector va a repetir en la mesa. Interesante siempre, pero sin exagerar ni inventar.
 - Estilo atrapante pero veraz: titular claro con la cifra clave, `dek` con los 2 o 3 datos más fuertes, cajas «¿Sabías que…?» o «Para dimensionarlo» que traduzcan las cifras a cosas cotidianas (viviendas, hospitales, salarios mínimos, pesos por colombiano). Cerrar con una pregunta que invite a comentar.
 
 ## Lenguaje sencillo (obligatorio)
@@ -26,7 +27,18 @@ Escribimos para que nos entienda **un niño de 10 años y una persona de 90**, s
 - Cada artículo lleva `simple`: 3 frases de «En pocas palabras» que resumen lo esencial.
 - Traducir las cifras a cosas cotidianas: viviendas, salarios mínimos, pesos por colombiano.
 
+## Interacción con el lector (obligatorio)
+
+Somos un diario de nueva generación: el lector participa.
+
+- Cada artículo lleva `adivina`: una pregunta de 4 opciones sobre el dato más sorprendente de la nota, con la respuesta correcta (`correcta`, contando desde 0) y una explicación con su fuente (`explica`). Sale arriba en el artículo y alimenta «El reto de hoy» de la portada (las 5 notas más recientes que lo tengan).
+- La respuesta correcta debe estar verificada y aparecer en el cuerpo de la nota. Las opciones falsas deben ser creíbles, no absurdas.
+- Cerrar siempre con una pregunta concreta que invite a comentar.
+
 ## Fotos
+
+Las noticias principales (la de portada y las primeras de cada sección) **siempre** van con foto, como en los diarios serios. La portada muestra el segundo nivel solo con titular, así que la foto nunca se puede saltar en una nota nueva.
+
 
 Cada artículo debe tener foto. Se añade en `data/photos.json` con el nombre exacto de un archivo de **Wikimedia Commons** con licencia libre (CC BY, CC BY-SA, CC0 o dominio público), un pie (`caption`) y un texto alternativo (`alt`). GitHub Actions la descarga, la recorta a 16:9 y pone autor y licencia en el pie. Nunca usar fotos de otros medios ni de agencias, ni retratos de personas reales: mejor lugares, edificios y objetos. Si la foto no es del hecho, el pie dice «Foto de archivo» o «Imagen de referencia».
 
@@ -54,6 +66,11 @@ simple:                       # «En pocas palabras»: 3 frases cortas (obligato
   - "Frase 1."
   - "Frase 2."
   - "Frase 3."
+adivina:                      # «¿Adivinas?» y «El reto de hoy» (obligatorio)
+  pregunta: "¿Cuántos presos hay por cada 4 cupos en las cárceles?"
+  opciones: ["3", "4", "Casi 5", "8"]
+  correcta: 2                 # posición de la opción correcta, empezando en 0
+  explica: "Casi 5: 102.949 presos para 81.025 cupos (INPEC, marzo de 2026)."
 glosario:                     # palabras difíciles explicadas (recomendado)
   - {t: "Tutela", d: "Una acción ante un juez para proteger un derecho."}
 ---

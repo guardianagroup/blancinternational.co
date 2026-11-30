@@ -17,6 +17,11 @@ sources:
   - {name: "AI Brief — Molecule.one and Google test AI chemistry system in automated lab", url: "https://dailyaibrief.com/news/molecule-one-google-test-ai-chemistry-system-automated-lab-OdTjRvJU"}
   - {name: "ChemRxiv — El estudio completo (preprint)", url: "https://chemrxiv.org/doi/full/10.26434/chemrxiv.15012886/v1"}
 reply: "Los autores reconocen límites: la IA entendió mal algunos artículos científicos que citó y no vio que dos ingredientes eran incompatibles. El trabajo es un preprint: todavía no lo han revisado otros científicos."
+adivina:
+  pregunta: "¿Cuántos experimentos planeó la inteligencia artificial de Google en unos 30 minutos?"
+  opciones: ["12", "96", "384", "10.000"]
+  correcta: 2
+  explica: "384: uno cada 5 segundos. Unos robots los hicieron, pero la primera ronda falló y los químicos humanos tuvieron que corregir el plan."
 simple:
   - "Una inteligencia artificial de Google ayudó a inventar y probar una reacción química nueva en solo un mes."
   - "Unos robots hicieron los experimentos. La IA los planeó y analizó los resultados."
