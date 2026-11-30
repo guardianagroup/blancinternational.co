@@ -365,3 +365,31 @@ html[data-theme="dark"] .theme-btn .i-sun{display:block}
 .hero-text .hero-bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
 .hero-text.has-photo::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(10,16,24,.25) 0%,rgba(10,16,24,.62) 38%,rgba(10,16,24,.9) 70%,rgba(10,16,24,.96))}
 .hero-text.has-photo .hero-title,.hero-text.has-photo .kicker{text-shadow:0 2px 18px rgba(0,0,0,.55)}
+
+/* Estructura sin huecos: la columna lateral se ajusta a la altura del bloque principal */
+@media (min-width:981px){
+  .home-top{align-items:stretch}
+  .home-top>.minuto{height:0;min-height:100%;display:flex;flex-direction:column}
+  .home-top>.minuto .live-list{flex:1;min-height:0;overflow:hidden;-webkit-mask-image:linear-gradient(#000 82%,transparent);mask-image:linear-gradient(#000 82%,transparent)}
+  .home-top>.minuto .live-more{margin-top:8px}
+  .secblock{align-items:stretch}
+  .secblock>.fit{height:0;min-height:100%;overflow:hidden;-webkit-mask-image:linear-gradient(#000 85%,transparent);mask-image:linear-gradient(#000 85%,transparent)}
+}
+/* Noticia principal: etiqueta legible sobre la foto */
+.hero-kicker{color:#f08a6d}
+.hero-text.has-photo .hero-kicker{align-self:flex-start;background:rgba(8,12,18,.72);color:#ffb39f;padding:6px 10px;border-radius:4px}
+.hero-text.has-photo .hero-kicker::before{background:#ffb39f}
+@media (max-width:640px){
+  .hero-text.has-photo{padding-top:0}
+  .hero-text.has-photo .hero-bg{position:static;display:block;width:calc(100% + 40px);max-width:none;height:auto;aspect-ratio:16/9;margin:0 -20px 16px;z-index:0}
+  .hero-text.has-photo::before{display:none}
+  .hero-text.has-photo .hero-kicker{background:none;padding:0;color:#f08a6d}
+}
+/* Botón volver */
+.art-top{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin:0 0 14px}
+.art-top .crumbs{margin:0}
+.back-btn{display:inline-flex;align-items:center;gap:6px;font-family:var(--sans);font-size:14px;font-weight:700;color:var(--ink);border:1px solid var(--rule);background:var(--card);border-radius:999px;padding:8px 14px 8px 10px;min-height:40px}
+.back-btn:hover{border-color:var(--ink);color:var(--ink)}
+.back-btn.big{font-size:15px;padding:10px 18px 10px 12px}
+.art-end{display:flex;align-items:center;gap:18px;margin-top:10px;margin-bottom:10px;font-family:var(--sans)}
+.art-end .home-link{font-weight:600;font-size:14px;text-decoration:underline;text-underline-offset:3px;color:var(--ink2)}

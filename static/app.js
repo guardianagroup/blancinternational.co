@@ -220,3 +220,11 @@ if (document.prerendering) { document.addEventListener("prerenderingchange", boo
     if (mq.addEventListener) mq.addEventListener("change", onChange); else if (mq.addListener) mq.addListener(onChange);
   } catch (err) {}
 })();
+
+/* Botón «Volver»: regresa a la página anterior del diario; si no hay, va a la sección o portada */
+document.addEventListener("click", function (e) {
+  var b = e.target.closest && e.target.closest("[data-back]");
+  if (!b) return;
+  var ref = document.referrer || "";
+  if (ref.indexOf(location.origin) === 0 && history.length > 1) { e.preventDefault(); history.back(); }
+});

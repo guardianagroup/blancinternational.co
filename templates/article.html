@@ -9,7 +9,8 @@
 {% endblock %}
 {% block main %}
 <article class="art {{ 'art-wide' if a.wide }}">
-  <nav class="crumbs" aria-label="Estás en"><a href="/">Portada</a><span aria-hidden="true">›</span><a href="/{{ a.section }}/">{{ section_name }}</a></nav>
+  <div class="art-top"><a class="back-btn" href="/{{ a.section }}/" data-back><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg><span>Volver</span></a>
+  <nav class="crumbs" aria-label="Estás en"><a href="/">Portada</a><span aria-hidden="true">›</span><a href="/{{ a.section }}/">{{ section_name }}</a></nav></div>
   <span class="kicker">{{ a.kicker or 'Blanc' }}</span>
   <h1>{{ a.title }}</h1>
   {% if a.dek %}<p class="dek">{{ a.dek }}</p>{% endif %}
@@ -28,6 +29,7 @@
   <p class="meta" style="margin-top:10px">¿Ves un error? Escríbenos a <a href="mailto:{{ cfg.publisher.email }}?subject=Rectificación: {{ a.title|urlencode }}">{{ cfg.publisher.email }}</a>. Rectificamos a la vista, con fecha. <a href="/principios-editoriales/">Nuestros principios</a>.</p></section>
   {% endif %}
 </article>
+<div class="art art-end"><a class="back-btn big" href="/" data-back><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg><span>Volver</span></a><a class="home-link" href="/">Ir a la portada</a></div>
 {{ comments_block(a.slug, a.title, comments) }}
 {% if related %}
 <section class="related">
