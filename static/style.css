@@ -458,3 +458,22 @@ a,button,summary,[role="button"]{-webkit-tap-highlight-color:transparent}
   .grid.solo .card>.meta{grid-row:5}
   .grid.solo .card h3{font-size:30px}
 }
+
+/* Respiro: siempre un espacio entre etiqueta, cifra y texto (nunca pegados) */
+.counter .kicker{display:block;margin-bottom:12px}
+.counter .big{margin-bottom:4px}
+.counter p{margin-top:10px;line-height:1.5}
+.counter .note{display:block;margin-top:12px;line-height:1.5}
+.counter .eq b{margin-bottom:8px}
+.hd-lab{margin-top:8px}
+.cover .cu{margin-top:8px}
+.art-cover .fu{margin-top:8px}
+.signal{margin-top:8px}
+.glos dt{margin-bottom:6px}
+.sources li{margin:8px 0;line-height:1.45}
+.sources .meta{line-height:1.6}
+.comments h2{margin-bottom:8px}
+.case .amt{line-height:1.15}
+.case .amt small{display:block;margin:6px 0 0;line-height:1.45;font-family:var(--sans)}
+.case .srcs{margin-top:10px;line-height:1.6}
+.case h3{line-height:1.2;margin-bottom:10px}
