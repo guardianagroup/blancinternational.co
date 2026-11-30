@@ -363,4 +363,5 @@ html[data-theme="dark"] .theme-btn .i-sun{display:block}
 .art-photo .credit a{text-decoration:underline;text-underline-offset:2px}
 .hero-text.has-photo{position:relative;isolation:isolate}
 .hero-text .hero-bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
-.hero-text.has-photo::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(10,16,24,.55),rgba(10,16,24,.88) 60%,rgba(10,16,24,.96))}
+.hero-text.has-photo::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(10,16,24,.25) 0%,rgba(10,16,24,.62) 38%,rgba(10,16,24,.9) 70%,rgba(10,16,24,.96))}
+.hero-text.has-photo .hero-title,.hero-text.has-photo .kicker{text-shadow:0 2px 18px rgba(0,0,0,.55)}

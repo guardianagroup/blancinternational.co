@@ -161,18 +161,6 @@
       "section": "mundo"
     },
     {
-      "id": "onu",
-      "source": "Noticias ONU",
-      "url": "https://news.un.org/feed/subscribe/es/news/all/rss.xml",
-      "section": "mundo"
-    },
-    {
-      "id": "sinc",
-      "source": "Agencia SINC",
-      "url": "https://www.agenciasinc.es/var/ezwebin_site/storage/rss/rss_portada.xml",
-      "section": "ciencia"
-    },
-    {
       "id": "xataka",
       "source": "Xataka",
       "url": "https://www.xataka.com/feedburner.xml",
