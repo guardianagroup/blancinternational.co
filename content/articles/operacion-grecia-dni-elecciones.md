@@ -5,7 +5,7 @@ section: colombia
 also: [politica]
 kicker: "Inteligencia y elecciones"
 temas: [justicia]
-featured: true
+segunda: true
 date: 2026-11-30T13:00:00-05:00
 dek: "Según El Tiempo, papeles internos de la DNI del gobierno Petro describen un plan para desacreditar las elecciones de 2026. El exdirector Jorge Lemus admite que la operación existió, pero dice que era de rutina y niega el espionaje."
 description: "Documentos de la DNI revelados por El Tiempo describen la Operación Grecia: un presunto plan para desacreditar las elecciones y presionar la renuncia del registrador. Lo que dicen los papeles, lo que responden Lemus y Guarín y en qué va la justicia."
