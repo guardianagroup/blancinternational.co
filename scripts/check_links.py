@@ -58,7 +58,7 @@ def main():
     pages = re.findall(r"<loc>([^<]+)</loc>", body.decode("utf-8", "ignore"))
     print(f"\n== Sitemap: {len(pages)} páginas ({ms} ms) ==")
     for extra in ("/robots.txt", "/news-sitemap.xml", "/feed.xml", "/static/manifest.webmanifest", "/sw.js",
-                  "/favicon.ico", "/og/blanc-v3.png", "/data/live.json", "/data/search.json"):
+                  "/favicon.ico", "/og/blanc-v4.png", "/data/live.json", "/data/search.json"):
         s2, _, b2, ms2, h2 = fetch(BASE + extra)
         print(f"  {extra}: {s2} {len(b2)//1024} KB {ms2} ms {h2.get('Content-Type','')}")
         if s2 != 200:

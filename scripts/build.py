@@ -122,7 +122,7 @@ def load_pages():
     return pages
 
 
-OG_V = "3"
+OG_V = "4"
 
 
 def make_og(a, fonts_dir, out_path, generic=False):
@@ -192,20 +192,17 @@ def make_og(a, fonts_dir, out_path, generic=False):
         ww, hh = bb[2] - bb[0], bb[3] - bb[1]
         sq = 26
         x0 = (W - ww - sq - 16) / 2 - bb[0]
-        y0 = 126 - bb[1]
+        y0 = 150 - bb[1]
         d.text((x0, y0), word, font=fm, fill=INK)
         sx = x0 + bb[2] + 14
         d.rectangle([sx, y0 + bb[3] - sq, sx + sq, y0 + bb[3]], fill=RED)
-        spaced("INTERNATIONAL", F("LiberationSans-Bold.ttf", 25), W / 2, 126 + hh + 26, 13, INK)
-        fi = F("Lora-Italic-Variable.ttf", 40)
-        tg = "el diario incómodo"
-        d.text(((W - d.textlength(tg, font=fi)) / 2, 126 + hh + 70), tg, font=fi, fill=RED)
-        d.rectangle([W / 2 - 50, 126 + hh + 132, W / 2 + 50, 126 + hh + 134], fill=INK)
+        spaced("INTERNATIONAL", F("LiberationSans-Bold.ttf", 25), W / 2, 150 + hh + 26, 13, INK)
+        d.rectangle([W / 2 - 50, 150 + hh + 90, W / 2 + 50, 150 + hh + 92], fill=INK)
         ft = F("Lora-Italic-Variable.ttf", 30)
         tag = a.get("title", "")
         for i, ln in enumerate(wrap(tag, ft, 980)[:2]):
             lw = d.textlength(ln, font=ft)
-            d.text(((W - lw) / 2, 126 + hh + 150 + i * 40), ln, font=ft, fill=INK2)
+            d.text(((W - lw) / 2, 150 + hh + 110 + i * 40), ln, font=ft, fill=INK2)
         band("NOTICIAS DE COLOMBIA Y DEL MUNDO · MINUTO A MINUTO", "blancinternational.co")
     else:
         # Cabecera
@@ -369,7 +366,7 @@ def main():
     write("/", "home.html", hero=hero, segunda=segunda, articles=rest,
           otras=[a for a in articles if a is not hero], colombia=colombia_arts, live=items[:14],
           live_by=live_by, by_section=by_section, casos=casos, sabias=sabias,
-          title=f"{cfg['site_name']}, el diario incómodo · Noticias de Colombia y del mundo",
+          title=f"{cfg['site_name']} · Noticias de Colombia y del mundo",
           description=cfg["description"])
 
     write("/colombia/", "colombia.html", articles=colombia_arts, live=live_co[:40], casos=casos, sabias=sabias,
