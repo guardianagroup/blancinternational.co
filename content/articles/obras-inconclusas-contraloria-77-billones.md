@@ -6,8 +6,9 @@ also: [politica]
 kicker: "Obras inconclusas"
 temas: [corrupcion, presupuesto]
 seo_title: "Obras inconclusas: Contraloría alerta riesgos por $77,8 billones"
-featured: true
+segunda: true
 date: 2026-12-01T07:00:00-05:00
+updated: 2026-12-02T07:25:00-05:00
 dek: "Son unas 3.015 alertas en vías, hospitales, acueductos y puentes entre 2022 y 2026. Un acueducto en Cundinamarca que costaba $24.700 millones ya vale $131.200 millones y lleva ocho años sin terminar."
 description: "La Contraloría alertó riesgos por $77,8 billones en obras públicas con retrasos, suspensiones o fallas entre 2022 y 2026. Qué obras son, a qué equivale esa plata y por qué una alerta todavía no es plata perdida."
 cover: {number: "$77,8 billones", unit: "en obras públicas con alertas de la Contraloría", tone: red}
@@ -17,6 +18,7 @@ facts:
   - {n: "5 veces", u: "más cara", l: "el acueducto La Mesa–Anapoima: pasó de $24.700 a $131.200 millones (Contraloría)"}
   - {n: "0,36 %", u: "de la meta", l: "de kilómetros había hecho Caminos Comunitarios a finales de 2024 (Contraloría)"}
 sources:
+  - {name: "Infobae — Casi 10.000 obras de infraestructura en Colombia están en riesgo de no terminarse a tiempo (2 dic. 2026)", url: "https://www.infobae.com/colombia/2026/12/02/casi-10000-obras-de-infraestructura-en-colombia-estan-en-riesgo-de-no-terminarse-a-tiempo-advierte-la-contraloria/"}
   - {name: "Portafolio — Contraloría advierte riesgos en obras de infraestructura por más de $77,8 billones", url: "https://www.portafolio.co/economia/infraestructura/contraloria-advierte-riesgos-en-obras-de-infraestructura-por-mas-de-77-8-billones-entre-los-anos-2022-y-507410"}
   - {name: "Infobae — Contraloría destapó panorama de obras públicas: $77,8 billones bajo alerta", url: "https://www.infobae.com/colombia/2026/12/01/contraloria-destapo-panorama-de-obras-publicas-en-colombia-778-billones-estan-bajo-alerta-por-retrasos-y-fallas/"}
   - {name: "El Heraldo — Contraloría advierte riesgos en obras por más de $77,8 billones", url: "https://www.elheraldo.co/colombia/2026/11/30/contraloria-advierte-riesgos-en-obras-de-infraestructura-por-mas-de-778-billones/"}
@@ -59,6 +61,17 @@ La entidad, que vigila la plata pública, encontró problemas en obras que suman
 - También hay obras donde se ha pagado mucho más de lo que se ha construido, o al revés.
 
 El contralor **Jorge Eliécer Laverde** dijo que hay más de **1.050 obras inconclusas** reportadas. Según Focus Noticias, cree que podrían ser hasta 1.800, porque «el inventario está a medias».
+
+## Nuevo dato: 6 de cada 10 contratos de obra, en riesgo
+
+*Actualizado el 2 de diciembre.* Un informe de la unidad de análisis de la Contraloría (DIARI), conocido por El Tiempo y reseñado por Infobae, revisó todos los contratos de obra firmados desde enero de 2022:
+
+- De **16.303 contratos** de obra, **9.655** están en riesgo de no terminarse a tiempo. Son **59 de cada 100**.
+- Esos contratos valen **$51,75 billones**: 30 de cada 100 pesos de los **$170,27 billones** contratados.
+- **Invías** tiene 3.386 contratos en riesgo, por $14,81 billones. La **ANI**, 16 contratos por $8,62 billones. El **IDU** de Bogotá, 127 contratos por $7,53 billones. Y la **Gobernación de Antioquia**, 707 contratos por cerca de $3,97 billones.
+- **Sucre** es el departamento con más contratos de obra en riesgo: 75 de cada 100. Le siguen Amazonas y Quindío (73) y Vaupés, Guaviare y Magdalena (70).
+
+Otra vez: un contrato en riesgo no es plata perdida. Es una obra que puede no llegar a tiempo y que hay que vigilar.
 
 ## Sector por sector
 

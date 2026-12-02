@@ -5,6 +5,8 @@
     "presupuesto": {"name": "Presupuesto y plata pública", "desc": "Adónde va el dinero de los impuestos en Colombia, explicado con cifras y fuentes, y qué se habría podido hacer con él."},
     "congreso": {"name": "Congreso", "desc": "Cuánto cuesta, qué hace y qué deja de hacer el Congreso de Colombia, con datos verificados."},
     "corrupcion": {"name": "Corrupción", "desc": "Los casos de corrupción en Colombia, de todos los gobiernos y partidos, con su estado judicial real: condena, juicio o investigación."},
-    "justicia": {"name": "Justicia", "desc": "Juicios, condenas, investigaciones y cárceles: en qué van los casos que importan, sin adelantar culpas."}
+    "justicia": {"name": "Justicia", "desc": "Juicios, condenas, investigaciones y cárceles: en qué van los casos que importan, sin adelantar culpas."},
+    "prensa": {"name": "Libertad de prensa", "desc": "Ataques, amenazas y presiones contra periodistas y medios en Colombia, vengan de grupos armados o de cualquier gobierno, con cifras verificadas."},
+    "soberania": {"name": "San Andrés y fronteras", "desc": "San Andrés, Nicaragua, los fallos de La Haya y las fronteras de Colombia, explicados con fechas y datos."}
   }
 }
