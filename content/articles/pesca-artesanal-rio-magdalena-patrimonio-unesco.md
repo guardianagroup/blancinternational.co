@@ -1,13 +1,14 @@
 ---
-title: "La Unesco decide este jueves si la pesca artesanal del río Magdalena es patrimonio de la humanidad: unos 75.000 pescadores la mantienen viva"
+title: "La pesca artesanal del río Magdalena ya es patrimonio de la humanidad: unos 75.000 pescadores la mantienen viva"
 slug: pesca-artesanal-rio-magdalena-patrimonio-unesco
 section: cultura
 also: [colombia]
 kicker: "Patrimonio"
-seo_title: "Pesca del río Magdalena: la Unesco decide si es patrimonio"
+seo_title: "Pesca del río Magdalena, patrimonio de la humanidad"
 date: 2026-12-02T07:00:00-05:00
-dek: "La candidatura colombiana se examina el 3 de diciembre en Xiamen (China). Son saberes que pasan de padres a hijos a lo largo de unos 1.500 kilómetros de río. Este miércoles ya entraron la jota española y el maracatu de Brasil."
-description: "El comité de la Unesco reunido en China examina el jueves 3 de diciembre de 2026 la candidatura de Colombia: los conocimientos y técnicas de la pesca artesanal en el río Magdalena. Qué es, cuántos pescadores la practican y qué cambiaría si la aprueban."
+updated: 2026-12-03T07:10:00-05:00
+dek: "La Unesco la inscribió este jueves 3 de diciembre en Xiamen (China). Son saberes que pasan de padres a hijos a lo largo de unos 1.500 kilómetros de río. Con ella, Colombia suma 16 reconocimientos de patrimonio inmaterial de la Unesco."
+description: "La Unesco declaró el 3 de diciembre de 2026 patrimonio cultural inmaterial de la humanidad los conocimientos y técnicas de la pesca artesanal en el río Magdalena. Qué es, cuántos pescadores la practican y qué cambia ahora."
 cover: {number: "75.000", unit: "pescadores artesanales a lo largo del río Magdalena", tone: gold}
 facts:
   - {n: "75.000", u: "pescadores", l: "artesanales a lo largo del río, según cálculos del Estado citados por El Espectador"}
@@ -15,6 +16,8 @@ facts:
   - {n: "6,3 millones", u: "de personas", l: "viven a orillas del Magdalena (El Tiempo)"}
   - {n: "64", u: "candidaturas", l: "de 82 países examina la Unesco esta semana (Unesco)"}
 sources:
+  - {name: "El Tiempo — La pesca artesanal del río Magdalena es declarada patrimonio cultural inmaterial de la humanidad", url: "https://www.eltiempo.com/cultura/la-pesca-artesanal-del-rio-magdalena-es-declarada-patrimonio-cultural-inmaterial-de-la-humanidad-por-parte-de-la-unesco-3606512"}
+  - {name: "EFE (Infobae) — La pesca artesanal del río Magdalena, declarada patrimonio de la humanidad", url: "https://www.infobae.com/america/agencias/2026/12/03/la-pesca-artesanal-del-rio-magdalena-de-colombia-declarada-patrimonio-de-la-humanidad/"}
   - {name: "NTN24 — Esta es la práctica que Colombia postuló a Patrimonio Cultural Inmaterial de la Unesco", url: "https://www.ntn24.com/noticias-actualidad/esta-es-la-practica-que-colombia-postulo-a-patrimonio-cultural-inmaterial-de-la-unesco-669364"}
   - {name: "El Espectador — Pescadores artesanales del Magdalena, a punto de ser patrimonio inmaterial de la humanidad", url: "https://www.elespectador.com/ambiente/blog-el-rio/pescadores-artesanales-del-magdalena-a-punto-de-ser-patrimonio-inmaterial-de-la-humanidad/"}
   - {name: "EFE (Infobae) — La jota y las alfombras florales se suman al patrimonio inmaterial de la humanidad", url: "https://www.infobae.com/america/agencias/2026/12/02/la-jota-y-las-alfombras-florales-se-suman-al-patrimonio-inmaterial-de-la-humanidad/"}
@@ -26,7 +29,7 @@ sources:
   - {name: "Cancillería — La partería fue declarada patrimonio cultural inmaterial de la humanidad (dic. 2023)", url: "https://cancilleria.gov.co/sala-de-prensa/noticias/la-parteria-conocimientos-habilidades-y-practicas-fue-declarada-patrimonio-cultural-inmaterial-de-la-humanidad-por-parte-de-la-unesco"}
   - {name: "Cancillería — La Unesco declaró los Cuadros Vivos de Galeras patrimonio de la humanidad (dic. 2024)", url: "https://cancilleria.gov.co/sala-de-prensa/noticias/la-unesco-declaro-los-cuadros-vivos-de-galeras-sucre-como-patrimonio-cultural-inmaterial-de-la-humanidad"}
 simple:
-  - "Este jueves, la Unesco decide si la forma de pescar de la gente del río Magdalena es patrimonio de toda la humanidad."
+  - "Este jueves, la Unesco declaró que la forma de pescar de la gente del río Magdalena es patrimonio de toda la humanidad."
   - "Son saberes que pasan de padres a hijos: cómo leer el río, cuándo sube el pescado y cómo atraparlo sin acabarlo."
   - "Unos 75.000 pescadores viven de esto, pero dicen que cada vez sacan menos pescado."
 adivina:
@@ -41,11 +44,13 @@ glosario:
   - {t: "Lista Representativa", d: "La lista de la Unesco con las tradiciones del mundo que vale la pena dar a conocer y proteger."}
 ---
 
-En el río Magdalena hay gente que sabe cuándo va a subir el pescado con solo mirar el agua. Lo aprendió de su papá, que lo aprendió del suyo. Ese saber puede convertirse este jueves en **patrimonio de la humanidad**.
+En el río Magdalena hay gente que sabe cuándo va a subir el pescado con solo mirar el agua. Lo aprendió de su papá, que lo aprendió del suyo. Desde este jueves, ese saber es **patrimonio de la humanidad**.
 
-El comité de la **Unesco** está reunido en **Xiamen, China**, del 30 de noviembre al 5 de diciembre. El jueves 3 de diciembre examinará la candidatura de Colombia: **los conocimientos y técnicas de la pesca artesanal en el río Magdalena**.
+> [!dato] **Actualización (3 de diciembre).** El comité de la **Unesco**, reunido en **Xiamen (China)**, aprobó la candidatura. Inscribió **los conocimientos y técnicas de la pesca artesanal en el río Magdalena** como patrimonio cultural inmaterial de la humanidad. Su órgano de evaluación calificó la candidatura como un «ejemplo especialmente sólido». Con esta, Colombia suma **16 reconocimientos** de patrimonio inmaterial de la Unesco, según El Tiempo. Incluye las técnicas para pescar, el tejido de las redes y el saber sobre los ciclos del río.
 
-## Qué es lo que se postula
+El comité estuvo reunido del 30 de noviembre al 5 de diciembre. El jueves 3 de diciembre examinó la candidatura de Colombia.
+
+## Qué es lo que se reconoce
 
 No es un lugar ni un plato. Es una forma de vivir con el río:
 
@@ -77,8 +82,8 @@ Entrar en la lista de la Unesco no trae plata automática. Lo que hace es poner 
 
 Colombia ya tiene varias tradiciones en las listas de la Unesco. La **partería** entró en 2023 y los **Cuadros Vivos de Galeras** (Sucre), en 2024.
 
-**Lee también:** [Colombia tiene 1 de cada 5 especies de aves del mundo: 5 récords que casi nadie conoce](/curiosidades/cinco-records-de-colombia/).
+**Lee también:** [Colombia tiene 1 de cada 5 especies de aves del mundo: 5 récords que casi nadie conoce](/curiosidades/cinco-records-de-colombia/) y [El Niño más fuerte desde 1950 le llega a Colombia con las represas en 75 %](/ciencia/el-nino-mas-fuerte-desde-1950-colombia-embalses/).
 
-> [!pregunta] Si la Unesco la aprueba, ¿qué hará el Estado para proteger a los pescadores? ¿Habrá plata para cuidar el río y sus peces? ¿Quién medirá cuánto pescado queda?
+> [!pregunta] Ahora que la Unesco la aprobó, ¿qué hará el Estado para proteger a los pescadores? ¿Habrá plata para cuidar el río y sus peces? ¿Quién medirá cuánto pescado queda?
 
 **¿Tienes familia que viva de la pesca o has comido pescado del río Magdalena? Cuéntanos tu historia en los comentarios.**
