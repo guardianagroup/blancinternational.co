@@ -6,8 +6,9 @@ also: [colombia, politica]
 kicker: "Impuestos"
 temas: [presupuesto, congreso]
 seo_title: "Ley de Rescate: impuesto a remesas, cerveza y fin del patrimonio"
-featured: true
+segunda: true
 date: 2026-12-03T07:30:00-05:00
+updated: 2026-12-04T07:15:00-05:00
 dek: "El texto que se vota desde hoy cobra 3 % a la plata que llega del exterior, pone un impuesto nuevo a la cerveza y sube a 40 % la renta de las empresas más grandes. A la vez, elimina el impuesto al patrimonio desde 2027."
 description: "Qué dice la ponencia de la Ley de Rescate que se debate desde el 3 de diciembre: 3 % a las remesas, $40 por grado de alcohol a la cerveza, 40 % de renta para las empresas que más ganan, premios de lotería al 30 % y fin del impuesto al patrimonio. Quién pagaría más y quién menos."
 cover: {number: "3 %", unit: "de impuesto a cada remesa que llegue del exterior, según la ponencia", tone: red}
@@ -52,6 +53,8 @@ glosario:
   - {t: "Dividendos", d: "La parte de las ganancias de una empresa que se reparte entre sus dueños o accionistas."}
   - {t: "UVT", d: "Una medida que usa la DIAN para fijar valores de impuestos. En 2026, una UVT vale $52.374."}
 ---
+
+> [!dato] **Actualizado el 4 de diciembre.** La ley pasó el primer debate a las 4:22 de la mañana, tras 19 horas. **Se hundieron el impuesto de 3 % a las remesas y el de los CDT**, y el alza a los licores. La cerveza volvió a entrar: $40 por grado de alcohol. Lee lo que quedó: [Ley de Rescate pasa el primer debate](/economia/ley-de-rescate-aprobada-primer-debate-remesas-cerveza/).
 
 Hoy, jueves 3 de diciembre, a las 9 de la mañana, el Congreso empieza a votar la **Ley de Rescate**. Es la ley de impuestos y recortes con la que el gobierno de Abelardo de la Espriella quiere tapar el hueco de la plata pública.
 

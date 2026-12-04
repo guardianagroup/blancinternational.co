@@ -2,6 +2,7 @@
 title: "Una IA de Google inventó y probó una reacción química en un mes: funcionó en 6 de 7 pruebas finales"
 slug: ia-google-reaccion-quimica-un-mes
 section: tecnologia
+temas: [ia]
 also: [ciencia]
 kicker: "Inteligencia artificial"
 date: 2026-11-30T13:10:00-05:00

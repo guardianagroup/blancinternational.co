@@ -6,7 +6,6 @@ also: [politica]
 kicker: "Ataque en Cali"
 temas: [prensa, justicia]
 seo_title: "Atentado contra Caracol Radio en Cali: lo que se sabe"
-segunda: true
 date: 2026-12-02T07:20:00-05:00
 dek: "El artefacto, al parecer una granada, dañó la Librería Nacional que funciona en el mismo edificio. No hubo heridos. La sede de RCN en Cali ya había sido atacada al menos cuatro veces desde noviembre de 2025."
 description: "En la madrugada del 2 de diciembre lanzaron un explosivo contra el edificio Emporio, en el oeste de Cali, donde funcionan Caracol Radio y una Librería Nacional. No hubo heridos. Qué se sabe, qué falta por saber y cuántas agresiones contra la prensa van en 2026."

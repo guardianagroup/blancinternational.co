@@ -7,6 +7,7 @@
     "corrupcion": {"name": "Corrupción", "desc": "Los casos de corrupción en Colombia, de todos los gobiernos y partidos, con su estado judicial real: condena, juicio o investigación."},
     "justicia": {"name": "Justicia", "desc": "Juicios, condenas, investigaciones y cárceles: en qué van los casos que importan, sin adelantar culpas."},
     "prensa": {"name": "Libertad de prensa", "desc": "Ataques, amenazas y presiones contra periodistas y medios en Colombia, vengan de grupos armados o de cualquier gobierno, con cifras verificadas."},
-    "soberania": {"name": "San Andrés y fronteras", "desc": "San Andrés, Nicaragua, los fallos de La Haya y las fronteras de Colombia, explicados con fechas y datos."}
+    "soberania": {"name": "San Andrés y fronteras", "desc": "San Andrés, Nicaragua, los fallos de La Haya y las fronteras de Colombia, explicados con fechas y datos."},
+    "ia": {"name": "Inteligencia artificial", "desc": "Qué está cambiando la inteligencia artificial en la ciencia, la economía y la seguridad de internet, explicado con datos y sin exagerar."}
   }
 }
