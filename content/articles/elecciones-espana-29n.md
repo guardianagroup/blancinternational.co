@@ -5,6 +5,7 @@ slug: elecciones-espana-29n
 section: mundo
 also: [espana, politica]
 kicker: "España · Elecciones del 29 de noviembre"
+temas: [elecciones]
 date: 2026-11-30T12:15:00-05:00
 dek: "El Partido Popular de Alberto Núñez Feijóo ganó las elecciones con 132 diputados. Vox subió a 52. Juntos suman 184, más de los 176 que hacen falta para gobernar. Pedro Sánchez deja el liderazgo del PSOE."
 description: "Resultados de las elecciones generales de España del 29 de noviembre de 2026: el PP gana con 132 escaños, Vox sube a 52 y juntos suman 184. Sánchez dimite como líder del PSOE. Qué pasa ahora, explicado fácil."

@@ -8,6 +8,7 @@
     "justicia": {"name": "Justicia", "desc": "Juicios, condenas, investigaciones y cárceles: en qué van los casos que importan, sin adelantar culpas."},
     "prensa": {"name": "Libertad de prensa", "desc": "Ataques, amenazas y presiones contra periodistas y medios en Colombia, vengan de grupos armados o de cualquier gobierno, con cifras verificadas."},
     "soberania": {"name": "San Andrés y fronteras", "desc": "San Andrés, Nicaragua, los fallos de La Haya y las fronteras de Colombia, explicados con fechas y datos."},
+    "elecciones": {"name": "Elecciones", "desc": "Campañas, votaciones y las reglas para que nadie use el poder o la plata pública a favor de un candidato, en Colombia y en el mundo, con datos verificados."},
     "ia": {"name": "Inteligencia artificial", "desc": "Qué está cambiando la inteligencia artificial en la ciencia, la economía y la seguridad de internet, explicado con datos y sin exagerar."}
   }
 }

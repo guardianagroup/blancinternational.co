@@ -6,7 +6,6 @@ also: [colombia, politica]
 kicker: "Impuestos"
 temas: [presupuesto, congreso]
 seo_title: "Ley de Rescate: impuesto a remesas, cerveza y fin del patrimonio"
-segunda: true
 date: 2026-12-03T07:30:00-05:00
 updated: 2026-12-04T07:15:00-05:00
 dek: "El texto que se vota desde hoy cobra 3 % a la plata que llega del exterior, pone un impuesto nuevo a la cerveza y sube a 40 % la renta de las empresas más grandes. A la vez, elimina el impuesto al patrimonio desde 2027."
