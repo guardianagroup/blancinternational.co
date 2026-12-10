@@ -5,7 +5,11 @@ dek: "Qué datos tratamos, para qué, cuánto tiempo y cómo ejercer tus derecho
 description: "Política de tratamiento de datos personales de Blanc International y de La Gran Colombia, conforme a la Ley 1581 de 2012: qué guardamos, para qué y cómo ejercer tus derechos."
 ---
 
-**Responsable del tratamiento:** GUARDIANA GROUP S.A.S., la empresa que edita Blanc International. Domicilio: Cartagena de Indias (Colombia). Correo: [redaccion@blancinternational.co](mailto:redaccion@blancinternational.co).
+**Responsable del tratamiento:** GUARDIANA GROUP S.A.S., la empresa que edita Blanc International.
+
+- **Domicilio:** Cartagena de Indias (Colombia).
+- **Dirección:** Edificio Prodegi, pisos 17 y 18, Bocagrande, Cartagena de Indias (Colombia).
+- **Correo:** [redaccion@blancinternational.co](mailto:redaccion@blancinternational.co).
 
 **Vigente desde:** 10 de diciembre de 2026.
 

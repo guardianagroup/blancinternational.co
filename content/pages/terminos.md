@@ -7,6 +7,8 @@ description: "Términos y condiciones de Blanc International: quién lo edita, d
 
 **Quién edita este diario:** GUARDIANA GROUP S.A.S., sociedad colombiana con domicilio en Cartagena de Indias.
 
+**Dirección:** Edificio Prodegi, pisos 17 y 18, Bocagrande, Cartagena de Indias (Colombia).
+
 **Correo:** [redaccion@blancinternational.co](mailto:redaccion@blancinternational.co). Sirve para rectificaciones, derecho de respuesta y datos personales.
 
 ## 1. Uso del sitio
