@@ -12,6 +12,7 @@ Diario digital en https://blancinternational.co. Todo se escribe en **español**
 - **Solo la edición Colombia tiene menú y secciones** (`/economia/`, `/deportes/`…). La edición Internacional **no tiene menú ni secciones** (pedido del dueño, 10 dic. 2026): todas sus noticias salen mezcladas en `/internacional/`, de la más nueva a la más antigua. Las direcciones antiguas (`/mundo/`, `/internacional/economia/`…) llevan solas a `/internacional/`. Cuando pasen de 26, las más antiguas quedan en `/internacional/todas/`. El menú no lleva botón «Portada»: el logo lleva a la portada.
 - Los titulares de agencias también se separan: en `data/feeds.json`, una fuente de Colombia lleva `"country": "co"` (o `section: colombia`).
 - En cada edición, lo más importante va arriba: noticia principal, segunda y más noticias; después «¿Cómo se arregla?» y lo demás.
+- **Portada corta** (pedido del dueño y consejo de ChatGPT, Gemini y Grok, 10 dic. 2026): «Más de Colombia» con 3 noticias con foto y 3 titulares; «¿Sabías que…?» y la memoria del saqueo no van como bloques aparte (se entra desde el menú y desde la franja del contador); y como mucho 2 noticias propias por sección, sin titulares de agencias al lado. No volver a alargarla.
 
 **Quién paga el diario (pedido del dueño, 10 dic. 2026):** no hay publicidad ni patrocinadores; todo sale del bolsillo de quienes lo hacen. Se dice en el pie de todas las páginas y en `/quienes-somos/`. No añadir anuncios, contenido patrocinado ni enlaces pagados.
 

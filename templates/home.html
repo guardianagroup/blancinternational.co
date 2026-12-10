@@ -71,7 +71,7 @@
     <div class="grid g3 top3">
       {% for a in col[:3] %}{{ card(a, big=loop.first) }}{% set _ = ns.shown.append(a.slug) %}{% endfor %}
     </div>
-    {% if col[3:9] %}<ul class="headlines cols2">{% for a in col[3:9] %}{{ headline(a) }}{% set _ = ns.shown.append(a.slug) %}{% endfor %}</ul>{% endif %}
+    {% if col[3:6] %}<ul class="headlines cols2">{% for a in col[3:6] %}{{ headline(a) }}{% set _ = ns.shown.append(a.slug) %}{% endfor %}</ul>{% endif %}
   </div>
 </section>
 {% endif %}
@@ -114,52 +114,23 @@
 
 <div class="wrap">
 
-  {% if sabias['items'] %}
-  <div class="sec-head"><h2 class="h-sec">¿Sabías que…?</h2><a class="more" href="/colombia/sabias-que/">Todos los datos →</a></div>
-  <div class="sabias">{% for s in sabias['items'][:3] %}{{ sabia(s, base) }}{% endfor %}</div>
-  {% endif %}
+  {# «¿Sabías que…?» salió de la portada (simplificación del 10 dic. 2026): vive en /colombia/sabias-que/ #}
 </div>
 {% endif %}
 
-{% if ed != 'int' %}
-<section class="co-band">
-  <div class="wrap">
-    <div class="secblock">
-      <div>
-        <div class="sec-head" style="margin-top:0"><h2 class="h-sec" style="font-size:22px">Memoria del saqueo</h2><a class="more" href="/colombia/memoria/">Todos los casos →</a></div>
-        <ul class="headlines">
-          {% for c in casos.casos[:8] %}<li><a href="/colombia/memoria/#{{ c.id }}">{{ c.nombre }} · {{ c.monto_txt }}</a><span class="s">{{ c.periodo }} · {{ c.estado_corto }}</span></li>{% endfor %}
-        </ul>
-      </div>
-      <div class="fit">
-        <div class="sec-head" style="margin-top:0"><h2 class="h-sec" style="font-size:22px">Última hora Colombia</h2><a class="more" href="/colombia/">Más →</a></div>
-        {{ live_list(live_by.get('colombia', []), 'co', 10) }}
-      </div>
-    </div>
-  </div>
-</section>
-{% endif %}
+{# La memoria del saqueo se entra desde la franja del contador; la última hora ya está arriba, en el minuto a minuto #}
 
 <div class="wrap">
   {% if ed == 'int' %}
   <div class="sec-head"><h2 class="h-sec">Titulares del mundo, al minuto</h2><a class="more" href="/ultima-hora/">Ver todos →</a></div>
   <div class="live-two">{{ live_list(live, 'int', 14, 6) }}</div>
   {% endif %}
+  {# Secciones: como mucho dos noticias propias por sección, para que la portada no sea interminable (dueño y las tres IA, 10 dic. 2026) #}
   {% for s in home_sections %}
   {% set own = by_section(s.slug)|rejectattr('slug', 'in', ns.shown)|list %}
-  {% set feed = live_by.get(s.slug, []) %}
-  {% if own or feed %}
+  {% if own %}
   <div class="sec-head"><h2 class="h-sec">{{ s.name }}</h2><a class="more" href="{{ s.url }}">Ver sección →</a></div>
-  {% set side = feed[(0 if own else 6):] %}
-  <div class="secblock{{ '' if side else ' one' }}">
-    <div>
-      {% if own %}{% if side %}<div class="grid solo">{{ card(own[0]) }}{% set _ = ns.shown.append(own[0].slug) %}</div>
-      {% if own[1:3] %}<ul class="headlines">{% for a in own[1:3] %}{{ headline(a) }}{% set _ = ns.shown.append(a.slug) %}{% endfor %}</ul>{% endif %}
-      {% else %}<div class="grid {{ 'solo' if own|length == 1 else ('g2' if own|length == 2 else 'g3') }}">{% for a in own[:3] %}{{ card(a) }}{% set _ = ns.shown.append(a.slug) %}{% endfor %}</div>{% endif %}
-      {% else %}{{ live_list(feed, live_key ~ ':' ~ s.slug, 6) }}{% endif %}
-    </div>
-    {% if side %}<div class="fit">{{ live_list(side, live_key ~ ':' ~ s.slug ~ '-b', 8) }}</div>{% endif %}
-  </div>
+  <div class="grid {{ 'solo' if own|length == 1 else 'g2' }}">{% for a in own[:2] %}{{ card(a) }}{% set _ = ns.shown.append(a.slug) %}{% endfor %}</div>
   {% endif %}
   {% endfor %}
   <p class="ed-switch">{% if ed == 'int' %}Estás en la edición Internacional. <a href="/">Ir a la edición Colombia →</a>{% else %}Estás en la edición Colombia. <a href="/internacional/">Ir a la edición Internacional →</a>{% endif %}</p>
