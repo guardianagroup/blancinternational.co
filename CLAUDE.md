@@ -71,6 +71,11 @@ La sección grande del diario es `/colombia/como-se-arregla/`: lo que ya funcion
 `/nuestra-propuesta/` (`content/pages/nuestra-propuesta.md`) es la opinión de quienes hacen el diario: los cambios que proponen, enlazados a las fichas. Reglas:
 
 - Es **opinión** y lo dice arriba. Nunca se mezcla con las noticias ni se cita en ellas como si fuera un hecho.
+- **Qué propone (dictado por el dueño el 10 dic. 2026):** un cambio de raíz en el gobierno, en los sueldos y en la justicia. Seis bloques: dar ejemplo desde arriba (quien gobierna gana el salario mínimo), primero los más frágiles (niños, discapacidad, enfermedad mental), salud y educación gratis y buenas, luz que se pueda pagar y crédito sin usura, cada peso a la vista, y una justicia que funcione. Todo se decide con el voto de la gente (referendo).
+- **Cada bloque lleva su «Ojo»**: lo que salió mal, lo que cuesta o lo que todavía no se sabe. Cada cifra nueva lleva su enlace a la fuente. Lo que ya tiene ficha o noticia en el diario se enlaza ahí.
+- **No se prometen porcentajes sin la cuenta hecha.** El dueño preguntó por bajar la luz a la mitad: hoy no hay datos que lo demuestren para todo el país, y la página lo dice. Si aparece el dato medido, se cambia.
+- **La ayuda va según el ingreso del hogar, no según el estrato** (el dueño pidió usar el mejor ejemplo del mundo si lo había; es lo que dice la ficha `subsidios-por-ingreso`).
+- Los temas que el dueño pide y aún no tienen datos van en «Lo que estamos estudiando», sin propuesta, hasta que salga la noticia con sus fuentes.
 - **No se pide el voto** por ninguna persona ni partido, ni se anuncia ninguna candidatura. Eso solo lo decide y lo redacta el dueño.
 - **Nombres:** el dueño ordenó de forma expresa (10 dic. 2026) publicar aquí los nombres de las dos personas que hacen el diario y el nombre de su movimiento ciudadano. No se quitan ni se añaden otros sin una orden nueva, y no se repiten en noticias ni en otras páginas.
 - **Enlace al movimiento:** se añade aquí cuando el dueño comparta en público la página del movimiento y dé la dirección. Mientras tanto, solo se nombra.
@@ -101,6 +106,14 @@ Hacer una por edición, con datos verificados y su ficha de «¿Cómo se arregla
 14. **Países que salieron adelante**: qué hicieron Singapur, Corea del Sur, Estonia o Irlanda, cuánto tardaron, qué costó y qué no se puede copiar.
 15. **Cómo trabajan los mejores diarios del mundo** (correcciones a la vista, datos abiertos, explicadores, periodismo de soluciones) y qué falta aplicar aquí.
 16. **Gasolina y vecinos**: precios, subsidios y qué tan viable es comprar combustible a países vecinos, con lo que digan Ecopetrol, el Ministerio de Minas y los expertos.
+17. **Peajes**: cuántos hay, quién los cobra (el Estado o una empresa con concesión), cuánto recaudan y a dónde va esa plata. Comparar con otros países. No decir que Colombia es «de los países con más peajes» sin el dato que lo pruebe.
+18. **Vías, huecos y muertes en carretera**: cuánta gente muere al año, cuánta plata hay para mantenimiento y qué hicieron los países que bajaron las muertes.
+19. **El orden en el Congreso**: qué dicen las reglas sobre la atención y el uso del celular en las sesiones y cómo lo manejan otros parlamentos. Con datos y reglas, no con impresiones. Va junto a la número 1.
+20. **Colombia con corrupción y sin ella**: ampliar `donde-deberia-estar` con ejemplos que se vean (vías, hospitales, colegios). Solo estimaciones con fuente, dichas como estimaciones.
+
+**Pedidas de nuevo por el dueño el 10 dic. 2026, van primero:** la 10 (la luz y La Guajira: analizar a fondo el viento y el sol), la 7 (las cuentas del país), la 8 (salud), la 9 (educación), la 13 (lista de municipios con casos, cada uno con su estado real: condena, fallo fiscal, juicio, investigación o denuncia), y las nuevas 17, 18 y 19.
+
+Datos ya comprobados para la 10 (10 dic. 2026): la línea Colectora mide 475 km, estaba hecha en un 90 % en julio de 2026 y se aplazó a abril de 2027 porque faltan por consultar 18 comunidades; ninguno de los siete parques eólicos que debe conectar (unos 1.050 megavatios, cerca del 10 % de la demanda máxima) está construido; producir la energía es cerca de un tercio de la factura.
 
 ## Google y buscadores (crecimiento orgánico)
 
@@ -128,6 +141,7 @@ El diario y la página del movimiento comparten la misma mano (pedido del dueño
 - **Franjas de color** (`.scene` con `data-scene="gold|blue|night"`, en `templates/home.html`): el reto va en dorado, «¿Cómo se arregla?» en azul profundo y el contador del saqueo en azul noche. Van a todo el ancho y se encienden una sola vez, al llegar a ellas.
 - **Movimiento**: los bloques suben al aparecer, las cifras grandes cuentan hasta su valor y cada noticia lleva una barra de lectura con los colores de la bandera. Está al final de `static/app.js` y de `static/style.css`.
 - **Reglas**: sin librerías ni vídeos automáticos. Solo se anima lo que está más abajo de la pantalla; lo que ya se ve no se toca. Sin JavaScript, o si el lector pide menos movimiento, todo se ve completo y con su color. Las cifras terminan siempre en el texto exacto.
+- **La hora**: en la barra de arriba, debajo de la fecha, va la hora exacta de Colombia, con segundos. Va un poco separada de la fecha, para que no se vea pegada (pedido del dueño, 10 dic. 2026). En el móvil sale solo la hora.
 - **Actualizar**: al recargar sale arriba un aviso corto, «Actualizado · hora». En la app instalada, tirar hacia abajo desde arriba recarga la página con un indicador propio (en el navegador se deja el gesto del navegador).
 - Antes de publicar un cambio de diseño, comprobar en móvil (320, 360 y 390 px), en tableta y en computador que no se corta nada, en modo día y en modo noche.
 

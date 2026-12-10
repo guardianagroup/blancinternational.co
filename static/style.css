@@ -751,7 +751,7 @@ html.fx .rv.in{opacity:1;transform:none}
 
 /* ---------- Hora exacta de Colombia, debajo de la fecha ---------- */
 .topbar .today{display:flex;flex-direction:column;justify-content:center;line-height:1.2}
-.clock{font-size:11.5px;color:var(--muted);font-variant-numeric:tabular-nums;white-space:nowrap}
+.clock{margin-top:5px;font-size:11.5px;color:var(--muted);font-variant-numeric:tabular-nums;white-space:nowrap}
 .clock b{font-weight:700;color:var(--ink2)}
-@media (max-width:640px){.clock{font-size:12px;font-weight:500}.clock-w{display:none}}
+@media (max-width:640px){.clock{margin-top:4px;font-size:12px;font-weight:500}.clock-w{display:none}}
 
