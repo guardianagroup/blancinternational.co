@@ -21,7 +21,7 @@ No somos de derechas ni de izquierdas. Somos de **las cosas bien hechas**, de la
 
 ## Nuestra propuesta
 
-Quienes hacemos este diario también tenemos una opinión sobre cómo arreglar lo que contamos. Está en [Nuestra propuesta](/nuestra-propuesta/), separada de las noticias y marcada como opinión. Queremos llevar esos cambios a la política. Cuando demos ese paso, lo diremos allí primero.
+Quienes hacemos este diario también tenemos una opinión sobre cómo arreglar lo que contamos. Está en [Nuestra propuesta](/nuestra-propuesta/), separada de las noticias y marcada como opinión. Queremos llevar esos cambios a la política con un movimiento ciudadano. Allí decimos quiénes somos, con nombre y apellido.
 
 ## Cómo trabajamos
 

@@ -11,11 +11,16 @@ comments: true
 
 ## Quiénes lo proponemos
 
-Este diario lo hacemos un español que vive en Colombia y la quiere como suya, y su esposa, que es colombiana.
+Este diario lo hacemos dos personas. Estos son nuestros nombres:
+
+- **Nathalie Sierra Villalobos**, colombiana.
+- **Francisco Salvatierra Sánchez**, español, su esposo. Vive en Colombia y la quiere como suya.
 
 No pertenecemos a ningún partido.
 
-Queremos llevar estos cambios a la política, para que se hagan. Cuando demos ese paso, lo diremos aquí primero, con nombre y apellido.
+Queremos llevar estos cambios a la política, para que se hagan. Para eso impulsamos un movimiento ciudadano que se llama **La Gran Colombia**. Prometimos decirlo aquí primero, con nombre y apellido, y aquí está.
+
+Por eso te pedimos algo: léenos con lupa. Si en una noticia tratamos distinto a alguien por nuestras ideas, dínoslo. Lo corregimos a la vista.
 
 ## Por qué lo hacemos
 

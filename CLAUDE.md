@@ -13,7 +13,7 @@ Diario digital en https://blancinternational.co. Todo se escribe en **español**
 - Los titulares de agencias también se separan: en `data/feeds.json`, una fuente de Colombia lleva `"country": "co"` (o `section: colombia`).
 - En cada edición, lo más importante va arriba: noticia principal, segunda y más noticias; después el reto, «¿Cómo se arregla?» y lo demás.
 
-**Seguridad:** no publicar en la web ni en este repositorio direcciones, NIT, teléfonos ni nombres del equipo. En el pie solo va «© Blanc International · Contacto». El único correo del diario es **redaccion@blancinternational.co** (para derecho de respuesta, rectificaciones y denuncias); no usar ningún otro.
+**Seguridad:** no publicar en la web ni en este repositorio direcciones, NIT, teléfonos ni nombres del equipo. Única excepción, ordenada por el dueño el 10 de diciembre de 2026: los dos nombres que figuran en `/nuestra-propuesta/` (ver esa sección). En ningún otro sitio se publican nombres. En el pie solo va «© Blanc International · Contacto». El único correo del diario es **redaccion@blancinternational.co** (para derecho de respuesta, rectificaciones y denuncias); no usar ningún otro.
 
 ## Línea editorial (obligatoria)
 
@@ -66,7 +66,8 @@ La sección grande del diario es `/colombia/como-se-arregla/`: lo que ya funcion
 
 - Es **opinión** y lo dice arriba. Nunca se mezcla con las noticias ni se cita en ellas como si fuera un hecho.
 - **No se pide el voto** por ninguna persona ni partido, ni se anuncia ninguna candidatura. Eso solo lo decide y lo redacta el dueño.
-- **Sin nombres propios** del equipo mientras el dueño no lo ordene de forma expresa (regla de seguridad de arriba).
+- **Nombres:** el dueño ordenó de forma expresa (10 dic. 2026) publicar aquí los nombres de las dos personas que hacen el diario y el nombre de su movimiento ciudadano. No se quitan ni se añaden otros sin una orden nueva, y no se repiten en noticias ni en otras páginas.
+- **Enlace al movimiento:** se añade aquí cuando el dueño comparta en público la página del movimiento y dé la dirección. Mientras tanto, solo se nombra.
 - Las noticias siguen midiendo a todos con la misma vara. Si una noticia toca a alguien del diario, se dice.
 
 ### El reto y los indicadores
