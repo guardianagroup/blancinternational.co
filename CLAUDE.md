@@ -78,8 +78,20 @@ La sección grande del diario es `/colombia/como-se-arregla/`: lo que ya funcion
 - Los temas que el dueño pide y aún no tienen datos van en «Lo que estamos estudiando», sin propuesta, hasta que salga la noticia con sus fuentes.
 - **No se pide el voto** por ninguna persona ni partido, ni se anuncia ninguna candidatura. Eso solo lo decide y lo redacta el dueño.
 - **Nombres:** el dueño ordenó de forma expresa (10 dic. 2026) publicar aquí los nombres de las dos personas que hacen el diario y el nombre de su movimiento ciudadano. No se quitan ni se añaden otros sin una orden nueva, y no se repiten en noticias ni en otras páginas.
-- **Enlace al movimiento:** se añade aquí cuando el dueño comparta en público la página del movimiento y dé la dirección. Mientras tanto, solo se nombra.
+- **Enlace al movimiento:** desde el 10 dic. 2026 la página del movimiento vive en el diario, en `/la-gran-colombia/`, y «Nuestra propuesta» la enlaza.
 - Las noticias siguen midiendo a todos con la misma vara. Si una noticia toca a alguien del diario, se dice.
+
+### La Gran Colombia: la página del movimiento (`/la-gran-colombia/`)
+
+Pedido del dueño (10 dic. 2026): la página del movimiento, con su diseño propio (la que cambia de color al bajar), dentro del diario y con acceso en la barra de arriba.
+
+- **Archivo:** `root/la-gran-colombia/index.html` y sus fotos. No usa las plantillas del diario. `build.py` la copia tal cual, le pasa la conexión pública de Supabase y la pone en el mapa del sitio.
+- **Nombre:** «movimiento ciudadano» (al dueño le gustó). Nunca «partido» mientras el Consejo Nacional Electoral no le dé personería jurídica.
+- **Lo dice arriba y en el pie:** es el movimiento de las dos personas que hacen el diario, y el diario sigue midiendo a todos con la misma vara.
+- **Sin datos personales:** el compromiso de firma y «Tu voz» se cuentan sin nombre, con la misma función de apoyos de «¿Cómo se arregla?» (`cast_vote` y `vote_counts`; elementos `lgc-compromiso` y `lgc-voz-q1-a` … `lgc-voz-q5-d`). No pedir nombres, celulares ni cédulas sin una política de datos con responsable y un canal de contacto propio del movimiento, y sin permiso del dueño.
+- **Condenados y casos:** solo sentencias comprobadas, con su fuente. Se quitaron el 10 dic. 2026, hasta verificarlos uno por uno: Iván Moreno, Otto Bula, Mario Castaño, Musa Besaile, Alejandro Lyons, Kiko Gómez, Gustavo Malo y Luis Gustavo Moreno. Olmedo López aceptó los cargos en mayo de 2026: poner su pena cuando se compruebe.
+- **Pendiente de verificar en esa página:** las cifras de «La justicia, en números» (4 % de sentencias, 93 % sin pasar de indagación, 20 casos prescritos al día, 44 de cada 100 absoluciones), la malla vial de Bogotá (22 % y $12 billones), los 67 niños muertos por desnutrición en La Guajira en 2023 y los sueldos de los parlamentos extranjeros.
+- **Francisco es español:** no puede formar parte del comité inscriptor, firmar ni financiar la campaña (Ley 1475 de 2011, artículo 27). Su papel en el movimiento, consultarlo con un abogado electoral.
 
 ### El reto y los indicadores
 
@@ -145,7 +157,7 @@ El diario y la página del movimiento comparten la misma mano (pedido del dueño
 - **Franjas de color** (`.scene` con `data-scene="gold|blue|night"`, en `templates/home.html`): el reto va en dorado, «¿Cómo se arregla?» en azul profundo y el contador del saqueo en azul noche. Van a todo el ancho y se encienden una sola vez, al llegar a ellas.
 - **Movimiento**: los bloques suben al aparecer, las cifras grandes cuentan hasta su valor y cada noticia lleva una barra de lectura con los colores de la bandera. Está al final de `static/app.js` y de `static/style.css`.
 - **Reglas**: sin librerías ni vídeos automáticos. Solo se anima lo que está más abajo de la pantalla; lo que ya se ve no se toca. Sin JavaScript, o si el lector pide menos movimiento, todo se ve completo y con su color. Las cifras terminan siempre en el texto exacto.
-- **La barra de accesos** (rehecha el 10 dic. 2026 porque el dueño la veía mejorable): en el móvil son tres casillas iguales, cada una con su icono: «¿Cómo se arregla?», «El reto» y «Secciones». Nada de mezclar un enlace suelto con un botón. «Secciones» abre un menú con el buscador, las secciones y los especiales. En pantallas de menos de 360 px el icono va encima del texto, y los tres siguen a la vista. En computador van los mismos dos accesos con icono, una raya y las secciones. Al cambiarla, medir que cada texto cabe en su casilla de 320 a 640 px.
+- **La barra de accesos** (decidida por el dueño el 10 dic. 2026): debajo del logo solo van dos casillas, «La Gran Colombia» (el movimiento ciudadano, con su sol, fondo azul noche y la raya tricolor) y «Secciones». «¿Cómo se arregla?» y «El reto» van dentro de «Secciones» (bloque «Especiales») y en sus franjas de la portada. En computador: el botón redondo «La Gran Colombia», una raya y las secciones. Al cambiarla, medir que cada texto cabe en su casilla de 320 a 640 px y que el texto del botón se lee en modo día y noche.
 - **La hora**: en la barra de arriba, debajo de la fecha, va la hora exacta de Colombia, con segundos. Va un poco separada de la fecha, para que no se vea pegada (pedido del dueño, 10 dic. 2026). En el móvil sale solo la hora.
 - **Actualizar**: al recargar sale arriba un aviso corto, «Actualizado · hora». En la app instalada, tirar hacia abajo desde arriba recarga la página con un indicador propio (en el navegador se deja el gesto del navegador).
 - **Campos donde el lector escribe** (comentarios, buscador, calculadoras): llevan siempre su propio color de texto. El 10 dic. 2026 no se veía lo que se escribía en un iPhone en modo oscuro con el diario en modo día: el teléfono ponía la letra blanca sobre el fondo blanco. El modo del diario manda (`color-scheme` va con el tema elegido). Probar los comentarios en las cuatro combinaciones: teléfono claro u oscuro, diario día o noche.

@@ -75,8 +75,7 @@
   {# La edición Internacional no tiene menú ni secciones: todas sus noticias van mezcladas en /internacional/ #}
   {% if ed != 'int' %}<nav class="mainnav" aria-label="Secciones">
     <div class="wrap nav-in">
-      <a href="/colombia/como-se-arregla/" class="navkey fixlink{{ ' on' if path == '/colombia/como-se-arregla/' else '' }}"><svg class="nk-i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg><span>¿Cómo se arregla?</span></a>
-      <a href="/reto/" class="navkey retolink{{ ' on' if path == '/reto/' else '' }}"><svg class="nk-i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><path d="M9.2 9.2a2.9 2.9 0 0 1 5.6 1c0 1.9-2.8 2.5-2.8 4"/><path d="M12 17.4h.01"/></svg><span>El reto</span></a>
+      <a href="/la-gran-colombia/" class="navkey lgclink" title="La Gran Colombia, movimiento ciudadano"><svg class="lgc-i" viewBox="0 0 100 100" aria-hidden="true"><path d="M32 57 A18 18 0 0 1 68 57 Z" fill="#F2C230"/><g fill="#F2C230"><circle cx="27.1" cy="45.8" r="2.6"/><circle cx="35.7" cy="35.9" r="2.6"/><circle cx="50" cy="31.5" r="2.6"/><circle cx="64.3" cy="35.9" r="2.6"/><circle cx="72.9" cy="45.8" r="2.6"/></g><line x1="22" y1="63" x2="78" y2="63" stroke="#6E93F0" stroke-width="4" stroke-linecap="round"/><line x1="22" y1="71" x2="78" y2="71" stroke="#E2313F" stroke-width="4" stroke-linecap="round"/></svg><span>La Gran Colombia</span></a>
       <span class="nav-sep" aria-hidden="true"></span>
       {% for s in nav_co %}<a href="{{ s.url }}" class="navsec{{ ' on' if (nav_on == s.slug or path.startswith(s.url)) and path != '/colombia/como-se-arregla/' else '' }}{{ ' co' if s.slug == 'colombia' else '' }}">{{ s.name }}</a>{% endfor %}
       <details class="navmore">
@@ -86,9 +85,11 @@
           <p class="np-h">Secciones</p>
           {% for s in nav_co %}<a href="{{ s.url }}" class="{{ 'on' if (nav_on == s.slug or path.startswith(s.url)) and path != '/colombia/como-se-arregla/' else '' }}">{{ s.name }}</a>{% endfor %}
           <p class="np-h">Especiales</p>
+          <a href="/colombia/como-se-arregla/" class="{{ 'on' if path == '/colombia/como-se-arregla/' else '' }}">¿Cómo se arregla?</a>
+          <a href="/reto/" class="{{ 'on' if path == '/reto/' else '' }}">El reto</a>
           <a href="/ultima-hora/" class="{{ 'on' if path == '/ultima-hora/' else '' }}">Minuto a minuto</a>
           <a href="/colombia/memoria/" class="{{ 'on' if path == '/colombia/memoria/' else '' }}">Memoria del saqueo</a>
-          <a href="/nuestra-propuesta/" class="{{ 'on' if path == '/nuestra-propuesta/' else '' }}">Nuestra propuesta</a>
+          <a href="/la-gran-colombia/">La Gran Colombia</a>
           <a href="/quienes-somos/" class="{{ 'on' if path == '/quienes-somos/' else '' }}">Quiénes somos</a>
           <a class="wide" href="/internacional/">Ir a la edición Internacional →</a>
         </div>

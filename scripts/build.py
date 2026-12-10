@@ -279,7 +279,18 @@ def main():
     os.makedirs(OUT)
     shutil.copytree(os.path.join(ROOT, "static"), os.path.join(OUT, "static"))
     for f in glob.glob(os.path.join(ROOT, "root", "*")):
-        shutil.copy(f, OUT)
+        if os.path.isdir(f):
+            shutil.copytree(f, os.path.join(OUT, os.path.basename(f)))
+        else:
+            shutil.copy(f, OUT)
+    # La página del movimiento (root/la-gran-colombia/) tiene diseño propio: solo se le pasa la
+    # conexión pública de Supabase para contar compromisos y respuestas, sin datos personales.
+    lgc = os.path.join(OUT, "la-gran-colombia", "index.html")
+    if os.path.exists(lgc):
+        t = open(lgc, encoding="utf-8").read()
+        sbp = {k: v for k, v in cfg.get("supabase", {}).items() if k in ("url", "anon_key")}
+        t = t.replace("/*BLANC_SB*/{}", json.dumps(sbp))
+        open(lgc, "w", encoding="utf-8").write(t)
 
     articles = load_articles()
     # Fotos (las descarga scripts/photos.py en GitHub Actions)
@@ -529,7 +540,7 @@ def main():
     make_og({"title": cfg["tagline"]}, fonts_dir, os.path.join(OUT, "og", f"blanc-v{OG_V}.png"), generic=True)
 
     # Sitemaps
-    urls = [("/", now), ("/colombia/", now), ("/ultima-hora/", now), ("/reto/", now)] + [(f"/{slug}/", now) for slug in secciones_co]
+    urls = [("/", now), ("/colombia/", now), ("/ultima-hora/", now), ("/reto/", now), ("/la-gran-colombia/", now)] + [(f"/{slug}/", now) for slug in secciones_co]
     urls += [(u, now) for u in extra_urls]
     urls += [(f"/tema/{t}/", max(a["updated"] for a in arts)) for t, arts in by_tema.items()]
     urls += [(a["url"], a["updated"]) for a in articles] + [(p["url"], None) for p in pages]
