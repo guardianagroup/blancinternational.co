@@ -351,7 +351,7 @@
         "n": "63 de cada 100",
         "l": "hogares de La Guajira no tienen energía suficiente o de calidad (Promigas, 2024)"
       },
-      "problema": "En la costa Caribe se gasta mucha más luz por el calor. El kilovatio de Air-e subió 27 % en un año y pasó de $1.000 en noviembre de 2026. La empresa está intervenida y debe $6 billones, según el Gobierno. Para los subsidios de luz y gas de 2027 hacen falta unos $6 billones, y el proyecto de presupuesto traía $1,4 billones. Un dato que sorprende: el kilovatio de la Costa hoy vale casi lo mismo que el de Bogotá. Lo que pesa es cuánto se consume.",
+      "problema": "En la costa Caribe se gasta mucha más luz por el calor. El kilovatio de Air-e pasó de $796 a $936 entre junio y noviembre de 2026, y pasa de $1.000 en las facturas de diciembre. La empresa está intervenida y debe $6 billones, según el Gobierno. Para los subsidios de luz y gas de 2027 hacen falta unos $6 billones, y el proyecto de presupuesto traía $1,4 billones. Un dato que sorprende: el kilovatio de la Costa hoy vale casi lo mismo que el de Bogotá. Lo que pesa es cuánto se consume.",
       "modelos": [
         {
           "lugar": "Brasil",
@@ -369,7 +369,7 @@
           "resultado": "La factura bajó en promedio 56 %, según el Ministerio de Energía."
         }
       ],
-      "colombia": "Colombia tiene sol y viento de sobra, pero en julio de 2026 no había ni un megavatio de energía eólica funcionando, según el operador del sistema. Los parques de La Guajira están frenados y la línea para sacar esa energía se aplazó a 2027. Colombia Solar había llegado a poco más de 1.000 familias en 2025.",
+      "colombia": "Colombia tiene sol y brisa de sobra, pero en julio de 2026 no había ni un megavatio de energía eólica en operación, según el operador del sistema. La línea para sacar esa energía de La Guajira se aplazó a abril de 2027, y los primeros parques llegarían en 2028 y 2029. Colombia Solar había llegado a poco más de 1.000 familias en 2025.",
       "ojo": "El dato de Barranquilla es del propio ministerio, de las primeras facturas y sin revisión independiente: no alcanza para prometer media factura a todo el mundo. En Australia, el costo inicial deja por fuera a los hogares con menos plata. En Uruguay, que produce el 98 % de su luz con fuentes renovables, la cuenta de los hogares bajó 14 %, según un estudio pagado por las empresas del sector: lejos de la mitad.",
       "cambio": "Que el descuento de la luz llegue según el ingreso del hogar, y que las familias pobres de tierra caliente tengan paneles solares con crédito barato.",
       "fuentes": [
@@ -416,7 +416,19 @@
         [
           "Ámbito, cuánto bajó la tarifa en Uruguay",
           "https://www.ambito.com/uruguay/inversiones-energias-renovables-bajaron-un-50-los-costos-la-demanda-electrica-los-ultimos-anos-n6166510"
+        ],
+        [
+          "La República, el kilovatio de Air-e sube a $936",
+          "https://www.larepublica.co/economia/air-e-advirtio-que-el-kilovatio-hora-subio-a-936-por-medidas-ante-el-nino-4512843"
+        ],
+        [
+          "Portafolio, el aumento de $76 en las facturas de diciembre",
+          "https://www.portafolio.co/energia/air-e-aclara-aumento-en-recibos-de-luz-de-diciembre-sera-de-76-por-kwh-y-no-de-1-000-como-se-dijo-506911"
         ]
+      ],
+      "nota_blanc": [
+        "La brisa de La Guajira: la línea al 90 % y ni un parque listo",
+        "/economia/energia-eolica-la-guajira-colectora-parques-factura-luz/"
       ]
     },
     {
