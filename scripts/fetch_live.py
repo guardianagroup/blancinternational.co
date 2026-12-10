@@ -79,10 +79,26 @@ def parse_date(s):
         return None
 
 
+# Emojis y símbolos decorativos (🔴, 🔭, ▶…) y etiquetas sueltas al principio (#Noti90).
+EMOJI = re.compile("[\U0001F000-\U0001FAFF\u2600-\u27BF\u2B00-\u2BFF\uFE0F\u200D\u20E3]+")
+REDES = {"facebook", "instagram", "tiktok", "youtube", "twitter", "x", "threads", "linkedin", "whatsapp", "telegram"}
+REDES_DOM = ("facebook.com", "instagram.com", "tiktok.com", "youtube.com", "twitter.com", "x.com", "threads.net", "linkedin.com", "t.me", "whatsapp.com")
+
+
+def es_red_social(source, url=""):
+    if (source or "").strip().lower() in REDES:
+        return True
+    dom = urllib.parse.urlparse(url or "").netloc.lower().removeprefix("www.").removeprefix("m.")
+    return any(dom == d or dom.endswith("." + d) for d in REDES_DOM)
+
+
 def clean_title(t):
     t = html.unescape(re.sub(r"<[^>]+>", "", t or "")).strip()
+    t = EMOJI.sub(" ", t)
+    t = re.sub(r"([/|_*=#~-])\1{2,}", " ", t)      # //////, ||||, ____…
+    t = re.sub(r"^(?:#\w+\s+)+", "", t.strip())   # #Noti90 al principio
     t = re.sub(r"\s+", " ", t)
-    return t
+    return t.strip(" -–—|:·")
 
 
 def parse_feed(raw, feed):
@@ -90,7 +106,7 @@ def parse_feed(raw, feed):
     root = ET.fromstring(raw)
     nodes = [n for n in root.iter() if strip_ns(n.tag) in ("item", "entry")]
     for n in nodes:
-        title = link = date = src = ""
+        title = link = date = src = srcurl = ""
         for c in n:
             tag = strip_ns(c.tag)
             if tag == "title":
@@ -101,9 +117,12 @@ def parse_feed(raw, feed):
                 date = text(c)
             elif tag == "source":
                 src = text(c)
+                srcurl = c.get("url") or ""
         title = clean_title(title)
         if not title or not link:
             continue
+        if es_red_social(src, srcurl):
+            continue  # el minuto a minuto es de medios, no de publicaciones de redes sociales
         source = feed["source"]
         # Google Noticias: "Titular - Medio"
         if "news.google.com" in feed["url"]:
@@ -186,6 +205,12 @@ def fetch_feeds(cfg):
     now = datetime.now(timezone.utc)
     seen = {}
     for it in items + prev:
+        # También se limpian los guardados: fuera publicaciones de redes sociales y adornos del titular
+        if es_red_social(it.get("source", "")):
+            continue
+        it["title"] = clean_title(it.get("title", ""))
+        if not it["title"]:
+            continue
         k = norm_key(it["title"])
         if k in seen:
             continue

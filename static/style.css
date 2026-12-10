@@ -708,7 +708,7 @@ html[data-theme="dark"] .fix-ojo,html[data-theme="dark"] .fix-status,html[data-t
 .scene .reto-head p,.scene .fixband-head p{font-size:16.5px}
 .scene .counter .big{font-size:clamp(44px,6.4vw,76px);letter-spacing:-.5px}
 .scene .counter p{font-size:16.5px}
-.scene.lighting,.scene.lighting *,.scene.lighting *::before,.scene.lighting *::after{transition-property:background-color,color,border-color,opacity,transform !important;transition-duration:1s,1s,1s,.75s,.75s !important;transition-timing-function:var(--ease) !important}
+.scene.lighting,.scene.lighting *,.scene.lighting *::before,.scene.lighting *::after{transition-property:background-color,color,border-color,opacity,transform !important;transition-duration:1s,1s,1s,.75s,.75s !important;transition-timing-function:var(--ease),steps(2,jump-none),var(--ease),var(--ease),var(--ease) !important}
 /* Dorado: el reto */
 html:not(.fx) .scene[data-scene="gold"],.scene[data-scene="gold"].lit{--paper:#f2c230;--card:#fff;--soft:rgba(255,255,255,.5);--ink:#0a0f1e;--ink2:rgba(10,15,30,.88);--muted:rgba(10,15,30,.74);--rule:rgba(10,15,30,.2);--red:#a8101c;--red2:#a8101c;--green:#0a5a36;background:#f2c230;color:#0a0f1e}
 /* Azul profundo: ¿Cómo se arregla? */
@@ -894,3 +894,9 @@ html.fx .body>h2.words.wv::after{transform:none}
 .of-more[hidden]{display:none}
 .c-legal{margin:10px 0 0;font-size:13px;line-height:1.45;color:var(--muted)}
 .c-legal a{color:var(--muted)}
+/* Menú «Compartir»: el punto de X se ve también de noche */
+html[data-theme="dark"] .share-menu i[style*="#111"]{background:#f6f1e7 !important;box-shadow:0 0 0 1px rgba(255,255,255,.35)}
+@media (prefers-color-scheme:dark){html:not([data-theme="light"]) .share-menu i[style*="#111"]{background:#f6f1e7 !important;box-shadow:0 0 0 1px rgba(255,255,255,.35)}}
+/* Enlace del contador del saqueo: se lee sobre la franja oscura */
+.counter .note a{color:inherit;text-decoration:underline;text-underline-offset:3px;font-weight:700}
+.scene[data-scene="night"] .counter .note a,.scene[data-scene="night"].lit .counter .note a{color:#f2c230}
