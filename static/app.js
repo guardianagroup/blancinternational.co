@@ -485,7 +485,9 @@ document.addEventListener("keydown", function (e) {
 
   /* 2) Los bloques suben suavemente al aparecer. Solo se preparan los que están más abajo de la pantalla:
         lo que ya se ve no se toca nunca. Al terminar se quitan las clases y todo queda como antes. */
-  var SEL = ".sec-head,.grid>.card,.headlines>li,.sab,.fixcard,.fixband-head,.reto-head,.reto-list>li,.counter>div,.ed-switch,.art .box,.art-cover,.simple li,.art-photo,.glos,.share-end";
+  var SEL = ".sec-head,.grid>.card,.headlines>li,.sab,.fixcard,.fixband-head,.reto-head,.reto-list>li,.counter>div,.ed-switch,.art .box,.art-cover,.simple li,.art-photo,.glos,.share-end," +
+            /* Como en la página de La Gran Colombia: el texto de las noticias y de las páginas aparece a medida que se baja */
+            ".body>p,.body>h3,.body>ul,.body>ol,.body>table,.body>.table-wrap,.body>figure,.body>blockquote,.body>hr,.adivina,.comments,.sources,.related>li";
   var io = new IntersectionObserver(function (es) {
     es.forEach(function (e) {
       if (!e.isIntersecting) return;
@@ -497,10 +499,42 @@ document.addEventListener("keydown", function (e) {
   [].forEach.call(document.querySelectorAll(SEL), function (el) {
     var r = el.getBoundingClientRect();
     if (r.top < H || !r.width) return;
-    var i = 0, p = el.previousElementSibling;
-    while (p) { i++; p = p.previousElementSibling; }
-    if (i % 4) el.style.transitionDelay = (i % 4) * 70 + "ms";
+    /* El texto corrido entra sin esperas (se lee de corrido); las tarjetas, en escalera */
+    if (!(el.parentNode && el.parentNode.classList && el.parentNode.classList.contains("body"))) {
+      var i = 0, p = el.previousElementSibling;
+      while (p) { i++; p = p.previousElementSibling; }
+      if (i % 4) el.style.transitionDelay = (i % 4) * 70 + "ms";
+    }
     el.classList.add("rv"); io.observe(el);
+  });
+
+  /* 2b) Los títulos grandes entran palabra por palabra, como en la página del movimiento */
+  var wio = new IntersectionObserver(function (es) {
+    es.forEach(function (e) {
+      if (!e.isIntersecting) return;
+      var el = e.target; wio.unobserve(el); el.classList.add("wv");
+      setTimeout(function () { el.classList.add("done"); }, 2200);
+    });
+  }, { rootMargin: "0px 0px -12% 0px", threshold: 0.2 });
+  [].forEach.call(document.querySelectorAll(".scene h2,.sec-head h2,.body>h2"), function (el) {
+    var r = el.getBoundingClientRect();
+    if (r.top < H || !r.width || el.querySelector("svg,img,input,button")) return;
+    var n = 0;
+    (function wrap(node) {
+      [].slice.call(node.childNodes).forEach(function (c) {
+        if (c.nodeType === 3) {
+          var parts = c.nodeValue.split(/(\s+)/), frag = document.createDocumentFragment();
+          parts.forEach(function (t) {
+            if (!t) return;
+            if (/^\s+$/.test(t)) { frag.appendChild(document.createTextNode(t)); return; }
+            var w = document.createElement("span"); w.className = "w"; w.textContent = t;
+            w.style.transitionDelay = Math.min(n++, 14) * 55 + "ms"; frag.appendChild(w);
+          });
+          node.replaceChild(frag, c);
+        } else if (c.nodeType === 1) wrap(c);
+      });
+    })(el);
+    if (n) { el.classList.add("words"); wio.observe(el); }
   });
 
   /* 3) Cifras que cuentan hasta su valor, una sola vez. Al terminar queda el texto original, exacto. */

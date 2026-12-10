@@ -752,6 +752,20 @@ html:not(.fx) .scene[data-scene="blue"] .btn:hover,.scene[data-scene="blue"].lit
 /* Los bloques suben suavemente al aparecer (solo con JavaScript y solo lo que está más abajo de la pantalla) */
 html.fx .rv{opacity:0;transform:translateY(16px);transition:opacity .75s var(--ease),transform .75s var(--ease)}
 html.fx .rv.in{opacity:1;transform:none}
+/* El texto corrido sube menos y más rápido, para leer sin esperar */
+html.fx .body>.rv{transform:translateY(10px);transition-duration:.55s}
+/* Las fotos entran con un leve acercamiento */
+html.fx .art-photo.rv img{transform:scale(1.045);transition:transform 1.4s var(--ease)}
+html.fx .art-photo.rv.in img{transform:none}
+/* Títulos que entran palabra por palabra */
+html.fx .words .w{display:inline-block;opacity:0;transform:translateY(.45em);transition:opacity .6s var(--ease),transform .7s var(--ease)}
+html.fx .words.wv .w{opacity:1;transform:none}
+html.fx .words.done .w{transition:none}
+/* Una raya dorada se dibuja bajo cada subtítulo de las noticias */
+.body>h2::after{content:"";display:block;width:44px;height:3px;margin-top:12px;border-radius:2px;background:#f2c230;transform-origin:0 50%}
+html.fx .body>h2.words::after{transform:scaleX(0);transition:transform .9s .25s var(--ease)}
+html.fx .body>h2.words.wv::after{transform:none}
+@media print{html.fx .words .w{opacity:1 !important;transform:none !important}}
 @media print{html.fx .rv{opacity:1 !important;transform:none !important}.readbar{display:none}}
 
 /* La noticia principal entra con suavidad (solo CSS: si algo falla, se ve igual) */
