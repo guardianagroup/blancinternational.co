@@ -1938,7 +1938,7 @@ function sbCall(fn, body){
 }
 let DEV = null; try { DEV = localStorage.getItem('blanc_dev'); } catch(e){}
 if (!/^[a-z0-9]{16,40}$/.test(DEV || '')) { DEV = (Date.now().toString(36) + Math.random().toString(36).slice(2) + Math.random().toString(36).slice(2)).slice(0, 28); try { localStorage.setItem('blanc_dev', DEV); } catch(e){} }
-const castVote = id => sbOn ? sbCall('cast_vote', { p_item: id, p_device: DEV }) : Promise.reject(new Error('off'));
+const castVote = (id, sure) => sbOn ? sbCall('cast_vote', sure ? { p_item: id, p_device: DEV, p_confirm: true } : { p_item: id, p_device: DEV }) : Promise.reject(new Error('off'));
 let countsP = null;
 const getCounts = (fresh) => { if (!sbOn) return Promise.resolve(null); if (!countsP || fresh) countsP = sbCall('vote_counts', {}).then(rows => { const c = {}; (rows || []).forEach(r => { c[r.item] = +r.n || 0; }); return c; }).catch(() => null); return countsP; };
 
@@ -1962,16 +1962,23 @@ if (pledged) showThanks(true);
 if (location.hash === '#firma' && !pledged) setTimeout(() => { const pb = $('#pledgeBtn'); if (pb) pb.classList.add('nudge'); }, 900);
 $('#pledgeBtn').addEventListener('click', async () => {
   const btn = $('#pledgeBtn'), note = $('#pledgeNote');
+  const sure = btn.dataset.sure === '1';
   btn.disabled = true; btn.textContent = 'Contando…'; note.style.display = 'none';
   try {
-    const n = await castVote(PLEDGE);
+    const n = await castVote(PLEDGE, sure);
     paintGoal(+n || 0);
     try { localStorage.setItem('lgc_compromiso', '1'); } catch(e){}
     showThanks(false);
     $('#success').scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'center' });
   } catch(e) {
-    btn.disabled = false; btn.textContent = 'Me comprometo a firmar';
-    note.textContent = /rapido/i.test(String(e)) ? 'Hay demasiados compromisos seguidos desde esta conexión. Inténtalo más tarde.' : 'No se pudo contar ahora. Revisa tu conexión e inténtalo de nuevo.';
+    btn.disabled = false;
+    if (/repetido/i.test(String(e))) {
+      btn.dataset.sure = '1'; btn.textContent = 'Soy otra persona: contar el mío';
+      note.innerHTML = 'Desde esta conexión ya se contó hoy un compromiso en un teléfono como el tuyo. Si fuiste tú (en Safari, en la app o desde WhatsApp), <b>ya estás contado</b>: no hace falta más. Si eres otra persona, toca el botón.';
+    } else {
+      btn.textContent = sure ? 'Soy otra persona: contar el mío' : 'Me comprometo a firmar';
+      note.textContent = /rapido/i.test(String(e)) ? 'Hay demasiados compromisos seguidos desde esta conexión. Inténtalo más tarde.' : 'No se pudo contar ahora. Revisa tu conexión e inténtalo de nuevo.';
+    }
     note.style.display = 'block';
   }
 });
@@ -2187,5 +2194,6 @@ onScroll();
 .proj-big:hover,.proj-big:focus-visible{transform:translateY(-2px);box-shadow:0 16px 40px rgba(242,194,48,.38)}
 @media (max-width:560px){.proj-big{padding:16px 18px}.proj-big b{font-size:21px}}
 </style>
+<style>.pledge .micro button{appearance:none;-webkit-appearance:none;background:none;border:0;padding:0;margin:0;font:inherit;color:inherit;text-decoration:underline;text-underline-offset:3px;cursor:pointer}</style>
 </body>
 </html>
