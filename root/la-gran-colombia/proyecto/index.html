@@ -1,0 +1,495 @@
+<!DOCTYPE html>
+<html lang="es-CO" data-scene="night">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Nuestro proyecto · La Gran Colombia</title>
+<meta name="description" content="El proyecto de La Gran Colombia para el país, área por área: seguridad y cocaína, luz y gasolina, educación, salud, gota a gota, corrupción, justicia y cómo se paga. Con datos, con lo que funcionó en otros países y sin promesas falsas.">
+<meta name="theme-color" content="#0A0F1E">
+<meta property="og:title" content="Nuestro proyecto · La Gran Colombia">
+<meta property="og:description" content="El proyecto de La Gran Colombia para el país, área por área: seguridad y cocaína, luz y gasolina, educación, salud, gota a gota, corrupción, justicia y cómo se paga. Con datos, con lo que funcionó en otros países y sin promesas falsas.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://blancinternational.co/la-gran-colombia/proyecto/">
+<meta property="og:site_name" content="Blanc International">
+<link rel="canonical" href="https://blancinternational.co/la-gran-colombia/proyecto/">
+<link rel="icon" href="/static/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400..700&family=Instrument+Sans:wght@400..700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#0A0F1E;--paper:#fff;--gold:#F2C230;--blue:#2B57C8;--blue-deep:#0F2250;--red:#E2313F;
+--display:"Fraunces",Georgia,"Times New Roman",serif;--sans:"Instrument Sans",-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+--ease:cubic-bezier(.22,.61,.18,1);--gutter:22px;--sat:env(safe-area-inset-top,0px)}
+html[data-scene="night"]{--bg:#0A0F1E;--fg:#F6F1E7;--fg2:rgba(246,241,231,.86);--fg3:rgba(246,241,231,.66);--line:rgba(246,241,231,.16);--card:rgba(255,255,255,.055);--accent:#F2C230;--btn-bg:#F2C230;--btn-fg:#0A0F1E;--ojo:#FF6B74}
+html[data-scene="blue"]{--bg:#0F2250;--fg:#F6F1E7;--fg2:rgba(246,241,231,.88);--fg3:rgba(246,241,231,.7);--line:rgba(246,241,231,.18);--card:rgba(255,255,255,.07);--accent:#F2C230;--btn-bg:#F2C230;--btn-fg:#0A0F1E;--ojo:#FF8A92}
+html[data-scene="gold"]{--bg:#F2C230;--fg:#0A0F1E;--fg2:rgba(10,15,30,.86);--fg3:rgba(10,15,30,.72);--line:rgba(10,15,30,.2);--card:rgba(10,15,30,.07);--accent:#0A0F1E;--btn-bg:#0A0F1E;--btn-fg:#F2C230;--ojo:#8A0F19}
+html[data-scene="white"]{--bg:#fff;--fg:#0A0F1E;--fg2:rgba(10,15,30,.84);--fg3:rgba(10,15,30,.66);--line:rgba(10,15,30,.13);--card:#F2F3F7;--accent:#8A6500;--btn-bg:#0A0F1E;--btn-fg:#fff;--ojo:#B50D19}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;background:var(--bg)}
+body{margin:0;font-family:var(--sans);font-size:18.5px;line-height:1.55;color:var(--fg);background:var(--bg);-webkit-font-smoothing:antialiased;overflow-x:hidden;transition:color .8s var(--ease),background-color .8s var(--ease)}
+a{color:inherit}
+h1,h2,h3,h4{font-family:var(--display);font-weight:500;margin:0;letter-spacing:-.015em;text-wrap:balance}
+h1{font-size:clamp(46px,12vw,88px);line-height:.98}
+h2{font-size:clamp(34px,8.6vw,56px);line-height:1.03}
+p{margin:0}
+.num{font-variant-numeric:tabular-nums lining-nums}
+.wrap{max-width:820px;margin:0 auto;padding:0 var(--gutter)}
+.back{position:relative;z-index:5;display:flex;justify-content:space-between;align-items:center;gap:12px;padding:calc(8px + var(--sat)) var(--gutter) 8px;font:600 13px/1.25 var(--sans);background:#0A0F1E;color:rgba(255,255,255,.8);border-bottom:1px solid rgba(255,255,255,.08)}
+.back a{color:#fff;text-decoration:none;padding:8px 10px;margin:0 -10px;border-radius:999px}
+.back a:hover{background:rgba(255,255,255,.08)}
+.hero{min-height:88vh;display:flex;align-items:center;padding:56px 0 64px}
+.sun{width:92px;height:92px;margin:0 0 18px -8px}
+.kicker{font:700 13px/1.2 var(--sans);letter-spacing:.2em;text-transform:uppercase;color:var(--accent);margin-bottom:18px}
+.lede{font-size:clamp(19px,4.8vw,23px);line-height:1.45;color:var(--fg2);margin-top:16px;max-width:36ch}
+.hero .lede{max-width:30ch}
+.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 24px;border-radius:999px;font:700 17px/1 var(--sans);text-decoration:none;background:var(--btn-bg);color:var(--btn-fg);border:2px solid var(--btn-bg)}
+.btn.ghost{background:transparent;color:var(--fg);border-color:var(--line)}
+.note{margin-top:26px;font-size:14.5px;color:var(--fg3)}
+.rules{padding:72px 0}
+.rgrid{display:grid;grid-template-columns:1fr;gap:14px;margin-top:26px}
+.rule{background:var(--card);border-radius:16px;padding:20px 20px 22px}
+.rule b{display:block;font-family:var(--display);font-size:23px;line-height:1.15;font-weight:600;margin-bottom:6px}
+.rule span{color:var(--fg2);font-size:17px}
+.idx{padding:64px 0}
+.chips{display:grid;grid-template-columns:1fr;gap:10px;margin-top:24px}
+.chips a{display:flex;align-items:center;gap:14px;padding:14px 16px;border-radius:14px;background:var(--card);text-decoration:none;font-weight:700;font-size:18px;border:1px solid var(--line)}
+.chips a:hover{border-color:var(--accent)}
+.chips a span{font:600 14px/1 var(--sans);color:var(--accent);min-width:26px}
+.area{padding:84px 0 76px}
+.part{font:700 13px/1.3 var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--accent);margin-bottom:14px;display:flex;align-items:center;gap:10px}
+.nro{display:inline-flex;align-items:center;justify-content:center;min-width:40px;height:30px;padding:0 8px;border-radius:999px;border:1.5px solid currentColor;letter-spacing:.04em}
+.lab{font:700 13px/1.3 var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--fg3);margin:44px 0 14px}
+.facts{display:grid;grid-template-columns:1fr;gap:12px}
+.fact{background:var(--card);border-radius:16px;padding:18px 18px 20px;border-left:4px solid var(--accent)}
+.fact b{display:block;font-family:var(--display);font-weight:600;font-size:clamp(30px,8vw,42px);line-height:1.05;margin-bottom:6px}
+.fact span{color:var(--fg2);font-size:17px}
+.todo{margin:0;padding:0;list-style:none;counter-reset:t}
+.todo li{position:relative;padding:14px 0 14px 46px;border-top:1px solid var(--line)}
+.todo li:last-child{border-bottom:1px solid var(--line)}
+.todo li::before{counter-increment:t;content:counter(t);position:absolute;left:0;top:13px;width:30px;height:30px;border-radius:50%;background:var(--btn-bg);color:var(--btn-fg);font:700 15px/30px var(--sans);text-align:center}
+.todo.plain li::before{content:"";width:12px;height:12px;top:22px;left:9px;border-radius:3px;background:var(--accent)}
+.todo b{font-weight:700}
+.models{display:grid;grid-template-columns:1fr;gap:12px}
+.model{background:var(--card);border-radius:16px;padding:18px 18px 16px;border:1px solid var(--line)}
+.model h4{font-family:var(--sans);font-size:16px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--accent);margin-bottom:8px}
+.model p{color:var(--fg2);font-size:17px}
+.model p.res{color:var(--fg);font-weight:700;margin-top:8px}
+.two{display:grid;grid-template-columns:1fr;gap:0 28px}
+.two p{color:var(--fg2)}
+.wrap>p.rv+p.rv{margin-top:14px}
+.ojo{margin-top:40px;border-radius:16px;padding:20px 20px 18px;background:var(--card);border-left:5px solid var(--ojo)}
+.ojo h3{font-family:var(--sans);font-weight:800;font-size:15px;letter-spacing:.18em;text-transform:uppercase;color:var(--ojo);margin-bottom:8px}
+.ojo ul{margin:0;padding-left:20px}
+.ojo li{margin:8px 0;color:var(--fg2)}
+a.src{font:600 13.5px/1 var(--sans);color:var(--fg3);text-decoration:underline;text-underline-offset:3px;white-space:nowrap}
+a.src:hover{color:var(--accent)}
+.steps{margin:0;padding:0;list-style:none;counter-reset:s}
+.steps li{position:relative;padding:12px 0 18px 54px}
+.steps li::before{counter-increment:s;content:counter(s);position:absolute;left:0;top:8px;width:38px;height:38px;border-radius:50%;border:2px solid var(--accent);color:var(--accent);font:800 17px/34px var(--sans);text-align:center}
+.steps li::after{content:"";position:absolute;left:18px;top:50px;bottom:-4px;width:2px;background:var(--line)}
+.steps li:last-child::after{display:none}
+.road{margin:28px 0 0;padding:0;list-style:none}
+.road li{position:relative;padding:0 0 26px 30px;border-left:3px solid var(--fg);margin-left:8px}
+.road li::before{content:"";position:absolute;left:-11px;top:2px;width:19px;height:19px;border-radius:50%;background:var(--fg);box-shadow:0 0 0 4px var(--bg)}
+.road li:last-child{border-left-color:transparent}
+.when{display:block;font:800 14px/1.3 var(--sans);letter-spacing:.12em;text-transform:uppercase;margin-bottom:6px}
+.road b{font-weight:800}
+.needs{display:grid;grid-template-columns:1fr;gap:12px;margin-top:28px}
+.need{display:flex;flex-direction:column;gap:6px;text-align:left;font:inherit;color:inherit;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px;text-decoration:none;cursor:pointer}
+.need b{font-family:var(--display);font-size:25px;font-weight:600}
+.need span{color:var(--fg2);font-size:17px}
+.need i{font-style:normal;font-weight:800;color:var(--accent);margin-top:6px}
+a.need:hover,button.need:hover{border-color:var(--accent)}
+footer{padding:56px 0 calc(70px + env(safe-area-inset-bottom,0px));font-size:15.5px;color:var(--fg2)}
+footer p{margin:10px 0}
+footer a{color:var(--fg)}
+.toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,20px);opacity:0;background:#0A0F1E;color:#fff;padding:12px 18px;border-radius:999px;font-weight:700;font-size:15px;transition:.3s;z-index:20;pointer-events:none}
+.toast.on{opacity:1;transform:translate(-50%,0)}
+.sheet{position:fixed;inset:auto 0 0 0;z-index:30;background:#fff;color:#0A0F1E;border-radius:20px 20px 0 0;padding:18px 18px calc(18px + env(safe-area-inset-bottom,0px));box-shadow:0 -10px 40px rgba(0,0,0,.25);display:none}
+.sheet.on{display:block}
+.sheet h3{font-family:var(--sans);font-size:17px;font-weight:800;margin:0 0 10px}
+.sheet .opts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.sheet .opts a,.sheet .opts button{display:flex;align-items:center;justify-content:center;min-height:48px;border-radius:12px;background:#F2F3F7;border:0;font:700 15.5px/1.1 var(--sans);color:#0A0F1E;text-decoration:none;cursor:pointer}
+.sheet .x{margin-top:10px;width:100%;min-height:46px;border:0;border-radius:12px;background:#0A0F1E;color:#fff;font:700 15.5px var(--sans);cursor:pointer}
+@media (min-width:720px){
+  :root{--gutter:32px}
+  .rgrid{grid-template-columns:1fr 1fr}
+  .chips{grid-template-columns:1fr 1fr}
+  .facts{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .models{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .two{grid-template-columns:1fr 1fr}
+  .needs{grid-template-columns:1fr 1fr}
+  .sheet{left:50%;right:auto;bottom:24px;width:420px;transform:translateX(-50%);border-radius:20px}
+}
+html.fx .rv{opacity:0;transform:translateY(14px);transition:opacity .6s var(--ease),transform .6s var(--ease)}
+html.fx .rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}body{transition:none}}
+@media print{.back,.actions,.needs,.sheet,.toast{display:none}html,body{background:#fff;color:#000}}
+</style>
+<script type="speculationrules">{"prerender":[{"where":{"href_matches":"/*"},"eagerness":"moderate"}]}</script>
+</head>
+<body>
+<nav class="back" aria-label="Volver"><a href="/la-gran-colombia/">← La Gran Colombia</a><a href="/">Blanc International</a></nav>
+
+<section class="hero" id="inicio" data-scene="night">
+  <div class="wrap">
+    <svg class="sun" viewBox="0 0 100 100" aria-hidden="true"><path d="M32 57 A18 18 0 0 1 68 57 Z" fill="#F2C230"/><g fill="#F2C230"><circle cx="27.1" cy="45.8" r="2.3"/><circle cx="35.7" cy="35.9" r="2.3"/><circle cx="50.0" cy="31.5" r="2.3"/><circle cx="64.3" cy="35.9" r="2.3"/><circle cx="72.9" cy="45.8" r="2.3"/></g><line x1="22" y1="62" x2="78" y2="62" stroke="#2B57C8" stroke-width="3" stroke-linecap="round"/><line x1="22" y1="69" x2="78" y2="69" stroke="#E2313F" stroke-width="3" stroke-linecap="round"/></svg>
+    <p class="kicker">La Gran Colombia · Nuestro proyecto</p>
+    <h1>Colombia, de raíz.</h1>
+    <p class="lede">Esto es lo que vamos a hacer, área por área. Con las cifras de hoy, con lo que ya funcionó en otros países y con lo que todavía no sabemos.</p>
+    <div class="actions">
+      <a class="btn" href="#areas">Ver las áreas</a>
+      <a class="btn ghost" href="#camino">Cómo vamos a llegar</a>
+    </div>
+    <p class="note">Es la propuesta de un movimiento ciudadano, no una noticia. Página actualizada el 10 de diciembre de 2026.</p>
+  </div>
+</section>
+
+<section class="rules" data-scene="white">
+  <div class="wrap">
+    <p class="part rv">Antes de empezar</p>
+    <h2 class="rv">Cuatro reglas que no se negocian</h2>
+    <div class="rgrid">
+      <div class="rule rv"><b>Solo lo que funcionó y se midió.</b><span>Cada idea viene de un país o una ciudad donde dio resultado, con cifras de antes y de después.</span></div>
+      <div class="rule rv"><b>Cada cifra, con su fuente.</b><span>Toca cualquier «fuente» y compruébalo tú mismo.</span></div>
+      <div class="rule rv"><b>Cada área lleva su «Ojo».</b><span>Lo que salió mal en otros lugares, lo que cuesta y lo que no sabemos.</span></div>
+      <div class="rule rv"><b>Dentro de la ley y con el voto de la gente.</b><span>Nada se impone. Y nadie se queda en el poder más de lo que manda la Constitución.</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="idx" id="areas" data-scene="blue">
+  <div class="wrap">
+    <p class="part rv">El proyecto, área por área</p>
+    <h2 class="rv">Empezamos por lo que más duele.</h2>
+    <nav class="chips rv" aria-label="Áreas del proyecto"><a href="#seguridad"><span class="num">01</span>Vivir sin miedo</a><a href="#energia"><span class="num">02</span>Luz y gasolina más baratas</a><a href="#educacion"><span class="num">03</span>Educación gratis y buena</a><a href="#salud"><span class="num">04</span>Salud gratis y a tiempo</a><a href="#credito"><span class="num">05</span>Adiós al «gota a gota»</a><a href="#corrupcion"><span class="num">06</span>Cero corrupción, cada peso a la vista</a><a href="#justicia"><span class="num">07</span>Una justicia que funcione</a><a href="#ejemplo"><span class="num">08</span>Quien gobierna gana el salario mínimo</a><a href="#fragiles"><span class="num">09</span>Primero, los más frágiles</a><a href="#plata"><span class="num">10</span>¿Y de dónde sale la plata?</a><a href="#reforma"><span class="num">11</span>La Gran Reforma</a><a href="#camino"><span class="num">12</span>Cómo vamos a llegar</a></nav>
+  </div>
+</section>
+
+<section class="area" id="seguridad" data-scene="night">
+  <div class="wrap">
+    <p class="part rv"><span class="nro num">01</span> Prioridad número 1</p>
+    <h2 class="rv">Vivir sin miedo</h2>
+    <p class="lede rv">Seguridad, extorsión y el negocio de la cocaína.</p>
+    <h3 class="lab">Hoy</h3>
+    <div class="facts"><div class="fact rv"><b class="num">14.780</b><span>homicidios en 2025: la cifra más alta en diez años, según Medicina Legal. <a class="src" href="https://www.elcolombiano.com/colombia/14780-homicidios-2025-ano-mas-violento-decada-colombia-HE34653136" target="_blank" rel="noopener">fuente&nbsp;↗</a></span></div><div class="fact rv"><b class="num">1 cada 39 minutos</b><span>una denuncia por extorsión en 2025: 13.428 en el año. <a class="src" href="/colombia/vacuna-extorsion-colombia-cifras-cada-39-minutos/">fuente&nbsp;→</a></span></div><div class="fact rv"><b class="num">261.000</b><span>hectáreas de coca en 2024: un récord, según la ONU. <a class="src" href="https://forbes.co/2026/06/25/actualidad/cultivos-de-coca-llegaron-a-261-000-hectareas-en-2024-tras-aumentar-35/" target="_blank" rel="noopener">fuente&nbsp;↗</a></span></div></div>
+    <h3 class="lab">Lo que haremos</h3>
+    <ol class="todo"><li class="rv"><b>Ir primero por los pocos grupos que más matan.</b> Castigo seguro para quien siga y una salida real para quien quiera dejarlo. <a class="src" href="/colombia/como-se-arregla/#ir-por-los-que-mas-matan">cómo funciona&nbsp;→</a></li><li class="rv"><b>Cárceles que no manden.</b> Bloquear los celulares dentro de las cárceles y castigar a quien los deje entrar. Desde ahí sale una parte grande de las llamadas de extorsión. <a class="src" href="/colombia/vacuna-extorsion-colombia-cifras-cada-39-minutos/">datos&nbsp;→</a></li><li class="rv"><b>Seguir la plata.</b> Quitarles rápido los bienes a las mafias y usarlos para la gente, con cada bien publicado en internet.</li><li class="rv"><b>Que sembrar comida pague más que sembrar coca.</b> En las zonas cocaleras: vías, compra asegurada de la cosecha y títulos de la tierra para las familias.</li><li class="rv"><b>Que paguen también los que la consumen.</b> Mientras alguien pague por la cocaína, alguien la va a sembrar. Exigiremos a los países consumidores que pongan su parte.</li></ol>
+    <h3 class="lab">Dónde ya funcionó</h3><div class="models"><article class="model rv"><h4>Boston (Estados Unidos)</h4><p>La Policía y la comunidad fueron por los pocos grupos que causaban casi todas las muertes.</p><p class="res">Los homicidios de jóvenes bajaron 63 %. De 24 evaluaciones de este método, 19 encontraron reducciones claras.</p> <a class="src" href="/colombia/como-se-arregla/#ir-por-los-que-mas-matan">fuente&nbsp;→</a></article><article class="model rv"><h4>Bogotá</h4><p>La ciudad mantuvo su política de seguridad y convivencia durante 25 años, con alcaldes de distintos partidos.</p><p class="res">Pasó de 80 homicidios por cada 100.000 habitantes en 1993 a 12,7 en 2018.</p> <a class="src" href="/colombia/como-se-arregla/#ir-por-los-que-mas-matan">fuente&nbsp;→</a></article><article class="model rv"><h4>San Martín (Perú)</h4><p>Cambió la coca por cacao y café, con vías y compradores para la cosecha.</p><p class="res">La coca pasó de 28.600 hectáreas en 1992 a 483 en 2014.</p> <a class="src" href="https://dialnet.unirioja.es/descarga/articulo/5496058.pdf" target="_blank" rel="noopener">fuente&nbsp;↗</a></article></div>
+    <div class="two">
+      <div class="rv"><h3 class="lab">Cuánto cuesta y de dónde sale</h3><p>Todavía no tenemos la cuenta completa, y no ponemos una cifra inventada. Buena parte de esto no exige plata nueva: exige decidir a quién se persigue primero y medirlo cada mes.</p></div>
+      <div class="rv"><h3 class="lab">Cuándo</h3><p>Desde el primer día de gobierno. Los resultados se publican cada mes, ciudad por ciudad.</p></div>
+    </div>
+    <div class="ojo rv"><h3>Ojo</h3><ul><li>La disuasión de Boston se probó sobre todo en ciudades de Estados Unidos, no frente a grupos armados como los de Colombia.</li><li>Si solo se aprieta en un lugar, el negocio se muda. Entre 1992 y 1999, Perú bajó de 129.100 a 38.700 hectáreas de coca, y Colombia subió de 37.100 a 160.000. <a class="src" href="https://www.unodc.org/documents/peruandecuador//Documentos%20de%20Trabajo/Que_ha_funcionadoy_que_no_en_la_ENLCD_23_nov.pdf" target="_blank" rel="noopener">fuente&nbsp;↗</a></li><li>El Salvador bajó los homicidios de 6.656 en 2015 a 82 en 2025, según su Gobierno. Lo hizo con más de 90.000 detenidos y al menos 458 muertes bajo custodia, según Human Rights Watch. Es el ejemplo que más se cita y también el más discutido. <a class="src" href="/colombia/como-se-arregla/#ir-por-los-que-mas-matan">datos&nbsp;→</a></li></ul></div>
+  </div>
+</section>
+<section class="area" id="energia" data-scene="blue">
+  <div class="wrap">
+    <p class="part rv"><span class="nro num">02</span> El bolsillo</p>
+    <h2 class="rv">Luz y gasolina más baratas</h2>
+    <p class="lede rv">Sol, brisa y combustible a precio justo.</p>
+    <h3 class="lab">Hoy</h3>
+    <div class="facts"><div class="fact rv"><b class="num">Más de $1.000</b><span>cuesta el kilovatio de Air-e en las facturas de diciembre de 2026, en la Costa. <a class="src" href="/economia/energia-eolica-la-guajira-colectora-parques-factura-luz/">fuente&nbsp;→</a></span></div><div class="fact rv"><b class="num">0 megavatios</b><span>de energía de la brisa funcionaban en todo el país en julio de 2026. <a class="src" href="/economia/energia-eolica-la-guajira-colectora-parques-factura-luz/">fuente&nbsp;→</a></span></div><div class="fact rv"><b class="num">$15.886</b><span>el galón de gasolina corriente en diciembre de 2026, promedio de 13 ciudades. <a class="src" href="https://www.portafolio.co/economia/gasolina-y-acpm-no-subiran-en-diciembre-de-2026-estos-son-los-precios-por-ciudad-en-colombia-507468" target="_blank" rel="noopener">fuente&nbsp;↗</a></span></div></div>
+    <h3 class="lab">Lo que haremos</h3>
+    <ol class="todo"><li class="rv"><b>Sol y brisa, en serio.</b> Terminar la línea Colectora de La Guajira con acuerdos firmados con las comunidades. Y comprar la energía con contratos largos y baratos, para que el ahorro llegue a la factura. <a class="src" href="/economia/energia-eolica-la-guajira-colectora-parques-factura-luz/">la investigación&nbsp;→</a></li><li class="rv"><b>Paneles solares en los techos de las familias pobres de tierra caliente,</b> con crédito barato. <a class="src" href="/colombia/como-se-arregla/#luz-mas-barata">cómo funciona&nbsp;→</a></li><li class="rv"><b>La ayuda, según lo que gana el hogar.</b> No según el estrato de la casa. <a class="src" href="/colombia/como-se-arregla/#subsidios-por-ingreso">cómo funciona&nbsp;→</a></li><li class="rv"><b>Gasolina a precio justo.</b> Que el galón no cueste más que el precio internacional, y que cada mes se publique su cuenta: cuánto es petróleo, cuánto impuestos, cuánto transporte y cuánto ganancia. <a class="src" href="https://www.larepublica.co/economia/como-se-compone-el-precio-de-la-gasolina-a-enero-de-2026-4338063" target="_blank" rel="noopener">fuente&nbsp;↗</a></li><li class="rv"><b>Gas y gasolina de Venezuela, si salen más baratos.</b> Por el gasoducto Antonio Ricaurte, que ya existe, con permiso de Estados Unidos, contrato público y la calidad que pide la ley. Ecopetrol negocia un contrato de gas a diez años con la petrolera venezolana. <a class="src" href="https://www.elcolombiano.com/negocios/ecopetrol-negocia-gas-venezuela-pdvsa-contrato-10-anos-DF43576270" target="_blank" rel="noopener">fuente&nbsp;↗</a></li></ol>
+    <h3 class="lab">Dónde ya funcionó</h3><div class="models"><article class="model rv"><h4>Barranquilla (Colombia)</h4><p>Paneles solares en los techos del barrio Villas de San Pablo.</p><p class="res">La factura bajó en promedio 56 %, según el Ministerio de Energía, en las primeras facturas.</p> <a class="src" href="/colombia/como-se-arregla/#luz-mas-barata">fuente&nbsp;→</a></article><article class="model rv"><h4>Australia</h4><p>El Estado paga cerca de un tercio del costo de los paneles del techo.</p><p class="res">1 de cada 3 casas tiene paneles. Un hogar ahorra más de 1.500 dólares australianos al año, según su Gobierno.</p> <a class="src" href="/colombia/como-se-arregla/#luz-mas-barata">fuente&nbsp;→</a></article><article class="model rv"><h4>Brasil</h4><p>Regala los primeros 80 kilovatios del mes a las familias pobres, escogidas por su ingreso.</p><p class="res">Llega a más de 17 millones de familias.</p> <a class="src" href="/colombia/como-se-arregla/#luz-mas-barata">fuente&nbsp;→</a></article></div>
+    <div class="two">
+      <div class="rv"><h3 class="lab">Cuánto cuesta y de dónde sale</h3><p>Los subsidios de luz y gas de 2027 necesitan unos $6 billones, y el proyecto de presupuesto traía $1,4 billones. La plata alcanza más si llega a quien la necesita: hoy más de la mitad de los hogares de estratos 1, 2 y 3 recibe ayuda sin necesitarla, según la Contraloría. <a class="src" href="/colombia/como-se-arregla/#subsidios-por-ingreso">datos&nbsp;→</a> Bajar la gasolina por debajo del precio internacional también cuesta: la diferencia la paga el Estado. Solo por el diésel, esa deuda podría llegar a unos $14 billones en 2026. <a class="src" href="https://www.portafolio.co/economia/gobierno/pese-al-hueco-fiscal-dificil-de-tapar-con-la-ley-de-rescate-el-gobierno-sigue-subsidiando-el-diesel-en-diciembre-507454" target="_blank" rel="noopener">fuente&nbsp;↗</a></p></div>
+      <div class="rv"><h3 class="lab">Cuándo</h3><p>La cuenta pública de la gasolina, el primer mes. Los paneles en los techos, desde el primer año. Los parques de La Guajira, entre 2028 y 2029, según las empresas. El gas de Venezuela depende del permiso de Estados Unidos.</p></div>
+    </div>
+    <div class="ojo rv"><h3>Ojo</h3><ul><li>Producir la energía es cerca de un tercio de la factura. El resto son redes, cables y pérdidas. Por eso no prometemos media factura para todos.</li><li>En febrero de 2026, un experto calculó que la gasolina estaba $3.000 por galón por encima del precio internacional. Ese cálculo cambia con el petróleo y el dólar: cuando el petróleo sube, el precio justo también sube. <a class="src" href="https://www.larepublica.co/economia/como-se-compone-el-precio-de-la-gasolina-a-enero-de-2026-4338063" target="_blank" rel="noopener">fuente&nbsp;↗</a></li><li>La petrolera venezolana tiene sanciones de Estados Unidos. Sin permiso, Ecopetrol no puede comprarle, según dijo el ministro de Minas en febrero de 2026. Y el gasoducto está parado: la empresa venezolana tiene que repararlo primero. <a class="src" href="https://www.reporterosasociados.com.co/2026/02/ecopetrol-no-podria-importar-gas-de-venezuela-sin-licencia-de-ee-uu-confirma-ministro-edwin-palma/" target="_blank" rel="noopener">fuente&nbsp;↗</a> <a class="src" href="https://www.elnacional.com/2026/11/ecopetrol-busca-acelerar-la-compra-de-gas-venezolano-y-espera-por-pdvsa-y-ee-uu/" target="_blank" rel="noopener">reparación&nbsp;↗</a></li></ul></div>
+  </div>
+</section>
+<section class="area" id="educacion" data-scene="white">
+  <div class="wrap">
+    <p class="part rv"><span class="nro num">03</span> Para los niños y los jóvenes</p>
+    <h2 class="rv">Educación gratis y buena</h2>
+    <p class="lede rv">Del colegio a la universidad.</p>
+    <h3 class="lab">Hoy</h3>
+    <div class="facts"><div class="fact rv"><b class="num">1.150.935</b><span>estudiantes de pocos recursos estudiaron gratis en universidades públicas en 2026. <a class="src" href="/colombia/matricula-firme-reemplaza-matricula-cero-gratuidad/">fuente&nbsp;→</a></span></div><div class="fact rv"><b class="num">7 de cada 10</b><span>estudiantes de 15 años no llegan al mínimo en matemáticas (PISA 2025). <a class="src" href="/colombia/como-se-arregla/#leer-a-tiempo">fuente&nbsp;→</a></span></div><div class="fact rv"><b class="num">6 de cada 10</b><span>niños de 10 años no entienden un texto sencillo, según el Banco Mundial. <a class="src" href="/colombia/como-se-arregla/#leer-a-tiempo">fuente&nbsp;→</a></span></div></div>
+    <h3 class="lab">Lo que haremos</h3>
+    <ol class="todo"><li class="rv"><b>Universidad pública gratis por ley para los estudiantes de pocos recursos.</b> Que no dependa del gobierno de turno. Y que llegue a más estudiantes a medida que la plata alcance, con la cuenta publicada.</li><li class="rv"><b>Que todos los niños lean bien al terminar segundo grado.</b> Con una meta pública en cada municipio, medida cada año. <a class="src" href="/colombia/como-se-arregla/#leer-a-tiempo">cómo funciona&nbsp;→</a></li><li class="rv"><b>Rectores escogidos por mérito, no por política,</b> y maestros preparados y acompañados.</li><li class="rv"><b>Cada colegio, con sus resultados a la vista.</b> Para que cada familia sepa cómo va el colegio de sus hijos.</li></ol>
+    <h3 class="lab">Dónde ya funcionó</h3><div class="models"><article class="model rv"><h4>Sobral (Brasil)</h4><p>Una ciudad pobre se puso una sola meta: que todos los niños lean al terminar segundo grado.</p><p class="res">Entre 2005 y 2017 pasó del puesto 1.366 al primero entre los 5.570 municipios de Brasil, gastando menos que el promedio.</p> <a class="src" href="/colombia/como-se-arregla/#leer-a-tiempo">fuente&nbsp;→</a></article><article class="model rv"><h4>Ceará (Brasil)</h4><p>El estado entero copió a Sobral y les da más plata a los municipios cuyos niños aprenden más.</p><p class="res">Tiene 10 de los 20 mejores municipios de Brasil en primaria, según el Banco Mundial.</p> <a class="src" href="/colombia/como-se-arregla/#leer-a-tiempo">fuente&nbsp;→</a></article></div>
+    <div class="two">
+      <div class="rv"><h3 class="lab">Cuánto cuesta y de dónde sale</h3><p>Cuánto costaría la universidad pública gratis para todos todavía no lo tenemos calculado. No ponemos una cifra inventada: la publicaremos con la cuenta hecha.</p></div>
+      <div class="rv"><h3 class="lab">Cuándo</h3><p>La meta de lectura, desde el primer año. La gratuidad por ley, en el primer año de gobierno.</p></div>
+    </div>
+    <div class="ojo rv"><h3>Ojo</h3><ul><li>En Sobral, la mejora en bachillerato fue pequeña. Y casi toda la evidencia la publicó el Banco Mundial, que apoyó el modelo.</li><li>Gratis no es lo mismo que bueno. Si se abren cupos sin maestros ni salones, la calidad baja.</li></ul></div>
+  </div>
+</section>
+<section class="area" id="salud" data-scene="night">
+  <div class="wrap">
+    <p class="part rv"><span class="nro num">04</span> Para todos</p>
+    <h2 class="rv">Salud gratis y a tiempo</h2>
+    <p class="lede rv">Que nadie pague en la puerta del hospital y que la cita llegue.</p>
+    <h3 class="lab">Hoy</h3>
+    <div class="facts"><div class="fact rv"><b class="num">99 de cada 100</b><span>colombianos tienen seguro de salud. <a class="src" href="https://compite.com.co/wp-content/uploads/CPC_INC_SALUD_DOBLE.pdf" target="_blank" rel="noopener">fuente&nbsp;↗</a></span></div><div class="fact rv"><b class="num">$14,5 billones</b><span>pagó la gente de su bolsillo en salud en 2024. <a class="src" href="https://www.larepublica.co/economia/gasto-de-bolsillo-en-salud-fue-de-14-5-billones-y-se-acerca-a-umbral-de-riesgo-de-oms-4201948" target="_blank" rel="noopener">fuente&nbsp;↗</a></span></div><div class="fact rv"><b class="num">De 56 a 43</b><span>de cada 100 personas bajaron las que acuden a su EPS cuando se enferman, entre 2023 y 2025. <a class="src" href="https://www.portafolio.co/economia/gobierno/gasto-de-bolsillo-en-salud-crecio-57-y-golpea-mas-a-hogares-pobres-y-rurales-en-colombia-493111" target="_blank" rel="noopener">fuente&nbsp;↗</a></span></div></div>
+    <h3 class="lab">Lo que haremos</h3>
+    <ol class="todo"><li class="rv"><b>La salud se paga con los impuestos de todos.</b> Cada uno aporta según lo que gana. Nadie paga en la puerta del hospital.</li><li class="rv"><b>Un equipo de salud por barrio y por vereda,</b> que conozca a sus familias y llegue antes de que la enfermedad se agrave.</li><li class="rv"><b>Pagarles a tiempo a hospitales y clínicas,</b> con cada peso del sistema publicado en internet.</li><li class="rv"><b>Salud mental cerca de casa,</b> con trabajadores de salud del barrio preparados para escuchar.</li></ol>
+    <h3 class="lab">Dónde ya funcionó</h3><div class="models"><article class="model rv"><h4>Tailandia</h4><p>En 2002 cubrió a toda su gente con plata de los impuestos.</p><p class="res">De cada 100 familias con un enfermo hospitalizado, las que quedaban con un gasto imposible bajaron de 31 a 15 en dos años.</p> <a class="src" href="https://pmc.ncbi.nlm.nih.gov/articles/PMC2636377" target="_blank" rel="noopener">fuente&nbsp;↗</a></article><article class="model rv"><h4>Zimbabue</h4><p>Trabajadoras de salud del barrio escuchan a los pacientes en un banco de madera: seis charlas de 45 minutos.</p><p class="res">A los seis meses, 14 de cada 100 seguían con síntomas de depresión. Con la atención de siempre eran 50 de cada 100.</p> <a class="src" href="https://www.lshtm.ac.uk/newsevents/news/2016/friendship_bench_therapy_reduced_anxiety_depression.html" target="_blank" rel="noopener">fuente&nbsp;↗</a></article></div>
+    <div class="two">
+      <div class="rv"><h3 class="lab">Cuánto cuesta y de dónde sale</h3><p>Todavía no sabemos cuánto cuesta arreglarlo, y no lo inventamos. Lo estamos investigando y lo publicaremos.</p></div>
+      <div class="rv"><h3 class="lab">Cuándo</h3><p>El pago a tiempo y las cuentas abiertas, desde el primer año. Los equipos por barrio, por etapas.</p></div>
+    </div>
+    <div class="ojo rv"><h3>Ojo</h3><ul><li>En Tailandia, quien fue a una clínica privada siguió pagando caro.</li><li>Colombia no parte de cero: casi todos tienen seguro. El problema es que la gente paga cada vez más de su bolsillo y usa menos su EPS.</li><li>El ensayo de Zimbabue midió depresión y ansiedad. No midió las enfermedades mentales graves.</li></ul></div>
+  </div>
+</section>
+<section class="area" id="credito" data-scene="blue">
+  <div class="wrap">
+    <p class="part rv"><span class="nro num">05</span> El bolsillo</p>
+    <h2 class="rv">Adiós al «gota a gota»</h2>
+    <p class="lede rv">Crédito legal, barato y vigilado.</p>
+    <h3 class="lab">Hoy</h3>
+    <div class="facts"><div class="fact rv"><b class="num">382 %</b><span>al año cobra el «gota a gota», según ANIF y Colombia Fintech. <a class="src" href="/colombia/como-se-arregla/#credito-sin-gota-a-gota">fuente&nbsp;→</a></span></div><div class="fact rv"><b class="num">29,27 %</b><span>es el interés máximo legal en diciembre de 2026: la tasa de usura. <a class="src" href="/economia/tasa-de-usura-credito-colombia-comparado-otros-paises/">fuente&nbsp;→</a></span></div><div class="fact rv"><b class="num">36,6 %</b><span>de los adultos tiene un crédito con una entidad financiera. <a class="src" href="/colombia/como-se-arregla/#credito-sin-gota-a-gota">fuente&nbsp;→</a></span></div></div>
+    <h3 class="lab">Lo que haremos</h3>
+    <ol class="todo"><li class="rv"><b>Un tope al costo total de los préstamos pequeños:</b> nadie paga más del doble de lo que pidió. <a class="src" href="/colombia/como-se-arregla/#credito-sin-gota-a-gota">cómo funciona&nbsp;→</a></li><li class="rv"><b>Más competencia entre bancos,</b> con bancos de celular y crédito pequeño legal y vigilado.</li><li class="rv"><b>Perseguir a las redes del «gota a gota»</b> por extorsión y lavado de plata. Al que pide prestado no se le persigue: se le ayuda.</li></ol>
+    <h3 class="lab">Dónde ya funcionó</h3><div class="models"><article class="model rv"><h4>Reino Unido</h4><p>En 2015 puso un tope: nadie paga más del doble de lo que pidió.</p><p class="res">El costo de cada préstamo bajó de más de 100 libras a unas 60. Unas 760.000 personas ahorran 150 millones de libras al año.</p> <a class="src" href="/colombia/como-se-arregla/#credito-sin-gota-a-gota">fuente&nbsp;→</a></article><article class="model rv"><h4>Brasil</h4><p>Dejó entrar con fuerza a los bancos de celular.</p><p class="res">Donde hay más competencia, los bancos de siempre cobran 3,7 puntos menos, según el FMI.</p> <a class="src" href="/colombia/como-se-arregla/#credito-sin-gota-a-gota">fuente&nbsp;→</a></article></div>
+    <div class="two">
+      <div class="rv"><h3 class="lab">Cuánto cuesta y de dónde sale</h3><p>Al Estado le cuesta poco: son reglas y vigilancia.</p></div>
+      <div class="rv"><h3 class="lab">Cuándo</h3><p>El tope y la vigilancia, en el primer año de gobierno.</p></div>
+    </div>
+    <div class="ojo rv"><h3>Ojo</h3><ul><li>Un tope tiene un costo. En el Reino Unido, los préstamos pequeños cayeron a un tercio. En Chile, el tope dejó sin crédito legal a entre 151.000 y 227.000 personas, y en Perú a más de 500.000.</li></ul></div>
+  </div>
+</section>
+<section class="area" id="corrupcion" data-scene="night">
+  <div class="wrap">
+    <p class="part rv"><span class="nro num">06</span> El poder, vigilado</p>
+    <h2 class="rv">Cero corrupción, cada peso a la vista</h2>
+    <p class="lede rv">Poder dividido, auditorías de verdad y contratos abiertos.</p>
+    <h3 class="lab">Hoy</h3>
+    <div class="facts"><div class="fact rv"><b class="num">$50 billones</b><span>al año se llevaría la corrupción, según un cálculo de la Contraloría. Es una estimación, no una cuenta exacta. <a class="src" href="/colombia/cuanto-nos-roba-la-corrupcion/">fuente&nbsp;→</a></span></div><div class="fact rv"><b class="num">64 de cada 100</b><span>contratos públicos se entregan sin concurso, según el FMI. <a class="src" href="/colombia/como-se-arregla/#contratos-a-la-vista">fuente&nbsp;→</a></span></div><div class="fact rv"><b class="num">$77,8 billones</b><span>en obras con alertas de la Contraloría entre 2022 y 2026. <a class="src" href="/colombia/como-se-arregla/#estudiar-antes-de-construir">fuente&nbsp;→</a></span></div></div>
+    <h3 class="lab">Lo que haremos</h3>
+    <ol class="todo"><li class="rv"><b>Ningún contrato vale si no está publicado completo en internet.</b>  <a class="src" href="/colombia/como-se-arregla/#contratos-a-la-vista">cómo funciona&nbsp;→</a></li><li class="rv"><b>Ninguna obra grande recibe plata sin un estudio independiente</b> que diga si vale la pena. Quien quiere la obra no puede ser quien la aprueba. <a class="src" href="/colombia/como-se-arregla/#estudiar-antes-de-construir">cómo funciona&nbsp;→</a></li><li class="rv"><b>Auditoría en tiempo real.</b> Cada peso del Estado y de cada alcaldía, a la vista, con alertas automáticas cuando un precio se dispara.</li><li class="rv"><b>El poder, dividido de verdad.</b> Quien gasta no se vigila a sí mismo: los que vigilan se escogen por concurso y por mérito, no por favores políticos.</li><li class="rv"><b>Nadie decide su propio sueldo.</b> Lo fija un órgano independiente y cada gasto se publica. <a class="src" href="/colombia/como-se-arregla/#sueldo-del-congreso">cómo funciona&nbsp;→</a></li></ol>
+    <h3 class="lab">Dónde ya funcionó</h3><div class="models"><article class="model rv"><h4>Eslovaquia</h4><p>Desde 2011, un contrato público no vale hasta que se publica en internet.</p><p class="res">Los competidores por contrato pasaron de 1,6 a 3,7 entre 2010 y 2014.</p> <a class="src" href="/colombia/como-se-arregla/#contratos-a-la-vista">fuente&nbsp;→</a></article><article class="model rv"><h4>Ucrania</h4><p>Todas las compras públicas pasan por una plataforma abierta, ProZorro.</p><p class="res">Un estudio independiente encontró precios entre 3,5 % y 5,8 % más bajos.</p> <a class="src" href="/colombia/como-se-arregla/#contratos-a-la-vista">fuente&nbsp;→</a></article><article class="model rv"><h4>Corea del Sur</h4><p>Desde 1999, un instituto independiente examina cada obra grande antes de darle plata.</p><p class="res">Antes se aprobaban 32 de cada 33 proyectos; con el examen, el 63 %.</p> <a class="src" href="/colombia/como-se-arregla/#estudiar-antes-de-construir">fuente&nbsp;→</a></article></div>
+    <div class="two">
+      <div class="rv"><h3 class="lab">Cuánto cuesta y de dónde sale</h3><p>Cuesta poco y ahorra mucho. Si estas reglas evitaran una parte de lo que se pierde, esa plata quedaría para lo demás.</p></div>
+      <div class="rv"><h3 class="lab">Cuándo</h3><p>La regla de los contratos y la auditoría en tiempo real, el primer año. Cambiar cómo se escoge a quien vigila exige reformar la Constitución.</p></div>
+    </div>
+    <div class="ojo rv"><h3>Ojo</h3><ul><li>Publicar no basta si nadie castiga. En Eslovaquia, casi 1 de cada 5 contratos revisados no se publicó completo.</li><li>En Corea, los gobiernos se saltan el examen cada vez más. Y el ahorro coreano lo calcula el mismo instituto que hace los estudios.</li></ul></div>
+  </div>
+</section>
+<section class="area" id="justicia" data-scene="white">
+  <div class="wrap">
+    <p class="part rv"><span class="nro num">07</span> La misma ley para todos</p>
+    <h2 class="rv">Una justicia que funcione</h2>
+    <p class="lede rv">Que investigue en vez de archivar.</p>
+    <h3 class="lab">Hoy</h3>
+    <div class="facts"><div class="fact rv"><b class="num">8 de cada 10</b><span>casos penales terminan archivados. <a class="src" href="/colombia/como-se-arregla/#justicia-que-investigue">fuente&nbsp;→</a></span></div><div class="fact rv"><b class="num">3,7 %</b><span>de los casos llega a la decisión de un juez. <a class="src" href="/colombia/como-se-arregla/#justicia-que-investigue">fuente&nbsp;→</a></span></div><div class="fact rv"><b class="num">11 jueces</b><span>por cada 100.000 habitantes. En Europa, el promedio es 21. <a class="src" href="/colombia/como-se-arregla/#justicia-que-investigue">fuente&nbsp;→</a></span></div></div>
+    <h3 class="lab">Lo que haremos</h3>
+    <ol class="todo"><li class="rv"><b>Un solo expediente digital</b> para Policía, Fiscalía, jueces y cárceles. Cada víctima sigue su caso por internet. <a class="src" href="/colombia/como-se-arregla/#justicia-que-investigue">cómo funciona&nbsp;→</a></li><li class="rv"><b>Más jueces y fiscales</b> donde más casos hay, empezando por extorsión, hurto y homicidio.</li><li class="rv"><b>La misma ley para todos,</b> también para quien tiene poder.</li></ol>
+    <h3 class="lab">Dónde ya funcionó</h3><div class="models"><article class="model rv"><h4>Estonia</h4><p>Un solo expediente digital conecta a policías, fiscales, jueces y cárceles.</p><p class="res">Un caso penal se resuelve en unos 55 días en primera instancia. En Europa, lo normal son 142 días.</p> <a class="src" href="/colombia/como-se-arregla/#justicia-que-investigue">fuente&nbsp;→</a></article></div>
+    <div class="two">
+      <div class="rv"><h3 class="lab">Cuánto cuesta y de dónde sale</h3><p>Todavía no tenemos la cuenta completa de los nuevos jueces y fiscales. La publicaremos.</p></div>
+      <div class="rv"><h3 class="lab">Cuándo</h3><p>El expediente digital, por etapas, desde el primer año.</p></div>
+    </div>
+    <div class="ojo rv"><h3>Ojo</h3><ul><li>Estonia tiene 1,3 millones de habitantes y más jueces por persona que Colombia. Y sus casos civiles se volvieron más lentos: de 158 a 261 días entre 2022 y 2025.</li></ul></div>
+  </div>
+</section>
+<section class="area" id="ejemplo" data-scene="gold">
+  <div class="wrap">
+    <p class="part rv"><span class="nro num">08</span> Desde arriba</p>
+    <h2 class="rv">Quien gobierna gana el salario mínimo</h2>
+    <p class="lede rv">El ejemplo empieza por casa.</p>
+    <h3 class="lab">Hoy</h3>
+    <div class="facts"><div class="fact rv"><b class="num">$55,1 millones</b><span>al mes gana un congresista: 31 salarios mínimos. <a class="src" href="/colombia/como-se-arregla/#sueldo-del-congreso">fuente&nbsp;→</a></span></div><div class="fact rv"><b class="num">$1.750.905</b><span>es el salario mínimo de 2026. <a class="src" href="/nuestra-propuesta/#ejemplo">fuente&nbsp;→</a></span></div></div>
+    <h3 class="lab">Lo que haremos</h3>
+    <ol class="todo"><li class="rv"><b>La Presidencia, los ministros, los congresistas y los altos cargos ganan el salario mínimo.</b> </li><li class="rv"><b>Nos lo aplicamos primero.</b> Si uno de nosotros llega a un cargo y la ley no deja cobrar menos, dona la diferencia y publica el recibo.</li><li class="rv"><b>El que no va a trabajar, no cobra.</b> También en el Congreso. <a class="src" href="/colombia/como-se-arregla/#no-trabaja-no-cobra">cómo funciona&nbsp;→</a></li></ol>
+    <h3 class="lab">Dónde ya funcionó</h3><div class="models"><article class="model rv"><h4>Uruguay</h4><p>José Mujica, cuando fue presidente, donaba cerca del 90 % de su sueldo.</p><p class="res">Es lo más parecido que encontramos. El salario mínimo para los políticos es una decisión nuestra, para dar ejemplo.</p> <a class="src" href="https://cooperativa.cl/noticias/mundo/uruguay/jose-mujica-no-soy-un-presidente-po/2012-09-07/235809.html" target="_blank" rel="noopener">fuente&nbsp;↗</a></article></div>
+    <div class="two">
+      <div class="rv"><h3 class="lab">Cuánto cuesta y de dónde sale</h3><p>Ahorra poco: si los 286 congresistas ganaran el salario mínimo, serían unos $183.000 millones al año, 3 de cada 10.000 pesos del presupuesto. Su valor es el ejemplo. <a class="src" href="/nuestra-propuesta/#ejemplo">la cuenta&nbsp;→</a></p></div>
+      <div class="rv"><h3 class="lab">Cuándo</h3><p>Para el Gobierno, el primer día. Para el Congreso, hay que cambiar la Constitución y una ley de 1992.</p></div>
+    </div>
+    <div class="ojo rv"><h3>Ojo</h3><ul><li>Pagar poco puede alejar a gente capaz que no tiene plata propia: un estudio en Brasil encontró que mejores sueldos atrajeron a concejales más preparados. <a class="src" href="https://www.nber.org/papers/w14906" target="_blank" rel="noopener">fuente&nbsp;↗</a></li></ul></div>
+  </div>
+</section>
+<section class="area" id="fragiles" data-scene="white">
+  <div class="wrap">
+    <p class="part rv"><span class="nro num">09</span> Primero ellos</p>
+    <h2 class="rv">Primero, los más frágiles</h2>
+    <p class="lede rv">Los niños, las personas con discapacidad y la salud mental.</p>
+    <h3 class="lab">Hoy</h3>
+    <div class="facts"><div class="fact rv"><b class="num">12 millones</b><span>de personas no tenían asegurada la comida en 2025. <a class="src" href="/colombia/como-se-arregla/#hambre-con-metas">fuente&nbsp;→</a></span></div><div class="fact rv"><b class="num">2 de cada 10</b><span>personas con discapacidad tienen trabajo. <a class="src" href="/colombia/como-se-arregla/#discapacidad-apoyo-y-empleo">fuente&nbsp;→</a></span></div></div>
+    <h3 class="lab">Lo que haremos</h3>
+    <ol class="todo"><li class="rv"><b>Que ningún niño pase hambre.</b> Una meta pública en cada departamento, y más plata solo para quien cumple. <a class="src" href="/colombia/como-se-arregla/#hambre-con-metas">cómo funciona&nbsp;→</a></li><li class="rv"><b>Un apoyo fijo y empleo de verdad para las personas con discapacidad,</b> con cuotas de empleo vigiladas y multas. <a class="src" href="/colombia/como-se-arregla/#discapacidad-apoyo-y-empleo">cómo funciona&nbsp;→</a></li><li class="rv"><b>Salud mental cerca de casa.</b> Ver el área de salud.</li></ol>
+    <h3 class="lab">Dónde ya funcionó</h3><div class="models"><article class="model rv"><h4>Perú</h4><p>Los candidatos firmaron una meta pública y el Estado les dio más plata a las regiones que cumplían.</p><p class="res">La desnutrición crónica de los niños menores de 5 años bajó de 28 % a 13,1 % entre 2008 y 2016.</p> <a class="src" href="/colombia/como-se-arregla/#hambre-con-metas">fuente&nbsp;→</a></article><article class="model rv"><h4>Brasil</h4><p>Paga un salario mínimo al mes a las personas con discapacidad de familias pobres.</p><p class="res">3,7 millones de personas reciben el pago.</p> <a class="src" href="/colombia/como-se-arregla/#discapacidad-apoyo-y-empleo">fuente&nbsp;→</a></article></div>
+    <div class="two">
+      <div class="rv"><h3 class="lab">Cuánto cuesta y de dónde sale</h3><p>El apoyo de Brasil cuesta 1 % de todo lo que produce el país, y crece cada año. Haremos la cuenta para Colombia antes de prometer una cifra.</p></div>
+      <div class="rv"><h3 class="lab">Cuándo</h3><p>Las metas contra el hambre, el primer año. El apoyo a la discapacidad, por etapas.</p></div>
+    </div>
+    <div class="ojo rv"><h3>Ojo</h3><ul><li>Brasil volvió a caer en el hambre cuando cambió de prioridades: lo ganado se puede perder. En Perú, la anemia de los niños no bajó.</li></ul></div>
+  </div>
+</section>
+<section class="area" id="plata" data-scene="gold">
+  <div class="wrap">
+    <p class="part rv"><span class="nro num">10</span> Sin cuentos</p>
+    <h2 class="rv">¿Y de dónde sale la plata?</h2>
+    <p class="lede rv">Primero se tapan los huecos. Después, si hace falta, se piden impuestos.</p>
+    <h3 class="lab">Hoy</h3>
+    <div class="facts"><div class="fact rv"><b class="num">$634,9 billones</b><span>es el presupuesto de 2027. De cada 100 pesos, 62 pagan el funcionamiento, 23 la deuda y 15 las obras. <a class="src" href="/colombia/adonde-va-cada-peso/">fuente&nbsp;→</a></span></div><div class="fact rv"><b class="num">$83,9 billones</b><span>se irán solo en intereses de la deuda en 2027. <a class="src" href="https://www.elcolombiano.com/negocios/intereses-deuda-publica-colombia-2027-marco-fiscal-minhacienda-DF37674142" target="_blank" rel="noopener">fuente&nbsp;↗</a></span></div><div class="fact rv"><b class="num">Entre $40 y $80 billones</b><span>al año se pierden por evasión de impuestos, según calculó la DIAN en 2022. <a class="src" href="https://www.bloomberglinea.com/2022/10/14/hay-gran-lobby-en-el-congreso-para-no-fortalecer-medidas-contra-la-evasion-dian/" target="_blank" rel="noopener">fuente&nbsp;↗</a></span></div></div>
+    <h3 class="lab">Lo que haremos</h3>
+    <ol class="todo"><li class="rv"><b>Cobrar a quien evade.</b> Con la factura electrónica y los datos cruzados de bancos, notarías y aduanas.</li><li class="rv"><b>Revisar uno por uno los beneficios tributarios.</b> En 2023 le costaron al Estado $135,4 billones. El que no demuestre que crea empleo o inversión, se acaba. <a class="src" href="https://www.valoraanalitik.com/con-poco-margen-para-aumentar-el-recaudo-tributario-al-gobierno-petro-no-le-queda-otra-que-reducir-gastos/" target="_blank" rel="noopener">fuente&nbsp;↗</a></li><li class="rv"><b>Paga más quien más tiene.</b> Las empresas y las personas que ganan mucho aportan más. Quien trabaja y gana poco, aporta poco.</li><li class="rv"><b>Cortar la corrupción</b> con las reglas del área anterior: cada peso que no se roba queda para salud, educación y seguridad.</li><li class="rv"><b>Cada peso nuevo, a la vista:</b> cuánto entra, de dónde y en qué se gasta.</li></ol>
+    
+    <div class="two">
+      <div class="rv"><h3 class="lab">Cuánto cuesta y de dónde sale</h3><p>Un ejemplo, no una promesa: si se recuperara una cuarta parte de lo que se pierde por evasión, según el cálculo más bajo de la DIAN, serían unos $10 billones al año (cálculo de La Gran Colombia).</p></div>
+      <div class="rv"><h3 class="lab">Cuándo</h3><p>La revisión de beneficios y el cobro a quien evade, desde el primer año.</p></div>
+    </div>
+    <div class="ojo rv"><h3>Ojo</h3><ul><li>Los cálculos de corrupción y de evasión son estimaciones, no cuentas exactas.</li><li>No todo beneficio tributario es un regalo. La mayor parte de esa cifra, $88,4 billones, son excepciones del IVA, y muchas abaratan la comida. Quitarlas sin cuidado sube los precios. <a class="src" href="https://www.eltiempo.com/economia/sectores/las-gabelas-tributarias-le-costaron-al-estado-135-4-billones-de-pesos-cuanto-se-pierde-por-renta-e-iva-3463766" target="_blank" rel="noopener">fuente&nbsp;↗</a></li></ul></div>
+  </div>
+</section>
+
+<section class="area" id="reforma" data-scene="night">
+  <div class="wrap">
+    <p class="part rv"><span class="nro num">11</span> Cambiar las reglas</p>
+    <h2 class="rv">La Gran Reforma</h2>
+    <p class="lede rv">Un cambio de raíz en las reglas del país, decidido por la gente con su voto. Dentro de la ley.</p>
+
+    <h3 class="lab">Lo que pasó en 1990, y por qué hoy es distinto</h3>
+    <p class="rv">La asamblea que escribió la Constitución de 1991 no la convocó el Congreso. La sacaron adelante dos decretos del presidente, dictados con el estado de sitio, y la Corte Suprema los aprobó el 9 de octubre de 1990. <a class="src" href="https://www.dmsjuridica.com/buscador_20179478954/legislacion/decretos/2023/07/11/decreto-2480-de-1990/?pdf=20408" target="_blank" rel="noopener">fuente&nbsp;↗</a> Los apoyaban los partidos que habían sacado más del 96 % de los votos en mayo. <a class="src" href="https://www.dmsjuridica.com/buscador_20179478954/legislacion/decretos/?p=20347" target="_blank" rel="noopener">fuente&nbsp;↗</a></p>
+    <p class="rv">Hoy el estado de sitio no existe. La Constitución de 1991 deja tres caminos para cambiarla: el Congreso, una asamblea constituyente o un referendo. <b>Los tres pasan por el Congreso.</b> Por eso nuestro plan incluye llegar al Congreso.</p>
+
+    <h3 class="lab">Los pasos, con sus números</h3>
+    <ol class="steps">
+      <li class="rv"><b>Un comité de 3 a 9 ciudadanos colombianos</b> inscribe la propuesta en la Registraduría. Ella revisa en 8 días y entrega los formularios. <a class="src" href="https://cancilleria.gov.co/normograma/compilacion/docs/ley_1757_2015.htm" target="_blank" rel="noopener">Ley 1757&nbsp;↗</a></li>
+      <li class="rv"><b>6 meses para reunir 2.071.099 firmas válidas:</b> el 5 % de los 41,4 millones de personas que pueden votar. Conviene apuntar a 3 millones, porque muchas se anulan. <a class="src" href="https://razonpublica.com/referendo-fajardista-la-constituyente-petrista-combatir-fuego-fuego/" target="_blank" rel="noopener">fuente&nbsp;↗</a></li>
+      <li class="rv"><b>La Registraduría revisa las firmas</b> en un máximo de 45 días.</li>
+      <li class="rv"><b>El Congreso la estudia con urgencia,</b> y nuestro vocero habla en todas las sesiones. Para aprobarla hacen falta 52 senadores y 92 representantes.</li>
+      <li class="rv"><b>La Corte Constitucional revisa</b> que el trámite se hizo bien.</li>
+      <li class="rv"><b>Vota el país.</b> El sí necesita al menos 13,8 millones de votos: un tercio de las personas que pueden votar. <a class="src" href="https://www.elcolombiano.com/colombia/colombianos-habilitados-votar-presidente-elecciones-2026-EA36052512" target="_blank" rel="noopener">censo&nbsp;↗</a></li>
+      <li class="rv"><b>Se elige la asamblea,</b> en una votación aparte, y ella escribe los cambios.</li>
+    </ol>
+
+    <h3 class="lab">Las reglas que proponemos, para que nadie la use para quedarse</h3>
+    <ul class="todo plain">
+      <li class="rv"><b>Temas fijados desde antes.</b> La asamblea solo puede tocar lo que la gente aprobó.</li>
+      <li class="rv"><b>Plazo fijo.</b> Al terminar el plazo, se acaba.</li>
+      <li class="rv"><b>Nadie alarga su mandato.</b> Ningún cambio favorece a quien gobierna mientras se escribe.</li>
+      <li class="rv"><b>No se cierra el Congreso ni las cortes.</b></li>
+      <li class="rv"><b>Todo en vivo:</b> cada sesión transmitida y cada voto con nombre y apellido.</li>
+      <li class="rv"><b>Una convención de ciudadanos escogidos por sorteo,</b> de todas las regiones, que escuche al país antes de escribir y entregue sus propuestas.</li>
+      <li class="rv"><b>Que el texto final lo apruebe la gente en las urnas.</b></li>
+    </ul>
+
+    <h3 class="lab">Firmar con el celular</h3>
+    <p class="rv">Hoy la ley pide que cada firma vaya a mano, en el formulario oficial. Una firma que no sea manuscrita se anula. <a class="src" href="https://cancilleria.gov.co/normograma/compilacion/docs/ley_1757_2015.htm" target="_blank" rel="noopener">Ley 1757&nbsp;↗</a> Proponemos cambiar la ley para que se pueda firmar con la cédula digital de la Registraduría. Italia lo permite desde 2021, y desde 2024 tiene una plataforma pública. En sus dos primeros meses recogió más de 1,5 millones de firmas por internet. <a class="src" href="https://lentepubblica.it/?p=385107" target="_blank" rel="noopener">fuente&nbsp;↗</a></p>
+
+    <div class="ojo rv"><h3>Ojo</h3><ul>
+      <li>Muchas firmas no bastan. Sin mayoría en el Congreso, la ley no pasa.</li>
+      <li>En Italia, en 2026, ninguna de las 21 propuestas de referendo llegó a las 500.000 firmas, aunque se podía firmar por internet. <a class="src" href="https://pagellapolitica.it/articoli/nessun-referendum-abrogativo-2026" target="_blank" rel="noopener">fuente&nbsp;↗</a></li>
+      <li>Los expertos dudan que la ley pueda exigir que el texto final pase por las urnas. Hay que estudiarlo con constitucionalistas.</li>
+      <li>Una asamblea sin reglas puede terminar mal. En Ecuador, en 2007, la asamblea mandó a casa al Congreso. <a class="src" href="https://cooperativa.cl/noticias/mundo/ecuador/rafael-correa/constituyente-ratifico-a-correa-y-disolvio-el-congreso-de-ecua/2007-11-30/064901.html" target="_blank" rel="noopener">fuente&nbsp;↗</a> Y en Chile, el 78 % votó en 2020 por una Constitución nueva, pero rechazó los dos textos que le presentaron: 62 % en contra en 2022 y 56 % en 2023. <a class="src" href="https://www.df.cl/df-constitucional/nadie-gano-chile-suma-un-segundo-rechazo-a-una-propuesta-constitucional" target="_blank" rel="noopener">fuente&nbsp;↗</a></li>
+      <li>En 2026 ya hubo dos comités: uno apoyado por el Gobierno de Petro para convocar una constituyente, que desistió en junio, <a class="src" href="https://www.infobae.com/colombia/2026/06/11/advierten-que-la-constituyente-impulsada-por-el-gobierno-podria-reactivarse-pese-al-desistimiento-del-comite-promotor-sigue-siendo-un-riesgo/" target="_blank" rel="noopener">fuente&nbsp;↗</a> y otro de Sergio Fajardo para prohibirlas hasta agosto de 2034. <a class="src" href="https://www.elespectador.com/politica/elecciones-colombia-2026/registraduria-reconocio-oficialmente-al-comite-que-busca-frenar-asamblea-constituyente/" target="_blank" rel="noopener">fuente&nbsp;↗</a> Si el segundo saliera adelante, este camino quedaría cerrado hasta esa fecha.</li>
+    </ul></div>
+  </div>
+</section>
+
+<section class="area" id="camino" data-scene="gold">
+  <div class="wrap">
+    <p class="part rv"><span class="nro num">12</span> El plan</p>
+    <h2 class="rv">Cómo vamos a llegar</h2>
+    <p class="lede rv">Lo más rápido que permite la ley: gobernar ciudades desde el 1 de enero de 2028 y el país desde el 7 de agosto de 2030.</p>
+    <ol class="road">
+      <li class="rv"><span class="when">Desde ya hasta marzo de 2027</span><b>Los cimientos.</b> Publicar este proyecto. Abogado electoral, contador y una política de datos. Un canal de contacto propio. La comunidad en las redes. Y <b>«El compromiso de raíz»</b>, que puede firmar cualquier candidato de cualquier partido: salario mínimo, cuentas abiertas y votar el cambio. Los aliados se escogen por lo que firman.</li>
+      <li class="rv"><span class="when">31 de octubre de 2027</span><b>Primera prueba: alcaldías, gobernaciones y concejos.</b> Listas propias con firmas en los concejos donde seamos más fuertes, empezando por la Costa, y apoyo a candidatos de otros grupos que firmen el compromiso. La recogida de firmas ya está abierta: los comités se registran hasta el 30 de junio de 2027 y los candidatos se inscriben hasta el 31 de julio de 2027. <a class="src" href="https://www.registraduria.gov.co/Registraduria-Nacional-fijo-el-calendario-electoral-para-las-elecciones.html" target="_blank" rel="noopener">Registraduría&nbsp;↗</a> <a class="src" href="https://es-us.noticias.yahoo.com/registradur%C3%ADa-defini%C3%B3-fecha-elecciones-territoriales-164401518.html" target="_blank" rel="noopener">fechas&nbsp;↗</a></li>
+      <li class="rv"><span class="when">2028 y 2029</span><b>Crecer.</b> Quien gane gobierna con nuestras reglas, a la vista de todos. Una escuela de candidatos y de equipos de gobierno, con el plan de cada ministerio listo antes de llegar. Las firmas de la Gran Reforma, para que el Congreso nuevo tenga que votarla.</li>
+      <li class="rv"><span class="when">Marzo de 2030</span><b>Congreso.</b> Lista propia al Senado y listas a la Cámara. La meta mínima es pasar el 3 % de los votos del Senado: en 2026 fueron 584.362 votos. <a class="src" href="https://www.bluradio.com/politica/asi-quedo-conformado-el-senado-de-la-republica-para-el-cuatrienio-2026-2030-so35" target="_blank" rel="noopener">fuente&nbsp;↗</a></li>
+      <li class="rv"><span class="when">Mayo y junio de 2030</span><b>Presidencia.</b> Con candidatura propia o en alianza, solo con quien firme el compromiso. En 2026, el ganador sacó cerca de 12,9 millones de votos en la segunda vuelta. <a class="src" href="https://www.nmas.com.mx/internacional/ultraderechista-abelardo-de-la-espriella-afin-a-trump-gana-la-presidencia-de-colombia/" target="_blank" rel="noopener">fuente&nbsp;↗</a></li>
+      <li class="rv"><span class="when">Del 7 de agosto de 2030 al 2034</span><b>Gobernar cuatro años.</b> En Colombia el presidente no se puede reelegir. Por eso el cambio tiene que quedar en leyes e instituciones que duren aunque nosotros nos vayamos.</li>
+    </ol>
+    <div class="ojo rv"><h3>Ojo</h3><ul>
+      <li>Para tener mayoría en el Congreso hacen falta 52 senadores y 92 representantes: casi la mitad de los votos del país. Por eso necesitamos aliados que firmen los mismos compromisos.</li>
+      <li>La ley solo permite pedir el voto en los tres meses antes de cada elección. <a class="src" href="https://moe.org.co/wp-content/uploads/2019/07/Ruta-Electoral-2019-Propaganda-Electoral.pdf" target="_blank" rel="noopener">MOE&nbsp;↗</a> Por eso hoy no te pedimos el voto: te pedimos que te sumes.</li>
+    </ul></div>
+  </div>
+</section>
+
+<section class="area" id="tu-parte" data-scene="night">
+  <div class="wrap">
+    <p class="part rv">Lo que necesitamos de ti</p>
+    <h2 class="rv">Esto no lo hacen dos personas.<br>Lo hace un país.</h2>
+    <div class="needs">
+      <a class="need rv" href="/la-gran-colombia/#firma"><b>Tu compromiso</b><span>Toca «Me comprometo a firmar». Lo contamos sin pedirte ningún dato.</span><i>Comprometerme →</i></a>
+      <a class="need rv" href="/la-gran-colombia/#voz"><b>Tu voz</b><span>Dinos qué cambiarías primero y qué no te convence.</span><i>Opinar →</i></a>
+      <button class="need rv" type="button" data-share><b>Tu gente</b><span>Comparte el proyecto con tu familia y tus amigos.</span><i>Compartir →</i></button>
+      <div class="need rv"><b>Tu tiempo</b><span>Pronto abriremos la inscripción de voluntarios. Antes publicaremos cómo cuidamos tus datos. No pedimos ningún dato hasta tenerlo listo.</span><i>Muy pronto</i></div>
+    </div>
+  </div>
+</section>
+
+<section class="area" id="no-prometemos" data-scene="white">
+  <div class="wrap">
+    <p class="part rv">Con la verdad por delante</p>
+    <h2 class="rv">Lo que no prometemos</h2>
+    <ul class="todo plain">
+      <li class="rv">No prometemos milagros.</li>
+      <li class="rv">No prometemos media factura de luz para todo el mundo: nadie lo ha demostrado.</li>
+      <li class="rv">No prometemos porcentajes sin tener hecha la cuenta.</li>
+      <li class="rv">No prometemos que algo funcionará aquí solo porque funcionó en otro país. Por eso contamos también lo que salió mal.</li>
+      <li class="rv">No prometemos atajos por fuera de la ley.</li>
+      <li class="rv">No te pedimos que odies a nadie. Aquí no hay izquierdas ni derechas: hay personas.</li>
+    </ul>
+    <p class="rv" style="margin-top:22px">¿Ves un error o un dato viejo? Escríbenos a <a href="mailto:redaccion@blancinternational.co">redaccion@blancinternational.co</a> y lo corregimos a la vista.</p>
+  </div>
+</section>
+
+<footer data-scene="night" class="area" style="padding-top:56px">
+  <div class="wrap">
+    <p><b>La Gran Colombia</b> es el movimiento ciudadano de las dos personas que hacen el diario Blanc International. El diario sigue midiendo a todos con la misma vara, también a nosotros.</p>
+    <p>Este proyecto es una propuesta política, no una noticia. Las cifras vienen de fuentes públicas y cada una lleva su enlace. Las fichas completas, con todas sus fuentes, están en <a href="/colombia/como-se-arregla/">«¿Cómo se arregla?»</a>. La versión corta está en <a href="/nuestra-propuesta/">«Nuestra propuesta»</a>.</p>
+    <p>Página actualizada el 10 de diciembre de 2026.</p>
+    <div class="actions"><button class="btn" type="button" data-share>Compartir</button><a class="btn ghost" href="/la-gran-colombia/">Volver al movimiento</a></div>
+  </div>
+</footer>
+
+<div class="sheet" id="sheet" role="dialog" aria-label="Compartir">
+  <h3>Compartir el proyecto</h3>
+  <div class="opts"><a data-w href="#" target="_blank" rel="noopener">WhatsApp</a><a data-t href="#" target="_blank" rel="noopener">Telegram</a><a data-m href="#">Correo</a><a data-f href="#" target="_blank" rel="noopener">Facebook</a><a data-x href="#" target="_blank" rel="noopener">X</a><button data-c type="button">Copiar enlace</button></div>
+  <button class="x" type="button">Cerrar</button>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script>
+(function(){
+  var html=document.documentElement;
+  var reduce=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var scenes=[].slice.call(document.querySelectorAll('section[data-scene]'));
+  var colors={night:'#0A0F1E',blue:'#0F2250',gold:'#F2C230',white:'#FFFFFF'};
+  var meta=document.querySelector('meta[name=theme-color]');
+  function tick(){var c=innerHeight*.5,sc=null;for(var i=0;i<scenes.length;i++){var r=scenes[i].getBoundingClientRect();if(r.top<=c&&r.bottom>c){sc=scenes[i].dataset.scene}}
+    if(sc&&html.dataset.scene!==sc){html.dataset.scene=sc;if(meta)meta.setAttribute('content',colors[sc]||'#0A0F1E')}}
+  addEventListener('scroll',tick,{passive:true});addEventListener('resize',tick);tick();
+  if(!reduce&&'IntersectionObserver' in window){
+    var els=[].slice.call(document.querySelectorAll('.rv'));
+    var below=els.filter(function(e){return e.getBoundingClientRect().top>innerHeight*0.92});
+    if(below.length){html.classList.add('fx');
+      var io=new IntersectionObserver(function(en){en.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}})},{rootMargin:'0px 0px -8% 0px'});
+      els.forEach(function(e){if(below.indexOf(e)<0)e.classList.add('in');else io.observe(e)});
+      setTimeout(function(){els.forEach(function(e){if(e.getBoundingClientRect().top<innerHeight)e.classList.add('in')})},1500);
+    }
+  }
+  var url=location.origin+'/la-gran-colombia/proyecto/';
+  var text='El proyecto de La Gran Colombia: seguridad, luz y gasolina, educación, salud y cero corrupción. Con datos y sin promesas falsas.';
+  var toast=document.getElementById('toast');
+  function say(m){toast.textContent=m;toast.classList.add('on');setTimeout(function(){toast.classList.remove('on')},1800)}
+  var sheet=document.getElementById('sheet');
+  function openSheet(){
+    var u=encodeURIComponent(url),t=encodeURIComponent(text);
+    sheet.querySelector('[data-w]').href='https://wa.me/?text='+t+'%20'+u;
+    sheet.querySelector('[data-t]').href='https://t.me/share/url?url='+u+'&text='+t;
+    sheet.querySelector('[data-m]').href='mailto:?subject='+encodeURIComponent('Nuestro proyecto · La Gran Colombia')+'&body='+t+'%0A%0A'+u;
+    sheet.querySelector('[data-f]').href='https://www.facebook.com/sharer/sharer.php?u='+u;
+    sheet.querySelector('[data-x]').href='https://x.com/intent/post?text='+t+'&url='+u;
+    sheet.classList.add('on');
+  }
+  [].forEach.call(document.querySelectorAll('[data-share]'),function(b){b.addEventListener('click',function(){
+    var mobile=window.matchMedia&&matchMedia('(pointer:coarse)').matches;
+    if(mobile&&navigator.share){navigator.share({title:document.title,text:text,url:url}).catch(function(){})}else{openSheet()}
+  })});
+  sheet.querySelector('[data-c]').addEventListener('click',function(){
+    try{navigator.clipboard.writeText(url).then(function(){say('Enlace copiado')},function(){say(url)})}catch(e){say(url)}
+  });
+  sheet.querySelector('.x').addEventListener('click',function(){sheet.classList.remove('on')});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')sheet.classList.remove('on')});
+})();
+</script>
+</body>
+</html>

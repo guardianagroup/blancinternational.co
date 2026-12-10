@@ -740,8 +740,10 @@ body{padding-bottom:calc(70px + var(--sab))}
 .blanc-back{position:relative;z-index:60;display:flex;justify-content:space-between;align-items:center;gap:12px;padding:calc(8px + var(--sat,0px)) var(--gutter,18px) 6px;font:600 12.5px/1.25 "Instrument Sans",system-ui,sans-serif;color:rgba(255,255,255,.78);background:#0a0f1e;border-bottom:1px solid rgba(255,255,255,.08)}
 .blanc-back a{color:#fff;text-decoration:none;padding:8px 12px;margin-left:-12px;border-radius:999px}
 .blanc-back a:hover{background:rgba(242,194,48,.25)}
-.blanc-back span{text-align:right;max-width:52%}
-@media (max-width:420px){.blanc-back span{display:none}}
+.blanc-back a.proj{margin:0 -4px 0 0;padding:8px 14px;background:#F2C230;color:#0A0F1E;font-weight:800}
+.blanc-back a.proj:hover{background:#ffd54a}
+.plan-proj{display:flex;align-items:center;justify-content:space-between;gap:14px;margin:22px 0 4px;padding:16px 18px;border-radius:16px;background:#0A0F1E;color:#F6F1E7;text-decoration:none;font-weight:700;line-height:1.3}
+.plan-proj b{color:#F2C230;white-space:nowrap}
 .legalbox a{color:inherit;text-decoration:underline}
 .pledge .micro a,.pledge .micro button{color:inherit}
 #pledgeNote{display:none;margin-top:10px}
@@ -753,7 +755,7 @@ body{padding-bottom:calc(70px + var(--sab))}
 <div class="grain" aria-hidden="true"></div>
 <div class="progress" aria-hidden="true"><i id="prog"></i></div>
 
-<nav class="blanc-back" aria-label="Volver al diario"><a href="/">← Blanc International</a><span>Movimiento ciudadano de quienes hacen el diario</span></nav>
+<nav class="blanc-back" aria-label="Volver al diario"><a href="/">← Blanc International</a><a class="proj" href="/la-gran-colombia/proyecto/">Nuestro proyecto →</a></nav>
 <header class="top" id="top">
   <a class="team-btn" href="#equipo" aria-label="Ver al equipo"><span class="faces"><img src="img-44c7b3a89a.jpg" alt="" width="240" height="240"><img src="img-7679220383.jpg" alt="" width="240" height="240"></span><span>Equipo</span></a>
   <a class="brand" href="#inicio" aria-label="La Gran Colombia, inicio"><svg viewBox="0 0 100 100" aria-hidden="true"><path d="M32 57 A18 18 0 0 1 68 57 Z" fill="#F2C230"/><g fill="#F2C230"><circle cx="27.1" cy="45.8" r="2.3"/><circle cx="35.7" cy="35.9" r="2.3"/><circle cx="50.0" cy="31.5" r="2.3"/><circle cx="64.3" cy="35.9" r="2.3"/><circle cx="72.9" cy="45.8" r="2.3"/></g><line x1="22" y1="62" x2="78" y2="62" stroke="#2B57C8" stroke-width="3" stroke-linecap="round"/><line x1="22" y1="69" x2="78" y2="69" stroke="#E2313F" stroke-width="3" stroke-linecap="round"/></svg><span>La Gran Colombia</span></a>
@@ -777,7 +779,7 @@ body{padding-bottom:calc(70px + var(--sab))}
     <p class="lede">Un país sin corrupción. Educación y salud dignas para todos. Una economía que premia a quien trabaja. No es un sueño: es lo que ya hacen los países que funcionan. Y no es de derecha ni de izquierda: es de Colombia.</p>
     <div class="hero-actions">
       <a class="cta" href="#firma">Quiero firmar</a>
-      <a class="cta ghost" href="#plan">Ver el plan</a>
+      <a class="cta ghost" href="/la-gran-colombia/proyecto/">Nuestro proyecto</a>
     </div>
     <div class="ticker" aria-live="off">
       <div class="amount num" id="ticker">$0</div>
@@ -1043,6 +1045,7 @@ body{padding-bottom:calc(70px + var(--sab))}
   <div class="wrap">
     <p class="part">Parte 2 · La solución</p>
     <h2>Qué vamos a hacer. Cómo. Y cuándo.</h2>
+    <a class="plan-proj" href="/la-gran-colombia/proyecto/"><span>Lee el proyecto completo, área por área, con cada cifra y su fuente</span><b>Entrar →</b></a>
     <p class="lede" style="margin-top:14px">Aquí no hay palabras difíciles ni promesas de humo. Cada punto dice qué cambia en tu vida, cómo lo haremos y en qué fecha. Donde hace falta una ley, lo decimos. Donde basta una firma el primer día, también.</p>
 
     <div class="gains">
