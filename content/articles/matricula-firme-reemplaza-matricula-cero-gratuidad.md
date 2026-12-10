@@ -7,7 +7,6 @@ kicker: "Educación"
 temas: [presupuesto]
 seo_title: "Matrícula FIRME reemplaza a Matrícula Cero: qué cambia y qué falta"
 date: 2026-12-05T07:40:00-05:00
-segunda: true
 dek: "El Ministerio de Educación anunció que la matrícula gratis en universidades e institutos públicos se llamará «Matrícula FIRME» y pedirá resultados académicos. En 2026 la usaron 1.150.935 estudiantes y costó $3,22 billones. Todavía no se sabe qué nota pedirán ni desde cuándo."
 description: "Matrícula FIRME reemplazará la política de gratuidad (Matrícula Cero) en la educación superior pública y pedirá permanencia, mérito y graduación. En 2026 benefició a 1.150.935 estudiantes y costó $3,22 billones. Qué se sabe, qué falta y qué dicen críticos y defensores."
 cover: {number: "1.150.935", unit: "estudiantes no pagaron matrícula en 2026 en instituciones públicas", tone: blue}

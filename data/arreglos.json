@@ -721,6 +721,56 @@
           "https://compite.com.co/wp-content/uploads/INC-2025_-JUSTICIA.pdf"
         ]
       ]
+    },
+    {
+      "id": "peajes-justos",
+      "cat": "economia",
+      "titulo": "Peajes que se acaban cuando la vía ya está pagada",
+      "cifra": {
+        "n": "$5,75 billones",
+        "l": "recaudaron en 2025 los peajes de las vías en concesión (ANI, en Portafolio)"
+      },
+      "problema": "Los peajes de las vías en concesión recogieron $5,75 billones en 2025, un 164 % más que en 2014, mientras el número de casetas creció 37,5 %. Hay peajes a 4,8 kilómetros uno de otro. Y cuando una concesión termina, el cobro suele seguir: en enero de 2026 se anunció el fin de siete peajes entre Cartagena y Barranquilla, y en julio el Invías se quedó con seis.",
+      "modelos": [
+        {
+          "lugar": "España",
+          "que": "Entre 2018 y 2021 no renovó los contratos de las autopistas que vencían y dejó sin peaje más de 1.100 kilómetros (AP-7, AP-2, AP-4 y AP-1, entre otras). Ahora el Estado paga su mantenimiento.",
+          "resultado": "En esas autopistas y en sus carreteras paralelas, los muertos bajaron 31 %: de 221 en 2016-2018 a 152 en 2022-2024 (DGT, 2025). El Gobierno calculó un ahorro de 752 millones de euros al año para los usuarios de la AP-7 y la AP-2."
+        }
+      ],
+      "colombia": "La ANI ya publica cada mes el tráfico y el recaudo de cada peaje, con el aval del DANE. Cerca del 70 % de sus peajes tiene tarifas más bajas para los vecinos. Y en el Senado está el proyecto de ley 226 de 2026: 150 kilómetros como mínimo entre peajes y, como mucho, 36 meses de cobro después de que una vía vuelve al Estado.",
+      "ojo": "Quitar un peaje no hace gratis la vía: alguien paga el mantenimiento, y en España lo paga el presupuesto de todos. En las propias autopistas liberadas, los accidentes graves subieron de 172 a 261, porque llegó mucho más tráfico, sobre todo de camiones; la mejora se vio al sumar las vías paralelas. Los datos de la DGT son provisionales y en medio estuvo la pandemia.",
+      "cambio": "Que un peaje se acabe o baje cuando la vía ya está pagada, que haya una distancia mínima entre casetas y que cada peaje publique cuánto recauda y en qué se gasta.",
+      "fuentes": [
+        [
+          "Portafolio, distancia mínima entre peajes y recaudo de 2025",
+          "https://www.portafolio.co/economia/infraestructura/distancia-minima-entre-peajes-lo-que-propone-el-proyecto-de-ley-frente-a-la-realidad-en-las-vias-501985"
+        ],
+        [
+          "DGT, siniestralidad en las autopistas liberalizadas (2025)",
+          "https://www.dgt.es/export/sites/web-DGT/.galleries/downloads/dgt-en-cifras/publicaciones/informes_siniestralidad/INF_RAPIDO_3_Autopistas-liberalizadas_v6_FINAL.pdf"
+        ],
+        [
+          "Gobierno de España, liberación de la AP-7 y la AP-2",
+          "https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/transportes/Paginas/2021/310821-peajes.aspx"
+        ],
+        [
+          "ANI, el DANE avala sus datos de tráfico y recaudo",
+          "https://www.ani.gov.co/w/dane-ratific%C3%B3-a-la-ani-como-entidad-oficial-generadora-de-datos"
+        ],
+        [
+          "La FM, el 70 % de los peajes de la ANI con tarifa diferencial",
+          "https://www.lafm.com.co/economia/peejes-colombia-precio-700-pesos-2026-400557"
+        ],
+        [
+          "El Espectador, el Invías asume el corredor Cartagena-Barranquilla",
+          "https://www.elespectador.com/economia/invias-asume-operacion-del-corredor-cartagenabarranquilla-tras-reversion-de-autopistas-del-caribe/"
+        ]
+      ],
+      "nota_blanc": [
+        "Peajes en Colombia: $5,75 billones en un año y casetas a 4,8 kilómetros una de otra",
+        "/colombia/peajes-en-colombia-cuanto-pagamos-frente-a-otros-paises/"
+      ]
     }
   ],
   "camino": {

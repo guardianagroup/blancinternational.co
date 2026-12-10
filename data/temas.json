@@ -13,6 +13,7 @@
     "seguridad": {"name": "Violencia y seguridad", "desc": "Atentados, drones, bombardeos, homicidios y secuestros en Colombia: qué pasa, quién responde y qué ha funcionado para frenar la violencia, con cifras de todos los gobiernos."},
     "bolsillo": {"name": "Tu bolsillo", "desc": "Precios, inflación, salario mínimo, créditos y bancos: lo que le pasa a tu plata, explicado fácil y con las cifras oficiales."},
     "espacio": {"name": "Espacio", "desc": "Misiones, naves, planetas y astronautas: los viajes al espacio explicados para todo el mundo."},
-    "soluciones": {"name": "¿Cómo se arregla?", "desc": "Lo que ya funcionó en otros países y ciudades para los problemas de Colombia, con resultados medidos, límites y fuentes."}
+    "soluciones": {"name": "¿Cómo se arregla?", "desc": "Lo que ya funcionó en otros países y ciudades para los problemas de Colombia, con resultados medidos, límites y fuentes."},
+    "vias": {"name": "Vías y peajes", "desc": "Carreteras, peajes y concesiones: cuánto se paga, quién cobra, a dónde va la plata y qué hicieron otros países."}
   }
 }
