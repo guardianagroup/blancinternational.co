@@ -662,14 +662,19 @@ document.addEventListener("keydown", function (e) {
   setInterval(tick, 1000);
 })();
 
-/* Ayudas, convocatorias y leyes: filtro por tipo y por región */
+/* Ayudas, convocatorias y leyes: filtro por tipo y por región, de 30 en 30 */
 (function(){
   var box=document.querySelector('[data-of]'); if(!box) return;
   var items=[].slice.call(box.querySelectorAll('.of-list li')); var btns=[].slice.call(box.querySelectorAll('[data-f]'));
-  var sel=box.querySelector('[data-r]'); var empty=box.querySelector('[data-of-empty]'); var f='all';
+  var sel=box.querySelector('[data-r]'); var empty=box.querySelector('[data-of-empty]'); var more=box.querySelector('[data-of-more]');
+  var f='all', PAGE=30, limit=PAGE;
   function apply(){ var r=sel?sel.value:''; var n=0;
-    items.forEach(function(li){ var ok=(f==='all'||li.dataset.cat===f)&&(!r||li.dataset.reg===r); li.hidden=!ok; if(ok)n++; });
+    items.forEach(function(li){ var ok=(f==='all'||li.dataset.cat===f)&&(!r||li.dataset.reg===r); if(ok) n++; li.hidden=!ok||n>limit; });
+    if(more){ more.hidden=n<=limit; more.textContent='Ver más avisos ('+(n-limit)+' más)'; }
     if(empty) empty.hidden=n>0||!items.length; }
-  btns.forEach(function(b){ b.addEventListener('click',function(){ f=b.dataset.f; btns.forEach(function(x){ var on=x===b; x.classList.toggle('on',on); x.setAttribute('aria-pressed',on?'true':'false'); }); apply(); }); });
-  if(sel) sel.addEventListener('change',function(){ if(sel.value){ f='all'; btns.forEach(function(x){ var on=x.dataset.f==='all'; x.classList.toggle('on',on); x.setAttribute('aria-pressed',on?'true':'false'); }); } apply(); });
+  function pick(v){ f=v; limit=PAGE; btns.forEach(function(x){ var on=x.dataset.f===v; x.classList.toggle('on',on); x.setAttribute('aria-pressed',on?'true':'false'); }); }
+  btns.forEach(function(b){ b.addEventListener('click',function(){ pick(b.dataset.f); apply(); }); });
+  if(sel) sel.addEventListener('change',function(){ if(sel.value) pick('all'); else limit=PAGE; apply(); });
+  if(more) more.addEventListener('click',function(){ limit+=PAGE; apply(); });
+  apply();
 })();

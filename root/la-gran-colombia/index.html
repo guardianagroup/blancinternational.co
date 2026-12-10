@@ -758,6 +758,17 @@ body{padding-bottom:calc(70px + var(--sab))}
 .hero-actions .cta{white-space:nowrap}
 @media (max-width:560px){.hero-actions{flex-direction:column;gap:12px}.hero-actions .cta{flex:0 0 auto;width:100%}}
 </style>
+<style>
+.hero-actions{flex-wrap:wrap}
+.share-pg{appearance:none;flex:1 1 100%;display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:46px;margin-top:2px;padding:0 10px;border:0;border-radius:999px;background:transparent;color:inherit;font:inherit;font-size:16.5px;font-weight:600;cursor:pointer;opacity:.9}
+.share-pg span{text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:1px}
+.share-pg:hover{opacity:1}
+.share-main{margin-top:20px;gap:10px}
+.share-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:6px;clear:both}
+.share-grid a,.share-grid button{display:flex;align-items:center;justify-content:center;min-height:52px;padding:0 10px;border-radius:14px;border:1px solid rgba(10,15,30,.12);background:#F6F7FA;color:#0A0F1E;font:inherit;font-size:16.5px;font-weight:700;text-decoration:none;cursor:pointer}
+.share-grid a:hover,.share-grid button:hover{background:#ECEEF3}
+@media (min-width:700px){#shareDlg .sheet{left:50%;right:auto;bottom:28px;width:min(520px,92vw);transform:translateX(-50%);border-radius:26px}}
+</style>
 <script type="speculationrules">{"prerender":[{"where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":"/la-gran-colombia/*"}}]},"eagerness":"moderate"}]}</script>
 </head>
 <body>
@@ -790,6 +801,7 @@ body{padding-bottom:calc(70px + var(--sab))}
     <div class="hero-actions">
       <a class="cta" href="#firma">Quiero firmar</a>
       <a class="cta ghost" href="/la-gran-colombia/proyecto/">Nuestro proyecto</a>
+      <button class="share-pg" type="button" data-share><svg viewBox="0 0 24 24" aria-hidden="true" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12M7 8l5-5 5 5M5 13v6a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-6"/></svg><span>Compartir La Gran Colombia</span></button>
     </div>
     <div class="ticker" aria-live="off">
       <div class="amount num" id="ticker">$0</div>
@@ -1559,7 +1571,8 @@ body{padding-bottom:calc(70px + var(--sab))}
 <section class="share" id="comparte" data-scene="white">
   <div class="wrap">
     <h2>Una verdad compartida pesa más.</h2>
-    <p class="lede" style="margin-top:14px">Frases para enviar tal cual. Cortas, verificables, difíciles de ignorar.</p>
+    <button class="cta block share-main" type="button" data-share><svg viewBox="0 0 24 24" aria-hidden="true" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12M7 8l5-5 5 5M5 13v6a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-6"/></svg><span>Compartir La Gran Colombia</span></button>
+    <p class="lede" style="margin-top:18px">O envía una de estas frases tal cual. Cortas, verificables, difíciles de ignorar.</p>
     <ul class="phrases" id="phrases">
       <li class="phrase"><p>En 1990, dos millones de votos cambiaron la Constitución. En 2027, con tu firma, cambiamos el sistema.</p></li>
       <li class="phrase"><p>Esto no va de derecha ni de izquierda. Va de tu familia y de Colombia. Todos juntos, desde lo más profundo de nuestros corazones, por una Colombia nueva y ejemplar para nuestros hijos.</p></li>
@@ -1632,6 +1645,20 @@ body{padding-bottom:calc(70px + var(--sab))}
 </nav>
 <div class="copied" id="copied">Copiado</div>
 
+<dialog id="shareDlg" aria-label="Compartir La Gran Colombia">
+  <div class="sheet">
+    <button class="close" type="button" data-close aria-label="Cerrar">×</button>
+    <h3>Compartir La Gran Colombia</h3>
+    <div class="share-grid">
+      <a data-net="wa" href="#" target="_blank" rel="noopener">WhatsApp</a>
+      <a data-net="tg" href="#" target="_blank" rel="noopener">Telegram</a>
+      <a data-net="mail" href="#">Correo</a>
+      <a data-net="fb" href="#" target="_blank" rel="noopener">Facebook</a>
+      <a data-net="x" href="#" target="_blank" rel="noopener">X</a>
+      <button type="button" data-copy>Copiar enlace</button>
+    </div>
+  </div>
+</dialog>
 <dialog id="priv">
   <div class="sheet">
     <button class="close" type="button" id="closePriv" aria-label="Cerrar">×</button>
@@ -1998,6 +2025,32 @@ const openPriv = e => { e.preventDefault(); try { priv.showModal(); } catch(x){ 
 $('#openPriv').addEventListener('click', openPriv); $('#openPriv2').addEventListener('click', openPriv);
 $('#closePriv').addEventListener('click', () => priv.close());
 priv.addEventListener('click', e => { if (e.target === priv) priv.close(); });
+
+/* ─────────────── Compartir la página ─────────────── */
+(function(){
+  const dlg = $('#shareDlg'); if (!dlg) return;
+  const url = location.origin + '/la-gran-colombia/';
+  const title = 'La Gran Colombia · Movimiento ciudadano';
+  const text = 'Colombia no es pobre. Colombia ha sido saqueada. Conoce el plan del movimiento ciudadano La Gran Colombia y comprométete a firmar.';
+  const e = encodeURIComponent;
+  const nets = { wa: 'https://wa.me/?text=' + e(text + ' ' + url), tg: 'https://t.me/share/url?url=' + e(url) + '&text=' + e(text),
+    mail: 'mailto:?subject=' + e(title) + '&body=' + e(text + '\n\n' + url), fb: 'https://www.facebook.com/sharer/sharer.php?u=' + e(url),
+    x: 'https://x.com/intent/post?text=' + e(text) + '&url=' + e(url) };
+  $$('#shareDlg [data-net]').forEach(a => { a.href = nets[a.dataset.net]; a.addEventListener('click', () => setTimeout(() => dlg.close(), 300)); });
+  const touch = matchMedia('(pointer:coarse)').matches;
+  document.addEventListener('click', async ev => {
+    const b = ev.target.closest('[data-share]'); if (!b) return;
+    ev.preventDefault();
+    if (touch && navigator.share) { try { await navigator.share({ title, text, url }); } catch(x){} return; }
+    try { dlg.showModal(); } catch(x){ dlg.setAttribute('open', ''); }
+  });
+  dlg.querySelector('[data-close]').addEventListener('click', () => dlg.close());
+  dlg.addEventListener('click', ev => { if (ev.target === dlg) dlg.close(); });
+  dlg.querySelector('[data-copy]').addEventListener('click', async () => {
+    try { await navigator.clipboard.writeText(url); toast('Enlace copiado'); } catch(x){ toast('No se pudo copiar. El enlace: ' + url); }
+    dlg.close();
+  });
+})();
 
 onScroll();
 </script>

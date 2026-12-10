@@ -8,6 +8,7 @@ de la noticia ajena).
 import json
 import os
 import re
+import unicodedata
 import sys
 import time
 import hashlib
@@ -277,6 +278,39 @@ OFICIAL_MAX_DAYS = 45
 OFICIAL_MAX = 500
 
 
+def _plano(t):
+    return unicodedata.normalize("NFD", t or "").encode("ascii", "ignore").decode().lower()
+
+
+# Solo entra lo que sirve al lector: ayudas, convocatorias, empleo público y normas.
+# El tipo sale de las palabras del titular (no de la búsqueda que lo trajo). Lo demás se descarta.
+OF_CATS = [
+    ("empleo", re.compile(r"\bempleos?\b|\bvacantes?\b|concurso de meritos|\bcnsc\b|ofertas? labora|feria (de|del) empleo|hoja de vida|carrera administrativa|convocatoria laboral")),
+    ("ayudas", re.compile(r"subsidi|\bayudas?\b|apoyos? (economic|financier)|\bbonos?\b|transferencias? (monetaria|economica)|renta ciudadana|renta joven|colombia mayor|devolucion del iva|compensacion del iva|beneficiari|damnificad|mejoramiento de vivienda|\bviviendas?\b|arriendo|\balivios?\b|auxilio|\bsisben\b|adultos? mayor|incentivo|kits? (escolar|alimentari)|alimentacion escolar")),
+    ("convocatorias", re.compile(r"convocatori|\bbecas?\b|\bcursos?\b|formacion|inscripci|estimulos?|\bpremios?\b|\bconcursos?\b|credito educativo|\bicetex\b|matricula|\bcupos\b|diplomado|capacitaci|estudi(ar|os) (en el|al) exterior|\bsena\b")),
+    ("leyes", re.compile(r"\bley(es)?\b|decreto|resolucion|proyecto de ley|sancion(o|a|ada)\b|\breforma\b|plenaria|\baprob(o|ada|ado|aron)\b|acto legislativo|\bcircular\b|ordenanza|reglament|normativ|\bnorma\b")),
+]
+
+
+def limpiar_titulo_oficial(t):
+    t = (t or "").strip()
+    if " | " in t:
+        a, b = t.rsplit(" | ", 1)
+        if len(b) <= 40 and len(a) >= 20:
+            t = a.strip()
+    return t
+
+
+def clasificar(title):
+    t = _plano(title)
+    if len(t) < 28 or len(t.split()) < 5:
+        return None
+    for cat, rx in OF_CATS:
+        if rx.search(t):
+            return cat
+    return None
+
+
 def es_oficial(domain):
     d = (domain or "").lower()
     return d.endswith(".gov.co") or d == "gov.co" or d.endswith("sena.edu.co")
@@ -301,11 +335,13 @@ def parse_oficial(raw, feed):
         if src and title.endswith(" - " + src):
             title = title[: -(len(src) + 3)]
         domain = urllib.parse.urlparse(srcurl).netloc.lower().removeprefix("www.")
-        if not title or not link or not es_oficial(domain):
+        title = limpiar_titulo_oficial(title)
+        cat = clasificar(title)
+        if not title or not link or not es_oficial(domain) or not cat:
             continue
         d = parse_date(date) or datetime.now(timezone.utc)
         out.append({"title": title.strip(), "link": link.strip(), "source": (src or domain).strip(), "domain": domain,
-                    "date": d.isoformat(), "cat": feed.get("cat", "ayudas"), "region": feed.get("region", ""), "feed": feed["id"]})
+                    "date": d.isoformat(), "cat": cat, "region": feed.get("region", ""), "feed": feed["id"]})
     return out
 
 
@@ -338,6 +374,11 @@ def fetch_oficial(cfg):
     now = datetime.now(timezone.utc)
     seen = {}
     for it in items + prev:
+        it["title"] = limpiar_titulo_oficial(it.get("title", ""))
+        cat = clasificar(it["title"])
+        if not cat:
+            continue
+        it["cat"] = cat
         k = norm_key(it["title"])
         if k in seen:
             # Si el mismo aviso viene de una región, se guarda la región

@@ -46,6 +46,7 @@
       <li data-cat="{{ it.cat }}" data-reg="{{ it.region }}"><a href="{{ it.link }}" target="_blank" rel="noopener nofollow">{{ it.title }}</a><span class="of-meta">{{ it.source }} · {{ it.date|fecha_corta }}{% if it.region %} · {{ it.region }}{% endif %}</span></li>
     {% endfor %}
     </ol>
+    <button type="button" class="of-more" data-of-more hidden>Ver más avisos</button>
     <p class="of-empty" data-of-empty hidden>No hay avisos de este tipo en las últimas semanas. Prueba con otra región o con «Todo».</p>
     {% else %}
     <p class="of-empty">Estamos reuniendo los primeros avisos de las entidades. Vuelve en unos minutos.</p>
