@@ -748,6 +748,16 @@ body{padding-bottom:calc(70px + var(--sab))}
 .pledge .micro a,.pledge .micro button{color:inherit}
 #pledgeNote{display:none;margin-top:10px}
 </style>
+<style>
+.top{transition:transform .6s var(--ease), opacity .35s var(--ease), background-color .9s var(--ease)}
+.top:not(.show){transform:translateY(calc(-100% - 160px));opacity:0;pointer-events:none}
+#dock:not(.show){opacity:0;pointer-events:none}
+.tabs{grid-template-columns:repeat(6,1fr)}
+.tabs a.home{color:#fff}
+@media (max-width:359px){.tabs a{font-size:10.5px}}
+.hero-actions .cta{white-space:nowrap}
+@media (max-width:560px){.hero-actions{flex-direction:column;gap:12px}.hero-actions .cta{flex:0 0 auto;width:100%}}
+</style>
 <script type="speculationrules">{"prerender":[{"where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":"/la-gran-colombia/*"}}]},"eagerness":"moderate"}]}</script>
 </head>
 <body>
@@ -1524,11 +1534,11 @@ body{padding-bottom:calc(70px + var(--sab))}
     <div class="goalbar">
       <div class="row"><div class="have num" id="have">0</div><div class="need num">de <b>3.000.000</b><br>compromisos de firma</div></div>
       <div class="bar"><i id="bar"></i></div>
-      <p class="micro">Hoy te pedimos tu compromiso. Cuando la Registraduría abra el plazo oficial, te llevaremos el formulario para firmarlo en papel, como exige la ley.</p>
+      
     </div>
 
     <div class="pledge" id="pledge">
-      <p class="micro">No te pedimos ningún dato: ni nombre, ni celular, ni cédula. Solo tu compromiso. Cuando la Registraduría abra el plazo oficial, publicaremos aquí y en Blanc International dónde y cómo firmar en papel, como exige la ley. <button type="button" class="link" id="openPriv">Cómo cuidamos tus datos</button>.</p>
+      <p class="micro">Hoy te pedimos solo tu compromiso, sin ningún dato: ni nombre, ni celular, ni cédula. Cuando la Registraduría abra el plazo oficial, publicaremos aquí y en Blanc International dónde y cómo firmar en papel, como exige la ley. <button type="button" class="link" id="openPriv">Cómo cuidamos tus datos</button>.</p>
       <button class="cta block" type="button" id="pledgeBtn">Me comprometo a firmar</button>
       <p class="micro note" id="pledgeNote" role="status"></p>
       <p class="micro legal">Un compromiso por teléfono. No tiene valor legal: sirve para saber cuántos estamos.</p>
@@ -1613,6 +1623,7 @@ body{padding-bottom:calc(70px + var(--sab))}
 </footer>
 
 <nav class="tabs" id="dock" aria-label="Ir a una parte de la página">
+  <a href="/" class="home" aria-label="Volver a Blanc International"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12H5M11 5l-7 7 7 7"/></svg><span>Blanc</span></a>
   <a href="#datos" data-tab="datos"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-8M22 20H2"/></svg><span>Datos</span></a>
   <a href="#plan" data-tab="plan"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6h11M9 12h11M9 18h11M4 6l1 1 2-2M4 12l1 1 2-2M4 18l1 1 2-2"/></svg><span>Plan</span></a>
   <a href="#reforma" data-tab="reforma"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v18M5 7h14M5 7l-3 7a3 3 0 0 0 6 0L5 7M19 7l-3 7a3 3 0 0 0 6 0l-3-7M8 21h8"/></svg><span>Reforma</span></a>
