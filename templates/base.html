@@ -75,15 +75,21 @@
   {# La edición Internacional no tiene menú ni secciones: todas sus noticias van mezcladas en /internacional/ #}
   {% if ed != 'int' %}<nav class="mainnav" aria-label="Secciones">
     <div class="wrap nav-in">
-      <a href="/colombia/como-se-arregla/" class="fixlink{{ ' on' if path == '/colombia/como-se-arregla/' else '' }}">¿Cómo se arregla?</a>
-      <a href="/reto/" class="{{ 'on' if path == '/reto/' else '' }}">El reto</a>
-      {% for s in nav_co %}<a href="{{ s.url }}" class="{{ 'on' if (nav_on == s.slug or path.startswith(s.url)) and path != '/colombia/como-se-arregla/' else '' }}{{ ' co' if s.slug == 'colombia' else '' }}">{{ s.name }}</a>{% endfor %}
+      <a href="/colombia/como-se-arregla/" class="navkey fixlink{{ ' on' if path == '/colombia/como-se-arregla/' else '' }}"><svg class="nk-i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg><span>¿Cómo se arregla?</span></a>
+      <a href="/reto/" class="navkey retolink{{ ' on' if path == '/reto/' else '' }}"><svg class="nk-i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><path d="M9.2 9.2a2.9 2.9 0 0 1 5.6 1c0 1.9-2.8 2.5-2.8 4"/><path d="M12 17.4h.01"/></svg><span>El reto</span></a>
+      <span class="nav-sep" aria-hidden="true"></span>
+      {% for s in nav_co %}<a href="{{ s.url }}" class="navsec{{ ' on' if (nav_on == s.slug or path.startswith(s.url)) and path != '/colombia/como-se-arregla/' else '' }}{{ ' co' if s.slug == 'colombia' else '' }}">{{ s.name }}</a>{% endfor %}
       <details class="navmore">
-        <summary aria-label="Ver todas las secciones"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>Secciones</summary>
+        <summary aria-label="Ver todas las secciones"><svg class="nk-i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg><span>Secciones</span></summary>
         <div class="navpanel">
-          <a href="/colombia/como-se-arregla/" class="{{ 'on' if path == '/colombia/como-se-arregla/' else '' }}">¿Cómo se arregla?</a><a href="/reto/" class="{{ 'on' if path == '/reto/' else '' }}">El reto</a>
+          <a class="np-search" href="/buscar/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.6-3.6"/></svg>Buscar una noticia</a>
+          <p class="np-h">Secciones</p>
           {% for s in nav_co %}<a href="{{ s.url }}" class="{{ 'on' if (nav_on == s.slug or path.startswith(s.url)) and path != '/colombia/como-se-arregla/' else '' }}">{{ s.name }}</a>{% endfor %}
-          <a href="/ultima-hora/">Minuto a minuto</a>
+          <p class="np-h">Especiales</p>
+          <a href="/ultima-hora/" class="{{ 'on' if path == '/ultima-hora/' else '' }}">Minuto a minuto</a>
+          <a href="/colombia/memoria/" class="{{ 'on' if path == '/colombia/memoria/' else '' }}">Memoria del saqueo</a>
+          <a href="/nuestra-propuesta/" class="{{ 'on' if path == '/nuestra-propuesta/' else '' }}">Nuestra propuesta</a>
+          <a href="/quienes-somos/" class="{{ 'on' if path == '/quienes-somos/' else '' }}">Quiénes somos</a>
           <a class="wide" href="/internacional/">Ir a la edición Internacional →</a>
         </div>
       </details>

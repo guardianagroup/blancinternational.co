@@ -56,6 +56,12 @@ img{max-width:100%;height:auto}
 .nav-in a.on{color:var(--red);border-bottom-color:var(--red)}
 .nav-in a.co{font-weight:700;color:var(--ink)}
 .nav-in a.co::before{content:"";display:inline-block;width:10px;height:7px;margin-right:6px;vertical-align:1px;background:linear-gradient(#f2c230 0 50%,#1f4e9c 50% 75%,#c8202f 75%)}
+/* Los dos accesos propios del diario («¿Cómo se arregla?» y «El reto») llevan icono y el mismo peso */
+.nav-in a.navkey{display:inline-flex;align-items:center;gap:7px;font-weight:700;color:var(--ink)}
+.nk-i{width:16px;height:16px;flex:none}
+.nav-in a.retolink .nk-i{color:var(--gold-ink,#a67c00)}
+.nav-in a.retolink.on{color:var(--ink);border-bottom-color:var(--gold)}
+.nav-sep{display:none}
 .ticker{background:var(--soft);border-bottom:1px solid var(--rule);font-size:12.5px}
 .ticker-in{display:flex;gap:22px;align-items:center;height:34px;overflow-x:auto;white-space:nowrap;scrollbar-width:none}
 .tk b{font-weight:600;color:var(--muted);margin-right:4px}
@@ -633,6 +639,7 @@ html[data-theme="dark"] .fix-ojo,html[data-theme="dark"] .fix-status,html[data-t
 @media (min-width:641px){
   .mainnav::after{display:none}
   .nav-in{flex-wrap:wrap;justify-content:center;gap:0 26px;overflow:visible;white-space:normal}
+  .nav-sep{display:block;width:1px;height:16px;align-self:center;background:var(--rule)}
   .ticker-in{flex-wrap:wrap;justify-content:center;gap:2px 22px;height:auto;min-height:34px;padding-top:6px;padding-bottom:6px;overflow:visible;white-space:normal}
   .tk,.tk-note{white-space:nowrap}
   .tk-note{margin-left:0}
@@ -645,17 +652,26 @@ html[data-theme="dark"] .fix-ojo,html[data-theme="dark"] .fix-status,html[data-t
   /* Menú: dos enlaces principales y el botón «Secciones», todo cabe y nada se corta */
   .mainnav{position:relative}
   .mainnav::after{display:none}
-  .nav-in{overflow:visible;gap:20px;align-items:center}
-  .nav-in>a:nth-of-type(n+3){display:none}
-  .navmore{display:block;margin-left:auto}
-  .navmore summary{list-style:none;cursor:pointer;display:inline-flex;align-items:center;gap:7px;padding:8px 13px;margin:6px 0;border:1px solid var(--rule);border-radius:999px;background:var(--soft);font-size:14px;font-weight:700;color:var(--ink)}
+  .nav-in{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,.92fr) minmax(0,1.12fr);gap:0;padding:0;overflow:visible;align-items:stretch}
+  .nav-in>a.navsec,.nav-sep{display:none}
+  .nav-in>a.navkey,.navmore summary{display:flex;align-items:center;justify-content:center;gap:7px;min-height:50px;padding:0 4px;margin:0 0 -2px;font-size:13.5px;line-height:1.15;font-weight:700;color:var(--ink);border-bottom:3px solid transparent;white-space:nowrap;-webkit-tap-highlight-color:transparent}
+  .nav-in>a.navkey:active,.navmore summary:active{background:var(--soft)}
+  .nav-in>a.fixlink{color:var(--ink)}
+  .nav-in>a.fixlink .nk-i{color:var(--green)}
+  .nav-in>a.fixlink.on{color:var(--green);border-bottom-color:var(--green)}
+  .nav-in>a.retolink,.navmore{border-left:1px solid var(--rule)}
+  .nk-i{width:17px;height:17px}
+  .navmore{display:block;margin:0}
+  .navmore summary{list-style:none;cursor:pointer}
   .navmore summary::-webkit-details-marker{display:none}
-  .navmore summary svg{width:15px;height:15px}
-  .navmore[open] summary{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+  .navmore[open] summary{background:var(--ink);color:var(--paper)}
   .navpanel{position:absolute;left:0;right:0;top:100%;z-index:40;background:var(--card);border-bottom:2px solid var(--ink);box-shadow:0 18px 30px rgba(0,0,0,.14);padding:8px 16px 16px;display:grid;grid-template-columns:1fr 1fr;gap:0 16px;white-space:normal}
   .navpanel a{display:flex;align-items:center;min-height:46px;padding:6px 2px;font-size:15.5px;font-weight:600;color:var(--ink);border-bottom:1px solid var(--rule)}
   .navpanel a.on{color:var(--red)}
   .navpanel a.wide{grid-column:1/-1;border-bottom:0;color:var(--ink2);font-weight:700}
+  .navpanel .np-h{grid-column:1/-1;margin:16px 0 0;font-size:11px;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--muted)}
+  .navpanel a.np-search{grid-column:1/-1;gap:9px;margin-top:8px;padding:0 15px;border:1px solid var(--rule);border-radius:999px;background:var(--soft);color:var(--ink2);font-weight:600}
+  .navpanel a.np-search svg{width:17px;height:17px;flex:none}
   /* Indicadores: pasan solos, despacio, y se leen completos */
   .ticker-in{display:flex;gap:0;overflow:hidden;padding:0;height:34px}
   .tk-track,.tk-track.dup{display:flex;flex:none;align-items:center;gap:22px;padding:0 11px;animation:tk 38s linear infinite}
@@ -699,10 +715,7 @@ html[data-theme="dark"] .fix-ojo,html[data-theme="dark"] .fix-status,html[data-t
 @media (max-width:640px){
   .share-end{flex-direction:column;align-items:flex-start;gap:6px}
 }
-/* Teléfonos muy estrechos: el menú deja un solo enlace y el botón «Secciones» */
-@media (max-width:359px){
-  .nav-in>a:nth-of-type(n+2){display:none}
-}
+/* Teléfonos muy estrechos: los tres accesos siguen a la vista, con el icono encima del texto (ver al final) */
 
 /* ================= Blanc en movimiento (10 dic. 2026) =================
    La misma mano que la página de La Gran Colombia: franjas de color a todo el ancho que se encienden
@@ -765,4 +778,11 @@ html.fx .rv.in{opacity:1;transform:none}
 .clock{margin-top:5px;font-size:11.5px;color:var(--muted);font-variant-numeric:tabular-nums;white-space:nowrap}
 .clock b{font-weight:700;color:var(--ink2)}
 @media (max-width:640px){.clock{margin-top:4px;font-size:12px;font-weight:500}.clock-w{display:none}}
-
+@media (max-width:339px){.topbar .today{display:none}}
+@media (max-width:379px){
+  .nav-in>a.navkey,.navmore summary{font-size:13px;gap:6px}
+}
+@media (max-width:359px){
+  .nav-in{grid-template-columns:minmax(0,1.3fr) minmax(0,.85fr) minmax(0,1fr)}
+  .nav-in>a.navkey,.navmore summary{flex-direction:column;gap:4px;min-height:56px;font-size:11.5px}
+}
