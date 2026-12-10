@@ -273,29 +273,52 @@ function boot() {
   if ("serviceWorker" in navigator) {
     window.addEventListener("load", function () { navigator.serviceWorker.register("/sw.js", { updateViaCache: "none" }).then(function (reg) { document.addEventListener("visibilitychange", function () { if (!document.hidden) { try { reg.update(); } catch (e) {} } }); }).catch(function () {}); });
   }
-  var deferred = null;
-  var standalone = window.matchMedia("(display-mode: standalone)").matches || window.navigator.standalone;
-  var tip = document.createElement("div");
-  tip.className = "install-tip";
-  tip.innerHTML = '<img src="/static/icon-192.png" alt=""><div><b>Blanc en tu pantalla de inicio</b><br><span data-tiptext>Instálalo como una app: abre al instante y sin barra del navegador.</span></div><button class="go" type="button" data-go>Instalar</button><button class="x" type="button" aria-label="Cerrar">×</button>';
-  document.body.appendChild(tip);
-  $(".x", tip).onclick = function () { tip.classList.remove("show"); store.set("blanc_tip", String(Date.now())); };
-  var dismissed = parseInt(store.get("blanc_tip") || "0", 10);
-  var canShow = !standalone && (Date.now() - dismissed > 3 * 864e5);
+  /* Aviso «Blanc en tu pantalla de inicio» (pedido del dueño, 10 dic. 2026: que no le salga a quien ya la tiene).
+     - Dentro de la app instalada no sale nunca, y queda apuntado. En Android y en el computador la app comparte
+       los datos con el navegador, así que allí tampoco vuelve a salir.
+     - En Android y en el computador solo sale si el navegador avisa de que se puede instalar: si ya está, no avisa.
+     - En el iPhone, Safari no deja saber si ya está en la pantalla de inicio (la app guarda sus datos aparte).
+       Por eso sale como mucho una vez al mes, con «Ya la tengo instalada» para no verlo más.
+     - En los navegadores de Instagram, Facebook, TikTok o Google no sale: allí no se puede instalar. */
+  var deferred = null, tip = null;
+  function mq(q) { return !!(window.matchMedia && window.matchMedia(q).matches); }
+  var standalone = mq("(display-mode: standalone)") || mq("(display-mode: fullscreen)") || mq("(display-mode: minimal-ui)") || mq("(display-mode: window-controls-overlay)") || window.navigator.standalone === true;
+  if (standalone) store.set("blanc_tip", "app");
+  var tipMark = store.get("blanc_tip") || "";
+  var ua = navigator.userAgent || "";
+  var isIOS = (/iphone|ipad|ipod/i.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1)) && !window.MSStream;
+  var inApp = /FBAN|FBAV|FB_IAB|Instagram|musical_ly|Bytedance|TikTok|Snapchat|Pinterest|LinkedInApp|GSA\/|Line\//i.test(ua);
+  var canShow = !standalone && !inApp && tipMark !== "app" && tipMark !== "ya" && (Date.now() - (parseInt(tipMark, 10) || 0) > 30 * 864e5);
+  function hideTip() { if (tip) tip.classList.remove("show"); }
+  function showTip(ios) {
+    if (!canShow || tip) return;
+    tip = document.createElement("div");
+    tip.className = "install-tip";
+    tip.setAttribute("role", "dialog");
+    tip.setAttribute("aria-label", "Instalar Blanc");
+    tip.innerHTML = '<img src="/static/icon-192.png" alt=""><div><b>Blanc en tu pantalla de inicio</b><br><span>' +
+      (ios ? 'Toca <b>Compartir</b> <span aria-hidden="true">⬆︎</span> y luego <b>«Añadir a pantalla de inicio»</b>.' : 'Instálalo como una app: abre al instante y sin barra del navegador.') +
+      '</span><br><button class="ya" type="button" data-ya>Ya la tengo instalada</button></div>' +
+      (ios ? '' : '<button class="go" type="button" data-go>Instalar</button>') +
+      '<button class="x" type="button" aria-label="Cerrar">×</button>';
+    document.body.appendChild(tip);
+    store.set("blanc_tip", String(Date.now()));   /* apuntado al salir: no vuelve en 30 días aunque no se toque */
+    tip.classList.add("show");
+    $(".x", tip).onclick = hideTip;
+    $("[data-ya]", tip).onclick = function () { store.set("blanc_tip", "ya"); hideTip(); };
+    var go = $("[data-go]", tip);
+    if (go) go.onclick = function () {
+      if (!deferred) { hideTip(); return; }
+      deferred.prompt();
+      deferred.userChoice.then(function (c) { if (c && c.outcome === "accepted") store.set("blanc_tip", "app"); }).finally(function () { hideTip(); deferred = null; });
+    };
+  }
   window.addEventListener("beforeinstallprompt", function (e) {
     e.preventDefault(); deferred = e;
-    if (canShow) setTimeout(function () { tip.classList.add("show"); }, 8000);
+    if (canShow) setTimeout(function () { showTip(false); }, 8000);
   });
-  $("[data-go]", tip).onclick = function () {
-    if (deferred) { deferred.prompt(); deferred.userChoice.finally(function () { tip.classList.remove("show"); deferred = null; }); }
-    else { tip.classList.remove("show"); }
-  };
-  var isIOS = /iphone|ipad|ipod/i.test(navigator.userAgent) && !window.MSStream;
-  if (isIOS && canShow) {
-    $("[data-tiptext]", tip).innerHTML = 'Toca <b>Compartir</b> <span aria-hidden="true">⬆︎</span> y luego <b>«Añadir a pantalla de inicio»</b>.';
-    $("[data-go]", tip).style.display = "none";
-    setTimeout(function () { tip.classList.add("show"); }, 9000);
-  }
+  window.addEventListener("appinstalled", function () { store.set("blanc_tip", "app"); hideTip(); });
+  if (isIOS && canShow) setTimeout(function () { showTip(true); }, 9000);
 }
 if (document.prerendering) { document.addEventListener("prerenderingchange", boot, { once: true }); } else { boot(); }
 
@@ -687,3 +710,55 @@ document.addEventListener("keydown", function (e) {
     if (t && now > t) el.parentNode.removeChild(el);
   });
 })();
+
+/* «Enviar el vídeo» (pedido del dueño, 10 dic. 2026: «los vídeos se deben poder enviar»).
+   En el teléfono manda el archivo del vídeo (WhatsApp, Telegram…); si el teléfono no deja mandar archivos,
+   manda el enlace de la noticia; en el computador descarga el vídeo. El archivo se prepara al tocar
+   (o antes, si el lector ya le dio a reproducir): el iPhone solo abre «Compartir» justo después del toque. */
+(function () {
+  var figs = document.querySelectorAll("[data-vid]");
+  if (!figs.length) return;
+  function prep(fig) {
+    if (fig._file) return fig._file;
+    var src = fig.getAttribute("data-vid"), name = fig.getAttribute("data-vid-name") || "blanc.mp4";
+    fig._file = fetch(src, { credentials: "same-origin" }).then(function (r) { if (!r.ok) throw new Error("vídeo"); return r.blob(); })
+      .then(function (b) { var f = new File([b], name, { type: "video/mp4" }); fig._ready = f; return f; })
+      .catch(function (e) { fig._file = null; throw e; });
+    return fig._file;
+  }
+  function pageUrl() { return location.origin + location.pathname; }
+  function save(f) { var a = document.createElement("a"); a.href = URL.createObjectURL(f); a.download = f.name; document.body.appendChild(a); a.click(); setTimeout(function () { URL.revokeObjectURL(a.href); a.remove(); }, 4000); }
+  function send(fig, btn, f) {
+    var title = fig.getAttribute("data-vid-title") || document.title;
+    var text = title + " · " + pageUrl();
+    var touch = window.matchMedia && matchMedia("(pointer: coarse)").matches;
+    if (touch && navigator.canShare && navigator.canShare({ files: [f] })) return navigator.share({ files: [f], title: title, text: text });
+    if (touch && navigator.share) return navigator.share({ title: title, text: title, url: pageUrl() });
+    save(f); return Promise.resolve();
+  }
+  for (var i = 0; i < figs.length; i++) (function (fig) {
+    var btn = fig.querySelector("[data-vid-send]"), video = fig.querySelector("video");
+    if (!btn) return;
+    var label = btn.querySelector("span");
+    var base = label.textContent;
+    if (video) video.addEventListener("play", function () { prep(fig).catch(function () {}); }, { once: true });
+    btn.addEventListener("click", function () {
+      if (fig._ready) {
+        send(fig, btn, fig._ready).catch(function () {}).then(function () { label.textContent = base; });
+        return;
+      }
+      btn.disabled = true; label.textContent = "Preparando el vídeo…";
+      prep(fig).then(function (f) {
+        btn.disabled = false;
+        return send(fig, btn, f).then(function () { label.textContent = base; }, function (err) {
+          /* el iPhone pide un toque nuevo si el vídeo tardó en prepararse */
+          label.textContent = (err && err.name === "NotAllowedError") ? "Listo: toca para enviar" : base;
+        });
+      }).catch(function () {
+        btn.disabled = false; label.textContent = base;
+        if (navigator.share) navigator.share({ title: document.title, url: pageUrl() }).catch(function () {});
+      });
+    });
+  })(figs[i]);
+})();
+

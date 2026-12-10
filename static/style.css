@@ -924,3 +924,11 @@ html[data-theme="dark"] .share-menu i[style*="#111"]{background:#f6f1e7 !importa
 .art-video{margin:20px auto 6px;max-width:340px}
 .art-video video{display:block;width:100%;height:auto;aspect-ratio:9/16;max-height:72vh;border-radius:14px;background:#0a0f1e;box-shadow:0 10px 30px rgba(10,15,30,.18)}
 .art-video figcaption{text-align:center;font-size:14px;color:var(--muted);margin-top:8px}
+/* Aviso de instalar: «Ya la tengo instalada» (10 dic. 2026) */
+.install-tip .ya{background:none;border:0;padding:6px 0 0;margin:0;color:#fff;opacity:.85;font:inherit;font-size:13px;text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+/* «Enviar el vídeo» (10 dic. 2026) */
+.art-video .vid-send{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;margin:10px 0 0;padding:12px 16px;border:0;border-radius:999px;background:var(--navy,#0f2250);color:#fff;font:700 15px/1.2 var(--sans);cursor:pointer}
+.art-video .vid-send svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.art-video .vid-send:disabled{opacity:.75;cursor:progress}
+html[data-theme="dark"] .art-video .vid-send{background:#f2c230;color:#0a0f1e}
+
