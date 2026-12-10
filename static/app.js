@@ -614,3 +614,15 @@ document.addEventListener("keydown", function (e) {
   window.addEventListener("touchend", end);
   window.addEventListener("touchcancel", end);
 })();
+
+/* ---------- Hora exacta de Colombia, debajo de la fecha (se mueve sola cada segundo) ---------- */
+(function () {
+  var box = document.querySelector("[data-clock]"), out = document.querySelector("[data-clock-t]");
+  if (!box || !out) return;
+  var fmt;
+  try { fmt = new Intl.DateTimeFormat("es-CO", { timeZone: "America/Bogota", hour: "2-digit", minute: "2-digit", second: "2-digit", hour12: false }); } catch (e) { return; }
+  function tick() { out.textContent = fmt.format(new Date()).replace(/^24/, "00"); }
+  tick(); box.hidden = false;
+  setInterval(tick, 1000);
+})();
+

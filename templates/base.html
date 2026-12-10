@@ -49,7 +49,7 @@
 <a class="skip" href="#main">Saltar al contenido</a>
 <div class="topbar">
   <div class="wrap topbar-in">
-    <time class="today" datetime="{{ now.strftime('%Y-%m-%d') }}"><span class="d-long">{{ today }}</span><span class="d-short"><span class="d-dow">{{ today_dow }} </span>{{ today_short }}</span></time>
+    <time class="today" datetime="{{ now.strftime('%Y-%m-%d') }}"><span class="d-long">{{ today }}</span><span class="d-short"><span class="d-dow">{{ today_dow }} </span>{{ today_short }}</span><span class="clock" data-clock title="Hora de Colombia" hidden><b data-clock-t></b><span class="clock-w"> · hora de Colombia</span></span></time>
     <nav class="edition" aria-label="Edición">
       <a href="/" class="{{ 'on' if ed != 'int' else '' }}"{% if ed != 'int' %} aria-current="true"{% endif %}>Colombia</a>
       <a href="/internacional/" class="{{ 'on' if ed == 'int' else '' }}"{% if ed == 'int' %} aria-current="true"{% endif %}>Internacional</a>
