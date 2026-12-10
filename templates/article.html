@@ -7,6 +7,7 @@
 <script type="application/ld+json">{{ {"@context":"https://schema.org","@type":"NewsArticle","headline":a.title[:110],"description":a.description,"datePublished":a.date|iso,"dateModified":a.updated|iso,"inLanguage":"es-CO","mainEntityOfPage":{"@type":"WebPage","@id":a.abs_url},"image":([base ~ a.photo.big] if a.photo else []) + [base ~ a.og],"articleSection":a.kicker or a.section,"isAccessibleForFree":true,"url":a.abs_url,"author":{"@type":"Organization","name":"Redacción Blanc","url":base ~ "/quienes-somos/"},"publisher":{"@type":"NewsMediaOrganization","@id":base ~ "/#org","name":cfg.site_name,"logo":{"@type":"ImageObject","url":base ~ "/static/icon-512.png","width":512,"height":512}},"isPartOf":{"@type":"WebSite","@id":base ~ "/#website","name":cfg.site_name,"url":base ~ "/"},"citation":(a.sources or [])|map(attribute='url')|list}|tojson_safe|safe }}</script>
 <script type="application/ld+json">{{ {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Portada","item":base ~ "/"},{"@type":"ListItem","position":2,"name":section_name,"item":base ~ "/" ~ a.section ~ "/"},{"@type":"ListItem","position":3,"name":a.title}]}|tojson_safe|safe }}</script>
 {% endblock %}
+{% block share_end %}{% endblock %}
 {% block main %}
 <article class="art {{ 'art-wide' if a.wide }}">
   <div class="art-top"><a class="back-btn" href="/{{ a.section }}/" data-back><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg><span>Volver</span></a>
@@ -15,6 +16,7 @@
   <h1>{{ a.title }}</h1>
   {% if a.dek %}<p class="dek">{{ a.dek }}</p>{% endif %}
   <div class="byline"><b>{{ a.author }}</b><span>{{ a.date|fecha_larga }}, {{ a.date|hora }}</span>{% if a.updated > a.date %}<span>Actualizado {{ a.updated|fecha_corta }}</span>{% endif %}<span>{{ a.read_min }} min de lectura</span>{% if a.sources %}<span class="verified">✓ {{ a.sources|length }} fuentes verificadas</span>{% endif %}<a href="#comentarios">Comentar</a></div>
+  {{ share(a.abs_url, a.title, top=True) }}
   {% if a.photo %}<figure class="art-photo"><img src="{{ a.photo.src }}" srcset="{{ a.photo.srcset }}" sizes="(max-width: 820px) 100vw, 780px" width="1600" height="900" alt="{{ a.photo.alt }}" fetchpriority="high" decoding="async"><figcaption>{{ a.photo.caption }} <span class="credit">Foto: <a href="{{ a.photo.page }}" target="_blank" rel="noopener nofollow">{{ a.photo.author }}</a>, <a href="{{ a.photo.license_url }}" target="_blank" rel="noopener nofollow">{{ a.photo.license }}</a>, vía Wikimedia Commons (recortada).</span></figcaption></figure>{% endif %}
   {% if a.adivina %}{% set q = a.adivina %}<section class="quiz" data-quiz data-ok="{{ q.correcta }}" aria-label="Pon a prueba lo que sabes">
     <h2 class="quiz-h">¿Adivinas? <span>Antes de leer, pon a prueba lo que sabes</span></h2>

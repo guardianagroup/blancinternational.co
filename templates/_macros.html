@@ -31,13 +31,14 @@
 </ul>
 {%- endmacro %}
 
-{% macro share(url, title) -%}
-<div class="share-bar" data-share data-url="{{ url }}" data-title="{{ title }}">
-  <a class="wa" href="https://wa.me/?text={{ (title ~ ' ' ~ url)|urlencode }}" target="_blank" rel="noopener">WhatsApp</a>
-  <a href="https://twitter.com/intent/tweet?url={{ url|urlencode }}&text={{ title|urlencode }}" target="_blank" rel="noopener">X</a>
+{# Reenviar: «top» es la versión corta que va arriba, junto al titular #}
+{% macro share(url, title, top=False) -%}
+<div class="share-bar{{ ' share-top' if top }}" data-share data-url="{{ url }}" data-title="{{ title }}"{% if top %} aria-label="Reenviar esta noticia"{% endif %}>
+  <a class="wa" href="https://wa.me/?text={{ (title ~ ' ' ~ url)|urlencode }}" target="_blank" rel="noopener"><svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M14 4.500 22 12l-8 7.500V15c-5.200 0-8.800 1.600-11.500 5.500C3.600 14.300 7.300 9.800 14 9V4.500z"/></svg>Reenviar por WhatsApp</a>
+  {% if not top %}<a href="https://twitter.com/intent/tweet?url={{ url|urlencode }}&text={{ title|urlencode }}" target="_blank" rel="noopener">X</a>
   <a href="https://www.facebook.com/sharer/sharer.php?u={{ url|urlencode }}" target="_blank" rel="noopener">Facebook</a>
   <a href="https://t.me/share/url?url={{ url|urlencode }}&text={{ title|urlencode }}" target="_blank" rel="noopener">Telegram</a>
-  <button type="button" data-copy>Copiar enlace</button>
+  {% endif %}<button type="button" data-copy><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12v7a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-7M16 6l-4-4-4 4M12 2v14"/></svg><span data-copy-label>Compartir</span></button>
 </div>
 {%- endmacro %}
 

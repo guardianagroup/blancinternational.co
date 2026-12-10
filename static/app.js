@@ -84,12 +84,15 @@ function boot() {
   });
 
   /* ---------- Compartir ---------- */
+  /* En el móvil abre el menú del teléfono (WhatsApp, correo, mensajes…); en el computador copia el enlace */
   $$("[data-copy]").forEach(function (b) {
+    var lab = $("[data-copy-label]", b) || b;
+    if (!navigator.share) lab.textContent = "Copiar enlace";
     b.addEventListener("click", function () {
       var url = b.closest("[data-share]").getAttribute("data-url");
       var title = b.closest("[data-share]").getAttribute("data-title");
-      if (navigator.share) { navigator.share({ title: title, url: url }).catch(function () {}); return; }
-      (navigator.clipboard ? navigator.clipboard.writeText(url) : Promise.reject()).then(function () { b.textContent = "¡Enlace copiado!"; }, function () { prompt("Copia el enlace:", url); });
+      if (navigator.share) { navigator.share({ title: title, text: title, url: url }).catch(function () {}); return; }
+      (navigator.clipboard ? navigator.clipboard.writeText(url) : Promise.reject()).then(function () { lab.textContent = "¡Enlace copiado!"; }, function () { prompt("Copia el enlace:", url); });
     });
   });
 

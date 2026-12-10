@@ -50,6 +50,12 @@ def fecha_larga(d):
     return f"{DIAS[d.weekday()].capitalize()}, {d.day} de {MESES[d.month-1]} de {d.year}"
 
 
+def fecha_movil(d):
+    """Fecha corta para la barra de arriba en el móvil: («Jue», «10 dic»)."""
+    d = to_dt(d).astimezone(BOG)
+    return DIAS[d.weekday()][:3].capitalize(), f"{d.day} {MESES[d.month-1][:3]}"
+
+
 def fecha_corta(d):
     d = to_dt(d).astimezone(BOG)
     return f"{d.day} de {MESES[d.month-1][:3]} · {d:%H:%M}"
@@ -342,6 +348,7 @@ def main():
                 if url.group(1) not in fonts_preload:
                     fonts_preload.append(url.group(1))
     common = dict(cfg=cfg, sections=cfg["sections"], base=BASE, now=now, today=fecha_larga(now),
+                  today_dow=fecha_movil(now)[0], today_short=fecha_movil(now)[1],
                   markets=markets, public_cfg=public_cfg, live_updated=live.get("updated"),
                   build_id=now.strftime("%Y%m%d%H%M"), inline_css=css, fonts_css=fonts_css,
                   fonts_preload=fonts_preload, fonts_url=cfg.get("fonts_url", ""),
