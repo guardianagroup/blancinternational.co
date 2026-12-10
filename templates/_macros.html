@@ -54,9 +54,9 @@
   <h2>Comentarios <span class="c-count" data-ccount>{{ comments|length if comments else '' }}</span></h2>
   <p class="c-intro">Opina con respeto y con argumentos. Aquí se discuten ideas, no se insulta a personas. <a href="/normas-de-participacion/">Normas de participación</a>.</p>
   <form class="c-form" data-cform autocomplete="on">
-    <input name="name" maxlength="60" placeholder="Tu nombre o apodo" required>
+    <input name="name" maxlength="60" placeholder="Tu nombre o apodo" aria-label="Tu nombre o apodo" autocomplete="nickname" autocapitalize="words" enterkeyhint="next" required>
     <div class="c-starts" aria-label="Ideas para empezar tu comentario">{% for s in ['Estoy de acuerdo porque', 'No estoy de acuerdo porque', 'Con esa plata yo haría', 'Tengo una pregunta:'] %}<button type="button" data-cstart="{{ s }} ">{{ s }}…</button>{% endfor %}</div>
-    <textarea name="body" maxlength="2000" placeholder="¿Qué opinas? ¿Qué harías tú con ese dinero?" required></textarea>
+    <textarea name="body" maxlength="2000" placeholder="¿Qué opinas? ¿Qué harías tú con ese dinero?" aria-label="Tu comentario" required></textarea>
     <input class="hp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
     <div class="row"><span class="c-msg" data-cmsg>Sin registro. Tu comentario se publica al instante.</span><button class="btn" type="submit">Publicar comentario</button></div>
   </form>

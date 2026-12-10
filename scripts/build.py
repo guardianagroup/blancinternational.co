@@ -389,6 +389,7 @@ def main():
                   robots="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
                   arreglos=arreglos, arreglos_top=arreglos_top[:3],
                   indicadores=load_json("indicadores.json", {}).get("items", []),
+                  mercados_src=load_json("indicadores.json", {}).get("mercados", {}),
                   ed="co", nav_co=nav_co, nav_on="")
 
     def by_section(slug):

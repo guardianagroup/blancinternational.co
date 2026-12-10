@@ -306,6 +306,8 @@ if (document.prerendering) { document.addEventListener("prerenderingchange", boo
   function apply(t) {
     root.setAttribute("data-theme", t);
     if (meta) meta.setAttribute("content", t === "dark" ? "#0e141b" : "#ffffff");
+    var cs = document.querySelector('meta[name="color-scheme"]');
+    if (cs) cs.setAttribute("content", t);
     var lab = document.querySelectorAll("[data-theme-label]");
     for (var i = 0; i < lab.length; i++) lab[i].textContent = t === "dark" ? "Día" : "Noche";
     var b = document.querySelectorAll("[data-theme-toggle]");

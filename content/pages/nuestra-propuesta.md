@@ -100,9 +100,9 @@ El problema más grande es la calidad. En las pruebas PISA de 2025, 7 de cada 10
 
 ### Luz
 
-En la Costa, el kilovatio de la empresa Air-e pasó de $1.000 en noviembre de 2026. En La Guajira, 63 de cada 100 hogares no tienen energía suficiente o de calidad. Y Colombia, con todo su viento, no tenía ni un megavatio de energía del viento funcionando en julio de 2026.
+En la Costa, el kilovatio de la empresa Air-e pasó de $1.000 en noviembre de 2026. En La Guajira, 63 de cada 100 hogares no tienen energía suficiente o de calidad. Y Colombia, con toda la brisa que tiene, no tenía ni un megavatio de energía eólica funcionando en julio de 2026. La energía eólica es la que se saca de la brisa.
 
-- **Usar el sol y el viento de La Guajira y de toda la Costa.** La línea que debe sacar esa energía se llama Colectora. Mide 475 kilómetros y [lleva más de ocho años en trámites](https://www.valoraanalitik.com/colectora-tendra-nuevo-retraso-este-ano/). En julio de 2026 [estaba hecha en un 90 %](https://www.minambiente.gov.co/colectora-500-kv-llega-al-90-de-avance-y-permitira-llevar-energia-limpia-de-la-guajira-a-todo-el-pais/). Debe conectar siete parques de viento. A plena marcha, darían cerca de la décima parte de la luz que el país usa en su hora de más consumo.
+- **Usar el sol y la brisa de La Guajira y de toda la Costa.** La línea que debe sacar esa energía se llama Colectora. Mide 475 kilómetros y [lleva más de ocho años en trámites](https://www.valoraanalitik.com/colectora-tendra-nuevo-retraso-este-ano/). En julio de 2026 [estaba hecha en un 90 %](https://www.minambiente.gov.co/colectora-500-kv-llega-al-90-de-avance-y-permitira-llevar-energia-limpia-de-la-guajira-a-todo-el-pais/). Debe conectar siete parques eólicos. A plena marcha, darían cerca de la décima parte de la luz que el país usa en su hora de más consumo.
 - **Acordar primero con las comunidades.** La línea se aplazó a abril de 2027 porque [faltan por consultar 18 comunidades más](https://energiaestrategica.com/energiaestrategica/es/notes/colombia-vuelve-a-postergar-colectora-la-linea-clave-para-1000-mw-eolicos-se-retrasa-hasta-2027). Por ley, hay que preguntarles a las comunidades indígenas antes de hacer una obra en su territorio. Y ninguno de los siete parques está construido.
 - **Paneles solares en los techos de las familias pobres de tierra caliente,** con crédito barato. Y descuento en la factura según lo que gana el hogar. [Dónde funcionó](/colombia/como-se-arregla/#luz-mas-barata).
 
@@ -157,6 +157,10 @@ Sobre estos temas todavía no tenemos datos suficientes para proponer nada. Los 
 - Los peajes: cuántos hay, quién los cobra y a dónde va esa plata.
 - El orden y la atención en las sesiones del Congreso.
 - Los casos de corrupción, municipio por municipio, con su estado real ante los jueces.
+- La «vacuna»: la extorsión a tiendas, negocios y vendedores de la calle.
+- El 4×1000: cuánta plata recoge y con qué se reemplazaría si se quita.
+- La casa por cárcel y las penas: quién la recibe hoy y qué pasaría si se elimina.
+- Lo que prometió cada gobierno de los últimos 30 años y lo que cumplió.
 
 ## Lo que no prometemos
 

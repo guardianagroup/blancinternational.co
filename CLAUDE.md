@@ -85,6 +85,7 @@ La sección grande del diario es `/colombia/como-se-arregla/`: lo que ya funcion
 
 - `/reto/` («¿Cuánto sabes de Colombia?») saca 10 preguntas al azar del `adivina` de todas las noticias. Por eso cada `adivina` debe entenderse sola, sin haber leído la nota, y su respuesta debe seguir siendo cierta con el tiempo (poner el año en la pregunta si el dato caduca).
 - `data/indicadores.json`: inflación, tasa del Banco de la República, usura y salario mínimo que salen en la franja de arriba junto al dólar y al euro. Cada edición revisa si salió un dato nuevo y lo cambia ahí.
+- **Cada dato de la franja lleva a su fuente oficial** (pedido del dueño, 10 dic. 2026): al tocarlo se abre la página donde se comprueba (DANE, Banco de la República, Superintendencia Financiera, el decreto, el Banco Central Europeo). Por eso cada dato de `indicadores.json` lleva `fuente` y `url`. Al cambiar un dato, cambiar también su `url`, y que sea la página oficial, no una noticia.
 
 ### Investigaciones pendientes (pedidas por el dueño, dic. 2026)
 
@@ -111,7 +112,10 @@ Hacer una por edición, con datos verificados y su ficha de «¿Cómo se arregla
 19. **El orden en el Congreso**: qué dicen las reglas sobre la atención y el uso del celular en las sesiones y cómo lo manejan otros parlamentos. Con datos y reglas, no con impresiones. Va junto a la número 1.
 20. **Colombia con corrupción y sin ella**: ampliar `donde-deberia-estar` con ejemplos que se vean (vías, hospitales, colegios). Solo estimaciones con fuente, dichas como estimaciones.
 
-**Pedidas de nuevo por el dueño el 10 dic. 2026, van primero:** la 10 (la luz y La Guajira: analizar a fondo el viento y el sol), la 7 (las cuentas del país), la 8 (salud), la 9 (educación), la 13 (lista de municipios con casos, cada uno con su estado real: condena, fallo fiscal, juicio, investigación o denuncia), y las nuevas 17, 18 y 19.
+21. **El 4×1000**: nació en noviembre de 1998 como un cobro de un año (2×1000) y se quedó. Cuánto recoge ($16,2 billones en 2025, según la DIAN), a quién le pesa más y con qué se reemplazaría si se quita. Qué plan tiene el Gobierno.
+22. **La «vacuna» (extorsión)**: cuántas denuncias hay, a quién le cobran (tiendas, transportadores, vendedores de la calle), en qué ciudades y qué funcionó en otros países para acabarla.
+
+**Pedidas de nuevo por el dueño el 10 dic. 2026, van primero:** la 10 (la luz y La Guajira: analizar a fondo el viento y el sol), la 7 (las cuentas del país), la 8 (salud), la 9 (educación), la 13 (lista de municipios con casos, cada uno con su estado real: condena, fallo fiscal, juicio, investigación o denuncia), y las nuevas 17, 18, 19, 21 y 22. También la 6 (casa por cárcel y penas) y la 12 (lo que prometió y lo que cumplió cada gobierno de los últimos 30 años): el dueño la quiere como **una sección propia**, con un punto verde en lo cumplido y uno rojo en lo no cumplido, promesa por promesa. La misma vara y el mismo número de promesas para todos, cada una con la fuente de la promesa y la fuente del resultado; lo que quedó a medias se dice que quedó a medias.
 
 Datos ya comprobados para la 10 (10 dic. 2026): la línea Colectora mide 475 km, estaba hecha en un 90 % en julio de 2026 y se aplazó a abril de 2027 porque faltan por consultar 18 comunidades; ninguno de los siete parques eólicos que debe conectar (unos 1.050 megavatios, cerca del 10 % de la demanda máxima) está construido; producir la energía es cerca de un tercio de la factura.
 
@@ -143,6 +147,7 @@ El diario y la página del movimiento comparten la misma mano (pedido del dueño
 - **Reglas**: sin librerías ni vídeos automáticos. Solo se anima lo que está más abajo de la pantalla; lo que ya se ve no se toca. Sin JavaScript, o si el lector pide menos movimiento, todo se ve completo y con su color. Las cifras terminan siempre en el texto exacto.
 - **La hora**: en la barra de arriba, debajo de la fecha, va la hora exacta de Colombia, con segundos. Va un poco separada de la fecha, para que no se vea pegada (pedido del dueño, 10 dic. 2026). En el móvil sale solo la hora.
 - **Actualizar**: al recargar sale arriba un aviso corto, «Actualizado · hora». En la app instalada, tirar hacia abajo desde arriba recarga la página con un indicador propio (en el navegador se deja el gesto del navegador).
+- **Campos donde el lector escribe** (comentarios, buscador, calculadoras): llevan siempre su propio color de texto. El 10 dic. 2026 no se veía lo que se escribía en un iPhone en modo oscuro con el diario en modo día: el teléfono ponía la letra blanca sobre el fondo blanco. El modo del diario manda (`color-scheme` va con el tema elegido). Probar los comentarios en las cuatro combinaciones: teléfono claro u oscuro, diario día o noche.
 - Antes de publicar un cambio de diseño, comprobar en móvil (320, 360 y 390 px), en tableta y en computador que no se corta nada, en modo día y en modo noche.
 
 ## Formato de artículo

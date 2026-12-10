@@ -9,7 +9,7 @@
 <meta name="robots" content="{{ robots }}">
 <meta name="theme-color" content="#ffffff">
 <meta name="color-scheme" content="light dark">
-<script>try{var t=localStorage.getItem("blanc-tema");if(t!=="dark"&&t!=="light"){t=matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light"}document.documentElement.setAttribute("data-theme",t);if(t==="dark"){document.querySelector('meta[name="theme-color"]').setAttribute("content","#0e141b")}}catch(e){}</script>
+<script>try{var t=localStorage.getItem("blanc-tema");if(t!=="dark"&&t!=="light"){t=matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light"}document.documentElement.setAttribute("data-theme",t);document.querySelector('meta[name="color-scheme"]').setAttribute("content",t);if(t==="dark"){document.querySelector('meta[name="theme-color"]').setAttribute("content","#0e141b")}}catch(e){}</script>
 <meta property="og:site_name" content="{{ cfg.site_name }}">
 <meta property="og:locale" content="es_CO">
 <meta property="og:type" content="{{ og_type|default('website') }}">
@@ -91,16 +91,19 @@
   </nav>{% endif %}
   <div class="ticker" aria-label="Mercados">
     <div class="wrap ticker-in" data-markets>
-      <div class="tk-track">{% if markets.trm %}<span class="tk"><b>Dólar (TRM)</b> ${{ markets.trm.value|miles(2) }}</span>{% endif %}
-      {% if markets.trm and markets.ecb and markets.ecb.rates.USD %}<span class="tk"><b>Euro</b> ${{ (markets.trm.value * markets.ecb.rates.USD)|miles(0) }}</span>{% endif %}
-      {% for i in indicadores %}<span class="tk" title="{{ i.nota }}"><b>{{ i.k }}</b> {{ i.v }}</span>{% endfor %}
-      {% if markets.ecb and markets.ecb.rates.USD %}<span class="tk"><b>Euro/dólar</b> {{ markets.ecb.rates.USD|miles(4) }}</span>{% endif %}
-      <span class="tk-note">{% if markets.trm %}Dólar: tasa oficial del día{% endif %}{% if ed != 'int' %}{% if markets.trm %} · {% endif %}<a href="/economia/">Economía →</a>{% endif %}</span></div>
-      <div class="tk-track dup" aria-hidden="true">{% if markets.trm %}<span class="tk"><b>Dólar (TRM)</b> ${{ markets.trm.value|miles(2) }}</span>{% endif %}
-      {% if markets.trm and markets.ecb and markets.ecb.rates.USD %}<span class="tk"><b>Euro</b> ${{ (markets.trm.value * markets.ecb.rates.USD)|miles(0) }}</span>{% endif %}
-      {% for i in indicadores %}<span class="tk" title="{{ i.nota }}"><b>{{ i.k }}</b> {{ i.v }}</span>{% endfor %}
-      {% if markets.ecb and markets.ecb.rates.USD %}<span class="tk"><b>Euro/dólar</b> {{ markets.ecb.rates.USD|miles(4) }}</span>{% endif %}
-      <span class="tk-note">{% if markets.trm %}Dólar: tasa oficial del día{% endif %}{% if ed != 'int' %}{% if markets.trm %} · {% endif %}<a href="/economia/" tabindex="-1">Economía →</a>{% endif %}</span></div>
+      {%- macro tkitem(k, v, src, dup) -%}
+      {%- if src and src.url -%}<a class="tk" href="{{ src.url }}" target="_blank" rel="noopener" title="{{ src.nota }} Toca para comprobarlo. Fuente: {{ src.fuente }}."{% if dup %} tabindex="-1"{% endif %}><b>{{ k }}</b> {{ v }}</a>
+      {%- else -%}<span class="tk"{% if src and src.nota %} title="{{ src.nota }}"{% endif %}><b>{{ k }}</b> {{ v }}</span>{%- endif -%}
+      {%- endmacro -%}
+      {%- macro tktrack(dup, ms, edi) -%}
+      {% if markets.trm %}{{ tkitem('Dólar (TRM)', '$' ~ markets.trm.value|miles(2), ms.trm, dup) }}{% endif %}
+      {% if markets.trm and markets.ecb and markets.ecb.rates.USD %}{{ tkitem('Euro', '$' ~ (markets.trm.value * markets.ecb.rates.USD)|miles(0), ms.euro, dup) }}{% endif %}
+      {% for i in indicadores %}{{ tkitem(i.k, i.v, i, dup) }}{% endfor %}
+      {% if markets.ecb and markets.ecb.rates.USD %}{{ tkitem('Euro/dólar', markets.ecb.rates.USD|miles(4), ms.eurusd, dup) }}{% endif %}
+      <span class="tk-note">Toca un dato para comprobarlo{% if edi != 'int' %} · <a href="/economia/"{% if dup %} tabindex="-1"{% endif %}>Economía →</a>{% endif %}</span>
+      {%- endmacro -%}
+      <div class="tk-track">{{ tktrack(false, mercados_src or {}, ed) }}</div>
+      <div class="tk-track dup" aria-hidden="true">{{ tktrack(true, mercados_src or {}, ed) }}</div>
     </div>
   </div>
 </header>

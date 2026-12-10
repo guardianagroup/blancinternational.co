@@ -1,25 +1,50 @@
 {
-  "_nota": "Indicadores de Colombia que salen en la franja de arriba, junto al dólar y el euro (que se actualizan solos). Cada edición revisa si salió un dato nuevo y lo cambia aquí, con su fuente en «nota».",
+  "_nota": "Indicadores de Colombia que salen en la franja de arriba, junto al dólar y el euro (que se actualizan solos). Cada edición revisa si salió un dato nuevo y lo cambia aquí. Cada dato lleva su «nota», su «fuente» y su «url»: al tocarlo en la franja se abre esa página oficial para comprobarlo. Si cambias un dato, cambia también su «url».",
+  "mercados": {
+    "trm": {
+      "nota": "Precio oficial del dólar de hoy.",
+      "fuente": "Superintendencia Financiera",
+      "url": "https://www.superfinanciera.gov.co/jsp/60819"
+    },
+    "euro": {
+      "nota": "Precio del euro en pesos: el dólar oficial de hoy por el cambio oficial entre el euro y el dólar.",
+      "fuente": "Banco Central Europeo",
+      "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html"
+    },
+    "eurusd": {
+      "nota": "Cuántos dólares vale un euro, según el cambio oficial de referencia.",
+      "fuente": "Banco Central Europeo",
+      "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html"
+    }
+  },
   "items": [
     {
       "k": "Inflación",
       "v": "6,62 %",
-      "nota": "Subida de precios en un año. Noviembre de 2026, DANE."
+      "nota": "Subida de precios en un año. Noviembre de 2026.",
+      "fuente": "DANE, boletín del 7 de diciembre de 2026",
+      "url": "https://www.dane.gov.co/files/operaciones/IPC/nov2026/bol-IPC-nov2026.pdf"
     },
     {
       "k": "Tasa Banco de la República",
       "v": "12,25 %",
-      "nota": "Tasa de interés del banco central. Vigente desde octubre de 2026; próxima reunión: 18 de diciembre."
+      "nota": "Tasa de interés del banco central. Vigente desde octubre de 2026; próxima reunión: 18 de diciembre.",
+      "fuente": "Banco de la República, junta de octubre de 2026",
+      "url": "https://www.banrep.gov.co/es/noticias/junta-directiva/junta-directiva-octubre-2026"
     },
     {
       "k": "Usura",
       "v": "29,27 %",
-      "nota": "Interés máximo legal para créditos de consumo y tarjetas. Diciembre de 2026, Superintendencia Financiera."
+      "nota": "Interés máximo legal para créditos de consumo y tarjetas. Diciembre de 2026.",
+      "fuente": "Superintendencia Financiera, Resolución 1908 de 2026",
+      "url": "https://www.dian.gov.co/normatividad/TIM/Tasa-de-usura-Resolucion-001908-30-11-2026.pdf"
     },
     {
       "k": "Salario mínimo",
       "v": "$1.750.905",
-      "nota": "Salario mínimo mensual de 2026, sin auxilio de transporte."
+      "nota": "Salario mínimo mensual de 2026, sin auxilio de transporte.",
+      "fuente": "Ministerio del Trabajo, Decreto 159 de 2026",
+      "url": "https://normograma.mintic.gov.co/mintic/compilacion/docs/decreto_0159_2026.htm"
     }
   ]
 }
