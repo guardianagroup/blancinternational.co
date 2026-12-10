@@ -1,0 +1,36 @@
+name: Vigía de última hora
+# GitHub casi nunca cumple el reloj de «cada 10 minutos» de site.yml (comprobado el
+# 10 dic. 2026: corría 1 o 2 veces al día). El vigía mira las fuentes cada 2 minutos y,
+# en cuanto una agencia publica un titular nuevo, pide publicar el diario (site.yml).
+# Cada turno dura unos 55 minutos y, al terminar, deja pedido el siguiente.
+# Los horarios de abajo son solo de respaldo, por si la cadena se corta.
+# Para pararlo: gh workflow disable vigia.yml
+on:
+  schedule:
+    - cron: "11,41 * * * *"
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: write
+concurrency:
+  group: vigia
+  cancel-in-progress: false
+jobs:
+  vigia:
+    runs-on: ubuntu-latest
+    timeout-minutes: 75
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Mirar las fuentes y pedir publicar cuando haya algo nuevo
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python scripts/vigia.py
+        continue-on-error: true
+      - name: Dejar pedido el siguiente turno
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run vigia.yml --ref main

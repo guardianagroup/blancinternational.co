@@ -247,3 +247,5 @@ Cuerpo en Markdown. Usa subtítulos ##, tablas y cajas:
 1. `pip install jinja2 markdown pyyaml pillow` si faltan, y `python3 scripts/build.py` para comprobar que genera sin errores.
 2. Commit en español y `git push` a `main`. GitHub Actions publica en 1 o 2 minutos y regenera `sitemap.xml` y `news-sitemap.xml` (Google los lee solo).
 3. No tocar `config.json` (claves y ajustes de Supabase) ni el DNS del dominio.
+
+**Última hora al instante (pedido del dueño, 10 dic. 2026: «que seamos los primeros»).** El reloj de GitHub para `site.yml` casi nunca se cumple (corría 1 o 2 veces al día). Por eso existe el **vigía** (`.github/workflows/vigia.yml` y `scripts/vigia.py`): mira las fuentes de `data/feeds.json` cada 2 minutos y, en cuanto hay un titular que la web no tiene, pide publicar el diario (como mucho una vez cada 5 minutos; de 0:00 a 5:00, cada 15). Cada turno dura unos 55 minutos y deja pedido el siguiente. Para pararlo: `gh workflow disable vigia.yml`. El teléfono pide siempre las páginas frescas (`root/sw.js`) y el minuto a minuto se refresca solo cada 90 segundos sin recargar.
