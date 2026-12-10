@@ -11,7 +11,7 @@
 {% block main %}
 <article class="art {{ 'art-wide' if a.wide }}">
   <div class="art-top"><a class="back-btn" href="{{ a.section_url }}" data-back><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg><span>Volver</span></a>
-  <nav class="crumbs" aria-label="Estás en"><a href="/">Portada</a><span aria-hidden="true">›</span><a href="{{ a.section_url }}">{{ section_name }}</a></nav></div>
+  <nav class="crumbs" aria-label="Estás en">{% if ed == 'int' %}<a href="/internacional/">Edición Internacional</a>{% else %}<a href="/">Portada</a><span aria-hidden="true">›</span><a href="{{ a.section_url }}">{{ section_name }}</a>{% endif %}</nav></div>
   <span class="kicker">{{ a.kicker or 'Blanc' }}</span>
   <h1>{{ a.title }}</h1>
   {% if a.dek %}<p class="dek">{{ a.dek }}</p>{% endif %}

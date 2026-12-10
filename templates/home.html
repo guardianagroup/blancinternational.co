@@ -43,6 +43,22 @@
 </div>
 
 {% set ns = namespace(shown=([hero.slug] if hero else []) + ([segunda.slug] if segunda else [])) %}
+{% if ed == 'int' %}
+{# Edición Internacional: sin secciones. Todas las noticias van mezcladas, de la más nueva a la más antigua. #}
+{% set resto = otras|reject('sameas', segunda)|list %}
+{% if resto %}
+<section class="co-band co-first">
+  <div class="wrap">
+    <div class="sec-head"><h2 class="h-sec">Más noticias del mundo</h2></div>
+    <div class="grid g3 top3 mix">
+      {% for a in resto[:6] %}{{ card(a) }}{% endfor %}
+    </div>
+    {% if resto[6:24] %}<ul class="headlines cols2">{% for a in resto[6:24] %}{{ headline(a) }}{% endfor %}</ul>{% endif %}
+    {% if archivo_int %}<p class="todas"><a class="btn ghost" href="/internacional/todas/">Ver todas las noticias internacionales →</a></p>{% endif %}
+  </div>
+</section>
+{% endif %}
+{% endif %}
 {% if ed != 'int' %}
 {# Lo más importante primero: las demás noticias de Colombia van justo debajo de la principal #}
 <section class="co-band co-first">
@@ -132,6 +148,10 @@
 {% endif %}
 
 <div class="wrap">
+  {% if ed == 'int' %}
+  <div class="sec-head"><h2 class="h-sec">Titulares del mundo, al minuto</h2><a class="more" href="/ultima-hora/">Ver todos →</a></div>
+  <div class="live-two">{{ live_list(live, 'int', 14, 6) }}</div>
+  {% endif %}
   {% for s in home_sections %}
   {% set own = by_section(s.slug)|rejectattr('slug', 'in', ns.shown)|list %}
   {% set feed = live_by.get(s.slug, []) %}

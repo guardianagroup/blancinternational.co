@@ -189,15 +189,8 @@ img{max-width:100%;height:auto}
 .sources li{margin:4px 0}
 .sources a{text-decoration:underline;text-underline-offset:2px}
 .reply-note{font-size:14px;color:var(--ink2);background:var(--t-green);border-radius:4px;padding:12px 16px;margin-top:18px}
-.share-bar{display:flex;flex-wrap:wrap;gap:8px;margin:24px 0}
-.share-bar a,.share-bar button{display:inline-flex;align-items:center;gap:6px;font-family:var(--sans);font-size:13.5px;font-weight:600;border-radius:999px;padding:8px 14px;border:1px solid var(--rule);background:var(--card);color:var(--ink);cursor:pointer}
-.share-bar svg{flex:none}
-.share-bar.share-top{margin:-10px 0 24px}
 .share-end{display:flex;flex-wrap:wrap;align-items:center;gap:4px 16px;margin-top:26px;margin-bottom:34px;padding-top:18px;border-top:1px solid var(--rule)}
-.share-end .share-bar{margin:8px 0}
 .share-lead{font-family:var(--sans);font-size:12.5px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
-.share-bar .wa{background:#117a43;border-color:#117a43;color:#fff}
-.share-bar .wa:hover{background:#0c6234;color:#fff}
 .related{max-width:1040px;margin:40px auto 0;padding:0 20px}
 
 /* Comentarios */
@@ -318,10 +311,6 @@ img{max-width:100%;height:auto}
   .sec-hero h1{font-size:36px}
   .foot-cols{grid-template-columns:1fr 1fr}
   .tk-note{display:none}
-  .share-bar.share-top a,.share-bar.share-top button{justify-content:center;min-height:44px;font-size:13.5px;padding:8px 10px;white-space:nowrap}
-  .share-bar.share-top a{flex:3 1 auto}
-  .share-bar.share-top button{flex:1 1 auto;padding:8px 14px}
-  .share-bar a,.share-bar button{min-height:42px}
   /* Barra de arriba en el móvil: fecha a la izquierda, edición en el centro y día/noche a la derecha */
   .topbar{font-size:12.5px}
   .topbar-in{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);gap:8px;height:50px}
@@ -351,7 +340,6 @@ html[data-theme="dark"]{color-scheme:dark;
 html[data-theme="dark"] input,html[data-theme="dark"] textarea,html[data-theme="dark"] select{color:var(--ink);background:var(--card);border-color:var(--rule)}
 html[data-theme="dark"] .hero,html[data-theme="dark"] .art-cover{box-shadow:inset 0 0 0 1px #263446}
 html[data-theme="dark"] .footer{border-top:1px solid var(--rule)}
-html[data-theme="dark"] .share-bar .wa{background:#1d8f52;border-color:#1d8f52}
 .theme-btn{display:inline-flex;align-items:center;gap:6px;font:600 12.5px/1 var(--sans);color:var(--ink);background:var(--soft);border:1px solid var(--rule);border-radius:999px;padding:6px 10px;min-height:32px;cursor:pointer}
 .theme-btn:hover{border-color:var(--ink)}
 .theme-btn svg{width:15px;height:15px}
@@ -669,3 +657,37 @@ html[data-theme="dark"] .fix-ojo,html[data-theme="dark"] .fix-status,html[data-t
   .tk-track.dup{display:none}
 }
 @media (min-width:641px) and (max-width:980px){.nav-in{gap:0 20px}.nav-in a{padding:9px 0}.nav-in{padding-top:3px;padding-bottom:3px}}
+
+/* ---------- Edición Internacional: sin menú ni secciones, todo mezclado ---------- */
+.masthead.solo-ed .ticker{border-top:2px solid var(--ink)}
+.todas{margin:26px 0 0}
+@media (min-width:981px){
+  .live-two .live-list{column-count:2;column-gap:36px}
+  .live-two .live-list li{break-inside:avoid}
+}
+/* Quién paga el diario (pie de todas las páginas) */
+.foot-pay{font-size:13.5px;line-height:1.5;color:#b9c3cf;max-width:340px;margin:12px 0 0}
+.foot-pay a{color:#fff;font-weight:600;text-decoration:underline;text-underline-offset:3px;white-space:nowrap}
+
+/* ---------- Compartir: un solo botón, fácil ---------- */
+.share-box{position:relative;display:inline-block;margin:24px 0;vertical-align:top}
+.share-box.share-top{margin:-8px 0 24px}
+.share-end .share-box{margin:6px 0}
+.share-btn{list-style:none;display:inline-flex;align-items:center;gap:9px;min-height:44px;cursor:pointer;font-family:var(--sans);font-size:15px;font-weight:700;border-radius:999px;padding:9px 20px;background:var(--ink);color:var(--paper);border:1px solid var(--ink);-webkit-user-select:none;user-select:none;-webkit-tap-highlight-color:transparent}
+.share-btn::-webkit-details-marker{display:none}
+.share-btn::marker{content:""}
+.share-btn svg{flex:none}
+.share-btn:hover{opacity:.88}
+.share-box[open]>.share-btn{background:var(--card);color:var(--ink)}
+.share-menu{position:absolute;left:0;top:calc(100% + 8px);z-index:45;width:236px;max-width:calc(100vw - 32px);background:var(--card);border:1px solid var(--rule);border-radius:14px;box-shadow:0 16px 36px rgba(0,0,0,.18);padding:8px;display:grid}
+.share-how{font-family:var(--sans);font-size:11.5px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);padding:6px 10px 4px}
+.share-menu a,.share-menu button{display:flex;align-items:center;gap:12px;width:100%;min-height:46px;padding:8px 10px;border:0;border-radius:9px;background:none;font-family:var(--sans);font-size:15.5px;font-weight:600;color:var(--ink);cursor:pointer;text-align:left}
+.share-menu a:hover,.share-menu button:hover{background:var(--soft)}
+.share-menu i{flex:none;width:12px;height:12px;border-radius:50%}
+@media (max-width:640px){
+  .share-end{flex-direction:column;align-items:flex-start;gap:6px}
+}
+/* Teléfonos muy estrechos: el menú deja un solo enlace y el botón «Secciones» */
+@media (max-width:359px){
+  .nav-in>a:nth-of-type(n+2){display:none}
+}

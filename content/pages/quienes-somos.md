@@ -19,6 +19,14 @@ No somos de derechas ni de izquierdas. Somos de **las cosas bien hechas**, de la
 - **Minuto a minuto.** Leemos automáticamente las agencias y los grandes medios para que sepas lo que pasa en cuanto pasa, con enlace a la fuente original.
 - **La voz del lector.** Todas nuestras publicaciones tienen comentarios abiertos, sin registro.
 
+## Quién paga este diario {#quien-paga}
+
+Este diario no tiene publicidad. Tampoco tiene patrocinadores, y leerlo es gratis.
+
+Todo el dinero sale del bolsillo de quienes lo hacemos. Es capital propio.
+
+Nadie nos paga por lo que publicamos. Por eso podemos medir a todos con la misma vara.
+
 ## Nuestra propuesta
 
 Quienes hacemos este diario también tenemos una opinión sobre cómo arreglar lo que contamos. Está en [Nuestra propuesta](/nuestra-propuesta/), separada de las noticias y marcada como opinión. Queremos llevar esos cambios a la política con un movimiento ciudadano. Allí decimos quiénes somos, con nombre y apellido.

@@ -348,15 +348,14 @@ def main():
         return slug in ("colombia", "politica") or slug in co_feed_secs or any(slug in a["sections_all"] for a in arts_co)
 
     def sec_url(slug, ed):
-        """Dirección de una sección dentro de cada edición."""
-        if ed == "int" and slug != "mundo" and has_co(slug):
-            return f"/internacional/{slug}/"
-        return f"/{slug}/"
+        """Adónde vuelve una noticia. La edición Internacional no tiene secciones: todo va a /internacional/."""
+        if ed == "int":
+            return "/internacional/"
+        return "/colombia/" if slug == "mundo" else f"/{slug}/"
 
     for a in articles:
         a["section_url"] = sec_url(a["section"], a["ed"])
     nav_co = [dict(s, url=f"/{s['slug']}/") for s in cfg["sections"] if s["slug"] != "mundo" and has_co(s["slug"])]
-    nav_int = [dict(s, url=sec_url(s["slug"], "int")) for s in cfg["sections"] if s["slug"] not in ("colombia", "politica")]
 
     env = Environment(loader=FileSystemLoader(os.path.join(ROOT, "templates")), autoescape=select_autoescape(["html", "xml"]))
     env.filters.update(fecha_larga=fecha_larga, fecha_corta=fecha_corta, hora=hora, iso=iso, miles=miles,
@@ -390,7 +389,7 @@ def main():
                   robots="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
                   arreglos=arreglos, arreglos_top=arreglos_top[:3],
                   indicadores=load_json("indicadores.json", {}).get("items", []),
-                  ed="co", nav_co=nav_co, nav_int=nav_int, nav_on="")
+                  ed="co", nav_co=nav_co, nav_on="")
 
     def by_section(slug):
         return [a for a in articles if slug in a["sections_all"]]
@@ -425,45 +424,63 @@ def main():
           title=f"{cfg['site_name']} · Noticias de Colombia y del mundo",
           description=cfg["description"])
 
-    # Portada de la edición Internacional: solo lo que pasa fuera de Colombia
+    # Portada de la edición Internacional: solo lo que pasa fuera de Colombia.
+    # No tiene menú ni secciones: todas las noticias van mezcladas, de la más nueva a la más antigua.
     featured_i = [a for a in arts_int if a.get("featured") and not a["ed_co"]] or arts_int[:1]
     hero_i = featured_i[0] if featured_i else None
     segunda_i = next((a for a in arts_int if a is not hero_i), None)
+    PORTADA_INT = 26  # principal + segunda + 6 con foto + 18 titulares; si hay más, van al archivo
+    archivo_int = len(arts_int) > PORTADA_INT
     write("/internacional/", "home.html", ed="int", hero=hero_i, segunda=segunda_i,
-          otras=[a for a in arts_int if a is not hero_i], colombia=[], live=live_int[:14], live_key="int",
-          live_by=live_by_int, by_section=by_sec_int, home_sections=nav_int, casos=casos, sabias=sabias,
+          otras=[a for a in arts_int if a is not hero_i], colombia=[], live=live_int[:24], live_key="int",
+          live_by={}, by_section=by_sec_int, home_sections=[], archivo_int=archivo_int, casos=casos, sabias=sabias,
           title="Internacional: noticias del mundo hoy · Blanc International",
           description="Edición internacional de Blanc International: política, economía, ciencia, tecnología y cultura del mundo, "
                       "con datos verificados y en lenguaje sencillo.")
     extra_urls = ["/internacional/"]
+    if archivo_int:
+        write("/internacional/todas/", "section.html", ed="int",
+              section={"slug": "internacional/todas", "url": "/internacional/todas/", "name": "Todas las noticias internacionales",
+                       "desc": "Todo lo publicado en la edición Internacional, de lo más nuevo a lo más antiguo.",
+                       "kicker": "Edición Internacional", "live_key": "int", "feed_title": "Titulares del mundo, al minuto",
+                       "volver": "/internacional/"},
+              articles=arts_int, live=live_int[:40],
+              title="Todas las noticias internacionales · Blanc International",
+              description="Archivo de la edición Internacional de Blanc International: todas las noticias del mundo, de la más nueva a la más antigua.")
+        extra_urls.append("/internacional/todas/")
+
+    def redirige(url, to):
+        """Dirección que ya no existe: lleva sola a la nueva (GitHub Pages no tiene redirecciones de servidor)."""
+        ruta = os.path.join(OUT, url.strip("/"), "index.html")
+        os.makedirs(os.path.dirname(ruta), exist_ok=True)
+        open(ruta, "w", encoding="utf-8").write(
+            '<!DOCTYPE html><html lang="es-CO"><head><meta charset="utf-8"><title>Blanc International</title>'
+            f'<link rel="canonical" href="{BASE}{to}"><meta name="robots" content="noindex, follow">'
+            f'<meta http-equiv="refresh" content="0; url={to}"></head><body>'
+            f'<p><a href="{to}">Continuar en Blanc International</a></p><script>location.replace("{to}")</script></body></html>')
 
     write("/colombia/", "colombia.html", articles=colombia_arts, live=live_co[:40], casos=casos, sabias=sabias,
           title="Colombia · Política, corrupción, economía y deporte · Blanc International",
           description=SECTIONS["colombia"]["desc"], section=SECTIONS["colombia"])
 
+    secciones_co = []
     for s in cfg["sections"]:
         slug = s["slug"]
         if slug == "colombia":
             continue
         seo = SEO_TITLES.get(slug, s["name"])
+        # Solo la edición Colombia tiene secciones. Lo internacional va mezclado en /internacional/:
+        # las direcciones antiguas de sus secciones llevan allí.
+        if slug != "politica":
+            redirige(f"/internacional/{slug}/", "/internacional/")
         if slug == "mundo" or not has_co(slug):
-            # Sección solo internacional
-            write(f"/{slug}/", "section.html", ed="int", nav_on=slug,
-                  section=dict(s, kicker="Edición Internacional", live_key=(slug if slug == "mundo" else f"int:{slug}")),
-                  articles=by_sec_int(slug), live=(live_by if slug == "mundo" else live_by_int).get(slug, [])[:60],
-                  title=f"{seo} · Blanc International", description=s["desc"])
+            redirige(f"/{slug}/", "/internacional/")
             continue
-        solo_co = slug == "politica"
         write(f"/{slug}/", "section.html", ed="co", nav_on=slug,
-              section=dict(s, kicker="Edición Colombia", live_key=f"co:{slug}", otra=None if solo_co else f"/internacional/{slug}/"),
+              section=dict(s, kicker="Edición Colombia", live_key=f"co:{slug}"),
               articles=by_sec_co(slug), live=live_by_co.get(slug, [])[:60],
               title=f"{seo} · Blanc International", description=s["desc"])
-        if not solo_co:
-            write(f"/internacional/{slug}/", "section.html", ed="int", nav_on=slug,
-                  section=dict(s, url=f"/internacional/{slug}/", kicker="Edición Internacional", live_key=f"int:{slug}", otra=f"/{slug}/"),
-                  articles=by_sec_int(slug), live=live_by_int.get(slug, [])[:60],
-                  title=f"{s['name']}: noticias internacionales · Blanc International", description=s["desc"])
-            extra_urls.append(f"/internacional/{slug}/")
+        secciones_co.append(slug)
 
     for t, arts in by_tema.items():
         info = TEMAS[t]
@@ -485,7 +502,8 @@ def main():
               casos=casos, latam=latam, sabias=sabias, live=live_co[:12],
               title=f"{a.get('seo_title') or a['title']} · Blanc International", description=a["description"],
               og_image=BASE + a["og"], og_type="article",
-              section_name=SECTIONS.get(a["section"], {}).get("name", a["section"]))
+              section_name=("Edición Internacional" if a["ed"] == "int" else "Colombia" if a["section"] == "mundo"
+                            else SECTIONS.get(a["section"], {}).get("name", a["section"])))
 
     for p in pages:
         write(p["url"], "page.html", p=p, title=f"{p['title']} · Blanc International", description=p.get("description", ""),
@@ -510,7 +528,7 @@ def main():
     make_og({"title": cfg["tagline"]}, fonts_dir, os.path.join(OUT, "og", f"blanc-v{OG_V}.png"), generic=True)
 
     # Sitemaps
-    urls = [("/", now), ("/colombia/", now), ("/ultima-hora/", now), ("/reto/", now)] + [(f"/{s['slug']}/", now) for s in cfg["sections"] if s["slug"] != "colombia"]
+    urls = [("/", now), ("/colombia/", now), ("/ultima-hora/", now), ("/reto/", now)] + [(f"/{slug}/", now) for slug in secciones_co]
     urls += [(u, now) for u in extra_urls]
     urls += [(f"/tema/{t}/", max(a["updated"] for a in arts)) for t, arts in by_tema.items()]
     urls += [(a["url"], a["updated"]) for a in articles] + [(p["url"], None) for p in pages]

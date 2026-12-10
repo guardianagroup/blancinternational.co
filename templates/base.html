@@ -61,7 +61,7 @@
     </button>
   </div>
 </div>
-<header class="masthead">
+<header class="masthead{{ ' solo-ed' if ed == 'int' else '' }}">
   <div class="wrap mast-in">
     <a class="since" href="/ultima-hora/" data-since aria-label="Minuto a minuto: última hora"><span data-since-text>Minuto a minuto</span></a>
     {% if path == '/' %}<h1 class="logo-h1">{% endif %}<a class="logo" href="/" aria-label="Blanc International, portada">
@@ -72,49 +72,51 @@
     <div class="mast-tools">
     </div>
   </div>
-  <nav class="mainnav" aria-label="Secciones">
+  {# La edición Internacional no tiene menú ni secciones: todas sus noticias van mezcladas en /internacional/ #}
+  {% if ed != 'int' %}<nav class="mainnav" aria-label="Secciones">
     <div class="wrap nav-in">
-      {% if ed != 'int' %}<a href="/colombia/como-se-arregla/" class="fixlink{{ ' on' if path == '/colombia/como-se-arregla/' else '' }}">¿Cómo se arregla?</a>
+      <a href="/colombia/como-se-arregla/" class="fixlink{{ ' on' if path == '/colombia/como-se-arregla/' else '' }}">¿Cómo se arregla?</a>
       <a href="/reto/" class="{{ 'on' if path == '/reto/' else '' }}">El reto</a>
-      {% endif %}{% for s in (nav_int if ed == 'int' else nav_co) %}<a href="{{ s.url }}" class="{{ 'on' if (nav_on == s.slug or path.startswith(s.url)) and path != '/colombia/como-se-arregla/' else '' }}{{ ' co' if s.slug == 'colombia' else '' }}">{{ s.name }}</a>{% endfor %}
+      {% for s in nav_co %}<a href="{{ s.url }}" class="{{ 'on' if (nav_on == s.slug or path.startswith(s.url)) and path != '/colombia/como-se-arregla/' else '' }}{{ ' co' if s.slug == 'colombia' else '' }}">{{ s.name }}</a>{% endfor %}
       <details class="navmore">
         <summary aria-label="Ver todas las secciones"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>Secciones</summary>
         <div class="navpanel">
-          {% if ed != 'int' %}<a href="/colombia/como-se-arregla/" class="{{ 'on' if path == '/colombia/como-se-arregla/' else '' }}">¿Cómo se arregla?</a><a href="/reto/" class="{{ 'on' if path == '/reto/' else '' }}">El reto</a>{% endif %}
-          {% for s in (nav_int if ed == 'int' else nav_co) %}<a href="{{ s.url }}" class="{{ 'on' if (nav_on == s.slug or path.startswith(s.url)) and path != '/colombia/como-se-arregla/' else '' }}">{{ s.name }}</a>{% endfor %}
+          <a href="/colombia/como-se-arregla/" class="{{ 'on' if path == '/colombia/como-se-arregla/' else '' }}">¿Cómo se arregla?</a><a href="/reto/" class="{{ 'on' if path == '/reto/' else '' }}">El reto</a>
+          {% for s in nav_co %}<a href="{{ s.url }}" class="{{ 'on' if (nav_on == s.slug or path.startswith(s.url)) and path != '/colombia/como-se-arregla/' else '' }}">{{ s.name }}</a>{% endfor %}
           <a href="/ultima-hora/">Minuto a minuto</a>
-          {% if ed == 'int' %}<a class="wide" href="/">Ir a la edición Colombia →</a>{% else %}<a class="wide" href="/internacional/">Ir a la edición Internacional →</a>{% endif %}
+          <a class="wide" href="/internacional/">Ir a la edición Internacional →</a>
         </div>
       </details>
     </div>
-  </nav>
+  </nav>{% endif %}
   <div class="ticker" aria-label="Mercados">
     <div class="wrap ticker-in" data-markets>
       <div class="tk-track">{% if markets.trm %}<span class="tk"><b>Dólar (TRM)</b> ${{ markets.trm.value|miles(2) }}</span>{% endif %}
       {% if markets.trm and markets.ecb and markets.ecb.rates.USD %}<span class="tk"><b>Euro</b> ${{ (markets.trm.value * markets.ecb.rates.USD)|miles(0) }}</span>{% endif %}
       {% for i in indicadores %}<span class="tk" title="{{ i.nota }}"><b>{{ i.k }}</b> {{ i.v }}</span>{% endfor %}
       {% if markets.ecb and markets.ecb.rates.USD %}<span class="tk"><b>Euro/dólar</b> {{ markets.ecb.rates.USD|miles(4) }}</span>{% endif %}
-      <span class="tk-note">{% if markets.trm %}Dólar: tasa oficial del día · {% endif %}<a href="/economia/">Economía →</a></span></div>
+      <span class="tk-note">{% if markets.trm %}Dólar: tasa oficial del día{% endif %}{% if ed != 'int' %}{% if markets.trm %} · {% endif %}<a href="/economia/">Economía →</a>{% endif %}</span></div>
       <div class="tk-track dup" aria-hidden="true">{% if markets.trm %}<span class="tk"><b>Dólar (TRM)</b> ${{ markets.trm.value|miles(2) }}</span>{% endif %}
       {% if markets.trm and markets.ecb and markets.ecb.rates.USD %}<span class="tk"><b>Euro</b> ${{ (markets.trm.value * markets.ecb.rates.USD)|miles(0) }}</span>{% endif %}
       {% for i in indicadores %}<span class="tk" title="{{ i.nota }}"><b>{{ i.k }}</b> {{ i.v }}</span>{% endfor %}
       {% if markets.ecb and markets.ecb.rates.USD %}<span class="tk"><b>Euro/dólar</b> {{ markets.ecb.rates.USD|miles(4) }}</span>{% endif %}
-      <span class="tk-note">{% if markets.trm %}Dólar: tasa oficial del día · {% endif %}<a href="/economia/" tabindex="-1">Economía →</a></span></div>
+      <span class="tk-note">{% if markets.trm %}Dólar: tasa oficial del día{% endif %}{% if ed != 'int' %}{% if markets.trm %} · {% endif %}<a href="/economia/" tabindex="-1">Economía →</a>{% endif %}</span></div>
     </div>
   </div>
 </header>
 <main id="main">
 {% block main %}{% endblock %}
-{% block share_end %}<div class="wrap share-end"><span class="share-lead">Reenvía esta página</span>{{ share(canonical, title) }}</div>{% endblock %}
+{% block share_end %}<div class="wrap share-end"><span class="share-lead">Comparte esta página</span>{{ share(canonical, title) }}</div>{% endblock %}
 </main>
 <footer class="footer">
   <div class="wrap foot-in">
     <div class="foot-brand">
       <div class="logo-word small">BLANC</div>
       <p class="foot-motto">{{ cfg.tagline }} De la lógica, del corazón y del bien hacer de la gente.</p>
+      <p class="foot-pay">Sin publicidad ni patrocinadores. Este diario lo pagamos de nuestro bolsillo quienes lo hacemos. <a href="/quienes-somos/#quien-paga">Quién paga este diario →</a></p>
     </div>
     <div class="foot-cols">
-      <div><h2 class="foot-h">Secciones</h2><a href="/">Edición Colombia</a><a href="/internacional/">Edición Internacional</a>{% for s in sections %}<a href="/{{ s.slug }}/">{{ s.name }}</a>{% endfor %}</div>
+      <div><h2 class="foot-h">Secciones</h2><a href="/">Edición Colombia</a><a href="/internacional/">Edición Internacional</a>{% for s in nav_co %}<a href="{{ s.url }}">{{ s.name }}</a>{% endfor %}</div>
       <div><h2 class="foot-h">Colombia</h2><a href="/colombia/como-se-arregla/">¿Cómo se arregla?</a><a href="/reto/">¿Cuánto sabes de Colombia?</a><a href="/colombia/memoria/">Memoria del saqueo</a><a href="/colombia/donde-esta-la-plata-del-terremoto/">La plata del terremoto</a><a href="/colombia/donde-deberia-estar/">Dónde debería estar Colombia</a><a href="/colombia/sabias-que/">¿Sabías que…?</a><a href="/ultima-hora/">Minuto a minuto</a></div>
       <div><h2 class="foot-h">El diario</h2><a href="/quienes-somos/">Quiénes somos</a><a href="/nuestra-propuesta/">Nuestra propuesta (opinión)</a><a href="/principios-editoriales/">Principios editoriales</a><a href="/normas-de-participacion/">Normas de participación</a><a href="/contacto/">Contacto y rectificaciones</a><a href="/terminos/">Términos y condiciones</a><a href="/privacidad/">Privacidad</a><a href="/feed.xml">RSS</a></div>
     </div>

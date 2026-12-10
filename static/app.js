@@ -30,7 +30,10 @@ function boot() {
       var key = ul.getAttribute("data-live");
       if (/-b$/.test(key)) return;
       var n = parseInt(ul.getAttribute("data-n") || "10", 10);
-      var list = filterItems(items, key).slice(0, n);
+      // «data-skip»: esta lista continúa a otra de la misma página (no repite sus primeros titulares)
+      var skip = parseInt(ul.getAttribute("data-skip") || "0", 10);
+      var list = filterItems(items, key).slice(skip, skip + n);
+      if (skip) key += "+" + skip;
       if (!list.length) {
         var emp = ul.querySelector(".empty-live");
         if (emp) emp.innerHTML = 'Todavía no hay titulares nuevos aquí. <a href="/ultima-hora/">Ver todo el minuto a minuto →</a>';
@@ -90,14 +93,37 @@ function boot() {
 
   /* ---------- Compartir ---------- */
   /* En el móvil abre el menú del teléfono (WhatsApp, correo, mensajes…); en el computador copia el enlace */
-  $$("[data-copy]").forEach(function (b) {
-    var lab = $("[data-copy-label]", b) || b;
-    if (!navigator.share) lab.textContent = "Copiar enlace";
-    b.addEventListener("click", function () {
-      var url = b.closest("[data-share]").getAttribute("data-url");
-      var title = b.closest("[data-share]").getAttribute("data-title");
-      if (navigator.share) { navigator.share({ title: title, text: title, url: url }).catch(function () {}); return; }
-      (navigator.clipboard ? navigator.clipboard.writeText(url) : Promise.reject()).then(function () { lab.textContent = "¡Enlace copiado!"; }, function () { prompt("Copia el enlace:", url); });
+  function copyText(t) {
+    if (navigator.clipboard && window.isSecureContext) return navigator.clipboard.writeText(t);
+    return new Promise(function (ok, ko) {
+      try {
+        var i = document.createElement("textarea");
+        i.value = t; i.setAttribute("readonly", ""); i.style.cssText = "position:fixed;top:0;left:0;opacity:0";
+        document.body.appendChild(i); i.select();
+        var r = document.execCommand("copy"); document.body.removeChild(i);
+        if (r) ok(); else ko();
+      } catch (e) { ko(); }
+    });
+  }
+  /* Un solo botón «Compartir». En el teléfono abre la hoja de compartir del propio teléfono
+     (WhatsApp, Telegram, correo… lo que la persona tenga). En el computador, o si el teléfono no puede, abre el menú. */
+  var touch = !!(window.matchMedia && matchMedia("(pointer: coarse)").matches);
+  $$("details[data-share]").forEach(function (box) {
+    var url = box.getAttribute("data-url"), title = box.getAttribute("data-title");
+    var sum = $("summary", box);
+    sum.addEventListener("click", function (e) {
+      if (!(navigator.share && touch) || box.open) return;
+      e.preventDefault();
+      navigator.share({ title: title, text: title, url: url }).catch(function (err) {
+        if (!err || err.name !== "AbortError") box.open = true;
+      });
+    });
+    $$(".share-menu a", box).forEach(function (a) { a.addEventListener("click", function () { setTimeout(function () { box.open = false; }, 300); }); });
+    var cp = $("[data-copy]", box);
+    if (cp) cp.addEventListener("click", function () {
+      var lab = $("[data-copy-label]", cp) || cp;
+      copyText(url).then(function () { lab.textContent = "¡Enlace copiado!"; }, function () { lab.textContent = "No se pudo copiar"; })
+        .then(function () { setTimeout(function () { lab.textContent = "Copiar enlace"; box.open = false; }, 1500); });
     });
   });
 
@@ -383,13 +409,13 @@ document.addEventListener("click", function (e) {
   if (window.matchMedia && matchMedia("(display-mode: standalone)").matches || navigator.standalone) check();
 })();
 
-/* Menú «Secciones» del móvil: se cierra al tocar fuera o con Escape */
+/* Menús desplegables («Secciones» en el móvil y «Compartir»): se cierran al tocar fuera o con Escape */
 document.addEventListener("click", function (e) {
-  var d = document.querySelector(".navmore[open]");
-  if (d && !d.contains(e.target)) d.removeAttribute("open");
+  Array.prototype.forEach.call(document.querySelectorAll(".navmore[open],details.share-box[open]"), function (d) {
+    if (!d.contains(e.target)) d.removeAttribute("open");
+  });
 });
 document.addEventListener("keydown", function (e) {
   if (e.key !== "Escape") return;
-  var d = document.querySelector(".navmore[open]");
-  if (d) d.removeAttribute("open");
+  Array.prototype.forEach.call(document.querySelectorAll(".navmore[open],details.share-box[open]"), function (d) { d.removeAttribute("open"); });
 });
