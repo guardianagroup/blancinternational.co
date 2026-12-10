@@ -75,32 +75,15 @@
 {% endif %}
 
 {# Franjas de color a todo el ancho («escenas»): se encienden al llegar a ellas, como en la página de La Gran Colombia #}
-{% set reto = (([hero] if hero else []) + otras)|selectattr('adivina')|list %}
-{% if reto %}{% set reto = reto[:5] %}
-<div class="scene" data-scene="gold"><div class="wrap">
-  <section class="reto" data-reto data-total="{{ reto|length }}" data-url="{{ base }}{{ path }}">
-    <div class="reto-head"><span class="kicker">El reto de hoy</span><h2>{{ '¿Cuánto sabes de lo que pasó en el mundo?' if ed == 'int' else '¿Cuánto sabes de lo que pasó hoy?' }}</h2><p>{{ reto|length }} preguntas sobre las noticias del día. Responde, mira tu puntaje y reta a tus amigos. <a href="/reto/" style="font-weight:700;text-decoration:underline">¿Quieres más? Juega con todas las preguntas →</a></p></div>
-    <ol class="reto-list">
-      {% for a in reto %}{% set q = a.adivina %}
-      <li class="quiz mini" data-quiz data-ok="{{ q.correcta }}">
-        <p class="quiz-q"><span class="reto-n">{{ loop.index }}</span>{{ q.pregunta }}</p>
-        <div class="quiz-opts">{% for o in q.opciones %}<button type="button" data-i="{{ loop.index0 }}">{{ o }}</button>{% endfor %}</div>
-        <p class="quiz-res" data-res hidden></p>
-        <p class="quiz-exp" data-exp hidden>{{ q.explica }} <a href="{{ a.url }}">Lee la noticia →</a></p>
-      </li>
-      {% endfor %}
-    </ol>
-    <div class="reto-final" data-reto-res hidden><p data-reto-score></p><a class="quiz-share" data-reto-share href="https://wa.me/" target="_blank" rel="noopener">Reta a tus amigos por WhatsApp</a></div>
-  </section>
-</div></div>
-{% endif %}
+
+
 
 {% if ed != 'int' %}
 {% if arreglos_top %}
 <div class="scene" data-scene="blue"><div class="wrap">
   <section class="fixband" aria-label="¿Cómo se arregla?">
     <div class="fixband-head">
-      <span class="kicker">Nuevo · ¿Cómo se arregla?</span>
+      <span class="kicker">¿Cómo se arregla?{% if fix_recent %} · Al día con la noticia del {{ fix_recent[0][0].date|fecha_corta }}{% endif %}</span>
       <h2>La Colombia de tus hijos: ya sabemos qué falla, esto es lo que funcionó en otros países</h2>
       <p>{{ arreglos['items']|length }} cambios con resultados medidos, con sus límites y con sus fuentes. Lee, compara y apoya los que quieres para Colombia.</p>
     </div>

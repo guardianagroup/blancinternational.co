@@ -323,6 +323,26 @@ def main():
     arreglos = load_json("arreglos.json", {"items": [], "categorias": []})
     _top = arreglos.get("portada") or []
     arreglos_top = [i for k in _top for i in arreglos.get("items", []) if i["id"] == k] or arreglos.get("items", [])[:3]
+    # «¿Cómo se arregla?» viva: cada ficha sabe qué noticias del diario la enlazan. Así la portada y la
+    # sección cambian solas con cada noticia nueva, sin inventar nada (pedido del dueño, 10 dic. 2026).
+    _ids = {i["id"] for i in arreglos.get("items", [])}
+    _fix_news = {}
+    for _a in sorted(articles, key=lambda x: x["date"], reverse=True):
+        if _a["slug"] == "como-se-arregla":
+            continue
+        _found = set(re.findall(r"/colombia/como-se-arregla/#([a-z0-9-]+)", _a.get("body_md", "")))
+        for _it in arreglos.get("items", []):
+            _nb = _it.get("nota_blanc")
+            if _nb and _nb[1].strip("/").split("/")[-1] == _a["slug"]:
+                _found.add(_it["id"])
+        for _fid in _found & _ids:
+            _fix_news.setdefault(_fid, []).append(_a)
+    for _it in arreglos.get("items", []):
+        _it["news"] = _fix_news.get(_it["id"], [])[:3]
+    fix_recent = sorted([(_it["news"][0], _it) for _it in arreglos.get("items", []) if _it["news"]],
+                        key=lambda x: x[0]["date"], reverse=True)
+    _live = [_it for _, _it in fix_recent][:3]
+    arreglos_top = _live + [i for i in arreglos_top if i not in _live]
 
     items = live.get("items", [])
     for it in items:
@@ -398,7 +418,7 @@ def main():
                   build_id=now.strftime("%Y%m%d%H%M"), inline_css=css, fonts_css=fonts_css,
                   fonts_preload=fonts_preload, fonts_url=cfg.get("fonts_url", ""),
                   robots="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
-                  arreglos=arreglos, arreglos_top=arreglos_top[:3],
+                  arreglos=arreglos, arreglos_top=arreglos_top[:3], fix_recent=fix_recent[:6],
                   indicadores=load_json("indicadores.json", {}).get("items", []),
                   mercados_src=load_json("indicadores.json", {}).get("mercados", {}),
                   ed="co", nav_co=nav_co, nav_on="")
@@ -500,8 +520,7 @@ def main():
               articles=arts, live=[], title=f"{info['name']}: todas las noticias · Blanc International", description=info["desc"])
 
     quiz = [a for a in articles if a.get("adivina")]
-    write("/reto/", "reto.html", quiz=quiz, title="¿Cuánto sabes de Colombia? El reto de Blanc International",
-          description="Pon a prueba lo que sabes de Colombia: 10 preguntas al azar sobre plata pública, política y economía, con respuestas verificadas y su fuente.")
+    redirige("/reto/", "/")  # El reto se quitó a pedido del dueño (10 dic. 2026)
 
     write("/ultima-hora/", "live.html", live=items, title="Minuto a minuto · Última hora · Blanc International",
           description="Cronología de titulares de Colombia y el mundo, actualizada automáticamente cada pocos minutos.")
@@ -540,7 +559,7 @@ def main():
     make_og({"title": cfg["tagline"]}, fonts_dir, os.path.join(OUT, "og", f"blanc-v{OG_V}.png"), generic=True)
 
     # Sitemaps
-    urls = [("/", now), ("/colombia/", now), ("/ultima-hora/", now), ("/reto/", now), ("/la-gran-colombia/", now)] + [(f"/{slug}/", now) for slug in secciones_co]
+    urls = [("/", now), ("/colombia/", now), ("/ultima-hora/", now), ("/la-gran-colombia/", now)] + [(f"/{slug}/", now) for slug in secciones_co]
     urls += [(u, now) for u in extra_urls]
     urls += [(f"/tema/{t}/", max(a["updated"] for a in arts)) for t, arts in by_tema.items()]
     urls += [(a["url"], a["updated"]) for a in articles] + [(p["url"], None) for p in pages]

@@ -11,7 +11,7 @@ Diario digital en https://blancinternational.co. Todo se escribe en **español**
 - Por eso, en cada noticia nueva hay que decidir bien el `also`: una nota de economía, deporte, ciencia o cultura **sobre Colombia** lleva `also: [colombia]`; una del resto del mundo **no** lo lleva.
 - **Solo la edición Colombia tiene menú y secciones** (`/economia/`, `/deportes/`…). La edición Internacional **no tiene menú ni secciones** (pedido del dueño, 10 dic. 2026): todas sus noticias salen mezcladas en `/internacional/`, de la más nueva a la más antigua. Las direcciones antiguas (`/mundo/`, `/internacional/economia/`…) llevan solas a `/internacional/`. Cuando pasen de 26, las más antiguas quedan en `/internacional/todas/`. El menú no lleva botón «Portada»: el logo lleva a la portada.
 - Los titulares de agencias también se separan: en `data/feeds.json`, una fuente de Colombia lleva `"country": "co"` (o `section: colombia`).
-- En cada edición, lo más importante va arriba: noticia principal, segunda y más noticias; después el reto, «¿Cómo se arregla?» y lo demás.
+- En cada edición, lo más importante va arriba: noticia principal, segunda y más noticias; después «¿Cómo se arregla?» y lo demás.
 
 **Quién paga el diario (pedido del dueño, 10 dic. 2026):** no hay publicidad ni patrocinadores; todo sale del bolsillo de quienes lo hacen. Se dice en el pie de todas las páginas y en `/quienes-somos/`. No añadir anuncios, contenido patrocinado ni enlaces pagados.
 
@@ -51,7 +51,7 @@ Escribimos para que nos entienda **un niño de 10 años y una persona de 90**, s
 
 Somos un diario de nueva generación: el lector participa.
 
-- Cada artículo lleva `adivina`: una pregunta de 4 opciones sobre el dato más sorprendente de la nota, con la respuesta correcta (`correcta`, contando desde 0) y una explicación con su fuente (`explica`). Sale arriba en el artículo y alimenta «El reto de hoy» de la portada (las 5 notas más recientes que lo tengan).
+- Cada artículo lleva `adivina`: una pregunta de 4 opciones sobre el dato más sorprendente de la nota, con la respuesta correcta (`correcta`, contando desde 0) y una explicación con su fuente (`explica`). Sale arriba en el artículo.
 - La respuesta correcta debe estar verificada y aparecer en el cuerpo de la nota. Las opciones falsas deben ser creíbles, no absurdas.
 - Cerrar siempre con una pregunta concreta que invite a comentar.
 
@@ -62,6 +62,7 @@ La sección grande del diario es `/colombia/como-se-arregla/`: lo que ya funcion
 - **Solo lo que se midió.** Cada ficha lleva: la cifra del problema en Colombia con su fuente, uno o dos lugares donde algo funcionó con el resultado medido (años y cifras), lo que Colombia ya tiene, y el campo `ojo` con los límites y las críticas del modelo. El campo `ojo` es obligatorio: nada de propaganda ni de recetas mágicas.
 - **Sin partido.** Se proponen ideas, no personas ni partidos. Vale igual una idea que guste a la derecha o a la izquierda si tiene resultados. No se pide el voto por nadie.
 - **Clasificado por temas** (`categorias`): plata pública, educación, hambre y desigualdad, seguridad, justicia, política. Se pueden añadir: economía y bancos, salud, energía, discapacidad, campo.
+- **Viva, no fija** (pedido del dueño, 10 dic. 2026): `build.py` busca qué noticias enlazan a cada ficha (enlace `/colombia/como-se-arregla/#id` o `nota_blanc`) y las pone en la ficha («Las noticias que lo cuentan») y arriba de la página («Hoy en las noticias»). Las 3 fichas de la portada son las de las noticias más recientes. Por eso cada noticia de un problema enlaza a su ficha.
 - **El `id` de una ficha no se cambia nunca**: los apoyos de los lectores van atados a él. `portada` elige las 3 fichas que salen en la portada.
 - **Cada edición** intenta añadir una ficha nueva o mejorar una con un dato más reciente, y enlaza desde la noticia del día a su ficha (`nota_blanc` en la ficha y caja `> [!arreglo]` en la noticia).
 - Los apoyos se guardan en Supabase (tabla `votes`, en `supabase/schema.sql`). No tienen valor legal y la página lo dice. No se piden nombres, correos ni cédulas.
@@ -93,9 +94,9 @@ Pedido del dueño (10 dic. 2026): la página del movimiento, con su diseño prop
 - **Pendiente de verificar en esa página:** las cifras de «La justicia, en números» (4 % de sentencias, 93 % sin pasar de indagación, 20 casos prescritos al día, 44 de cada 100 absoluciones), la malla vial de Bogotá (22 % y $12 billones), los 67 niños muertos por desnutrición en La Guajira en 2023 y los sueldos de los parlamentos extranjeros.
 - **Francisco es español:** no puede formar parte del comité inscriptor, firmar ni financiar la campaña (Ley 1475 de 2011, artículo 27). Su papel en el movimiento, consultarlo con un abogado electoral.
 
-### El reto y los indicadores
+### El reto (quitado) y los indicadores
 
-- `/reto/` («¿Cuánto sabes de Colombia?») saca 10 preguntas al azar del `adivina` de todas las noticias. Por eso cada `adivina` debe entenderse sola, sin haber leído la nota, y su respuesta debe seguir siendo cierta con el tiempo (poner el año en la pregunta si el dato caduca).
+- **El reto se quitó el 10 dic. 2026, de momento** (pedido del dueño): ya no hay franja del reto en la portada y `/reto/` lleva a la portada. **No se ofrecen premios ni dinero**: ningún diario serio lo hace. Las preguntas `adivina` de cada noticia se quedan.
 - `data/indicadores.json`: inflación, tasa del Banco de la República, usura y salario mínimo que salen en la franja de arriba junto al dólar y al euro. Cada edición revisa si salió un dato nuevo y lo cambia ahí.
 - **Cada dato de la franja lleva a su fuente oficial** (pedido del dueño, 10 dic. 2026): al tocarlo se abre la página donde se comprueba (DANE, Banco de la República, Superintendencia Financiera, el decreto, el Banco Central Europeo). Por eso cada dato de `indicadores.json` lleva `fuente` y `url`. Al cambiar un dato, cambiar también su `url`, y que sea la página oficial, no una noticia.
 
@@ -154,10 +155,10 @@ Cada artículo debe tener foto. Se añade en `data/photos.json` con el nombre ex
 
 El diario y la página del movimiento comparten la misma mano (pedido del dueño): tinta `#0a0f1e`, dorado `#f2c230`, azul `#2b57c8` y `#0f2250`, y rojo `#c8202f`. El fondo sigue siendo blanco: «Blanc» es blanco.
 
-- **Franjas de color** (`.scene` con `data-scene="gold|blue|night"`, en `templates/home.html`): el reto va en dorado, «¿Cómo se arregla?» en azul profundo y el contador del saqueo en azul noche. Van a todo el ancho y se encienden una sola vez, al llegar a ellas.
+- **Franjas de color** (`.scene` con `data-scene="gold|blue|night"`, en `templates/home.html`): «¿Cómo se arregla?» va en azul profundo y el contador del saqueo en azul noche. Van a todo el ancho y se encienden una sola vez, al llegar a ellas.
 - **Movimiento** (ampliado el 10 dic. 2026 a pedido del dueño, «como la página del movimiento»): los bloques y el texto de las noticias y páginas aparecen al bajar, los títulos grandes y los subtítulos entran palabra por palabra, bajo cada subtítulo se dibuja una raya dorada, las fotos entran con un leve acercamiento, las cifras grandes cuentan hasta su valor y cada noticia lleva una barra de lectura con los colores de la bandera. Está al final de `static/app.js` y de `static/style.css`. Al tocarlo, comprobar que tras bajar toda una noticia no queda ningún texto transparente.
 - **Reglas**: sin librerías ni vídeos automáticos. Solo se anima lo que está más abajo de la pantalla; lo que ya se ve no se toca. Sin JavaScript, o si el lector pide menos movimiento, todo se ve completo y con su color. Las cifras terminan siempre en el texto exacto.
-- **La barra de accesos** (decidida por el dueño el 10 dic. 2026): debajo del logo solo van dos casillas, «La Gran Colombia» (el movimiento ciudadano, con su sol, fondo azul noche y la raya tricolor) y «Secciones». «¿Cómo se arregla?» y «El reto» van dentro de «Secciones» (bloque «Especiales») y en sus franjas de la portada. En computador: el botón redondo «La Gran Colombia», una raya y las secciones. Al cambiarla, medir que cada texto cabe en su casilla de 320 a 640 px y que el texto del botón se lee en modo día y noche.
+- **La cabecera** (decidida por el dueño el 10 dic. 2026, segunda versión): junto al logo, a la derecha, va el botón «Secciones» (☰), que abre el menú con el buscador, las secciones y los especiales. Debajo del logo, **toda la franja es un botón**: «La Gran Colombia · Movimiento ciudadano», fondo azul noche, el sol y una pastilla dorada «Entrar →» para que se note que se toca. La edición Internacional no lleva ni el menú ni la franja. Al cambiarla, medir de 320 a 1280 px que el logo no choca con «Secciones» y que todo se lee en modo día y noche.
 - **La hora**: en la barra de arriba, debajo de la fecha, va la hora exacta de Colombia, con segundos. Va un poco separada de la fecha, para que no se vea pegada (pedido del dueño, 10 dic. 2026). En el móvil sale solo la hora.
 - **Actualizar**: al recargar sale arriba un aviso corto, «Actualizado · hora». En la app instalada, tirar hacia abajo desde arriba recarga la página con un indicador propio (en el navegador se deja el gesto del navegador).
 - **Campos donde el lector escribe** (comentarios, buscador, calculadoras): llevan siempre su propio color de texto. El 10 dic. 2026 no se veía lo que se escribía en un iPhone en modo oscuro con el diario en modo día: el teléfono ponía la letra blanca sobre el fondo blanco. El modo del diario manda (`color-scheme` va con el tema elegido). Probar los comentarios en las cuatro combinaciones: teléfono claro u oscuro, diario día o noche.

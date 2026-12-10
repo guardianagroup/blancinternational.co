@@ -70,32 +70,27 @@
       {% if path == '/' %}<span class="sr"> · Noticias de Colombia y del mundo, minuto a minuto</span>{% endif %}
     </a>{% if path == '/' %}</h1>{% endif %}
     <div class="mast-tools">
-    </div>
-  </div>
-  {# La edición Internacional no tiene menú ni secciones: todas sus noticias van mezcladas en /internacional/ #}
-  {% if ed != 'int' %}<nav class="mainnav" aria-label="Secciones">
-    <div class="wrap nav-in">
-      <a href="/la-gran-colombia/" class="navkey lgclink" title="La Gran Colombia, movimiento ciudadano"><svg class="lgc-i" viewBox="0 0 100 100" aria-hidden="true"><path d="M32 57 A18 18 0 0 1 68 57 Z" fill="#F2C230"/><g fill="#F2C230"><circle cx="27.1" cy="45.8" r="2.6"/><circle cx="35.7" cy="35.9" r="2.6"/><circle cx="50" cy="31.5" r="2.6"/><circle cx="64.3" cy="35.9" r="2.6"/><circle cx="72.9" cy="45.8" r="2.6"/></g><line x1="22" y1="63" x2="78" y2="63" stroke="#6E93F0" stroke-width="4" stroke-linecap="round"/><line x1="22" y1="71" x2="78" y2="71" stroke="#E2313F" stroke-width="4" stroke-linecap="round"/></svg><span>La Gran Colombia</span></a>
-      <span class="nav-sep" aria-hidden="true"></span>
-      {% for s in nav_co %}<a href="{{ s.url }}" class="navsec{{ ' on' if (nav_on == s.slug or path.startswith(s.url)) and path != '/colombia/como-se-arregla/' else '' }}{{ ' co' if s.slug == 'colombia' else '' }}">{{ s.name }}</a>{% endfor %}
-      <details class="navmore">
-        <summary aria-label="Ver todas las secciones"><svg class="nk-i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg><span>Secciones</span></summary>
+      {% if ed != 'int' %}<details class="navmore">
+        <summary aria-label="Abrir el menú de secciones"><svg class="nk-i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg><span>Secciones</span></summary>
         <div class="navpanel">
           <a class="np-search" href="/buscar/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.6-3.6"/></svg>Buscar una noticia</a>
           <p class="np-h">Secciones</p>
           {% for s in nav_co %}<a href="{{ s.url }}" class="{{ 'on' if (nav_on == s.slug or path.startswith(s.url)) and path != '/colombia/como-se-arregla/' else '' }}">{{ s.name }}</a>{% endfor %}
           <p class="np-h">Especiales</p>
           <a href="/colombia/como-se-arregla/" class="{{ 'on' if path == '/colombia/como-se-arregla/' else '' }}">¿Cómo se arregla?</a>
-          <a href="/reto/" class="{{ 'on' if path == '/reto/' else '' }}">El reto</a>
           <a href="/ultima-hora/" class="{{ 'on' if path == '/ultima-hora/' else '' }}">Minuto a minuto</a>
           <a href="/colombia/memoria/" class="{{ 'on' if path == '/colombia/memoria/' else '' }}">Memoria del saqueo</a>
           <a href="/la-gran-colombia/">La Gran Colombia</a>
           <a href="/quienes-somos/" class="{{ 'on' if path == '/quienes-somos/' else '' }}">Quiénes somos</a>
           <a class="wide" href="/internacional/">Ir a la edición Internacional →</a>
         </div>
-      </details>
+      </details>{% endif %}
     </div>
-  </nav>{% endif %}
+  </div>
+  {# La edición Internacional no tiene menú ni secciones: todas sus noticias van mezcladas en /internacional/ #}
+  {% if ed != 'int' %}<a class="lgcbar" href="/la-gran-colombia/" aria-label="Entrar en La Gran Colombia, el movimiento ciudadano">
+    <span class="wrap lgc-in"><svg class="lgc-i" viewBox="0 0 100 100" aria-hidden="true"><path d="M32 57 A18 18 0 0 1 68 57 Z" fill="#F2C230"/><g fill="#F2C230"><circle cx="27.1" cy="45.8" r="2.6"/><circle cx="35.7" cy="35.9" r="2.6"/><circle cx="50" cy="31.5" r="2.6"/><circle cx="64.3" cy="35.9" r="2.6"/><circle cx="72.9" cy="45.8" r="2.6"/></g><line x1="22" y1="63" x2="78" y2="63" stroke="#6E93F0" stroke-width="4" stroke-linecap="round"/><line x1="22" y1="71" x2="78" y2="71" stroke="#E2313F" stroke-width="4" stroke-linecap="round"/></svg><span class="lgc-t"><b>La Gran Colombia</b><small>Movimiento ciudadano</small></span><span class="lgc-go">Entrar <i aria-hidden="true">→</i></span></span>
+  </a>{% endif %}
   <div class="ticker" aria-label="Mercados">
     <div class="wrap ticker-in" data-markets>
       {%- macro tkitem(k, v, src, dup) -%}
@@ -127,7 +122,7 @@
     </div>
     <div class="foot-cols">
       <div><h2 class="foot-h">Secciones</h2><a href="/">Edición Colombia</a><a href="/internacional/">Edición Internacional</a>{% for s in nav_co %}<a href="{{ s.url }}">{{ s.name }}</a>{% endfor %}</div>
-      <div><h2 class="foot-h">Colombia</h2><a href="/colombia/como-se-arregla/">¿Cómo se arregla?</a><a href="/reto/">¿Cuánto sabes de Colombia?</a><a href="/colombia/memoria/">Memoria del saqueo</a><a href="/colombia/donde-esta-la-plata-del-terremoto/">La plata del terremoto</a><a href="/colombia/donde-deberia-estar/">Dónde debería estar Colombia</a><a href="/colombia/sabias-que/">¿Sabías que…?</a><a href="/ultima-hora/">Minuto a minuto</a></div>
+      <div><h2 class="foot-h">Colombia</h2><a href="/colombia/como-se-arregla/">¿Cómo se arregla?</a><a href="/la-gran-colombia/">La Gran Colombia</a><a href="/colombia/memoria/">Memoria del saqueo</a><a href="/colombia/donde-esta-la-plata-del-terremoto/">La plata del terremoto</a><a href="/colombia/donde-deberia-estar/">Dónde debería estar Colombia</a><a href="/colombia/sabias-que/">¿Sabías que…?</a><a href="/ultima-hora/">Minuto a minuto</a></div>
       <div><h2 class="foot-h">El diario</h2><a href="/quienes-somos/">Quiénes somos</a><a href="/nuestra-propuesta/">Nuestra propuesta (opinión)</a><a href="/principios-editoriales/">Principios editoriales</a><a href="/normas-de-participacion/">Normas de participación</a><a href="/contacto/">Contacto y rectificaciones</a><a href="/terminos/">Términos y condiciones</a><a href="/privacidad/">Privacidad</a><a href="/feed.xml">RSS</a></div>
     </div>
   </div>

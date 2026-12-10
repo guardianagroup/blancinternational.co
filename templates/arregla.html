@@ -1,6 +1,14 @@
 {% extends "article.html" %}
 {# «¿Cómo se arregla?»: fichas de data/arreglos.json, ordenadas por tema, con apoyo del lector #}
 {% block after_body %}
+{% if fix_recent %}
+<section class="fix-live" aria-label="Al día">
+  <span class="kicker">Al día · cambia con cada noticia</span>
+  <h2>Hoy en las noticias</h2>
+  <p>Los problemas que contamos esta semana, y dónde ya se arreglaron.</p>
+  <ul>{% for n, it in fix_recent %}<li><a class="fl-n" href="{{ n.url }}"><span class="when">{{ n.date|fecha_corta }}</span>{{ n.title }}</a><a class="fl-f" href="#{{ it.id }}">Cómo se arregla: {{ it.titulo }} →</a></li>{% endfor %}</ul>
+</section>
+{% endif %}
 <section class="fix-sum" aria-label="Los cambios, de un vistazo">
   <h2>Los {{ arreglos['items']|length }} cambios, de un vistazo</h2>
   <ol>{% for it in arreglos['items'] %}<li><a href="#{{ it.id }}">{{ it.cambio }}</a></li>{% endfor %}</ol>
@@ -44,7 +52,8 @@
         <a class="fix-wa" href="https://wa.me/?text={{ ('¿Cómo se arregla? ' ~ it.cambio ~ ' Mira dónde ya funcionó: ' ~ a.abs_url ~ '#' ~ it.id)|urlencode }}" target="_blank" rel="noopener">Compartir por WhatsApp</a>
       </div>
     </div>
-    {% if it.nota_blanc %}<p class="fix-more">Lee la noticia: <a href="{{ it.nota_blanc[1] }}">{{ it.nota_blanc[0] }}</a></p>{% endif %}
+    {% if it.news %}<div class="fix-more"><b>{{ 'La noticia que lo cuenta' if it.news|length == 1 else 'Las noticias que lo cuentan' }}</b><ul>{% for n in it.news %}<li><a href="{{ n.url }}">{{ n.title }}</a> <span class="when">· {{ n.date|fecha_corta }}</span></li>{% endfor %}</ul></div>
+    {% elif it.nota_blanc %}<p class="fix-more">Lee la noticia: <a href="{{ it.nota_blanc[1] }}">{{ it.nota_blanc[0] }}</a></p>{% endif %}
     <details class="fix-src"><summary>Fuentes ({{ it.fuentes|length }})</summary><ol>{% for f in it.fuentes %}<li><a href="{{ f[1] }}" target="_blank" rel="noopener">{{ f[0] }}</a></li>{% endfor %}</ol></details>
   </section>
   {% endfor %}

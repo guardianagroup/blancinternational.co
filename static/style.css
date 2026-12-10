@@ -649,37 +649,9 @@ html[data-theme="dark"] .fix-ojo,html[data-theme="dark"] .fix-status,html[data-t
   .tk,.tk-note{white-space:nowrap}
   .tk-note{margin-left:0}
 }
-/* Menú «Secciones» (solo móvil) */
-.navmore{display:none}
 .tk-track{display:contents}
 .tk-track.dup{display:none}
 @media (max-width:640px){
-  /* Menú: dos enlaces principales y el botón «Secciones», todo cabe y nada se corta */
-  .mainnav{position:relative}
-  .mainnav::after{display:none}
-  .nav-in{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:0;padding:0;overflow:visible;align-items:stretch}
-  .nav-in>a.navkey.lgclink{border-radius:0;margin:0 0 -2px;padding:0 8px;min-height:50px;font-size:14.5px;color:#fff;box-shadow:none}
-  .nav-in>a.navkey.lgclink .lgc-i{width:25px;height:25px}
-  .nav-in>a.lgclink:active{background:linear-gradient(90deg,#f2c230 0 50%,#2b57c8 50% 75%,#c8202f 75%) bottom/100% 3px no-repeat,#0a0f1e}
-  .nav-in>a.navsec,.nav-sep{display:none}
-  .nav-in>a.navkey,.navmore summary{display:flex;align-items:center;justify-content:center;gap:7px;min-height:50px;padding:0 4px;margin:0 0 -2px;font-size:13.5px;line-height:1.15;font-weight:700;color:var(--ink);border-bottom:3px solid transparent;white-space:nowrap;-webkit-tap-highlight-color:transparent}
-  .nav-in>a.navkey:active,.navmore summary:active{background:var(--soft)}
-  .nav-in>a.fixlink{color:var(--ink)}
-  .nav-in>a.fixlink .nk-i{color:var(--green)}
-  .nav-in>a.fixlink.on{color:var(--green);border-bottom-color:var(--green)}
-  .nav-in>a.retolink,.navmore{border-left:1px solid var(--rule)}
-  .nk-i{width:17px;height:17px}
-  .navmore{display:block;margin:0}
-  .navmore summary{list-style:none;cursor:pointer}
-  .navmore summary::-webkit-details-marker{display:none}
-  .navmore[open] summary{background:var(--ink);color:var(--paper)}
-  .navpanel{position:absolute;left:0;right:0;top:100%;z-index:40;background:var(--card);border-bottom:2px solid var(--ink);box-shadow:0 18px 30px rgba(0,0,0,.14);padding:8px 16px 16px;display:grid;grid-template-columns:1fr 1fr;gap:0 16px;white-space:normal}
-  .navpanel a{display:flex;align-items:center;min-height:46px;padding:6px 2px;font-size:15.5px;font-weight:600;color:var(--ink);border-bottom:1px solid var(--rule)}
-  .navpanel a.on{color:var(--red)}
-  .navpanel a.wide{grid-column:1/-1;border-bottom:0;color:var(--ink2);font-weight:700}
-  .navpanel .np-h{grid-column:1/-1;margin:16px 0 0;font-size:11px;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--muted)}
-  .navpanel a.np-search{grid-column:1/-1;gap:9px;margin-top:8px;padding:0 15px;border:1px solid var(--rule);border-radius:999px;background:var(--soft);color:var(--ink2);font-weight:600}
-  .navpanel a.np-search svg{width:17px;height:17px;flex:none}
   /* Indicadores: pasan solos, despacio, y se leen completos */
   .ticker-in{display:flex;gap:0;overflow:hidden;padding:0;height:34px}
   .tk-track,.tk-track.dup{display:flex;flex:none;align-items:center;gap:22px;padding:0 11px;animation:tk 38s linear infinite}
@@ -801,7 +773,83 @@ html.fx .body>h2.words.wv::after{transform:none}
 .clock b{font-weight:700;color:var(--ink2)}
 @media (max-width:640px){.clock{margin-top:4px;font-size:12px;font-weight:500}.clock-w{display:none}}
 @media (max-width:339px){.topbar .today{display:none}}
-@media (max-width:359px){
-  .nav-in>a.navkey,.navmore summary{font-size:13px;gap:6px}
-  .nav-in a.lgclink .lgc-i{width:21px;height:21px}
+
+/* «¿Cómo se arregla?» viva: las noticias que la alimentan */
+.fix-live{margin:6px 0 30px;padding:20px 22px;border:1px solid var(--rule);border-left:5px solid var(--gold);border-radius:6px;background:var(--t-gold)}
+.fix-live h2{font-family:var(--serif);font-size:26px;line-height:1.15;margin:6px 0 4px}
+.fix-live>p{margin:0 0 12px;color:var(--ink2);font-size:15.5px}
+.fix-live ul{list-style:none;margin:0;padding:0}
+.fix-live li{display:flex;flex-direction:column;gap:5px;padding:12px 0;border-top:1px solid var(--rule)}
+.fix-live .fl-n{font-family:var(--serif);font-size:17.5px;line-height:1.3;font-weight:600;color:var(--ink)}
+.fix-live .when{display:block;font-family:var(--sans);font-size:12.5px;font-weight:600;color:var(--muted);margin-bottom:2px}
+.fix-live .fl-f{font-size:14.5px;font-weight:700;color:var(--green)}
+.fix-more ul{margin:6px 0 0;padding-left:18px}
+.fix-more li{margin:4px 0}
+.fix-more .when{color:var(--muted);font-size:13.5px}
+
+/* ================= Cabecera (10 dic. 2026, pedido del dueño) =================
+   «Secciones» sube junto al logo. Debajo, toda la franja es un botón: «La Gran Colombia». */
+.masthead{position:relative}
+.mast-in{position:relative}
+.mast-tools{align-items:center}
+.navmore{position:static}
+.navmore summary{list-style:none;cursor:pointer;display:inline-flex;align-items:center;gap:8px;padding:9px 16px;border:1px solid var(--rule);border-radius:999px;background:var(--soft);font:700 14px/1 var(--sans);color:var(--ink);-webkit-tap-highlight-color:transparent}
+.navmore summary::-webkit-details-marker{display:none}
+.navmore summary:hover{border-color:var(--ink)}
+.navmore summary .nk-i{width:17px;height:17px;flex:none}
+.navmore[open] summary{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.navpanel{position:absolute;left:0;right:0;top:100%;z-index:70;background:var(--card);border-bottom:2px solid var(--ink);box-shadow:0 18px 30px rgba(0,0,0,.16);
+  padding:10px max(20px,calc((100% - var(--w)) / 2 + 20px)) 18px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0 24px;text-align:left}
+.navpanel a{display:flex;align-items:center;min-height:46px;padding:6px 2px;font-size:15.5px;font-weight:600;color:var(--ink);border-bottom:1px solid var(--rule)}
+.navpanel a:hover{color:var(--red)}
+.navpanel a.on{color:var(--red)}
+.navpanel a.wide{grid-column:1/-1;border-bottom:0;color:var(--ink2);font-weight:700}
+.navpanel .np-h{grid-column:1/-1;margin:16px 0 0;font-size:11px;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--muted)}
+.navpanel a.np-search{grid-column:1/-1;gap:9px;margin-top:8px;padding:0 15px;border:1px solid var(--rule);border-radius:999px;background:var(--soft);color:var(--ink2);font-weight:600}
+.navpanel a.np-search svg{width:17px;height:17px;flex:none}
+
+/* La franja de La Gran Colombia: entera es un botón, y se nota */
+.lgcbar{display:block;color:#fff;text-decoration:none;border-top:1px solid var(--rule);
+  background:linear-gradient(100deg,#0a0f1e 0%,#0f2250 55%,#0a0f1e 100%)}
+.lgcbar:hover,.lgcbar:focus-visible{color:#fff}
+.lgcbar:focus-visible{outline:3px solid #f2c230;outline-offset:-3px}
+.lgc-in{display:flex;align-items:center;justify-content:center;gap:14px;min-height:60px;padding-top:9px;padding-bottom:9px}
+.lgcbar .lgc-i{width:34px;height:34px;flex:none}
+.lgc-t{display:flex;flex-direction:column;line-height:1.1;min-width:0}
+.lgc-t b{font:700 18px/1.1 var(--sans);letter-spacing:.005em;white-space:nowrap}
+.lgc-t small{font:700 10.5px/1.2 var(--sans);letter-spacing:.13em;text-transform:uppercase;color:#f2c230;margin-top:4px;white-space:nowrap}
+.lgc-go{position:relative;overflow:hidden;margin-left:10px;display:inline-flex;align-items:center;gap:7px;padding:10px 18px;border-radius:999px;background:#f2c230;color:#0a0f1e;font:800 14.5px/1 var(--sans);box-shadow:0 2px 0 rgba(0,0,0,.28);transition:transform .2s var(--ease)}
+.lgc-go i{font-style:normal;transition:transform .25s var(--ease)}
+.lgcbar:hover .lgc-go{transform:translateY(-1px)}
+.lgcbar:hover .lgc-go i{transform:translateX(4px)}
+.lgcbar:active .lgc-go{transform:translateY(1px);box-shadow:none}
+@media (prefers-reduced-motion:no-preference){
+  .lgc-go::after{content:"";position:absolute;top:0;bottom:0;left:-70%;width:45%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.7),transparent);transform:skewX(-20deg);animation:lgcshine 3.4s ease-in-out 1s infinite}
 }
+@keyframes lgcshine{0%{left:-70%}38%,100%{left:135%}}
+
+@media (max-width:640px){
+  /* «Secciones» al lado derecho del logo: icono y nombre debajo */
+  .wrap.mast-in{grid-template-columns:62px minmax(0,1fr) 62px}
+  .mast-tools{justify-content:flex-end}
+  .navmore summary{flex-direction:column;gap:3px;min-width:58px;min-height:48px;padding:6px 4px;border:0;border-radius:12px;background:none;font-size:10.5px;letter-spacing:.02em;color:var(--ink)}
+  .navmore summary .nk-i{width:24px;height:24px}
+  .navmore[open] summary{background:var(--ink);color:var(--paper)}
+  .navpanel{grid-template-columns:1fr 1fr;gap:0 16px;padding:8px 16px 16px}
+  .lgc-in{justify-content:space-between;gap:10px;min-height:62px;padding:10px 14px}
+  .lgcbar .lgc-i{width:30px;height:30px}
+  .lgc-t{flex:1}
+  .lgc-t b{font-size:16.5px}
+  .lgc-go{margin-left:0;padding:10px 14px;font-size:14px}
+}
+@media (max-width:359px){
+  .wrap.mast-in{grid-template-columns:54px minmax(0,1fr) 54px;padding-left:10px;padding-right:10px}
+  .mast-in .logo-word{font-size:42px}
+  .mast-in .logo-sub{font-size:9.5px;letter-spacing:.42em;padding-left:.42em}
+  .navmore summary{min-width:52px}
+  .lgc-t b{font-size:15px}
+  .lgc-t small{letter-spacing:.08em}
+  .lgcbar .lgc-i{width:26px;height:26px}
+  .lgc-go{padding:9px 11px;font-size:13px}
+}
+@media print{.lgcbar,.navmore{display:none}}
