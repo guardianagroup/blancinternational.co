@@ -2,7 +2,16 @@
 
 Diario digital en https://blancinternational.co. Todo se escribe en **español** (Colombia).
 
-**Ediciones:** solo dos, Internacional y Colombia (la edición España se eliminó en diciembre de 2026). El diario sale solo en español, sin selector de idioma.
+**Ediciones:** solo dos, Colombia e Internacional (la edición España se eliminó en diciembre de 2026). El diario sale solo en español, sin selector de idioma.
+
+**Las dos ediciones van bien separadas (pedido del dueño, dic. 2026): Colombia es Colombia e Internacional es internacional.**
+
+- La portada `/` es la **edición Colombia** (la que se abre al entrar): solo noticias de Colombia. `/internacional/` es la **edición Internacional**: solo lo que pasa fuera de Colombia.
+- Una noticia es de **Colombia** si su `section` es `colombia` o `politica`, o si lleva `colombia` en `also`. Todo lo demás es **internacional**. Si una noticia de Colombia lleva además `mundo` en `also`, sale en las dos ediciones (úsalo solo cuando de verdad toca a los dos, como un fenómeno mundial con efecto en Colombia).
+- Por eso, en cada noticia nueva hay que decidir bien el `also`: una nota de economía, deporte, ciencia o cultura **sobre Colombia** lleva `also: [colombia]`; una del resto del mundo **no** lo lleva.
+- Cada edición tiene sus secciones: `/economia/` muestra la economía de Colombia y `/internacional/economia/` la del mundo. El menú no lleva botón «Portada»: el logo lleva a la portada.
+- Los titulares de agencias también se separan: en `data/feeds.json`, una fuente de Colombia lleva `"country": "co"` (o `section: colombia`).
+- En cada edición, lo más importante va arriba: noticia principal, segunda y más noticias; después el reto, «¿Cómo se arregla?» y lo demás.
 
 **Seguridad:** no publicar en la web ni en este repositorio direcciones, NIT, teléfonos ni nombres del equipo. En el pie solo va «© Blanc International · Contacto». El único correo del diario es **redaccion@blancinternational.co** (para derecho de respuesta, rectificaciones y denuncias); no usar ningún otro.
 

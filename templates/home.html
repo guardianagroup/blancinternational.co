@@ -1,11 +1,15 @@
 {% extends "base.html" %}
 {% from "_macros.html" import card, live_list, sabia, cover, headline %}
+{# Portada de cada edición. ed == 'co': solo Colombia. ed == 'int': solo lo que pasa fuera de Colombia. #}
 {% block head %}
-<script type="application/ld+json">{{ {"@context":"https://schema.org","@type":"WebSite","@id":base ~ "/#website","name":cfg.site_name,"alternateName":["Blanc","Blanc International Colombia","blancinternational.co"],"url":base ~ "/","inLanguage":"es-CO","publisher":{"@id":base ~ "/#org"}}|tojson_safe|safe }}</script>
+{% if ed != 'int' %}<script type="application/ld+json">{{ {"@context":"https://schema.org","@type":"WebSite","@id":base ~ "/#website","name":cfg.site_name,"alternateName":["Blanc","Blanc International Colombia","blancinternational.co"],"url":base ~ "/","inLanguage":"es-CO","publisher":{"@id":base ~ "/#org"}}|tojson_safe|safe }}</script>
+{% else %}<script type="application/ld+json">{{ {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Portada","item":base ~ "/"},{"@type":"ListItem","position":2,"name":"Edición Internacional","item":base ~ "/internacional/"}]}|tojson_safe|safe }}</script>
+{% endif %}
 {% endblock %}
 {% block main %}
 <div class="flag-line"></div>
 <div class="wrap">
+  {% if ed == 'int' %}<header class="ed-hero"><span class="kicker">Edición Internacional</span><h1>El mundo, hoy</h1></header>{% endif %}
   <div class="home-top">
     {% if hero %}
     <article class="hero">
@@ -20,7 +24,7 @@
         {% for f in (hero.facts or [])[:3] %}
         <div class="hd-row"><div class="hd-num">{{ f.n }}{% if f.u %} <small>{{ f.u }}</small>{% endif %}</div><div class="hd-lab">{{ f.l }}</div></div>
         {% endfor %}
-        <a class="btn" href="{{ hero.url }}" style="align-self:flex-start;background:#fff;color:#131c28">Leer la investigación →</a>
+        <a class="btn" href="{{ hero.url }}" style="align-self:flex-start;background:#fff;color:#131c28">{{ 'Leer la noticia →' if ed == 'int' else 'Leer la investigación →' }}</a>
       </div>
     </article>
     {% endif %}
@@ -32,15 +36,33 @@
     <aside class="minuto">
       <h2>Minuto a minuto <span class="live-dot"></span></h2>
       <div class="signal"><span data-live-status>Señal activa · se actualiza sola</span></div>
-      {{ live_list(live, 'all', 6) }}
+      {{ live_list(live, live_key, 6) }}
       <a class="live-more" href="/ultima-hora/">Ver cronología completa →</a>
     </aside>
   </div>
+</div>
 
+{% set ns = namespace(shown=([hero.slug] if hero else []) + ([segunda.slug] if segunda else [])) %}
+{% if ed != 'int' %}
+{# Lo más importante primero: las demás noticias de Colombia van justo debajo de la principal #}
+<section class="co-band co-first">
+  <div class="wrap">
+    <div class="sec-head"><h2 class="h-sec">Más de Colombia</h2><a class="more" href="/colombia/">Todas →</a></div>
+    {% set col = colombia|reject('sameas', hero)|reject('sameas', segunda)|list %}
+    {# Primer nivel: con foto. Segundo nivel: solo titulares. #}
+    <div class="grid g3 top3">
+      {% for a in col[:3] %}{{ card(a, big=loop.first) }}{% set _ = ns.shown.append(a.slug) %}{% endfor %}
+    </div>
+    {% if col[3:9] %}<ul class="headlines cols2">{% for a in col[3:9] %}{{ headline(a) }}{% set _ = ns.shown.append(a.slug) %}{% endfor %}</ul>{% endif %}
+  </div>
+</section>
+{% endif %}
+
+<div class="wrap">
   {% set reto = (([hero] if hero else []) + otras)|selectattr('adivina')|list %}
   {% if reto %}{% set reto = reto[:5] %}
-  <section class="reto" data-reto data-total="{{ reto|length }}" data-url="{{ base }}/">
-    <div class="reto-head"><span class="kicker">El reto de hoy</span><h2>¿Cuánto sabes de lo que pasó hoy?</h2><p>{{ reto|length }} preguntas sobre las noticias del día. Responde, mira tu puntaje y reta a tus amigos. <a href="/reto/" style="font-weight:700;text-decoration:underline">¿Quieres más? Juega con todas las preguntas →</a></p></div>
+  <section class="reto" data-reto data-total="{{ reto|length }}" data-url="{{ base }}{{ path }}">
+    <div class="reto-head"><span class="kicker">El reto de hoy</span><h2>{{ '¿Cuánto sabes de lo que pasó en el mundo?' if ed == 'int' else '¿Cuánto sabes de lo que pasó hoy?' }}</h2><p>{{ reto|length }} preguntas sobre las noticias del día. Responde, mira tu puntaje y reta a tus amigos. <a href="/reto/" style="font-weight:700;text-decoration:underline">¿Quieres más? Juega con todas las preguntas →</a></p></div>
     <ol class="reto-list">
       {% for a in reto %}{% set q = a.adivina %}
       <li class="quiz mini" data-quiz data-ok="{{ q.correcta }}">
@@ -52,6 +74,21 @@
       {% endfor %}
     </ol>
     <div class="reto-final" data-reto-res hidden><p data-reto-score></p><a class="quiz-share" data-reto-share href="https://wa.me/" target="_blank" rel="noopener">Reta a tus amigos por WhatsApp</a></div>
+  </section>
+  {% endif %}
+
+  {% if ed != 'int' %}
+  {% if arreglos_top %}
+  <section class="fixband" aria-label="¿Cómo se arregla?">
+    <div class="fixband-head">
+      <span class="kicker">Nuevo · ¿Cómo se arregla?</span>
+      <h2>La Colombia de tus hijos: ya sabemos qué falla, esto es lo que funcionó en otros países</h2>
+      <p>{{ arreglos['items']|length }} cambios con resultados medidos, con sus límites y con sus fuentes. Lee, compara y apoya los que quieres para Colombia.</p>
+    </div>
+    <div class="fixband-grid">
+      {% for it in arreglos_top %}<a class="fixcard" href="/colombia/como-se-arregla/#{{ it.id }}"><span class="n">{{ it.cifra.n }}</span><span class="l">{{ it.cifra.l }}</span><b>{{ it.titulo }}</b><span class="go">Ver cómo se arregla →</span></a>{% endfor %}
+    </div>
+    <a class="btn" href="/colombia/como-se-arregla/">Ver los {{ arreglos['items']|length }} cambios y apoyar los tuyos →</a>
   </section>
   {% endif %}
 
@@ -68,38 +105,17 @@
     </div>
   </section>
 
-
-  {% if arreglos_top %}
-  <section class="fixband" aria-label="¿Cómo se arregla?">
-    <div class="fixband-head">
-      <span class="kicker">Nuevo · ¿Cómo se arregla?</span>
-      <h2>La Colombia de tus hijos: ya sabemos qué falla, esto es lo que funcionó en otros países</h2>
-      <p>{{ arreglos['items']|length }} cambios con resultados medidos, con sus límites y con sus fuentes. Lee, compara y apoya los que quieres para Colombia.</p>
-    </div>
-    <div class="fixband-grid">
-      {% for it in arreglos_top %}<a class="fixcard" href="/colombia/como-se-arregla/#{{ it.id }}"><span class="n">{{ it.cifra.n }}</span><span class="l">{{ it.cifra.l }}</span><b>{{ it.titulo }}</b><span class="go">Ver cómo se arregla →</span></a>{% endfor %}
-    </div>
-    <a class="btn" href="/colombia/como-se-arregla/">Ver los {{ arreglos['items']|length }} cambios y apoyar los tuyos →</a>
-  </section>
-  {% endif %}
-
   {% if sabias['items'] %}
   <div class="sec-head"><h2 class="h-sec">¿Sabías que…?</h2><a class="more" href="/colombia/sabias-que/">Todos los datos →</a></div>
   <div class="sabias">{% for s in sabias['items'][:3] %}{{ sabia(s, base) }}{% endfor %}</div>
   {% endif %}
+  {% endif %}
 </div>
 
+{% if ed != 'int' %}
 <section class="co-band">
   <div class="wrap">
-    <div class="sec-head"><h2 class="h-sec">Colombia</h2><a class="more" href="/colombia/">Toda la edición Colombia →</a></div>
-    {% set ns = namespace(shown=([hero.slug] if hero else []) + ([segunda.slug] if segunda else [])) %}
-    {% set col = colombia|reject('sameas', hero)|reject('sameas', segunda)|list %}
-    {# Primer nivel: con foto. Segundo nivel: solo titulares. #}
-    <div class="grid g3 top3">
-      {% for a in col[:3] %}{{ card(a, big=loop.first) }}{% set _ = ns.shown.append(a.slug) %}{% endfor %}
-    </div>
-    {% if col[3:9] %}<ul class="headlines cols2">{% for a in col[3:9] %}{{ headline(a) }}{% set _ = ns.shown.append(a.slug) %}{% endfor %}</ul>{% endif %}
-    <div class="secblock" style="margin-top:30px">
+    <div class="secblock">
       <div>
         <div class="sec-head" style="margin-top:0"><h2 class="h-sec" style="font-size:22px">Memoria del saqueo</h2><a class="more" href="/colombia/memoria/">Todos los casos →</a></div>
         <ul class="headlines">
@@ -113,19 +129,26 @@
     </div>
   </div>
 </section>
+{% endif %}
 
 <div class="wrap">
-  {% for s in sections if s.slug != 'colombia' %}
+  {% for s in home_sections %}
   {% set own = by_section(s.slug)|rejectattr('slug', 'in', ns.shown)|list %}
-  <div class="sec-head"><h2 class="h-sec">{{ s.name }}</h2><a class="more" href="/{{ s.slug }}/">Ver sección →</a></div>
-  <div class="secblock">
+  {% set feed = live_by.get(s.slug, []) %}
+  {% if own or feed %}
+  <div class="sec-head"><h2 class="h-sec">{{ s.name }}</h2><a class="more" href="{{ s.url }}">Ver sección →</a></div>
+  {% set side = feed[(0 if own else 6):] %}
+  <div class="secblock{{ '' if side else ' one' }}">
     <div>
-      {% if own %}<div class="grid solo">{{ card(own[0]) }}{% set _ = ns.shown.append(own[0].slug) %}</div>
+      {% if own %}{% if side %}<div class="grid solo">{{ card(own[0]) }}{% set _ = ns.shown.append(own[0].slug) %}</div>
       {% if own[1:3] %}<ul class="headlines">{% for a in own[1:3] %}{{ headline(a) }}{% set _ = ns.shown.append(a.slug) %}{% endfor %}</ul>{% endif %}
-      {% else %}{{ live_list(live_by.get(s.slug, []), s.slug, 6) }}{% endif %}
+      {% else %}<div class="grid {{ 'solo' if own|length == 1 else ('g2' if own|length == 2 else 'g3') }}">{% for a in own[:3] %}{{ card(a) }}{% set _ = ns.shown.append(a.slug) %}{% endfor %}</div>{% endif %}
+      {% else %}{{ live_list(feed, live_key ~ ':' ~ s.slug, 6) }}{% endif %}
     </div>
-    <div class="fit">{{ live_list(live_by.get(s.slug, [])[(0 if own else 6):], s.slug ~ '-b', 8) }}</div>
+    {% if side %}<div class="fit">{{ live_list(side, live_key ~ ':' ~ s.slug ~ '-b', 8) }}</div>{% endif %}
   </div>
+  {% endif %}
   {% endfor %}
+  <p class="ed-switch">{% if ed == 'int' %}Estás en la edición Internacional. <a href="/">Ir a la edición Colombia →</a>{% else %}Estás en la edición Colombia. <a href="/internacional/">Ir a la edición Internacional →</a>{% endif %}</p>
 </div>
 {% endblock %}

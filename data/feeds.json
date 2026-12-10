@@ -176,13 +176,15 @@
       "id": "gn-curious-co",
       "source": "Google Noticias",
       "section": "curiosidades",
-      "url": "https://news.google.com/rss/search?q=Colombia (curioso OR insólito OR \"dato curioso\" OR récord) when:7d&hl=es-419&gl=CO&ceid=CO:es-419"
+      "url": "https://news.google.com/rss/search?q=Colombia (curioso OR insólito OR \"dato curioso\" OR récord) when:7d&hl=es-419&gl=CO&ceid=CO:es-419",
+      "country": "co"
     },
     {
       "id": "gn-cultura-co",
       "source": "Google Noticias",
       "section": "cultura",
-      "url": "https://news.google.com/rss/search?q=Colombia (cine OR libro OR museo OR concierto OR festival OR artista OR escritor) when:3d&hl=es-419&gl=CO&ceid=CO:es-419"
+      "url": "https://news.google.com/rss/search?q=Colombia (cine OR libro OR museo OR concierto OR festival OR artista OR escritor) when:3d&hl=es-419&gl=CO&ceid=CO:es-419",
+      "country": "co"
     },
     {
       "id": "elpais-cultura",

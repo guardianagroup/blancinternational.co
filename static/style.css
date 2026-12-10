@@ -318,10 +318,9 @@ img{max-width:100%;height:auto}
   .sec-hero h1{font-size:36px}
   .foot-cols{grid-template-columns:1fr 1fr}
   .tk-note{display:none}
-  .share-bar.share-top{flex-wrap:nowrap}
   .share-bar.share-top a,.share-bar.share-top button{justify-content:center;min-height:44px;font-size:13.5px;padding:8px 10px;white-space:nowrap}
-  .share-bar.share-top a{flex:1 1 auto}
-  .share-bar.share-top button{flex:0 0 auto;padding:8px 14px}
+  .share-bar.share-top a{flex:3 1 auto}
+  .share-bar.share-top button{flex:1 1 auto;padding:8px 14px}
   .share-bar a,.share-bar button{min-height:42px}
   /* Barra de arriba en el móvil: fecha a la izquierda, edición en el centro y día/noche a la derecha */
   .topbar{font-size:12.5px}
@@ -335,7 +334,6 @@ img{max-width:100%;height:auto}
   .topbar .theme-btn{justify-self:end}
 }
 @media (max-width:379px){.today .d-dow{display:none}.edition a{padding:7px 11px}}
-@media (max-width:349px){.share-bar.share-top{flex-wrap:wrap}.share-bar.share-top button{flex:1 1 auto}}
 @media (max-width:339px){.topbar .today{display:none}.topbar-in{grid-template-columns:auto auto;justify-content:space-between}}
 
 /* SEO y accesibilidad */
@@ -622,3 +620,52 @@ html[data-theme="dark"] .fix-ojo,html[data-theme="dark"] .fix-status,html[data-t
 .fix-sum a{font-weight:600;text-decoration:underline;text-decoration-color:var(--green);text-underline-offset:3px}
 .fix-sum p{margin:14px 0 0;font-size:13.5px;color:var(--muted)}
 .reto-page{margin-top:20px}
+
+/* Dos ediciones: portada de Internacional y avisos de edición */
+.ed-hero{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap;margin:22px 0 -6px}
+.ed-hero h1{font-family:var(--serif);font-size:30px;line-height:1.1;margin:0;letter-spacing:-.3px}
+.ed-switch{margin:34px 0 0;padding:16px 18px;border:1px solid var(--rule);border-radius:8px;background:var(--soft);font-size:15px;color:var(--ink2)}
+.ed-switch a{font-weight:700;color:var(--ink);text-decoration:underline;text-underline-offset:3px}
+.co-band.co-first{margin-top:34px}
+.secblock.one{grid-template-columns:minmax(0,1fr)}
+@media (max-width:640px){.ed-hero h1{font-size:25px}.ed-hero{margin-top:16px}}
+
+/* Computador y tableta: el menú y la franja de indicadores se ven completos, sin cortes */
+@media (min-width:641px){
+  .mainnav::after{display:none}
+  .nav-in{flex-wrap:wrap;justify-content:center;gap:0 26px;overflow:visible;white-space:normal}
+  .ticker-in{flex-wrap:wrap;justify-content:center;gap:2px 22px;height:auto;min-height:34px;padding-top:6px;padding-bottom:6px;overflow:visible;white-space:normal}
+  .tk,.tk-note{white-space:nowrap}
+  .tk-note{margin-left:0}
+}
+/* Menú «Secciones» (solo móvil) */
+.navmore{display:none}
+.tk-track{display:contents}
+.tk-track.dup{display:none}
+@media (max-width:640px){
+  /* Menú: dos enlaces principales y el botón «Secciones», todo cabe y nada se corta */
+  .mainnav{position:relative}
+  .mainnav::after{display:none}
+  .nav-in{overflow:visible;gap:20px;align-items:center}
+  .nav-in>a:nth-of-type(n+3){display:none}
+  .navmore{display:block;margin-left:auto}
+  .navmore summary{list-style:none;cursor:pointer;display:inline-flex;align-items:center;gap:7px;padding:8px 13px;margin:6px 0;border:1px solid var(--rule);border-radius:999px;background:var(--soft);font-size:14px;font-weight:700;color:var(--ink)}
+  .navmore summary::-webkit-details-marker{display:none}
+  .navmore summary svg{width:15px;height:15px}
+  .navmore[open] summary{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+  .navpanel{position:absolute;left:0;right:0;top:100%;z-index:40;background:var(--card);border-bottom:2px solid var(--ink);box-shadow:0 18px 30px rgba(0,0,0,.14);padding:8px 16px 16px;display:grid;grid-template-columns:1fr 1fr;gap:0 16px;white-space:normal}
+  .navpanel a{display:flex;align-items:center;min-height:46px;padding:6px 2px;font-size:15.5px;font-weight:600;color:var(--ink);border-bottom:1px solid var(--rule)}
+  .navpanel a.on{color:var(--red)}
+  .navpanel a.wide{grid-column:1/-1;border-bottom:0;color:var(--ink2);font-weight:700}
+  /* Indicadores: pasan solos, despacio, y se leen completos */
+  .ticker-in{display:flex;gap:0;overflow:hidden;padding:0;height:34px}
+  .tk-track,.tk-track.dup{display:flex;flex:none;align-items:center;gap:22px;padding:0 11px;animation:tk 38s linear infinite}
+  .tk-track .tk-note{display:none}
+}
+@keyframes tk{from{transform:translateX(0)}to{transform:translateX(-100%)}}
+@media (max-width:640px) and (prefers-reduced-motion:reduce){
+  .ticker-in{overflow-x:auto;scrollbar-width:none}
+  .tk-track{animation:none}
+  .tk-track.dup{display:none}
+}
+@media (min-width:641px) and (max-width:980px){.nav-in{gap:0 20px}.nav-in a{padding:9px 0}.nav-in{padding-top:3px;padding-bottom:3px}}

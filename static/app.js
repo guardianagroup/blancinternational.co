@@ -15,9 +15,14 @@ function boot() {
   /* ---------- Minuto a minuto en vivo ---------- */
   var liveLists = $$("[data-live]");
   var lastIds = {};
+  /* Dos ediciones: «co» = medios y temas de Colombia; «int» = el resto. «co:economia» o «int:economia» filtran además por sección */
+  function isCo(i) { return i.country === "co" || i.section === "colombia"; }
   function filterItems(items, key) {
     if (key === "all") return items;
-    if (key === "co") return items.filter(function (i) { return i.country === "co" || i.section === "colombia"; });
+    if (key === "co") return items.filter(isCo);
+    if (key === "int") return items.filter(function (i) { return !isCo(i); });
+    var m = /^(co|int):(.+)$/.exec(key);
+    if (m) return items.filter(function (i) { return i.section === m[2] && (m[1] === "co" ? isCo(i) : !isCo(i)); });
     return items.filter(function (i) { return i.section === key; });
   }
   function renderLive(items) {
@@ -377,3 +382,14 @@ document.addEventListener("click", function (e) {
   window.addEventListener("focus", function () { if (hiddenAt && Date.now() - hiddenAt > 45000) check(); });
   if (window.matchMedia && matchMedia("(display-mode: standalone)").matches || navigator.standalone) check();
 })();
+
+/* Menú «Secciones» del móvil: se cierra al tocar fuera o con Escape */
+document.addEventListener("click", function (e) {
+  var d = document.querySelector(".navmore[open]");
+  if (d && !d.contains(e.target)) d.removeAttribute("open");
+});
+document.addEventListener("keydown", function (e) {
+  if (e.key !== "Escape") return;
+  var d = document.querySelector(".navmore[open]");
+  if (d) d.removeAttribute("open");
+});

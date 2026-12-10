@@ -323,6 +323,41 @@ def main():
             live_by.setdefault("colombia", []).append(it)
     live_co = [i for i in items if i.get("country") == "co" or i["section"] == "colombia"]
 
+    # Dos ediciones bien separadas: Colombia es Colombia e Internacional es internacional.
+    # Una noticia es de Colombia si su sección es Colombia o Política, o si lleva «colombia» en `also`.
+    # Es internacional si no es de Colombia, o si además lleva «mundo» (sale en las dos ediciones).
+    for a in articles:
+        a["ed_co"] = a["section"] in ("colombia", "politica") or "colombia" in a["sections_all"]
+        a["ed_int"] = (not a["ed_co"]) or "mundo" in a["sections_all"]
+        a["ed"] = "co" if a["ed_co"] else "int"
+    arts_co = [a for a in articles if a["ed_co"]]
+    arts_int = [a for a in articles if a["ed_int"]]
+
+    def live_es_co(i):
+        return i.get("country") == "co" or i["section"] == "colombia"
+
+    live_int = [i for i in items if not live_es_co(i)]
+    live_by_co, live_by_int = {}, {}
+    for it in items:
+        (live_by_co if live_es_co(it) else live_by_int).setdefault(it["section"], []).append(it)
+    co_feed_secs = {f.get("section") for f in load_json("feeds.json", {}).get("feeds", [])
+                    if f.get("country") == "co" or f.get("section") == "colombia"}
+
+    def has_co(slug):
+        """¿La sección tiene contenido de Colombia (noticias propias o titulares de medios colombianos)?"""
+        return slug in ("colombia", "politica") or slug in co_feed_secs or any(slug in a["sections_all"] for a in arts_co)
+
+    def sec_url(slug, ed):
+        """Dirección de una sección dentro de cada edición."""
+        if ed == "int" and slug != "mundo" and has_co(slug):
+            return f"/internacional/{slug}/"
+        return f"/{slug}/"
+
+    for a in articles:
+        a["section_url"] = sec_url(a["section"], a["ed"])
+    nav_co = [dict(s, url=f"/{s['slug']}/") for s in cfg["sections"] if s["slug"] != "mundo" and has_co(s["slug"])]
+    nav_int = [dict(s, url=sec_url(s["slug"], "int")) for s in cfg["sections"] if s["slug"] not in ("colombia", "politica")]
+
     env = Environment(loader=FileSystemLoader(os.path.join(ROOT, "templates")), autoescape=select_autoescape(["html", "xml"]))
     env.filters.update(fecha_larga=fecha_larga, fecha_corta=fecha_corta, hora=hora, iso=iso, miles=miles,
                        tojson_safe=lambda v: json.dumps(v, ensure_ascii=False).replace("</", "<\\/"))
@@ -354,7 +389,8 @@ def main():
                   fonts_preload=fonts_preload, fonts_url=cfg.get("fonts_url", ""),
                   robots="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
                   arreglos=arreglos, arreglos_top=arreglos_top[:3],
-                  indicadores=load_json("indicadores.json", {}).get("items", []))
+                  indicadores=load_json("indicadores.json", {}).get("items", []),
+                  ed="co", nav_co=nav_co, nav_int=nav_int, nav_on="")
 
     def by_section(slug):
         return [a for a in articles if slug in a["sections_all"]]
@@ -369,29 +405,65 @@ def main():
         html_out = env.get_template(tpl).render(**page_ctx)
         open(path, "w", encoding="utf-8").write(html_out)
 
-    featured = [a for a in articles if a.get("featured")] or articles[:1]
-    hero = featured[0] if featured else None
-    # La apertura anterior baja a «segunda»: se ve justo debajo de la principal
-    segunda = next((a for a in articles if a.get("segunda") and a is not hero), None)
-    rest = [a for a in articles if a is not hero and a is not segunda]
     colombia_arts = by_section("colombia")
 
-    write("/", "home.html", hero=hero, segunda=segunda, articles=rest,
-          otras=[a for a in articles if a is not hero], colombia=colombia_arts, live=items[:14],
-          live_by=live_by, by_section=by_section, casos=casos, sabias=sabias,
+    def by_sec_co(slug):
+        return [a for a in arts_co if slug in a["sections_all"]]
+
+    def by_sec_int(slug):
+        return [a for a in arts_int if slug in a["sections_all"]]
+
+    # Portada de la edición Colombia (la que se abre al entrar)
+    featured = [a for a in arts_co if a.get("featured")] or arts_co[:1]
+    hero = featured[0] if featured else None
+    # La apertura anterior baja a «segunda»: se ve justo debajo de la principal
+    segunda = next((a for a in arts_co if a.get("segunda") and a is not hero), None)
+    write("/", "home.html", ed="co", hero=hero, segunda=segunda,
+          otras=[a for a in arts_co if a is not hero], colombia=by_sec_co("colombia"), live=live_co[:14], live_key="co",
+          live_by=live_by_co, by_section=by_sec_co, home_sections=[x for x in nav_co if x["slug"] != "colombia"],
+          casos=casos, sabias=sabias,
           title=f"{cfg['site_name']} · Noticias de Colombia y del mundo",
           description=cfg["description"])
+
+    # Portada de la edición Internacional: solo lo que pasa fuera de Colombia
+    featured_i = [a for a in arts_int if a.get("featured") and not a["ed_co"]] or arts_int[:1]
+    hero_i = featured_i[0] if featured_i else None
+    segunda_i = next((a for a in arts_int if a is not hero_i), None)
+    write("/internacional/", "home.html", ed="int", hero=hero_i, segunda=segunda_i,
+          otras=[a for a in arts_int if a is not hero_i], colombia=[], live=live_int[:14], live_key="int",
+          live_by=live_by_int, by_section=by_sec_int, home_sections=nav_int, casos=casos, sabias=sabias,
+          title="Internacional: noticias del mundo hoy · Blanc International",
+          description="Edición internacional de Blanc International: política, economía, ciencia, tecnología y cultura del mundo, "
+                      "con datos verificados y en lenguaje sencillo.")
+    extra_urls = ["/internacional/"]
 
     write("/colombia/", "colombia.html", articles=colombia_arts, live=live_co[:40], casos=casos, sabias=sabias,
           title="Colombia · Política, corrupción, economía y deporte · Blanc International",
           description=SECTIONS["colombia"]["desc"], section=SECTIONS["colombia"])
 
     for s in cfg["sections"]:
-        if s["slug"] == "colombia":
+        slug = s["slug"]
+        if slug == "colombia":
             continue
-        write(f"/{s['slug']}/", "section.html", section=s, articles=by_section(s["slug"]),
-              live=live_by.get(s["slug"], [])[:60],
-              title=f"{SEO_TITLES.get(s['slug'], s['name'])} · Blanc International", description=s["desc"])
+        seo = SEO_TITLES.get(slug, s["name"])
+        if slug == "mundo" or not has_co(slug):
+            # Sección solo internacional
+            write(f"/{slug}/", "section.html", ed="int", nav_on=slug,
+                  section=dict(s, kicker="Edición Internacional", live_key=(slug if slug == "mundo" else f"int:{slug}")),
+                  articles=by_sec_int(slug), live=(live_by if slug == "mundo" else live_by_int).get(slug, [])[:60],
+                  title=f"{seo} · Blanc International", description=s["desc"])
+            continue
+        solo_co = slug == "politica"
+        write(f"/{slug}/", "section.html", ed="co", nav_on=slug,
+              section=dict(s, kicker="Edición Colombia", live_key=f"co:{slug}", otra=None if solo_co else f"/internacional/{slug}/"),
+              articles=by_sec_co(slug), live=live_by_co.get(slug, [])[:60],
+              title=f"{seo} · Blanc International", description=s["desc"])
+        if not solo_co:
+            write(f"/internacional/{slug}/", "section.html", ed="int", nav_on=slug,
+                  section=dict(s, url=f"/internacional/{slug}/", kicker="Edición Internacional", live_key=f"int:{slug}", otra=f"/{slug}/"),
+                  articles=by_sec_int(slug), live=live_by_int.get(slug, [])[:60],
+                  title=f"{s['name']}: noticias internacionales · Blanc International", description=s["desc"])
+            extra_urls.append(f"/internacional/{slug}/")
 
     for t, arts in by_tema.items():
         info = TEMAS[t]
@@ -406,9 +478,10 @@ def main():
           description="Cronología de titulares de Colombia y el mundo, actualizada automáticamente cada pocos minutos.")
 
     for a in articles:
-        related = [b for b in articles if b is not a and set(b["sections_all"]) & set(a["sections_all"])][:4]
+        misma = arts_co if a["ed"] == "co" else arts_int
+        related = [b for b in misma if b is not a and set(b["sections_all"]) & set(a["sections_all"])][:4]
         tpl = a.get("template", "article.html")
-        write(a["url"], tpl, a=a, related=related, comments=comments.get(a["slug"], []),
+        write(a["url"], tpl, a=a, ed=a["ed"], nav_on=a["section"], related=related, comments=comments.get(a["slug"], []),
               casos=casos, latam=latam, sabias=sabias, live=live_co[:12],
               title=f"{a.get('seo_title') or a['title']} · Blanc International", description=a["description"],
               og_image=BASE + a["og"], og_type="article",
@@ -438,6 +511,7 @@ def main():
 
     # Sitemaps
     urls = [("/", now), ("/colombia/", now), ("/ultima-hora/", now), ("/reto/", now)] + [(f"/{s['slug']}/", now) for s in cfg["sections"] if s["slug"] != "colombia"]
+    urls += [(u, now) for u in extra_urls]
     urls += [(f"/tema/{t}/", max(a["updated"] for a in arts)) for t, arts in by_tema.items()]
     urls += [(a["url"], a["updated"]) for a in articles] + [(p["url"], None) for p in pages]
     sm = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
