@@ -1578,6 +1578,7 @@ body{padding-bottom:calc(70px + var(--sab))}
       <button class="cta block" type="button" id="pledgeBtn">Me comprometo a firmar</button>
       <p class="micro note" id="pledgeNote" role="status"></p>
       <p class="micro legal">Un compromiso por teléfono. No tiene valor legal: sirve para saber cuántos estamos.</p>
+      <button class="cta block ghost send-sign" type="button" data-share data-share-url="/la-gran-colombia/#firma" data-share-text="Comprométete a firmar por La Gran Colombia. Es un solo toque y no pide ningún dato: ni nombre, ni celular, ni cédula."><svg viewBox="0 0 24 24" aria-hidden="true" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12M7 8l5-5 5 5M5 13v6a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-6"/></svg>Invita a alguien a firmar</button>
     </div>
 
     <div class="success" id="success" role="status">
@@ -1585,7 +1586,7 @@ body{padding-bottom:calc(70px + var(--sab))}
       <h3 id="successTitle">Gracias. Tu compromiso quedó registrado.</h3>
       <p>Cuando se abra el plazo oficial de recolección, lo publicaremos aquí y en Blanc International. Mientras tanto, lo más valioso que puedes hacer cuesta diez segundos: envíale esta página a cinco personas que también estén cansadas.</p>
       <a class="cta block" id="waConfirm" href="#" target="_blank" rel="noopener" style="display:none">Confirmar por WhatsApp</a>
-      <a class="cta block ghost" id="shareAfter" href="#" target="_blank" rel="noopener">Compartir por WhatsApp</a>
+      <a class="cta block ghost" id="shareAfter" href="#" target="_blank" rel="noopener" data-share data-share-url="/la-gran-colombia/#firma" data-share-text="Yo ya me comprometí a firmar por La Gran Colombia. Hazlo tú también: es un solo toque y no pide ningún dato."><svg viewBox="0 0 24 24" aria-hidden="true" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12M7 8l5-5 5 5M5 13v6a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-6"/></svg>Invita a alguien a firmar</a>
       <div class="note" id="successNote" style="display:none"></div>
     </div>
   </div>
@@ -1956,6 +1957,8 @@ function showThanks(again){
 }
 let pledged = false; try { pledged = localStorage.getItem('lgc_compromiso') === '1'; } catch(e){}
 if (pledged) showThanks(true);
+/* Quien llega con el enlace «para que firme» (#firma) ve el botón latir un momento */
+if (location.hash === '#firma' && !pledged) setTimeout(() => { const pb = $('#pledgeBtn'); if (pb) pb.classList.add('nudge'); }, 900);
 $('#pledgeBtn').addEventListener('click', async () => {
   const btn = $('#pledgeBtn'), note = $('#pledgeNote');
   btn.disabled = true; btn.textContent = 'Contando…'; note.style.display = 'none';
@@ -2072,21 +2075,28 @@ priv.addEventListener('click', e => { if (e.target === priv) priv.close(); });
   const title = 'La Gran Colombia · Movimiento ciudadano';
   const text = 'Colombia no es pobre. Colombia ha sido saqueada. Conoce el plan del movimiento ciudadano La Gran Colombia y comprométete a firmar.';
   const e = encodeURIComponent;
-  const nets = { wa: 'https://wa.me/?text=' + e(text + ' ' + url), tg: 'https://t.me/share/url?url=' + e(url) + '&text=' + e(text),
-    mail: 'mailto:?subject=' + e(title) + '&body=' + e(text + '\n\n' + url), fb: 'https://www.facebook.com/sharer/sharer.php?u=' + e(url),
-    x: 'https://x.com/intent/post?text=' + e(text) + '&url=' + e(url) };
-  $$('#shareDlg [data-net]').forEach(a => { a.href = nets[a.dataset.net]; a.addEventListener('click', () => setTimeout(() => dlg.close(), 300)); });
+  let cur = { url, text };
+  const setNets = (u, t) => { cur = { url: u, text: t };
+    const nets = { wa: 'https://wa.me/?text=' + e(t + ' ' + u), tg: 'https://t.me/share/url?url=' + e(u) + '&text=' + e(t),
+      mail: 'mailto:?subject=' + e(title) + '&body=' + e(t + '\n\n' + u), fb: 'https://www.facebook.com/sharer/sharer.php?u=' + e(u),
+      x: 'https://x.com/intent/post?text=' + e(t) + '&url=' + e(u) };
+    $$('#shareDlg [data-net]').forEach(a => { a.href = nets[a.dataset.net]; }); };
+  setNets(url, text);
+  $$('#shareDlg [data-net]').forEach(a => a.addEventListener('click', () => setTimeout(() => dlg.close(), 300)));
   const touch = matchMedia('(pointer:coarse)').matches;
   document.addEventListener('click', async ev => {
     const b = ev.target.closest('[data-share]'); if (!b) return;
     ev.preventDefault();
-    if (touch && navigator.share) { try { await navigator.share({ title, text, url }); } catch(x){} return; }
+    const u = b.dataset.shareUrl ? new URL(b.dataset.shareUrl, location.origin).href : url;
+    const t = b.dataset.shareText || text;
+    if (touch && navigator.share) { try { await navigator.share({ title, text: t, url: u }); } catch(x){} return; }
+    setNets(u, t);
     try { dlg.showModal(); } catch(x){ dlg.setAttribute('open', ''); }
   });
   dlg.querySelector('[data-close]').addEventListener('click', () => dlg.close());
   dlg.addEventListener('click', ev => { if (ev.target === dlg) dlg.close(); });
   dlg.querySelector('[data-copy]').addEventListener('click', async () => {
-    try { await navigator.clipboard.writeText(url); toast('Enlace copiado'); } catch(x){ toast('No se pudo copiar. El enlace: ' + url); }
+    try { await navigator.clipboard.writeText(cur.url); toast('Enlace copiado'); } catch(x){ toast('No se pudo copiar. El enlace: ' + cur.url); }
     dlg.close();
   });
 })();
@@ -2160,5 +2170,12 @@ onScroll();
   window.addEventListener("touchend", end); window.addEventListener("touchcancel", end);
 })();
 </script>
+<style>
+.send-sign,#shareAfter{display:flex;align-items:center;justify-content:center;gap:10px;margin-top:12px}
+.send-sign svg,#shareAfter svg{flex:none}
+#pledgeBtn.nudge{animation:lgcnudge 1.1s ease-in-out 3}
+@keyframes lgcnudge{0%,100%{transform:scale(1)}50%{transform:scale(1.045);box-shadow:0 0 0 10px rgba(242,194,48,.38)}}
+@media (prefers-reduced-motion:reduce){#pledgeBtn.nudge{animation:none;outline:3px solid #f2c230;outline-offset:3px}}
+</style>
 </body>
 </html>
