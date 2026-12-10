@@ -14,6 +14,7 @@
     "bolsillo": {"name": "Tu bolsillo", "desc": "Precios, inflación, salario mínimo, créditos y bancos: lo que le pasa a tu plata, explicado fácil y con las cifras oficiales."},
     "espacio": {"name": "Espacio", "desc": "Misiones, naves, planetas y astronautas: los viajes al espacio explicados para todo el mundo."},
     "soluciones": {"name": "¿Cómo se arregla?", "desc": "Lo que ya funcionó en otros países y ciudades para los problemas de Colombia, con resultados medidos, límites y fuentes."},
+    "mercados": {"name": "Bolsas y mercados", "desc": "Wall Street, las bolsas del mundo, el dólar y las criptomonedas: qué pasó, por qué y qué tiene que ver con tu bolsillo."},
     "vias": {"name": "Vías y peajes", "desc": "Carreteras, peajes y concesiones: cuánto se paga, quién cobra, a dónde va la plata y qué hicieron otros países."}
   }
 }

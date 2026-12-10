@@ -4,7 +4,7 @@ slug: bitcoin-cae-aviso-nsa-inteligencia-artificial-cifrado
 section: tecnologia
 also: [economia, mundo, ciencia]
 kicker: "Inteligencia artificial"
-temas: [ia]
+temas: [ia, mercados]
 seo_title: "Bitcoin se desploma por el aviso de la NSA sobre la IA y el cifrado"
 date: 2026-12-04T07:05:00-05:00
 dek: "La agencia de seguridad de Estados Unidos dijo que empresas de inteligencia artificial hallaron puntos débiles en los «candados» digitales que se usan hoy, y pidió cambiarlos ya. El bitcoin cayó a unos 51.000 dólares y la bolsa de Corea del Sur se hundió 5 %."
