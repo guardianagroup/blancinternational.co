@@ -769,6 +769,24 @@ body{padding-bottom:calc(70px + var(--sab))}
 .share-grid a:hover,.share-grid button:hover{background:#ECEEF3}
 @media (min-width:700px){#shareDlg .sheet{left:50%;right:auto;bottom:28px;width:min(520px,92vw);transform:translateX(-50%);border-radius:26px}}
 </style>
+<style>
+.duo-slider{position:relative; max-width:400px; margin:28px 0 22px}
+.duo-track{display:flex; gap:10px; overflow-x:auto; overscroll-behavior-x:contain; scroll-snap-type:x mandatory; -webkit-overflow-scrolling:touch; scrollbar-width:none; border-radius:18px}
+.duo-track::-webkit-scrollbar{display:none}
+.duo-track:focus-visible{outline:2px solid #F2C230; outline-offset:3px}
+.duo-track .slide{flex:0 0 86%; scroll-snap-align:start; margin:0}
+.duo-track .slide:last-child{scroll-snap-align:end}
+.duo-arrow{position:absolute; top:calc(50% - 16px); z-index:6; display:flex; align-items:center; justify-content:center; width:48px; height:48px; padding:0; border:0; border-radius:50%; background:rgba(10,15,30,.7); color:#fff; cursor:pointer; box-shadow:0 8px 24px rgba(0,0,0,.35); -webkit-backdrop-filter:blur(6px); backdrop-filter:blur(6px)}
+.duo-arrow svg{width:24px; height:24px; fill:none; stroke:currentColor; stroke-width:2.4; stroke-linecap:round; stroke-linejoin:round}
+.duo-arrow[hidden]{display:none}
+.duo-next{right:8px}
+.duo-prev{left:8px}
+.duo-dots{display:flex; justify-content:center; gap:8px; margin-top:14px}
+.duo-dots i{display:block; width:8px; height:8px; border-radius:99px; background:rgba(246,241,231,.32); transition:width .3s, background .3s}
+.duo-dots i.on{width:24px; background:#F2C230}
+@media (prefers-reduced-motion:no-preference){.duo-slider:not(.seen) .duo-next{animation:duoNudge 1.8s ease-in-out infinite}}
+@keyframes duoNudge{0%,100%{transform:translateX(0)}50%{transform:translateX(5px)}}
+</style>
 <script type="speculationrules">{"prerender":[{"where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":"/la-gran-colombia/*"}}]},"eagerness":"moderate"}]}</script>
 </head>
 <body>
@@ -814,8 +832,14 @@ body{padding-bottom:calc(70px + var(--sab))}
 <section class="duo" data-scene="night">
   <div class="wrap">
     <h2>Una colombiana.<br>Una decisión.</h2>
-    <div class="duo-grid solo">
-      <figure class="portrait reveal-portrait"><img src="img-eac7973355.jpg" alt="Nathalie Sierra Villalobos" width="900" height="1125" loading="eager"><figcaption><b>Nathalie Sierra Villalobos</b>Candidata a la Presidencia</figcaption></figure>
+    <div class="duo-slider" data-slider>
+      <div class="duo-track" tabindex="0" role="region" aria-label="Fotos del equipo: desliza para ver la siguiente">
+        <figure class="portrait reveal-portrait slide"><img src="img-eac7973355.jpg" alt="Nathalie Sierra Villalobos" width="900" height="1125" loading="eager"><figcaption><b>Nathalie Sierra Villalobos</b>Candidata a la Presidencia</figcaption></figure>
+        <figure class="portrait reveal-portrait slide"><img src="img-75fce834e3.jpg" alt="Francisco Salvatierra Sánchez" width="900" height="1125" loading="lazy"><figcaption><b>Francisco Salvatierra Sánchez</b>Director de Datos e Inteligencia Artificial</figcaption></figure>
+      </div>
+      <button class="duo-arrow duo-prev" type="button" aria-label="Ver la foto anterior" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+      <button class="duo-arrow duo-next" type="button" aria-label="Ver la foto siguiente"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+      <div class="duo-dots" aria-hidden="true"><i class="on"></i><i></i></div>
     </div>
     <div class="tricolor" aria-hidden="true"><i></i><i></i><i></i></div>
     <p class="lede">Nathalie Sierra Villalobos no viene de la política. Viene del país que madruga. Y decidió no esperar a que alguien más lo arreglara.</p>
@@ -1663,8 +1687,9 @@ body{padding-bottom:calc(70px + var(--sab))}
   <div class="sheet">
     <button class="close" type="button" id="closePriv" aria-label="Cerrar">×</button>
     <h3>Cómo cuidamos tus datos</h3>
-    <p>Esta página no pide datos personales. Tu compromiso y tus respuestas de «Tu voz» se cuentan sin nombre.</p>
-    <p>Para que nadie cuente dos veces, guardamos un número al azar de tu teléfono y una huella cifrada de tu conexión. No guardamos tu dirección de internet ni nada que te identifique, y no vendemos ni compartimos nada con nadie.</p>
+    <p>Esta página no pide datos personales. Comprometerte y responder «Tu voz» es voluntario, y se cuenta sin nombre.</p>
+    <p>Para que nadie cuente dos veces, guardamos un código al azar que crea tu teléfono. Para frenar abusos usamos también una huella cifrada de tu conexión, que cambia cada día y se borra sola a las 24 horas. No guardamos tu dirección de internet ni nada que permita saber quién eligió qué, y no vendemos ni compartimos nada con nadie.</p>
+    <p>Responde por estos datos GUARDIANA GROUP S.A.S., la empresa que edita Blanc International. Tus derechos y cómo ejercerlos están en su <a href="/privacidad/">política de privacidad</a>.</p>
     <p>Si algún día pedimos datos para recoger las firmas oficiales, lo diremos antes, con quién responde por ellos y cómo borrarlos, conforme a la Ley 1581 de 2012.</p>
   </div>
 </dialog>
@@ -2025,6 +2050,20 @@ const openPriv = e => { e.preventDefault(); try { priv.showModal(); } catch(x){ 
 $('#openPriv').addEventListener('click', openPriv); $('#openPriv2').addEventListener('click', openPriv);
 $('#closePriv').addEventListener('click', () => priv.close());
 priv.addEventListener('click', e => { if (e.target === priv) priv.close(); });
+
+/* ─────────────── Fotos que se deslizan ─────────────── */
+(function(){
+  const s = $('[data-slider]'); if (!s) return;
+  const tr = s.querySelector('.duo-track'), sl = [...tr.children], nx = s.querySelector('.duo-next'), pv = s.querySelector('.duo-prev'), dots = [...s.querySelectorAll('.duo-dots i')];
+  const step = () => (sl[1] ? sl[1].offsetLeft - sl[0].offsetLeft : tr.clientWidth) || 1;
+  const cur = () => Math.max(0, Math.min(sl.length - 1, Math.round(tr.scrollLeft / step())));
+  const go = i => tr.scrollTo({ left: Math.max(0, Math.min(sl.length - 1, i)) * step(), behavior: reduce ? 'auto' : 'smooth' });
+  const upd = () => { const i = cur(); dots.forEach((d, k) => d.classList.toggle('on', k === i)); nx.hidden = i >= sl.length - 1; pv.hidden = i <= 0; if (i > 0) s.classList.add('seen'); };
+  nx.addEventListener('click', () => go(cur() + 1)); pv.addEventListener('click', () => go(cur() - 1));
+  tr.addEventListener('scroll', () => requestAnimationFrame(upd), { passive: true });
+  tr.addEventListener('keydown', e => { if (e.key === 'ArrowRight') { e.preventDefault(); go(cur() + 1); } if (e.key === 'ArrowLeft') { e.preventDefault(); go(cur() - 1); } });
+  upd();
+})();
 
 /* ─────────────── Compartir la página ─────────────── */
 (function(){

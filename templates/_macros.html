@@ -59,6 +59,7 @@
     <textarea name="body" maxlength="2000" placeholder="¿Qué opinas? ¿Qué harías tú con ese dinero?" aria-label="Tu comentario" required></textarea>
     <input class="hp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
     <div class="row"><span class="c-msg" data-cmsg>Sin registro. Tu comentario se publica al instante.</span><button class="btn" type="submit">Publicar comentario</button></div>
+    <p class="c-legal">Se publican tu nombre o apodo y tu comentario. No pedimos correo ni teléfono. Responsable: GUARDIANA GROUP S.A.S. Tus derechos, en <a href="/privacidad/">Privacidad</a>.</p>
   </form>
   <ul class="c-list" data-clist>
     {% for c in comments if not c.parent_id %}

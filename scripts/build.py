@@ -431,6 +431,9 @@ def main():
         os.makedirs(os.path.dirname(path), exist_ok=True)
         page_ctx = dict(common)
         page_ctx.update(ctx)
+        _t = page_ctx.get("title") or ""
+        if _t.endswith(" · Blanc International") and len(_t) > 65:
+            page_ctx["title"] = _t[: -len(" · Blanc International")]
         page_ctx.setdefault("canonical", BASE + url)
         page_ctx.setdefault("path", url)
         html_out = env.get_template(tpl).render(**page_ctx)

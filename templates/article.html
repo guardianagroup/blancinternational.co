@@ -15,7 +15,7 @@
   <span class="kicker">{{ a.kicker or 'Blanc' }}</span>
   <h1>{{ a.title }}</h1>
   {% if a.dek %}<p class="dek">{{ a.dek }}</p>{% endif %}
-  <div class="byline"><b>{{ a.author }}</b><span>{{ a.date|fecha_larga }}, {{ a.date|hora }}</span>{% if a.updated > a.date %}<span>Actualizado {{ a.updated|fecha_corta }}</span>{% endif %}<span>{{ a.read_min }} min de lectura</span>{% if a.sources %}<span class="verified">✓ {{ a.sources|length }} fuentes verificadas</span>{% endif %}<a href="#comentarios">Comentar</a></div>
+  <div class="byline"><b>{{ a.author }}</b><span>{{ a.date|fecha_larga }}, {{ a.date|hora }}</span>{% if a.updated > a.date %}<span>Actualizado {{ a.updated|fecha_corta }}</span>{% endif %}<span>{{ a.read_min }} min de lectura</span>{% if a.sources %}<span class="verified">✓ {{ a.sources|length }} {{ 'fuente verificada' if a.sources|length == 1 else 'fuentes verificadas' }}</span>{% endif %}<a href="#comentarios">Comentar</a></div>
   {{ share(a.abs_url, a.title, top=True) }}
   {% if a.photo %}<figure class="art-photo"><img src="{{ a.photo.src }}" srcset="{{ a.photo.srcset }}" sizes="(max-width: 820px) 100vw, 780px" width="1600" height="900" alt="{{ a.photo.alt }}" fetchpriority="high" decoding="async"><figcaption>{{ a.photo.caption }} <span class="credit">Foto: <a href="{{ a.photo.page }}" target="_blank" rel="noopener nofollow">{{ a.photo.author }}</a>, <a href="{{ a.photo.license_url }}" target="_blank" rel="noopener nofollow">{{ a.photo.license }}</a>, vía Wikimedia Commons (recortada).</span></figcaption></figure>{% endif %}
   {% if a.adivina %}{% set q = a.adivina %}<section class="quiz" data-quiz data-ok="{{ q.correcta }}" aria-label="Pon a prueba lo que sabes">

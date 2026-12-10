@@ -1,36 +1,55 @@
 ---
 title: "Términos y condiciones"
 slug: terminos
-dek: "Condiciones de uso de blancinternational.co."
-description: "Términos y condiciones de uso de Blanc International."
+dek: "Quién edita Blanc International y qué reglas tiene usar esta web."
+description: "Términos y condiciones de Blanc International: quién lo edita, derechos sobre los contenidos, comentarios, rectificaciones y ley aplicable."
 ---
 
-**Responsable:** GUARDIANA GROUP S.A.S., Cartagena de Indias (Colombia). Contacto: [redaccion@blancinternational.co](mailto:redaccion@blancinternational.co).
+**Quién edita este diario:** GUARDIANA GROUP S.A.S., sociedad colombiana con domicilio en Cartagena de Indias.
+
+**Correo:** [redaccion@blancinternational.co](mailto:redaccion@blancinternational.co). Sirve para rectificaciones, derecho de respuesta y datos personales.
 
 ## 1. Uso del sitio
 
-Blanc International es un medio de acceso gratuito. Puedes leer, enlazar y compartir nuestros artículos citando la fuente y enlazando a la publicación original.
+Blanc International es un diario digital gratuito. No hace falta registrarse para leerlo. Puedes leer, enlazar y compartir lo que publicamos, citando la fuente y enlazando a la nota.
 
-## 2. Contenidos propios
+## 2. Lo que es nuestro
 
-Los textos, datos organizados, gráficos y diseño de Blanc International son de GUARDIANA GROUP S.A.S. Se permite citar fragmentos breves con enlace. Para otros usos, escríbenos.
+Los textos, los datos ordenados, los gráficos y el diseño son de GUARDIANA GROUP S.A.S. Puedes citar fragmentos breves con un enlace a la nota. Para otros usos, escríbenos.
 
-## 3. Contenidos de terceros
+## 3. Lo que es de otros
 
-El «Minuto a minuto» muestra titulares de otros medios con enlace a su fuente. Esos contenidos son de sus autores; no respondemos por ellos.
+- El «Minuto a minuto» y «Lo último de las entidades públicas» muestran solo el titular, el medio o la entidad, la fecha y un enlace. Ese contenido es de sus autores y no respondemos por él.
+- Las fotos llevan en el pie su autor y su licencia.
 
-## 4. Comentarios
+## 4. Noticias, opinión y movimiento ciudadano
 
-Al comentar aceptas las [normas de participación](/normas-de-participacion/). Eres responsable de lo que escribes. Podemos retirar comentarios que las incumplan.
+- Las noticias llevan datos y fuentes, y miden a todos con la misma vara.
+- «Nuestra propuesta» es opinión, y lo dice arriba.
+- «La Gran Colombia» es el movimiento ciudadano de las dos personas que hacen el diario. Sus páginas no son noticias. El diario lo trata con la misma vara que a los demás.
+- No hay publicidad, patrocinios ni contenido pagado.
 
-## 5. Exactitud
+## 5. Rectificaciones y derecho de respuesta
 
-Trabajamos para que la información sea exacta y esté verificada, pero puede contener errores. Si encuentras uno, escríbenos y lo rectificaremos.
+Si una información es inexacta o te afecta, escríbenos con el enlace a la nota y lo que pides. La revisamos y, si hay un error, la corregimos a la vista y con la fecha. Así respetamos el derecho a la rectificación de la Constitución (artículo 20).
 
-## 6. Ley aplicable
+## 6. Comentarios y apoyos
+
+- Al comentar aceptas las [normas de participación](/normas-de-participacion/). Cada persona responde por lo que escribe. Podemos retirar lo que incumpla las normas.
+- Los apoyos y los compromisos que se marcan en la web no tienen valor legal. Sirven para medir qué piden los lectores.
+
+## 7. Exactitud
+
+Trabajamos para que todo sea exacto y esté verificado, pero podemos equivocarnos. Si ves un error, avísanos y lo corregimos.
+
+## 8. Datos personales
+
+Qué guardamos, para qué y cómo ejercer tus derechos está en la [política de privacidad](/privacidad/).
+
+## 9. Ley aplicable
 
 Estos términos se rigen por la ley colombiana.
 
-## 7. Cambios
+## 10. Cambios
 
-Si estos términos cambian, cambian aquí, con fecha. Última actualización: 30 de noviembre de 2026.
+Si estos términos cambian, lo diremos aquí, con la fecha. Última actualización: 10 de diciembre de 2026.

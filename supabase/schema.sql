@@ -91,22 +91,37 @@ grant execute on function public.report_comment(uuid) to anon, authenticated;
 
 
 -- ---------------------------------------------------------------------------
--- Blanc International · apoyos de «¿Cómo se arregla?»
--- Un apoyo por dispositivo y por cambio. No se guarda nombre, correo ni cédula:
--- solo el identificador del cambio, un código al azar del dispositivo y una
--- huella técnica anónima de la conexión para frenar abusos.
+-- Blanc International · apoyos de «¿Cómo se arregla?» y compromisos de La Gran Colombia
+-- Un apoyo por teléfono y por cosa apoyada. No se guarda nombre, correo, cédula ni teléfono:
+-- solo qué se apoya y un código al azar que crea el teléfono del lector.
+-- Contra abusos se usa una huella cifrada de la conexión que cambia cada día (con una clave
+-- al azar que se borra al día siguiente) y que se borra sola a las 24 horas. Así nadie puede
+-- saber después quién apoyó qué (las opiniones políticas son datos sensibles, Ley 1581 de 2012).
 -- No tiene valor legal: es una medición de qué cambios pide más la gente.
 create table if not exists public.votes (
   item text not null check (item ~ '^[a-z0-9-]{1,80}$'),
   device text not null check (device ~ '^[a-z0-9]{16,40}$'),
-  ip_hash text not null,
   created_at timestamptz not null default now(),
   primary key (item, device)
 );
-create index if not exists votes_ip_created on public.votes (ip_hash, created_at);
-
 alter table public.votes enable row level security;
 revoke all on public.votes from anon, authenticated;
+
+create table if not exists public.vote_limits (
+  ip_hash text not null,
+  item text not null,
+  created_at timestamptz not null default now()
+);
+create index if not exists vote_limits_ip_created on public.vote_limits (ip_hash, created_at);
+alter table public.vote_limits enable row level security;
+revoke all on public.vote_limits from anon, authenticated;
+
+create table if not exists public.vote_salt (
+  day date primary key,
+  salt text not null
+);
+alter table public.vote_salt enable row level security;
+revoke all on public.vote_salt from anon, authenticated;
 
 create or replace function public.cast_vote(p_item text, p_device text)
 returns integer
@@ -117,6 +132,7 @@ as $$
 declare
   v_hdr json;
   v_ip text;
+  v_salt text;
   v_hash text;
   v_n int;
 begin
@@ -126,18 +142,30 @@ begin
     v_hdr := current_setting('request.headers', true)::json;
   exception when others then v_hdr := null;
   end;
-  v_ip := coalesce(split_part(v_hdr->>'x-forwarded-for', ',', 1), v_hdr->>'cf-connecting-ip', 'desconocida');
-  v_hash := md5(v_ip || ':blanc:votos:2026');
+  v_ip := coalesce(nullif(split_part(v_hdr->>'x-forwarded-for', ',', 1), ''), v_hdr->>'cf-connecting-ip', 'desconocida');
+
+  -- Clave del día: se crea al azar y la de días anteriores se borra.
+  delete from vote_salt where day < current_date;
+  insert into vote_salt (day, salt) values (current_date, md5(random()::text || clock_timestamp()::text))
+  on conflict (day) do nothing;
+  select salt into v_salt from vote_salt where day = current_date;
+  v_hash := md5(v_ip || ':' || v_salt);
+
+  -- Las huellas de más de 24 horas se borran.
+  delete from vote_limits where created_at < now() - interval '1 day';
 
   -- Muchas personas comparten conexión (un barrio, una empresa, un operador móvil):
   -- se permiten varios apoyos por conexión, pero con tope para frenar abusos.
-  select count(*) into v_n from votes where ip_hash = v_hash and item = p_item and created_at > now() - interval '1 day';
+  select count(*) into v_n from vote_limits where ip_hash = v_hash and item = p_item;
   if v_n >= 30 then raise exception 'rapido'; end if;
-  select count(*) into v_n from votes where ip_hash = v_hash and created_at > now() - interval '1 hour';
+  select count(*) into v_n from vote_limits where ip_hash = v_hash and created_at > now() - interval '1 hour';
   if v_n >= 120 then raise exception 'rapido'; end if;
 
-  insert into votes (item, device, ip_hash) values (p_item, p_device, v_hash)
+  insert into votes (item, device) values (p_item, p_device)
   on conflict (item, device) do nothing;
+  if found then
+    insert into vote_limits (ip_hash, item) values (v_hash, p_item);
+  end if;
 
   select count(*) into v_n from votes where item = p_item;
   return v_n;
