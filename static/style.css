@@ -602,3 +602,9 @@ html[data-theme="dark"] .fix-model,html[data-theme="dark"] .body .box-arreglo{ba
 html[data-theme="dark"] .fix-ojo,html[data-theme="dark"] .fix-status,html[data-theme="dark"] .fix-msg{background:#2a2412}
 @media (max-width:980px){.fixband-grid{grid-template-columns:1fr}.fixband-head h2{font-size:25px}}
 @media (max-width:640px){.fix{padding:18px 16px}.fix h3{font-size:23px}.fix-n{font-size:33px}.fix-models{grid-template-columns:1fr}.fixband{padding:20px 18px}.fix-actions .btn{width:100%;justify-content:center}}
+.fix-sum{border:2px solid var(--ink);border-radius:6px;background:var(--card);padding:22px 24px;margin:26px 0 8px;font-family:var(--sans)}
+.fix-sum h2{font-family:var(--serif);font-size:24px;margin:0 0 10px}
+.fix-sum ol{margin:0;padding-left:1.4em;font-size:16.5px;line-height:1.5}
+.fix-sum li{margin:.5em 0}
+.fix-sum a{font-weight:600;text-decoration:underline;text-decoration-color:var(--green);text-underline-offset:3px}
+.fix-sum p{margin:14px 0 0;font-size:13.5px;color:var(--muted)}
