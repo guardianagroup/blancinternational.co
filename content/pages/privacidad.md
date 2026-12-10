@@ -10,6 +10,7 @@ description: "Política de tratamiento de datos personales de Blanc Internationa
 - **Domicilio:** Cartagena de Indias (Colombia).
 - **Dirección:** Edificio Prodegi, pisos 17 y 18, Bocagrande, Cartagena de Indias (Colombia).
 - **Correo:** [redaccion@blancinternational.co](mailto:redaccion@blancinternational.co).
+- **Teléfono y WhatsApp:** +34 621 024 973.
 
 **Vigente desde:** 10 de diciembre de 2026.
 
@@ -54,7 +55,7 @@ Según la Ley 1581 de 2012 (artículo 8), puedes:
 ## 6. Cómo pedirlo
 
 - **Quién te atiende:** la redacción de Blanc International.
-- **Cómo:** escribe a [redaccion@blancinternational.co](mailto:redaccion@blancinternational.co) con el asunto «Datos personales». Di qué pides y cómo encontrar el dato, por ejemplo el enlace a tu comentario.
+- **Cómo:** escribe a [redaccion@blancinternational.co](mailto:redaccion@blancinternational.co) con el asunto «Datos personales», o por WhatsApp al +34 621 024 973. Di qué pides y cómo encontrar el dato, por ejemplo el enlace a tu comentario.
 - **Plazos:** respondemos las consultas en un máximo de 10 días hábiles y los reclamos en un máximo de 15 días hábiles (Ley 1581 de 2012, artículos 14 y 15).
 - **Si no quedas conforme:** puedes acudir a la [Superintendencia de Industria y Comercio](https://www.sic.gov.co/).
 
