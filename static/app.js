@@ -419,3 +419,128 @@ document.addEventListener("keydown", function (e) {
   if (e.key !== "Escape") return;
   Array.prototype.forEach.call(document.querySelectorAll(".navmore[open],details.share-box[open]"), function (d) { d.removeAttribute("open"); });
 });
+
+/* ---------- Blanc en movimiento: franjas que se encienden, bloques que suben y cifras que cuentan ----------
+   Sin JavaScript, o si el lector pide menos movimiento, no se hace nada de esto: todo se ve completo y quieto. */
+(function () {
+  var html = document.documentElement;
+  var reduce = !!(window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches);
+  function vh() { return window.innerHeight || html.clientHeight; }
+
+  /* Barra de lectura (solo en las noticias) */
+  var art = document.querySelector("article.art");
+  if (art) {
+    var bar = document.createElement("div");
+    bar.className = "readbar"; bar.setAttribute("aria-hidden", "true"); bar.innerHTML = "<i></i>";
+    document.body.appendChild(bar);
+    var fill = bar.firstChild, t1 = false;
+    var upd = function () {
+      t1 = false;
+      var r = art.getBoundingClientRect(), total = r.height - vh() * 0.6;
+      var k = total > 0 ? Math.min(1, Math.max(0, -r.top / total)) : 0;
+      fill.style.transform = "scaleX(" + k.toFixed(4) + ")";
+    };
+    window.addEventListener("scroll", function () { if (!t1) { t1 = true; requestAnimationFrame(upd); } }, { passive: true });
+    upd();
+  }
+
+  if (reduce || !("IntersectionObserver" in window) || !window.requestAnimationFrame) return;
+  html.classList.add("fx");
+
+  /* 1) Franjas de color: se encienden una sola vez, al llegar al centro de la pantalla */
+  var scenes = [].slice.call(document.querySelectorAll(".scene[data-scene]"));
+  function light(el, quick) {
+    if (el.classList.contains("lit")) return;
+    if (!quick) { el.classList.add("lighting"); setTimeout(function () { el.classList.remove("lighting"); }, 1200); }
+    el.classList.add("lit");
+  }
+  if (scenes.length) {
+    scenes.forEach(function (el) { if (el.getBoundingClientRect().top < vh() * 0.4) light(el, true); });
+    var sio = new IntersectionObserver(function (es) {
+      es.forEach(function (e) { if (e.isIntersecting) { sio.unobserve(e.target); light(e.target); } });
+    }, { rootMargin: "-38% 0px -38% 0px", threshold: 0 });
+    scenes.forEach(function (el) { if (!el.classList.contains("lit")) sio.observe(el); });
+    /* El color de la barra del navegador acompaña a la franja que está en el centro */
+    var meta = document.querySelector('meta[name="theme-color"]');
+    var cols = { gold: "#f2c230", blue: "#0f2250", night: "#0a0f1e" }, t2 = false;
+    var base = function () { return html.getAttribute("data-theme") === "dark" ? "#0e141b" : "#ffffff"; };
+    var last = base();
+    var tc = function () {
+      t2 = false;
+      var c = vh() / 2, col = "";
+      for (var i = 0; i < scenes.length; i++) {
+        var r = scenes[i].getBoundingClientRect();
+        if (r.top <= c && r.bottom > c && scenes[i].classList.contains("lit")) col = cols[scenes[i].getAttribute("data-scene")] || "";
+      }
+      if (!col) col = base();
+      if (col !== last && meta) { meta.setAttribute("content", col); last = col; }
+    };
+    window.addEventListener("scroll", function () { if (!t2) { t2 = true; requestAnimationFrame(tc); } }, { passive: true });
+  }
+
+  /* 2) Los bloques suben suavemente al aparecer. Solo se preparan los que están más abajo de la pantalla:
+        lo que ya se ve no se toca nunca. Al terminar se quitan las clases y todo queda como antes. */
+  var SEL = ".sec-head,.grid>.card,.headlines>li,.sab,.fixcard,.fixband-head,.reto-head,.reto-list>li,.counter>div,.ed-switch,.art .box,.art-cover,.simple li,.art-photo,.glos,.share-end";
+  var io = new IntersectionObserver(function (es) {
+    es.forEach(function (e) {
+      if (!e.isIntersecting) return;
+      var el = e.target; io.unobserve(el); el.classList.add("in");
+      setTimeout(function () { el.classList.remove("rv", "in"); el.style.transitionDelay = ""; }, 1400);
+    });
+  }, { rootMargin: "0px 0px -6% 0px", threshold: 0.06 });
+  var H = vh();
+  [].forEach.call(document.querySelectorAll(SEL), function (el) {
+    var r = el.getBoundingClientRect();
+    if (r.top < H || !r.width) return;
+    var i = 0, p = el.previousElementSibling;
+    while (p) { i++; p = p.previousElementSibling; }
+    if (i % 4) el.style.transitionDelay = (i % 4) * 70 + "ms";
+    el.classList.add("rv"); io.observe(el);
+  });
+
+  /* 3) Cifras que cuentan hasta su valor, una sola vez. Al terminar queda el texto original, exacto. */
+  var NUM = /^(\D*?)(\d{1,3}(?:\.\d{3})+|\d+)(,\d+)?/;
+  function fmt(n, dec) {
+    var p = n.toFixed(dec).split(".");
+    p[0] = p[0].replace(/\B(?=(\d{3})+(?!\d))/g, ".");
+    return p.join(",");
+  }
+  function prepare(el) {
+    var node = el.firstChild;
+    if (!node || node.nodeType !== 3) return null;
+    var txt = node.nodeValue, m = NUM.exec(txt);
+    if (!m) return null;
+    var dec = m[3] ? m[3].length - 1 : 0;
+    var val = parseFloat(m[2].replace(/\./g, "") + (m[3] ? "." + m[3].slice(1) : ""));
+    if (!(val >= 10)) return null;
+    if (!m[3] && m[2].indexOf(".") < 0 && val >= 1900 && val <= 2100) return null;   // un año no se cuenta
+    var fin = m[2] + (m[3] || "");
+    if (fmt(val, dec) !== fin) return null;                                           // si no se puede reproducir exacto, no se toca
+    var span = document.createElement("span");
+    span.className = "cnt"; span.textContent = fin;
+    el.insertBefore(document.createTextNode(m[1]), node); el.insertBefore(span, node);
+    node.nodeValue = txt.slice(m[0].length);
+    var w = span.getBoundingClientRect().width;                                       // ancho final: así nada se mueve mientras cuenta
+    if (w) span.style.minWidth = w.toFixed(1) + "px";
+    return { span: span, val: val, dec: dec, fin: fin };
+  }
+  function count(c) {
+    var t0 = null, D = 1100;
+    (function step(now) {
+      if (t0 === null) t0 = now;
+      var k = Math.min(1, (now - t0) / D), e = 1 - Math.pow(1 - k, 4);
+      if (k < 1) { c.span.textContent = fmt(c.val * e, c.dec); requestAnimationFrame(step); }
+      else { c.span.textContent = c.fin; c.span.style.minWidth = ""; }
+    })(performance.now());
+  }
+  var cio = new IntersectionObserver(function (es) {
+    es.forEach(function (e) {
+      if (!e.isIntersecting) return;
+      cio.unobserve(e.target);
+      var c = prepare(e.target);
+      if (c) { c.span.textContent = fmt(0, c.dec); setTimeout(function () { count(c); }, 180); }
+    });
+  }, { threshold: 0.6 });
+  [].forEach.call(document.querySelectorAll(".hd-num,.art-cover .fn,.fixcard .n,.sab .n"), function (el) { cio.observe(el); });
+})();
+

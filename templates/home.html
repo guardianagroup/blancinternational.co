@@ -74,9 +74,10 @@
 </section>
 {% endif %}
 
-<div class="wrap">
-  {% set reto = (([hero] if hero else []) + otras)|selectattr('adivina')|list %}
-  {% if reto %}{% set reto = reto[:5] %}
+{# Franjas de color a todo el ancho («escenas»): se encienden al llegar a ellas, como en la página de La Gran Colombia #}
+{% set reto = (([hero] if hero else []) + otras)|selectattr('adivina')|list %}
+{% if reto %}{% set reto = reto[:5] %}
+<div class="scene" data-scene="gold"><div class="wrap">
   <section class="reto" data-reto data-total="{{ reto|length }}" data-url="{{ base }}{{ path }}">
     <div class="reto-head"><span class="kicker">El reto de hoy</span><h2>{{ '¿Cuánto sabes de lo que pasó en el mundo?' if ed == 'int' else '¿Cuánto sabes de lo que pasó hoy?' }}</h2><p>{{ reto|length }} preguntas sobre las noticias del día. Responde, mira tu puntaje y reta a tus amigos. <a href="/reto/" style="font-weight:700;text-decoration:underline">¿Quieres más? Juega con todas las preguntas →</a></p></div>
     <ol class="reto-list">
@@ -91,10 +92,12 @@
     </ol>
     <div class="reto-final" data-reto-res hidden><p data-reto-score></p><a class="quiz-share" data-reto-share href="https://wa.me/" target="_blank" rel="noopener">Reta a tus amigos por WhatsApp</a></div>
   </section>
-  {% endif %}
+</div></div>
+{% endif %}
 
-  {% if ed != 'int' %}
-  {% if arreglos_top %}
+{% if ed != 'int' %}
+{% if arreglos_top %}
+<div class="scene" data-scene="blue"><div class="wrap">
   <section class="fixband" aria-label="¿Cómo se arregla?">
     <div class="fixband-head">
       <span class="kicker">Nuevo · ¿Cómo se arregla?</span>
@@ -106,8 +109,10 @@
     </div>
     <a class="btn" href="/colombia/como-se-arregla/">Ver los {{ arreglos['items']|length }} cambios y apoyar los tuyos →</a>
   </section>
-  {% endif %}
+</div></div>
+{% endif %}
 
+<div class="scene" data-scene="night"><div class="wrap">
   <section class="counter" data-counter data-rate="1585489" aria-live="off">
     <div>
       <span class="kicker">El contador del saqueo</span>
@@ -120,13 +125,16 @@
       <div style="margin-top:10px"><a class="btn ghost" href="/colombia/memoria/">Ver la memoria del saqueo</a></div>
     </div>
   </section>
+</div></div>
+
+<div class="wrap">
 
   {% if sabias['items'] %}
   <div class="sec-head"><h2 class="h-sec">¿Sabías que…?</h2><a class="more" href="/colombia/sabias-que/">Todos los datos →</a></div>
   <div class="sabias">{% for s in sabias['items'][:3] %}{{ sabia(s, base) }}{% endfor %}</div>
   {% endif %}
-  {% endif %}
 </div>
+{% endif %}
 
 {% if ed != 'int' %}
 <section class="co-band">

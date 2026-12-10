@@ -119,6 +119,15 @@ Las noticias principales (la de portada y las primeras de cada sección) **siemp
 
 Cada artículo debe tener foto. Se añade en `data/photos.json` con el nombre exacto de un archivo de **Wikimedia Commons** con licencia libre (CC BY, CC BY-SA, CC0 o dominio público), un pie (`caption`) y un texto alternativo (`alt`). GitHub Actions la descarga, la recorta a 16:9 y pone autor y licencia en el pie. Nunca usar fotos de otros medios ni de agencias, ni retratos de personas reales: mejor lugares, edificios y objetos. Si no se puede consultar Wikimedia Commons para comprobar un archivo nuevo, usa uno que ya esté en `data/photos.json` y que encaje, o comprueba después del push, en el registro de GitHub Actions, que salga «Foto OK» y no «Foto ERROR». Si la foto no es del hecho, el pie dice «Foto de archivo» o «Imagen de referencia».
 
+## Diseño: «Blanc en movimiento» (rediseño del 10 de dic. de 2026)
+
+El diario y la página del movimiento comparten la misma mano (pedido del dueño): tinta `#0a0f1e`, dorado `#f2c230`, azul `#2b57c8` y `#0f2250`, y rojo `#c8202f`. El fondo sigue siendo blanco: «Blanc» es blanco.
+
+- **Franjas de color** (`.scene` con `data-scene="gold|blue|night"`, en `templates/home.html`): el reto va en dorado, «¿Cómo se arregla?» en azul profundo y el contador del saqueo en azul noche. Van a todo el ancho y se encienden una sola vez, al llegar a ellas.
+- **Movimiento**: los bloques suben al aparecer, las cifras grandes cuentan hasta su valor y cada noticia lleva una barra de lectura con los colores de la bandera. Está al final de `static/app.js` y de `static/style.css`.
+- **Reglas**: sin librerías ni vídeos automáticos. Solo se anima lo que está más abajo de la pantalla; lo que ya se ve no se toca. Sin JavaScript, o si el lector pide menos movimiento, todo se ve completo y con su color. Las cifras terminan siempre en el texto exacto.
+- Antes de publicar un cambio de diseño, comprobar en móvil (320, 360 y 390 px), en tableta y en computador que no se corta nada, en modo día y en modo noche.
+
 ## Formato de artículo
 
 Archivo `content/articles/<slug>.md`:

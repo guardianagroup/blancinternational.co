@@ -1,8 +1,9 @@
 :root{
-  --ink:#131c28; --ink2:#2b3747; --muted:#5d6878; --rule:#dde2e8; --soft:#f4f5f7; --paper:#fff;
-  --card:#fff; --navy:#131c28; --navy2:#131c28; --on-navy:#fff;
+  --ink:#0a0f1e; --ink2:#2a3345; --muted:#596476; --rule:#dde2e8; --soft:#f4f5f7; --paper:#fff;
+  --card:#fff; --navy:#0a0f1e; --navy2:#0a0f1e; --on-navy:#fff;
+  --blue:#2b57c8; --blue-deep:#0f2250; --cream:#f6f1e7; --ease:cubic-bezier(.22,.61,.18,1);
   --t-red:#fbe9e5; --t-green:#f1f8f4; --t-green2:#e3f3ea; --t-gold:#fdf8ea; --t-gold2:#fbf1d6; --t-co:#fdf3d0; --t-hyp:#e8f3ec; --t-flash:#fff4d6;
-  --red:#c8402a; --red2:#a9321f; --gold:#e0b43a; --green:#1f7a4d;
+  --red:#c8202f; --red2:#a8101c; --gold:#f2c230; --green:#1f7a4d;
   --serif:"Newsreader", Georgia, "Times New Roman", serif;
   --sans:"Inter", system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
   --mast:"Playfair Display", "Newsreader", Georgia, serif;
@@ -67,7 +68,7 @@ img{max-width:100%;height:auto}
 .h-sec{font-family:var(--serif);font-weight:700;font-size:30px;letter-spacing:-.3px;margin:0}
 .sec-head{display:flex;justify-content:space-between;align-items:baseline;border-top:2px solid var(--ink);padding-top:12px;margin:44px 0 18px}
 .sec-head a.more{font-size:13px;font-weight:600;color:var(--ink2)}
-.meta{font-size:12.5px;color:var(--muted)}
+.meta{font-size:13px;color:var(--muted)}
 .dek{font-family:var(--serif);font-size:19px;line-height:1.45;color:var(--ink2)}
 .btn{display:inline-flex;align-items:center;gap:8px;background:var(--ink);color:var(--paper);border:0;border-radius:999px;padding:10px 18px;font-weight:600;font-size:14px;cursor:pointer;font-family:var(--sans)}
 .btn:hover{background:var(--red);color:#fff}
@@ -100,7 +101,7 @@ img{max-width:100%;height:auto}
 .live-list li.new{animation:flash 2.5s ease}
 @keyframes flash{from{background:var(--t-flash)}to{background:transparent}}
 .live-list .t{font-family:var(--serif);font-weight:600;font-size:16.5px;line-height:1.3;display:block;margin-top:2px}
-.live-list .s{font-size:11.5px;color:var(--muted);text-transform:uppercase;letter-spacing:.04em}
+.live-list .s{font-size:12px;color:var(--muted);text-transform:uppercase;letter-spacing:.04em}
 .live-list .h{font-family:var(--sans);font-weight:700;color:var(--red);font-size:12px;margin-right:8px;font-variant-numeric:tabular-nums}
 .live-more{display:block;margin-top:12px;font-weight:600;font-size:14px}
 .empty-live{color:var(--muted);font-size:14px;padding:12px 0}
@@ -109,7 +110,7 @@ img{max-width:100%;height:auto}
 .counter{margin-top:30px;background:var(--card);border:1px solid var(--rule);border-left:5px solid var(--red);border-radius:4px;padding:22px 26px;display:grid;grid-template-columns:1.2fr 1fr;gap:20px;align-items:center}
 .counter .big{font-family:var(--serif);font-weight:700;font-size:44px;line-height:1;font-variant-numeric:tabular-nums;color:var(--ink)}
 .counter p{margin:6px 0 0;color:var(--ink2);font-size:15px}
-.counter .note{font-size:12px;color:var(--muted)}
+.counter .note{font-size:13px;color:var(--muted)}
 .counter .eq{font-size:14px;color:var(--ink2);border-left:1px solid var(--rule);padding-left:20px}
 .counter .eq b{font-family:var(--serif);font-size:22px;display:block;color:var(--red2)}
 
@@ -144,7 +145,7 @@ img{max-width:100%;height:auto}
 .sab .q{font-family:var(--sans);font-weight:800;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--red)}
 .sab .n{font-family:var(--serif);font-weight:700;font-size:34px;line-height:1;color:var(--ink)}
 .sab p{margin:0;font-family:var(--serif);font-size:17px;line-height:1.4}
-.sab .src{font-size:11.5px;color:var(--muted)}
+.sab .src{font-size:12.5px;color:var(--muted)}
 .sab .share{display:flex;gap:8px;margin-top:auto}
 .sab .share a,.sab .share button{font-size:12px;font-weight:600;border:1px solid var(--rule);border-radius:999px;padding:4px 10px;background:var(--card);cursor:pointer;color:var(--ink2);font-family:var(--sans)}
 
@@ -153,7 +154,7 @@ img{max-width:100%;height:auto}
 .headlines{list-style:none;margin:0;padding:0}
 .headlines li{border-top:1px solid var(--rule);padding:11px 0}
 .headlines a{font-family:var(--serif);font-weight:600;font-size:17px;line-height:1.3}
-.headlines .s{display:block;font-size:11.5px;color:var(--muted);margin-top:3px}
+.headlines .s{display:block;font-size:12.5px;color:var(--muted);margin-top:3px}
 
 /* Artículo */
 .art{max-width:760px;margin:34px auto 0;padding:0 20px}
@@ -335,7 +336,7 @@ img{max-width:100%;height:auto}
 /* Modo noche */
 html[data-theme="dark"]{color-scheme:dark;
   --ink:#e9eef4; --ink2:#c9d3de; --muted:#9eabba; --rule:#2b3746; --soft:#18222e; --paper:#0e141b;
-  --card:#141d27; --body-ink:#dfe6ee; --navy:#1b2838; --navy2:#080c11; --red:#ef6a50; --red2:#f58a72; --green:#4fc48c; --gold:#e8c35c; --gold-ink:#e8c35c;
+  --card:#141d27; --body-ink:#dfe6ee; --navy:#1b2838; --navy2:#080c11; --red:#ff6b74; --red2:#ff8c93; --green:#4fc48c; --gold:#e8c35c; --gold-ink:#e8c35c;
   --t-red:#3a1d18; --t-green:#13261d; --t-green2:#173025; --t-gold:#2a2412; --t-gold2:#2f2812; --t-co:#3a3112; --t-hyp:#173025; --t-flash:#3a3112}
 html[data-theme="dark"] input,html[data-theme="dark"] textarea,html[data-theme="dark"] select{color:var(--ink);background:var(--card);border-color:var(--rule)}
 html[data-theme="dark"] .hero,html[data-theme="dark"] .art-cover{box-shadow:inset 0 0 0 1px #263446}
@@ -478,7 +479,7 @@ a,button,summary,[role="button"]{-webkit-tap-highlight-color:transparent}
 /* Jerarquía como en los diarios serios: foto limpia arriba, titulares solos abajo */
 .cover.photo::before{display:none}
 .headlines .hl{padding:14px 0}
-.headlines .hl .kicker{display:block;font-size:11px;margin-bottom:6px}
+.headlines .hl .kicker{display:block;font-size:12px;margin-bottom:6px}
 .headlines .hl a{display:block;font-size:19px;line-height:1.25}
 .headlines .hl .s{margin-top:6px}
 .headlines.cols2{margin-top:24px}
@@ -560,7 +561,7 @@ a,button,summary,[role="button"]{-webkit-tap-highlight-color:transparent}
 .fixcard{display:flex;flex-direction:column;gap:6px;background:var(--soft);border-radius:6px;padding:18px;border:1px solid transparent}
 .fixcard:hover{border-color:var(--green)}
 .fixcard .n{font-family:var(--serif);font-weight:700;font-size:30px;line-height:1;color:var(--red2)}
-.fixcard .l{font-size:12.5px;color:var(--muted);line-height:1.4}
+.fixcard .l{font-size:13px;color:var(--muted);line-height:1.4}
 .fixcard b{font-family:var(--serif);font-size:19px;line-height:1.25;margin-top:6px}
 .fixcard .go{font-size:13px;font-weight:700;color:var(--green);margin-top:auto;padding-top:8px}
 .fix-nav{display:flex;gap:8px;flex-wrap:wrap;margin:26px 0 6px;font-family:var(--sans)}
@@ -691,3 +692,46 @@ html[data-theme="dark"] .fix-ojo,html[data-theme="dark"] .fix-status,html[data-t
 @media (max-width:359px){
   .nav-in>a:nth-of-type(n+2){display:none}
 }
+
+/* ================= Blanc en movimiento (10 dic. 2026) =================
+   La misma mano que la página de La Gran Colombia: franjas de color a todo el ancho que se encienden
+   al llegar a ellas, bloques que suben al aparecer y cifras que cuentan. CSS y muy poco JavaScript.
+   Sin JavaScript, o si el lector pide menos movimiento, todo se ve completo, con su color y quieto. */
+.scene{position:relative;margin-top:46px;padding:58px 0;background:var(--paper);color:var(--ink)}
+.scene+.scene,.co-band+.scene{margin-top:0}
+.scene .reto,.scene .fixband,.scene .counter{margin:0;padding:0;border:0;border-radius:0;background:none}
+.scene .reto-head h2,.scene .fixband-head h2{font-size:clamp(28px,4vw,44px);line-height:1.07;letter-spacing:-.5px}
+.scene .reto-head p,.scene .fixband-head p{font-size:16.5px}
+.scene .counter .big{font-size:clamp(44px,6.4vw,76px);letter-spacing:-.5px}
+.scene .counter p{font-size:16.5px}
+.scene.lighting,.scene.lighting *,.scene.lighting *::before,.scene.lighting *::after{transition-property:background-color,color,border-color,opacity,transform !important;transition-duration:1s,1s,1s,.75s,.75s !important;transition-timing-function:var(--ease) !important}
+/* Dorado: el reto */
+html:not(.fx) .scene[data-scene="gold"],.scene[data-scene="gold"].lit{--paper:#f2c230;--card:#fff;--soft:rgba(255,255,255,.5);--ink:#0a0f1e;--ink2:rgba(10,15,30,.88);--muted:rgba(10,15,30,.74);--rule:rgba(10,15,30,.2);--red:#a8101c;--red2:#a8101c;--green:#0a5a36;background:#f2c230;color:#0a0f1e}
+/* Azul profundo: ¿Cómo se arregla? */
+html:not(.fx) .scene[data-scene="blue"],.scene[data-scene="blue"].lit{--paper:#0f2250;--card:rgba(255,255,255,.09);--soft:rgba(255,255,255,.09);--ink:#f6f1e7;--ink2:rgba(246,241,231,.9);--muted:rgba(246,241,231,.72);--rule:rgba(246,241,231,.22);--red:#f2c230;--red2:#f2c230;--green:#f2c230;background:#0f2250;color:#f6f1e7}
+/* Noche: el contador del saqueo */
+html:not(.fx) .scene[data-scene="night"],.scene[data-scene="night"].lit{--paper:#0a0f1e;--card:rgba(255,255,255,.07);--soft:rgba(255,255,255,.07);--ink:#f6f1e7;--ink2:rgba(246,241,231,.88);--muted:rgba(246,241,231,.68);--rule:rgba(246,241,231,.18);--red:#ff5c66;--red2:#f2c230;--green:#7fe0a8;background:#0a0f1e;color:#f6f1e7}
+html:not(.fx) .scene[data-scene="night"] .counter .big,.scene[data-scene="night"].lit .counter .big{color:#f2c230}
+html:not(.fx) .scene[data-scene="blue"] .btn:hover,.scene[data-scene="blue"].lit .btn:hover,html:not(.fx) .scene[data-scene="night"] .btn:hover,.scene[data-scene="night"].lit .btn:hover{background:#fff;color:#0a0f1e}
+.scene .quiz-opts button.ok{background:#e3f5ea;border-color:#1f7a4d;color:#0a0f1e}
+.scene .quiz-opts button.bad{background:#fbe3df;border-color:#a8101c;color:#0a0f1e}
+@media (max-width:640px){.scene{padding:40px 0;margin-top:34px}.scene .counter .eq{border-left:0;padding-left:0}}
+
+/* Los bloques suben suavemente al aparecer (solo con JavaScript y solo lo que está más abajo de la pantalla) */
+html.fx .rv{opacity:0;transform:translateY(16px);transition:opacity .75s var(--ease),transform .75s var(--ease)}
+html.fx .rv.in{opacity:1;transform:none}
+@media print{html.fx .rv{opacity:1 !important;transform:none !important}.readbar{display:none}}
+
+/* La noticia principal entra con suavidad (solo CSS: si algo falla, se ve igual) */
+@keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:no-preference){
+  .hero .hero-kicker,.hero .hero-title,.hero .dek,.hero .meta,.hero-data .hd-row,.hero-data .btn,.ed-hero,.art>h1,.art>.dek,.sec-hero h1{animation:rise .8s var(--ease) both}
+  .hero .hero-title{animation-delay:.06s}.hero .dek{animation-delay:.14s}.hero .meta{animation-delay:.2s}
+  .hero-data .hd-row:nth-child(1){animation-delay:.16s}.hero-data .hd-row:nth-child(2){animation-delay:.26s}.hero-data .hd-row:nth-child(3){animation-delay:.36s}.hero-data .btn{animation-delay:.44s}
+  .art>.dek{animation-delay:.1s}
+}
+
+/* Cifras que cuentan y barra de lectura con los colores de la bandera */
+.cnt{display:inline-block;text-align:left;font-variant-numeric:tabular-nums}
+.readbar{position:fixed;left:0;right:0;top:0;height:3px;z-index:90;pointer-events:none}
+.readbar i{display:block;width:100%;height:100%;transform-origin:0 50%;transform:scaleX(0);background:linear-gradient(90deg,#f2c230 0 50%,#2b57c8 50% 75%,#e2313f 75%)}
