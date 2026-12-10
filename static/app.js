@@ -662,3 +662,14 @@ document.addEventListener("keydown", function (e) {
   setInterval(tick, 1000);
 })();
 
+/* Ayudas, convocatorias y leyes: filtro por tipo y por región */
+(function(){
+  var box=document.querySelector('[data-of]'); if(!box) return;
+  var items=[].slice.call(box.querySelectorAll('.of-list li')); var btns=[].slice.call(box.querySelectorAll('[data-f]'));
+  var sel=box.querySelector('[data-r]'); var empty=box.querySelector('[data-of-empty]'); var f='all';
+  function apply(){ var r=sel?sel.value:''; var n=0;
+    items.forEach(function(li){ var ok=(f==='all'||li.dataset.cat===f)&&(!r||li.dataset.reg===r); li.hidden=!ok; if(ok)n++; });
+    if(empty) empty.hidden=n>0||!items.length; }
+  btns.forEach(function(b){ b.addEventListener('click',function(){ f=b.dataset.f; btns.forEach(function(x){ var on=x===b; x.classList.toggle('on',on); x.setAttribute('aria-pressed',on?'true':'false'); }); apply(); }); });
+  if(sel) sel.addEventListener('change',function(){ if(sel.value){ f='all'; btns.forEach(function(x){ var on=x.dataset.f==='all'; x.classList.toggle('on',on); x.setAttribute('aria-pressed',on?'true':'false'); }); } apply(); });
+})();

@@ -1,0 +1,189 @@
+{
+ "verificado": "10 de diciembre de 2026",
+ "nota": "Guía de «Ayudas, convocatorias y leyes». Cada ayuda se comprueba en internet y lleva su fuente. Revisar cada semana: montos, fechas y estado cambian.",
+ "items": [
+  {
+   "id": "renta-ciudadana",
+   "nombre": "Renta Ciudadana",
+   "entidad": "Prosperidad Social",
+   "tipo": "Ayuda en plata",
+   "para": "Hogares en pobreza y pobreza extrema, escogidos con el Sisbén. Deben cumplir compromisos como las vacunas de los niños, la afiliación a salud y la asistencia al colegio.",
+   "como": "No hay inscripción abierta: el programa escoge a los hogares con el Sisbén. Consulta con tu cédula en el portal de Prosperidad Social.",
+   "estado": "Activo. El último ciclo se pagó del 13 al 28 de noviembre de 2026. El 1 de diciembre aún no había fecha del siguiente.",
+   "enlace": "https://rentaciudadana.prosperidadsocial.gov.co",
+   "fuentes": [
+    [
+     "Noticias RCN — Requisitos de Renta Ciudadana",
+     "https://www.noticiasrcn.com/economia/requisitos-para-acceder-al-programa-renta-ciudadana-1081887"
+    ],
+    [
+     "Portafolio — Subsidios en diciembre",
+     "https://www.portafolio.co/mis-finanzas/ahorro/subsidios-en-diciembre-las-fechas-confirmadas-y-los-calendarios-pendientes-de-prosperidad-social-en-colombia-507518"
+    ]
+   ]
+  },
+  {
+   "id": "colombia-mayor",
+   "nombre": "Colombia Mayor",
+   "entidad": "Prosperidad Social y alcaldías",
+   "tipo": "Ayuda en plata",
+   "para": "Personas mayores sin pensión y con pocos recursos.",
+   "cuanto": "Hasta $230.000 al mes.",
+   "como": "La inscripción se hace en persona, en la oficina del adulto mayor de la alcaldía. En Bogotá, en las subdirecciones locales de Integración Social.",
+   "estado": "Activo. El pago de diciembre de 2026 llega antes de Navidad.",
+   "enlace": "https://prosperidadsocial.gov.co",
+   "fuentes": [
+    [
+     "Noticias RCN — Pagos de hasta $230.000 antes de Navidad",
+     "https://www.noticiasrcn.com/economia/pagos-hasta-230000-antes-de-navidad-colombia-requisitos-fechas-1086433"
+    ]
+   ]
+  },
+  {
+   "id": "compensacion-iva",
+   "nombre": "Compensación del IVA",
+   "entidad": "Prosperidad Social",
+   "tipo": "Ayuda en plata",
+   "para": "Hogares de pocos recursos: el Estado les devuelve parte del IVA que pagan.",
+   "como": "Se paga junto con Renta Ciudadana. Se consulta con la cédula en el portal de Prosperidad Social.",
+   "estado": "Activo. Se pagó junto con el ciclo de Renta Ciudadana del 13 al 28 de noviembre de 2026.",
+   "enlace": "https://prosperidadsocial.gov.co",
+   "fuentes": [
+    [
+     "Noticias RCN — Link para consultar Renta Ciudadana",
+     "https://www.noticiasrcn.com/economia/renta-ciudadana-link-subsidio-noviembre-1080467"
+    ]
+   ]
+  },
+  {
+   "id": "renta-joven",
+   "nombre": "Renta Joven",
+   "entidad": "Prosperidad Social",
+   "tipo": "Ayuda en plata",
+   "para": "Jóvenes inscritos en el programa.",
+   "cuanto": "$400.000 en el pago de diciembre de 2026.",
+   "como": "Quienes cobran por giro podían reclamarlo hasta el 9 de diciembre de 2026.",
+   "estado": "Activo.",
+   "enlace": "https://prosperidadsocial.gov.co",
+   "fuentes": [
+    [
+     "Portafolio — Subsidios en diciembre",
+     "https://www.portafolio.co/mis-finanzas/ahorro/subsidios-en-diciembre-las-fechas-confirmadas-y-los-calendarios-pendientes-de-prosperidad-social-en-colombia-507518"
+    ]
+   ]
+  },
+  {
+   "id": "terremoto-apoyo",
+   "nombre": "Apoyo temporal para damnificados del terremoto",
+   "entidad": "UNGRD",
+   "tipo": "Terremoto del 10 de agosto",
+   "para": "Hogares cuya vivienda quedó destruida o no se puede habitar, inscritos en el Registro Único de Damnificados (RUD).",
+   "cuanto": "Hasta $1 millón al mes, durante tres meses.",
+   "como": "Primero hay que estar en el RUD: se pide en la alcaldía. Ojo con los mensajes falsos que anuncian giros: la UNGRD avisó que circulan.",
+   "estado": "Activo desde finales de agosto de 2026.",
+   "enlace": "https://portal.gestiondelriesgo.gov.co",
+   "fuentes": [
+    [
+     "El Colombiano — Subsidios de hasta un millón",
+     "https://www.elcolombiano.com/inicio/cuales-son-los-subsidios-para-afectados-por-terremoto-FH40561114"
+    ],
+    [
+     "Noticias RCN — Ayudas durante tres meses",
+     "https://www.noticiasrcn.com/economia/damnificados-por-el-terremoto-recibiran-ayudas-durante-tres-meses-1056923"
+    ]
+   ]
+  },
+  {
+   "id": "terremoto-arriendo",
+   "nombre": "Subsidio de arriendo para damnificados del terremoto",
+   "entidad": "Ministerio de Vivienda y cajas de compensación",
+   "tipo": "Terremoto del 10 de agosto",
+   "para": "Familias damnificadas que tuvieron que dejar su vivienda.",
+   "cuanto": "Hasta $875.453 al mes. Si el arriendo cuesta menos, se paga solo lo pactado.",
+   "como": "La caja de compensación le gira el dinero al arrendador, por un año como máximo.",
+   "estado": "Reglamentado en 2026.",
+   "enlace": "https://minvivienda.gov.co/sala-de-prensa/gobierno-entregara-subsidios-de-arriendo-y-vivienda-familias-afectadas-por-el-terremoto",
+   "fuentes": [
+    [
+     "Portafolio — Hasta $875.453 para arriendo",
+     "https://www.portafolio.co/economia/gobierno/damnificados-por-terremoto-podran-recibir-hasta-875-453-para-arriendo-asi-funcionara-la-ayuda-del-gobierno-506822"
+    ]
+   ]
+  },
+  {
+   "id": "vivienda-nueva",
+   "nombre": "Subsidio para comprar vivienda nueva: «Mi Casa Milagro»",
+   "entidad": "Ministerio de Vivienda",
+   "tipo": "Vivienda",
+   "para": "Familias que quieran comprar vivienda de interés social o prioritario.",
+   "cuanto": "Hasta 30 salarios mínimos, según el anuncio del Gobierno.",
+   "como": "Todavía no hay inscripción. El Gobierno dice que publicará los requisitos y la convocatoria en marzo de 2027. Reemplaza a «Mi Casa Ya», que cerró en diciembre de 2024.",
+   "estado": "Anunciado. Aún no abre.",
+   "enlace": "https://minvivienda.gov.co",
+   "fuentes": [
+    [
+     "Blu Radio — Subsidio de vivienda que llegaría en 2027",
+     "https://www.bluradio.com/economia/gobierno-anuncia-subsidio-de-vivienda-que-llegaria-en-2027-mi-casa-milagro-rg10"
+    ],
+    [
+     "Portafolio — Lo que dejó la caída de Mi Casa Ya",
+     "https://www.portafolio.co/mis-finanzas/vivienda/lo-que-dejo-la-caida-de-mi-casa-ya-y-lo-que-plantea-mi-casa-milagro-para-reactivar-la-venta-de-vivienda-en-colombia-507675"
+    ]
+   ]
+  },
+  {
+   "id": "matricula",
+   "nombre": "Matrícula gratis en universidades públicas",
+   "entidad": "Ministerio de Educación",
+   "tipo": "Educación",
+   "para": "Estudiantes de pocos recursos de universidades e institutos públicos. En 2026 la usaron 1.150.935.",
+   "como": "Se tramita en la propia universidad o instituto.",
+   "estado": "El Gobierno anunció que la va a cambiar. Lee los detalles en nuestra noticia.",
+   "enlace": "/colombia/matricula-firme-reemplaza-matricula-cero-gratuidad/",
+   "fuentes": [
+    [
+     "Blanc International — Matrícula Firme reemplaza a Matrícula Cero",
+     "/colombia/matricula-firme-reemplaza-matricula-cero-gratuidad/"
+    ]
+   ]
+  }
+ ],
+ "portales": [
+  [
+   "Sisbén: consulta tu grupo",
+   "https://www.sisben.gov.co"
+  ],
+  [
+   "Prosperidad Social: ayudas en plata",
+   "https://prosperidadsocial.gov.co"
+  ],
+  [
+   "SENA: cursos gratis",
+   "https://www.sena.edu.co"
+  ],
+  [
+   "CNSC: empleo público",
+   "https://www.cnsc.gov.co"
+  ],
+  [
+   "ICETEX: becas y créditos para estudiar",
+   "https://web.icetex.gov.co"
+  ],
+  [
+   "Gestión del Riesgo: terremoto y emergencias",
+   "https://portal.gestiondelriesgo.gov.co"
+  ],
+  [
+   "Función Pública: leyes y decretos vigentes",
+   "https://www.funcionpublica.gov.co/eva/gestornormativo/"
+  ],
+  [
+   "Imprenta Nacional: Diario Oficial",
+   "https://www.imprenta.gov.co"
+  ],
+  [
+   "Colombia Compra Eficiente: contratos públicos",
+   "https://www.colombiacompra.gov.co"
+  ]
+ ]
+}

@@ -1,0 +1,61 @@
+{% extends "base.html" %}
+{% block main %}
+<div class="wrap" style="max-width:920px">
+  <header class="sec-hero"><span class="kicker">Al día con el Estado</span><h1>Ayudas, convocatorias y leyes nuevas</h1>
+  <p>Lo que publican las entidades públicas, en un solo lugar. Para que nadie se quede sin una ayuda, una beca o un empleo por no enterarse.</p></header>
+  <p class="of-warn"><b>Los trámites del Estado son gratis.</b> Nunca le pagues a un intermediario ni le des tus claves a nadie. Antes de hacer un trámite, compruébalo en la página oficial.</p>
+
+  <nav class="of-jump" aria-label="En esta página"><a href="#ayudas">Ayudas que existen hoy</a><a href="#avisos">Lo último de las entidades</a><a href="#donde-mirar">Dónde mirar</a></nav>
+
+  <section class="of-sec" id="ayudas">
+    <h2>Ayudas que existen hoy</h2>
+    <p class="of-ver">Revisadas una por una el {{ ayudas.verificado }}. Cada una lleva su fuente. Los montos y las fechas cambian: confirma siempre en la página oficial.</p>
+    <div class="of-cards">
+    {% for it in ayudas['items'] %}
+      <article class="of-card" id="{{ it.id }}">
+        <span class="of-tipo">{{ it.tipo }}</span>
+        <h3>{{ it.nombre }}</h3>
+        <p class="of-ent">{{ it.entidad }}</p>
+        <dl>
+          <dt>Para quién</dt><dd>{{ it.para }}</dd>
+          {% if it.cuanto %}<dt>Cuánto</dt><dd>{{ it.cuanto }}</dd>{% endif %}
+          <dt>Cómo pedirla</dt><dd>{{ it.como }}</dd>
+          <dt>Cómo va</dt><dd>{{ it.estado }}</dd>
+        </dl>
+        <a class="of-go" href="{{ it.enlace }}"{% if it.enlace.startswith('http') %} target="_blank" rel="noopener"{% endif %}>{{ 'Ir a la página oficial' if it.enlace.startswith('http') else 'Leer la noticia' }} →</a>
+        <p class="of-src">Fuente: {% for f in it.fuentes %}<a href="{{ f[1] }}"{% if f[1].startswith('http') %} target="_blank" rel="noopener"{% endif %}>{{ f[0] }}</a>{{ ' · ' if not loop.last }}{% endfor %}</p>
+      </article>
+    {% endfor %}
+    </div>
+  </section>
+
+  <section class="of-sec" id="avisos" data-of>
+    <h2>Lo último de las entidades públicas</h2>
+    <p class="of-ver">Titulares automáticos de páginas oficiales (.gov.co), del más nuevo al más antiguo. Se revisan cada 10 minutos.{% if oficial_upd %} Última revisión: {{ oficial_upd }}.{% endif %} Cada titular lleva a la página de la entidad.</p>
+    <div class="of-filtros" role="group" aria-label="Filtrar avisos">
+      <button type="button" data-f="all" class="on" aria-pressed="true">Todo</button>
+      <button type="button" data-f="ayudas" aria-pressed="false">Ayudas y subsidios</button>
+      <button type="button" data-f="convocatorias" aria-pressed="false">Convocatorias, becas y cursos</button>
+      <button type="button" data-f="empleo" aria-pressed="false">Empleo público</button>
+      <button type="button" data-f="leyes" aria-pressed="false">Leyes y decretos</button>
+      <label class="of-reg"><span>Región</span><select data-r><option value="">Todo el país</option>{% for r in oficial_regiones %}<option>{{ r }}</option>{% endfor %}</select></label>
+    </div>
+    {% if oficial['items'] %}
+    <ol class="of-list">
+    {% for it in oficial['items'] %}
+      <li data-cat="{{ it.cat }}" data-reg="{{ it.region }}"><a href="{{ it.link }}" target="_blank" rel="noopener nofollow">{{ it.title }}</a><span class="of-meta">{{ it.source }} · {{ it.date|fecha_corta }}{% if it.region %} · {{ it.region }}{% endif %}</span></li>
+    {% endfor %}
+    </ol>
+    <p class="of-empty" data-of-empty hidden>No hay avisos de este tipo en las últimas semanas. Prueba con otra región o con «Todo».</p>
+    {% else %}
+    <p class="of-empty">Estamos reuniendo los primeros avisos de las entidades. Vuelve en unos minutos.</p>
+    {% endif %}
+  </section>
+
+  <section class="of-sec" id="donde-mirar">
+    <h2>Dónde mirar</h2>
+    <ul class="of-portales">{% for p in ayudas.portales %}<li><a href="{{ p[1] }}" target="_blank" rel="noopener">{{ p[0] }} ↗</a></li>{% endfor %}</ul>
+  </section>
+  <p class="of-ver" style="margin:26px 0 40px">¿Conoces una ayuda o una convocatoria que falta aquí? ¿Ves un dato viejo? Escríbenos a <a href="mailto:redaccion@blancinternational.co">redaccion@blancinternational.co</a> y lo corregimos a la vista.</p>
+</div>
+{% endblock %}

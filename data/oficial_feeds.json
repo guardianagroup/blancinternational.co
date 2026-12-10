@@ -1,0 +1,117 @@
+{
+ "note": "Fuentes de «Ayudas, convocatorias y leyes» (/ayudas-y-convocatorias/). Solo se guarda titular, entidad, fecha y enlace, y solo de dominios oficiales (.gov.co y sena.edu.co). Lo lee scripts/fetch_live.py cada 10 minutos.",
+ "feeds": [
+  {
+   "id": "of-ayudas",
+   "cat": "ayudas",
+   "url": "https://news.google.com/rss/search?q=%28subsidio+OR+subsidios+OR+ayudas+OR+beneficiarios+OR+%22Renta+Ciudadana%22+OR+%22Colombia+Mayor%22%29+site%3Agov.co+when%3A14d&hl=es-419&gl=CO&ceid=CO:es-419"
+  },
+  {
+   "id": "of-dps",
+   "cat": "ayudas",
+   "url": "https://news.google.com/rss/search?q=site%3Aprosperidadsocial.gov.co+when%3A30d&hl=es-419&gl=CO&ceid=CO:es-419"
+  },
+  {
+   "id": "of-ungrd",
+   "cat": "ayudas",
+   "url": "https://news.google.com/rss/search?q=site%3Agestiondelriesgo.gov.co+when%3A30d&hl=es-419&gl=CO&ceid=CO:es-419"
+  },
+  {
+   "id": "of-vivienda",
+   "cat": "ayudas",
+   "url": "https://news.google.com/rss/search?q=site%3Aminvivienda.gov.co+when%3A30d&hl=es-419&gl=CO&ceid=CO:es-419"
+  },
+  {
+   "id": "of-convocatorias",
+   "cat": "convocatorias",
+   "url": "https://news.google.com/rss/search?q=%28convocatoria+OR+convocatorias+OR+inscripciones+OR+becas%29+site%3Agov.co+when%3A14d&hl=es-419&gl=CO&ceid=CO:es-419"
+  },
+  {
+   "id": "of-sena",
+   "cat": "convocatorias",
+   "url": "https://news.google.com/rss/search?q=site%3Asena.edu.co+when%3A30d&hl=es-419&gl=CO&ceid=CO:es-419"
+  },
+  {
+   "id": "of-icetex",
+   "cat": "convocatorias",
+   "url": "https://news.google.com/rss/search?q=site%3Aicetex.gov.co+when%3A45d&hl=es-419&gl=CO&ceid=CO:es-419"
+  },
+  {
+   "id": "of-minciencias",
+   "cat": "convocatorias",
+   "url": "https://news.google.com/rss/search?q=convocatoria+site%3Aminciencias.gov.co+when%3A45d&hl=es-419&gl=CO&ceid=CO:es-419"
+  },
+  {
+   "id": "of-mincultura",
+   "cat": "convocatorias",
+   "url": "https://news.google.com/rss/search?q=convocatoria+site%3Amincultura.gov.co+when%3A45d&hl=es-419&gl=CO&ceid=CO:es-419"
+  },
+  {
+   "id": "of-cnsc",
+   "cat": "empleo",
+   "url": "https://news.google.com/rss/search?q=site%3Acnsc.gov.co+when%3A45d&hl=es-419&gl=CO&ceid=CO:es-419"
+  },
+  {
+   "id": "of-spe",
+   "cat": "empleo",
+   "url": "https://news.google.com/rss/search?q=site%3Aserviciodeempleo.gov.co+when%3A45d&hl=es-419&gl=CO&ceid=CO:es-419"
+  },
+  {
+   "id": "of-presidencia",
+   "cat": "leyes",
+   "url": "https://news.google.com/rss/search?q=%28decreto+OR+ley+OR+sancion%C3%B3+OR+resoluci%C3%B3n%29+site%3Apresidencia.gov.co+when%3A30d&hl=es-419&gl=CO&ceid=CO:es-419"
+  },
+  {
+   "id": "of-senado",
+   "cat": "leyes",
+   "url": "https://news.google.com/rss/search?q=%28ley+OR+%22proyecto+de+ley%22+OR+sanci%C3%B3n+OR+plenaria%29+site%3Asenado.gov.co+when%3A14d&hl=es-419&gl=CO&ceid=CO:es-419"
+  },
+  {
+   "id": "of-camara",
+   "cat": "leyes",
+   "url": "https://news.google.com/rss/search?q=%28%22proyecto+de+ley%22+OR+ley%29+site%3Acamara.gov.co+when%3A14d&hl=es-419&gl=CO&ceid=CO:es-419"
+  },
+  {
+   "id": "of-atlantico",
+   "cat": "region",
+   "region": "Atlántico",
+   "url": "https://news.google.com/rss/search?q=%28site%3Aatlantico.gov.co+OR+site%3Abarranquilla.gov.co%29+when%3A30d&hl=es-419&gl=CO&ceid=CO:es-419"
+  },
+  {
+   "id": "of-bolivar",
+   "cat": "region",
+   "region": "Bolívar",
+   "url": "https://news.google.com/rss/search?q=%28site%3Abolivar.gov.co+OR+site%3Acartagena.gov.co%29+when%3A30d&hl=es-419&gl=CO&ceid=CO:es-419"
+  },
+  {
+   "id": "of-bogota",
+   "cat": "region",
+   "region": "Bogotá",
+   "url": "https://news.google.com/rss/search?q=site%3Abogota.gov.co+%28convocatoria+OR+subsidio+OR+ayuda+OR+inscripciones+OR+beneficiarios%29+when%3A30d&hl=es-419&gl=CO&ceid=CO:es-419"
+  },
+  {
+   "id": "of-antioquia",
+   "cat": "region",
+   "region": "Antioquia",
+   "url": "https://news.google.com/rss/search?q=%28site%3Aantioquia.gov.co+OR+site%3Amedellin.gov.co%29+when%3A30d&hl=es-419&gl=CO&ceid=CO:es-419"
+  },
+  {
+   "id": "of-valle",
+   "cat": "region",
+   "region": "Valle del Cauca",
+   "url": "https://news.google.com/rss/search?q=%28site%3Avalledelcauca.gov.co+OR+site%3Acali.gov.co%29+when%3A30d&hl=es-419&gl=CO&ceid=CO:es-419"
+  },
+  {
+   "id": "of-santander",
+   "cat": "region",
+   "region": "Santander",
+   "url": "https://news.google.com/rss/search?q=%28site%3Asantander.gov.co+OR+site%3Abucaramanga.gov.co%29+when%3A30d&hl=es-419&gl=CO&ceid=CO:es-419"
+  },
+  {
+   "id": "of-magdalena",
+   "cat": "region",
+   "region": "Magdalena",
+   "url": "https://news.google.com/rss/search?q=%28site%3Amagdalena.gov.co+OR+site%3Asantamarta.gov.co%29+when%3A30d&hl=es-419&gl=CO&ceid=CO:es-419"
+  }
+ ]
+}

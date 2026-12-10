@@ -135,6 +135,15 @@ Hacer una por edición, con datos verificados y su ficha de «¿Cómo se arregla
 
 Datos ya comprobados para la 10 (10 dic. 2026): la línea Colectora mide 475 km, estaba hecha en un 90 % en julio de 2026 y se aplazó a abril de 2027 porque faltan por consultar 18 comunidades; ninguno de los siete parques eólicos que debe conectar (unos 1.050 megavatios, cerca del 10 % de la demanda máxima) está construido; producir la energía es cerca de un tercio de la factura.
 
+## Ayudas, convocatorias y leyes (`/ayudas-y-convocatorias/`)
+
+Pedido del dueño (10 dic. 2026), «importantísima»: como el BOE de España, para que nadie se quede sin una ayuda, una beca, un empleo o una ley nueva por no enterarse. Está en «Secciones» (Especiales) y en el pie.
+
+- **Guía «Ayudas que existen hoy»** (`data/ayudas.json`): cada ayuda con para quién, cuánto, cómo pedirla, cómo va, enlace oficial y fuente. **Revisarla cada semana**: montos, fechas y estado cambian. Al revisarla, cambiar `verificado`. Lo que está anunciado pero no abierto se dice así («Anunciado. Aún no abre»).
+- **«Lo último de las entidades públicas»** (`data/oficial_feeds.json` → `scripts/fetch_live.py` → `data/oficial.json`): titulares automáticos de dominios oficiales (.gov.co y sena.edu.co), con filtro por tipo (ayudas, convocatorias, empleo público, leyes) y por región. Solo titular, entidad, fecha y enlace, como en el minuto a minuto. Si una región o un tipo no trae nada, se busca otra fuente oficial y se añade a `oficial_feeds.json`.
+- **Siempre visible:** los trámites del Estado son gratis; nunca pagar a intermediarios ni dar claves. Nada de enlaces a páginas que no sean oficiales, salvo las fuentes de la guía.
+- **Nunca subir a git un `data/oficial.json` de prueba.**
+
 ## Google y buscadores (crecimiento orgánico)
 
 Cada nota debe poder encontrarse buscando en Google lo que la gente escribe de verdad.

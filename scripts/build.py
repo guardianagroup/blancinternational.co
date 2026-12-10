@@ -522,6 +522,21 @@ def main():
     quiz = [a for a in articles if a.get("adivina")]
     redirige("/reto/", "/")  # El reto se quitó a pedido del dueño (10 dic. 2026)
 
+    # Ayudas, convocatorias y leyes (pedido del dueño, 10 dic. 2026): guía verificada + avisos oficiales automáticos
+    ayudas = load_json("ayudas.json", {"items": [], "portales": [], "verificado": ""})
+    oficial = load_json("oficial.json", {"items": [], "updated": None})
+    _ofeeds = load_json("oficial_feeds.json", {"feeds": []}).get("feeds", [])
+    oficial_regiones = sorted({f["region"] for f in _ofeeds if f.get("region")})
+    oficial_upd = ""
+    if oficial.get("updated"):
+        try:
+            _u = datetime.fromisoformat(oficial["updated"]).astimezone(timezone(timedelta(hours=-5)))
+            oficial_upd = fecha_corta(_u.isoformat())
+        except Exception:
+            oficial_upd = ""
+    write("/ayudas-y-convocatorias/", "oficial.html", ayudas=ayudas, oficial=oficial, oficial_regiones=oficial_regiones,
+          oficial_upd=oficial_upd, title="Ayudas, convocatorias y leyes nuevas en Colombia · Blanc International",
+          description="Ayudas del Estado que existen hoy (Renta Ciudadana, Colombia Mayor, subsidios del terremoto, vivienda) y los avisos más nuevos de las entidades públicas: convocatorias, becas, empleo público, leyes y decretos, por región.")
     write("/ultima-hora/", "live.html", live=items, title="Minuto a minuto · Última hora · Blanc International",
           description="Cronología de titulares de Colombia y el mundo, actualizada automáticamente cada pocos minutos.")
 
@@ -549,6 +564,7 @@ def main():
     os.makedirs(os.path.join(OUT, "data"), exist_ok=True)
     json.dump(live, open(os.path.join(OUT, "data", "live.json"), "w", encoding="utf-8"), ensure_ascii=False)
     json.dump(markets, open(os.path.join(OUT, "data", "markets.json"), "w", encoding="utf-8"), ensure_ascii=False)
+    json.dump(oficial, open(os.path.join(OUT, "data", "oficial.json"), "w", encoding="utf-8"), ensure_ascii=False)
     idx = [{"t": a["title"], "d": a.get("dek", ""), "u": a["url"], "s": SECTIONS.get(a["section"], {}).get("name", ""), "f": fecha_corta(a["date"])} for a in articles]
     json.dump(idx, open(os.path.join(OUT, "data", "search.json"), "w", encoding="utf-8"), ensure_ascii=False)
 
@@ -559,7 +575,7 @@ def main():
     make_og({"title": cfg["tagline"]}, fonts_dir, os.path.join(OUT, "og", f"blanc-v{OG_V}.png"), generic=True)
 
     # Sitemaps
-    urls = [("/", now), ("/colombia/", now), ("/ultima-hora/", now), ("/la-gran-colombia/", now), ("/la-gran-colombia/proyecto/", now)] + [(f"/{slug}/", now) for slug in secciones_co]
+    urls = [("/", now), ("/colombia/", now), ("/ultima-hora/", now), ("/la-gran-colombia/", now), ("/la-gran-colombia/proyecto/", now), ("/ayudas-y-convocatorias/", now)] + [(f"/{slug}/", now) for slug in secciones_co]
     urls += [(u, now) for u in extra_urls]
     urls += [(f"/tema/{t}/", max(a["updated"] for a in arts)) for t, arts in by_tema.items()]
     urls += [(a["url"], a["updated"]) for a in articles] + [(p["url"], None) for p in pages]

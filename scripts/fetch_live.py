@@ -272,8 +272,98 @@ def fetch_comments(cfg):
         log("ERR comentarios:", e)
 
 
+# ───────────── «Ayudas, convocatorias y leyes»: avisos de entidades públicas ─────────────
+OFICIAL_MAX_DAYS = 45
+OFICIAL_MAX = 500
+
+
+def es_oficial(domain):
+    d = (domain or "").lower()
+    return d.endswith(".gov.co") or d == "gov.co" or d.endswith("sena.edu.co")
+
+
+def parse_oficial(raw, feed):
+    out = []
+    root = ET.fromstring(raw)
+    for n in [n for n in root.iter() if strip_ns(n.tag) in ("item", "entry")]:
+        title = link = date = src = srcurl = ""
+        for c in n:
+            tag = strip_ns(c.tag)
+            if tag == "title":
+                title = text(c)
+            elif tag == "link":
+                link = c.get("href") or text(c) or link
+            elif tag in ("pubDate", "published", "updated") and not date:
+                date = text(c)
+            elif tag == "source":
+                src, srcurl = text(c), c.get("url") or ""
+        title = clean_title(title)
+        if src and title.endswith(" - " + src):
+            title = title[: -(len(src) + 3)]
+        domain = urllib.parse.urlparse(srcurl).netloc.lower().removeprefix("www.")
+        if not title or not link or not es_oficial(domain):
+            continue
+        d = parse_date(date) or datetime.now(timezone.utc)
+        out.append({"title": title.strip(), "link": link.strip(), "source": (src or domain).strip(), "domain": domain,
+                    "date": d.isoformat(), "cat": feed.get("cat", "ayudas"), "region": feed.get("region", ""), "feed": feed["id"]})
+    return out
+
+
+def fetch_oficial(cfg):
+    path = os.path.join(DATA, "oficial_feeds.json")
+    if not os.path.exists(path):
+        return
+    feeds = json.load(open(path, encoding="utf-8"))["feeds"]
+    items, ok = [], 0
+    for f in feeds:
+        try:
+            got = parse_oficial(get(f["url"]), f)
+            items.extend(got[:40])
+            ok += 1
+            log(f"OK  {f['id']}: {len(got)}")
+        except Exception as e:
+            log(f"ERR {f['id']}: {e}")
+    prev = []
+    p = os.path.join(DATA, "oficial.json")
+    if os.path.exists(p):
+        try:
+            prev = json.load(open(p, encoding="utf-8")).get("items", [])
+        except Exception:
+            prev = []
+    if not prev and cfg.get("base_url"):
+        try:
+            prev = json.loads(get(cfg["base_url"].rstrip("/") + "/data/oficial.json", 15)).get("items", [])
+        except Exception as e:
+            log("Sin historial oficial:", e)
+    now = datetime.now(timezone.utc)
+    seen = {}
+    for it in items + prev:
+        k = norm_key(it["title"])
+        if k in seen:
+            # Si el mismo aviso viene de una región, se guarda la región
+            if it.get("region") and not seen[k].get("region"):
+                seen[k]["region"] = it["region"]
+            continue
+        d = parse_date(it["date"]) or now
+        if d > now + timedelta(minutes=10):
+            it["date"] = now.isoformat()
+            d = now
+        if now - d > timedelta(days=OFICIAL_MAX_DAYS):
+            continue
+        it["id"] = k
+        seen[k] = it
+    allitems = sorted(seen.values(), key=lambda x: x["date"], reverse=True)[:OFICIAL_MAX]
+    json.dump({"updated": now.isoformat(), "sources_ok": ok, "sources_total": len(feeds), "items": allitems},
+              open(p, "w", encoding="utf-8"), ensure_ascii=False, indent=0)
+    log(f"Avisos oficiales guardados: {len(allitems)} ({ok}/{len(feeds)} fuentes)")
+
+
 if __name__ == "__main__":
     cfg = json.load(open(os.path.join(ROOT, "config.json"), encoding="utf-8"))
     fetch_feeds(cfg)
+    try:  # los avisos oficiales nunca deben frenar la publicación del diario
+        fetch_oficial(cfg)
+    except Exception as e:
+        log("ERR avisos oficiales:", e)
     fetch_markets()
     fetch_comments(cfg)
