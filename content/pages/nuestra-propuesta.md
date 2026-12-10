@@ -48,7 +48,7 @@ Hay más en [¿Cómo se arregla?](/colombia/como-se-arregla/), y vamos añadiend
 
 ## Lo que no prometemos
 
-- No prometemos milagros ni fechas.
+- No prometemos milagros.
 - No prometemos que algo funcionará aquí solo porque funcionó en otro país. Por eso contamos también lo que salió mal.
 - No vamos a pedirte que odies a nadie. Aquí no hay izquierdas ni derechas: hay personas.
 
