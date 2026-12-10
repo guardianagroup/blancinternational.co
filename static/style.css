@@ -919,3 +919,8 @@ html[data-theme="dark"] .share-menu i[style*="#111"]{background:#f6f1e7 !importa
 .uh-badge{display:inline-block;margin:0 8px 6px 0;padding:4px 8px;border-radius:4px;background:#c8202f;color:#fff;font:800 11.5px/1 var(--sans);letter-spacing:.08em;text-transform:uppercase;vertical-align:middle}
 @media (prefers-reduced-motion:reduce){.br-tag i{animation:none}}
 @media (max-width:560px){.br-t{font-size:15px}.br-in{gap:10px}}
+
+/* Vídeo propio de la noticia: vertical, centrado y sin reproducirse solo */
+.art-video{margin:20px auto 6px;max-width:340px}
+.art-video video{display:block;width:100%;height:auto;aspect-ratio:9/16;max-height:72vh;border-radius:14px;background:#0a0f1e;box-shadow:0 10px 30px rgba(10,15,30,.18)}
+.art-video figcaption{text-align:center;font-size:14px;color:var(--muted);margin-top:8px}

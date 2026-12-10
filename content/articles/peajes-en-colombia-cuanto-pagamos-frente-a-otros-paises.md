@@ -10,6 +10,7 @@ date: 2026-12-10T17:55:00-05:00
 segunda: true
 dek: "Los peajes de las vías en concesión recogieron $5,75 billones en 2025, un 164 % más que en 2014. Ir en carro de Bogotá a Villavicencio cuesta $67.700 solo en peajes: más de un día de salario mínimo."
 description: "¿Cuánto se paga de peajes en Colombia y cómo estamos frente a otros países? Los peajes de la ANI recaudaron $5,75 billones en 2025, hay casetas a 4,8 km una de otra y España dejó sin peaje más de 1.100 km de autopistas. Datos, comparación y qué se puede hacer."
+video: {src: "/static/video/peajes-en-colombia-cuanto-pagamos-frente-a-otros-paises.mp4", poster: "/static/video/peajes-en-colombia-cuanto-pagamos-frente-a-otros-paises.jpg", caption: "La noticia en 24 segundos. Tócala para verla con sonido."}
 cover: {number: "$5,75 billones", unit: "recaudaron en 2025 los peajes de las vías en concesión (ANI)", tone: gold}
 facts:
   - {n: "$67.700", u: "en peajes", l: "de Bogotá a Villavicencio en carro, solo de ida: 3 peajes en 86 kilómetros (tarifas de 2026)"}

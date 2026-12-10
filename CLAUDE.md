@@ -171,6 +171,8 @@ Las noticias principales (la de portada y las primeras de cada sección) **siemp
 
 Cada artículo debe tener foto. Se añade en `data/photos.json` con el nombre exacto de un archivo de **Wikimedia Commons** con licencia libre (CC BY, CC BY-SA, CC0 o dominio público), un pie (`caption`) y un texto alternativo (`alt`). GitHub Actions la descarga, la recorta a 16:9 y pone autor y licencia en el pie. Nunca usar fotos de otros medios ni de agencias, ni retratos de personas reales: mejor lugares, edificios y objetos. Si no se puede consultar Wikimedia Commons para comprobar un archivo nuevo, usa uno que ya esté en `data/photos.json` y que encaje, o comprueba después del push, en el registro de GitHub Actions, que salga «Foto OK» y no «Foto ERROR». Si la foto no es del hecho, el pie dice «Foto de archivo» o «Imagen de referencia».
 
+**Vídeo en las noticias** (pedido del dueño, 10 dic. 2026): una noticia principal puede llevar un vídeo vertical propio de menos de 30 segundos (`video: {src, poster, caption}` en el artículo; archivos en `static/video/<slug>.mp4` y `.jpg`). Se hace con `/home/claude/tiktok/gen.py <nombre> blanc` (con la marca del diario, sin el sol del movimiento) y la música propia de `/home/claude/tiktok/musica.py`. Nunca vídeos de otros medios ni de agencias, nunca se reproduce solo y cada cifra lleva su fuente en pantalla. El vídeo no reemplaza a la foto.
+
 ## Diseño: «Blanc en movimiento» (rediseño del 10 de dic. de 2026)
 
 El diario y la página del movimiento comparten la misma mano (pedido del dueño): tinta `#0a0f1e`, dorado `#f2c230`, azul `#2b57c8` y `#0f2250`, y rojo `#c8202f`. El fondo sigue siendo blanco: «Blanc» es blanco.
