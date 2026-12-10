@@ -794,7 +794,7 @@ body{padding-bottom:calc(70px + var(--sab))}
 <div class="grain" aria-hidden="true"></div>
 <div class="progress" aria-hidden="true"><i id="prog"></i></div>
 
-<nav class="blanc-back" aria-label="Volver al diario"><a href="/">← Blanc International</a><a class="proj" href="/la-gran-colombia/proyecto/">Nuestro proyecto →</a></nav>
+<nav class="blanc-back" aria-label="Volver al diario"><a href="/">← Blanc International</a></nav>
 <header class="top" id="top">
   <a class="team-btn" href="#equipo" aria-label="Ver al equipo"><span class="faces"><img src="img-44c7b3a89a.jpg" alt="" width="240" height="240"><img src="img-7679220383.jpg" alt="" width="240" height="240"></span><span>Equipo</span></a>
   <a class="brand" href="#inicio" aria-label="La Gran Colombia, inicio"><svg viewBox="0 0 100 100" aria-hidden="true"><path d="M32 57 A18 18 0 0 1 68 57 Z" fill="#F2C230"/><g fill="#F2C230"><circle cx="27.1" cy="45.8" r="2.3"/><circle cx="35.7" cy="35.9" r="2.3"/><circle cx="50.0" cy="31.5" r="2.3"/><circle cx="64.3" cy="35.9" r="2.3"/><circle cx="72.9" cy="45.8" r="2.3"/></g><line x1="22" y1="62" x2="78" y2="62" stroke="#2B57C8" stroke-width="3" stroke-linecap="round"/><line x1="22" y1="69" x2="78" y2="69" stroke="#E2313F" stroke-width="3" stroke-linecap="round"/></svg><span>La Gran Colombia</span></a>
@@ -810,6 +810,7 @@ body{padding-bottom:calc(70px + var(--sab))}
       <svg class="ring logo" viewBox="0 0 100 100" aria-hidden="true"><path d="M32 57 A18 18 0 0 1 68 57 Z" fill="#F2C230"/><g fill="#F2C230"><circle cx="27.1" cy="45.8" r="2.3"/><circle cx="35.7" cy="35.9" r="2.3"/><circle cx="50.0" cy="31.5" r="2.3"/><circle cx="64.3" cy="35.9" r="2.3"/><circle cx="72.9" cy="45.8" r="2.3"/></g><line x1="22" y1="62" x2="78" y2="62" stroke="#2B57C8" stroke-width="3" stroke-linecap="round"/><line x1="22" y1="69" x2="78" y2="69" stroke="#E2313F" stroke-width="3" stroke-linecap="round"/></svg>
       <div class="wordmark">La Gran Colombia<b>Movimiento ciudadano por la Presidencia de la República, 2030</b></div>
     </div>
+    <a class="proj-big" href="/la-gran-colombia/proyecto/"><span class="t"><b>Nuestro proyecto</b><small>El plan completo, área por área, con sus cifras y sus fuentes</small></span><span class="ar" aria-hidden="true">→</span></a>
     <h1 aria-label="Llegó la hora de empezar de cero.">
       <span class="line"><span>Llegó la hora</span></span>
       <span class="line"><span>de empezar</span></span>
@@ -818,7 +819,7 @@ body{padding-bottom:calc(70px + var(--sab))}
     <p class="lede">Un país sin corrupción. Educación y salud dignas para todos. Una economía que premia a quien trabaja. No es un sueño: es lo que ya hacen los países que funcionan. Y no es de derecha ni de izquierda: es de Colombia.</p>
     <div class="hero-actions">
       <a class="cta" href="#firma">Quiero firmar</a>
-      <a class="cta ghost" href="/la-gran-colombia/proyecto/">Nuestro proyecto</a>
+      
       <button class="share-pg" type="button" data-share><svg viewBox="0 0 24 24" aria-hidden="true" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12M7 8l5-5 5 5M5 13v6a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-6"/></svg><span>Compartir La Gran Colombia</span></button>
     </div>
     <div class="ticker" aria-live="off">
@@ -2176,6 +2177,15 @@ onScroll();
 #pledgeBtn.nudge{animation:lgcnudge 1.1s ease-in-out 3}
 @keyframes lgcnudge{0%,100%{transform:scale(1)}50%{transform:scale(1.045);box-shadow:0 0 0 10px rgba(242,194,48,.38)}}
 @media (prefers-reduced-motion:reduce){#pledgeBtn.nudge{animation:none;outline:3px solid #f2c230;outline-offset:3px}}
+</style>
+<style>
+.proj-big{display:flex;align-items:center;justify-content:space-between;gap:16px;margin:26px 0 8px;padding:18px 22px;max-width:560px;border-radius:18px;background:#f2c230;color:#0a0f1e;text-decoration:none;box-shadow:0 12px 34px rgba(242,194,48,.28);transition:transform .2s,box-shadow .2s}
+.proj-big .t{display:flex;flex-direction:column;gap:4px;min-width:0}
+.proj-big b{font:800 23px/1.1 "Instrument Sans",system-ui,sans-serif;letter-spacing:-.2px}
+.proj-big small{font:500 14.5px/1.3 "Instrument Sans",system-ui,sans-serif;color:#2a3345}
+.proj-big .ar{flex:none;width:46px;height:46px;border-radius:50%;background:#0a0f1e;color:#f2c230;display:flex;align-items:center;justify-content:center;font:700 22px/1 system-ui,sans-serif}
+.proj-big:hover,.proj-big:focus-visible{transform:translateY(-2px);box-shadow:0 16px 40px rgba(242,194,48,.38)}
+@media (max-width:560px){.proj-big{padding:16px 18px}.proj-big b{font-size:21px}}
 </style>
 </body>
 </html>

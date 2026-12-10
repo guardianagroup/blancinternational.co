@@ -36,7 +36,9 @@
     <aside class="minuto">
       <h2>Minuto a minuto <span class="live-dot"></span></h2>
       <div class="signal"><span data-live-status>Señal activa · se actualiza sola</span></div>
-      {{ live_list(live, live_key, 6) }}
+      {# Lo nuevo entra arriba y lo anterior queda debajo, en fila (pedido del dueño, 10 dic. 2026): 40 titulares que se recorren dentro del recuadro #}
+      {{ live_list(live, live_key, 40) }}
+      <p class="live-hint">Lo nuevo entra arriba. Desliza dentro del recuadro para ver lo anterior, en orden.</p>
       <a class="live-more" href="/ultima-hora/">Ver cronología completa →</a>
     </aside>
   </div>

@@ -900,3 +900,9 @@ html[data-theme="dark"] .share-menu i[style*="#111"]{background:#f6f1e7 !importa
 /* Enlace del contador del saqueo: se lee sobre la franja oscura */
 .counter .note a{color:inherit;text-decoration:underline;text-underline-offset:3px;font-weight:700}
 .scene[data-scene="night"] .counter .note a,.scene[data-scene="night"].lit .counter .note a{color:#f2c230}
+
+/* Minuto a minuto de la portada: lo anterior queda en fila debajo y se recorre dentro del recuadro (dueño, 10 dic. 2026) */
+.minuto .live-list{max-height:430px;overflow-y:auto;overscroll-behavior:contain;scrollbar-width:thin;-webkit-mask-image:linear-gradient(#000 90%,transparent);mask-image:linear-gradient(#000 90%,transparent);padding-right:4px}
+.minuto .live-list.locked{overflow-y:auto}
+.live-hint{margin:8px 0 0;font-size:13px;color:var(--muted,#6b7280)}
+@media (min-width:981px){.home-top>.minuto .live-list{max-height:none;overflow-y:auto}}
