@@ -6,6 +6,7 @@ y el resto sigue. Solo se guarda titular, medio, hora y enlace (nunca el texto
 de la noticia ajena).
 """
 import json
+from concurrent.futures import ThreadPoolExecutor
 import os
 import re
 import unicodedata
@@ -153,9 +154,15 @@ def norm_key(title):
     return hashlib.sha1(t[:90].encode()).hexdigest()[:16]
 
 
+GENERALES = {"gn-co", "espectador", "semana", "eltiempo", "elpais", "bbc", "dw", "f24",
+             "cnn-es", "rfi-es", "euronews", "rtve-int", "europapress-int", "elmundo-int", "lavanguardia-int",
+             "elpais-america", "elpais-int", "clarin-mundo", "abc-int", "caracol", "blu", "elcolombiano",
+             "eluniversal", "elheraldo", "noticiascaracol", "infobae-co", "eltiempo-bogota", "verdadabierta"}
+
+
 def refine_section(it):
     """Las fuentes generales se reparten por sección según palabras clave."""
-    if it["feed"] in ("gn-co", "espectador", "semana", "eltiempo", "elpais", "bbc", "dw", "f24"):
+    if it["feed"] in GENERALES:
         low = " " + it["title"].lower() + " "
         for sec, kws in SECTION_KEYWORDS.items():
             if any(k in low for k in kws):
@@ -189,10 +196,17 @@ def fetch_feeds(cfg):
     feeds = json.load(open(os.path.join(DATA, "feeds.json"), encoding="utf-8"))["feeds"]
     items = []
     ok = 0
-    for f in feeds:
+    def una(f):
         try:
-            raw = get(f["url"])
-            got = parse_feed(raw, f)
+            return f, parse_feed(get(f["url"]), f), None
+        except Exception as e:
+            return f, None, e
+    with ThreadPoolExecutor(max_workers=12) as ex:   # en paralelo: con muchas fuentes, una a una tardaba demasiado
+        leidas = list(ex.map(una, feeds))
+    for f, got, err in leidas:
+        try:
+            if err is not None:
+                raise err
             if f["id"] == "usgs":
                 for i in got:
                     i["title"] = "Sismo " + i["title"].replace(" of ", " de ")

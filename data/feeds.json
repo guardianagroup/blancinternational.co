@@ -209,6 +209,203 @@
       "source": "El País",
       "section": "tecnologia",
       "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/tecnologia/portada"
+    },
+    {
+      "id": "cnn-es",
+      "source": "CNN en Español",
+      "url": "https://cnnespanol.cnn.com/feed/",
+      "section": "mundo"
+    },
+    {
+      "id": "rfi-es",
+      "source": "RFI",
+      "url": "https://www.rfi.fr/es/rss",
+      "section": "mundo"
+    },
+    {
+      "id": "onu",
+      "source": "Noticias ONU",
+      "url": "https://news.un.org/feed/subscribe/es/news/all/rss.xml",
+      "section": "mundo"
+    },
+    {
+      "id": "euronews",
+      "source": "Euronews",
+      "url": "https://es.euronews.com/rss?level=theme&name=news",
+      "section": "mundo"
+    },
+    {
+      "id": "rtve-int",
+      "source": "RTVE",
+      "url": "https://api2.rtve.es/rss/temas_internacional.xml",
+      "section": "mundo"
+    },
+    {
+      "id": "europapress-int",
+      "source": "Europa Press",
+      "url": "https://www.europapress.es/rss/rss.aspx?ch=00069",
+      "section": "mundo"
+    },
+    {
+      "id": "elmundo-int",
+      "source": "El Mundo",
+      "url": "https://e00-elmundo.uecdn.es/elmundo/rss/internacional.xml",
+      "section": "mundo"
+    },
+    {
+      "id": "lavanguardia-int",
+      "source": "La Vanguardia",
+      "url": "https://www.lavanguardia.com/rss/internacional.xml",
+      "section": "mundo"
+    },
+    {
+      "id": "elpais-america",
+      "source": "El País",
+      "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/america/portada",
+      "section": "mundo"
+    },
+    {
+      "id": "elpais-int",
+      "source": "El País",
+      "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/internacional/portada",
+      "section": "mundo"
+    },
+    {
+      "id": "clarin-mundo",
+      "source": "Clarín",
+      "url": "https://www.clarin.com/rss/mundo/",
+      "section": "mundo"
+    },
+    {
+      "id": "abc-int",
+      "source": "ABC",
+      "url": "https://www.abc.es/rss/2.0/internacional/",
+      "section": "mundo"
+    },
+    {
+      "id": "elpais-economia",
+      "source": "El País",
+      "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/economia/portada",
+      "section": "economia"
+    },
+    {
+      "id": "eltiempo-politica",
+      "source": "El Tiempo",
+      "url": "https://www.eltiempo.com/rss/politica.xml",
+      "section": "politica",
+      "country": "co"
+    },
+    {
+      "id": "eltiempo-justicia",
+      "source": "El Tiempo",
+      "url": "https://www.eltiempo.com/rss/justicia.xml",
+      "section": "colombia",
+      "country": "co"
+    },
+    {
+      "id": "eltiempo-economia",
+      "source": "El Tiempo",
+      "url": "https://www.eltiempo.com/rss/economia.xml",
+      "section": "economia",
+      "country": "co"
+    },
+    {
+      "id": "eltiempo-bogota",
+      "source": "El Tiempo",
+      "url": "https://www.eltiempo.com/rss/bogota.xml",
+      "section": "colombia",
+      "country": "co"
+    },
+    {
+      "id": "caracol",
+      "source": "Caracol Radio",
+      "url": "https://caracol.com.co/arc/outboundfeeds/rss/?outputType=xml",
+      "section": "colombia",
+      "country": "co"
+    },
+    {
+      "id": "blu",
+      "source": "Blu Radio",
+      "url": "https://www.bluradio.com/arc/outboundfeeds/rss/?outputType=xml",
+      "section": "colombia",
+      "country": "co"
+    },
+    {
+      "id": "noticiascaracol",
+      "source": "Noticias Caracol",
+      "url": "https://www.noticiascaracol.com/arc/outboundfeeds/rss/?outputType=xml",
+      "section": "colombia",
+      "country": "co"
+    },
+    {
+      "id": "elcolombiano",
+      "source": "El Colombiano",
+      "url": "https://www.elcolombiano.com/arc/outboundfeeds/rss/?outputType=xml",
+      "section": "colombia",
+      "country": "co"
+    },
+    {
+      "id": "eluniversal",
+      "source": "El Universal",
+      "url": "https://www.eluniversal.com.co/arc/outboundfeeds/rss/?outputType=xml",
+      "section": "colombia",
+      "country": "co"
+    },
+    {
+      "id": "elheraldo",
+      "source": "El Heraldo",
+      "url": "https://www.elheraldo.co/arc/outboundfeeds/rss/?outputType=xml",
+      "section": "colombia",
+      "country": "co"
+    },
+    {
+      "id": "infobae-co",
+      "source": "Infobae",
+      "url": "https://www.infobae.com/arc/outboundfeeds/rss/category/colombia/?outputType=xml",
+      "section": "colombia",
+      "country": "co"
+    },
+    {
+      "id": "espectador-politica",
+      "source": "El Espectador",
+      "url": "https://www.elespectador.com/arc/outboundfeeds/rss/category/politica/?outputType=xml",
+      "section": "politica",
+      "country": "co"
+    },
+    {
+      "id": "larepublica",
+      "source": "La República",
+      "url": "https://www.larepublica.co/rss/",
+      "section": "economia",
+      "country": "co"
+    },
+    {
+      "id": "portafolio",
+      "source": "Portafolio",
+      "url": "https://www.portafolio.co/rss/economia.xml",
+      "section": "economia",
+      "country": "co"
+    },
+    {
+      "id": "razonpublica",
+      "source": "Razón Pública",
+      "url": "https://razonpublica.com/feed/",
+      "section": "politica",
+      "country": "co"
+    },
+    {
+      "id": "verdadabierta",
+      "source": "Verdad Abierta",
+      "url": "https://verdadabierta.com/feed/",
+      "section": "colombia",
+      "country": "co"
+    },
+    {
+      "id": "cambio",
+      "source": "Cambio",
+      "url": "https://cambiocolombia.com/rss.xml",
+      "section": "politica",
+      "country": "co"
     }
   ]
 }

@@ -10,6 +10,7 @@ Usa las mismas reglas que scripts/fetch_live.py (fuera redes sociales, títulos 
 la misma clave por titular), así que solo cuenta como nuevo lo que de verdad saldría.
 """
 import json
+from concurrent.futures import ThreadPoolExecutor
 import os
 import subprocess
 import sys
@@ -21,8 +22,8 @@ import fetch_live as fl  # noqa: E402
 
 MINUTOS = float(os.environ.get("VIGIA_MINUTOS", "55"))   # cuánto dura un turno
 CADA = 120            # segundos entre dos vueltas por las fuentes
-ESPACIO = 300         # mínimo entre dos publicaciones pedidas (de día)
-ESPACIO_NOCHE = 900   # de 0:00 a 5:00 en Bogotá, como mucho una cada 15 minutos
+ESPACIO = 120         # mínimo entre dos publicaciones pedidas (de día): cada 2 minutos (pedido del dueño, 10 dic. 2026)
+ESPACIO_NOCHE = 300   # de 0:00 a 5:00 en Bogotá, como mucho una cada 5 minutos
 SIN_DATOS = 900       # si no se puede leer lo publicado, se pide publicar cada 15 minutos
 BOGOTA = timezone(timedelta(hours=-5))
 
@@ -41,12 +42,17 @@ def novedades(ids, desde, feeds):
     """Titulares de las fuentes que la web aún no tiene y que salieron después de su última actualización."""
     ahora = datetime.now(timezone.utc)
     nuevos, ok = [], 0
-    for f in feeds:
+    def una(f):
         try:
-            got = fl.parse_feed(fl.get(f["url"], 12), f)
-            ok += 1
+            return f, fl.parse_feed(fl.get(f["url"], 12), f)
         except Exception:
+            return f, None
+    with ThreadPoolExecutor(max_workers=12) as ex:
+        leidas = list(ex.map(una, feeds))
+    for f, got in leidas:
+        if got is None:
             continue
+        ok += 1
         for it in got[:15]:
             t = it.get("title", "")
             if f["id"] == "usgs":   # igual que fetch_live: «Sismo … de …»

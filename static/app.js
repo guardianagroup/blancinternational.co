@@ -68,7 +68,7 @@ function boot() {
       sinceLastVisit(items);
     }).catch(function () {});
   }
-  if (liveLists.length) { pollLive(); setInterval(pollLive, 90000); }
+  if (liveLists.length) { pollLive(); setInterval(pollLive, 60000); }
 
   /* ---------- Desde tu última visita ---------- */
   function sinceLastVisit(items) {
