@@ -6,7 +6,7 @@ also: [colombia]
 kicker: "Tu bolsillo"
 temas: [bolsillo, soluciones]
 seo_title: "Energía eólica en La Guajira: la línea Colectora y la factura de la luz"
-date: 2026-12-10T15:10:00-05:00
+date: 2026-12-10T14:36:00-05:00
 dek: "La línea Colectora debía sacar la energía de siete parques eólicos. Se aplazó a abril de 2027 y ninguno de esos parques funciona: los primeros llegarían en 2028 y 2029. Hicimos la cuenta: aunque esa energía saliera gratis, la factura no bajaría a la mitad."
 description: "Energía eólica en La Guajira: la línea Colectora (475 km) va en 90 % y se aplazó a abril de 2027; ningún parque eólico está listo. Qué dicen las comunidades wayuu, cuánto creció la energía solar y cuánto podría bajar de verdad la factura de la luz."
 cover: {number: "0", unit: "megavatios de energía eólica en operación registraba el operador del sistema eléctrico en julio de 2026", tone: blue}
