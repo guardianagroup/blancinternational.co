@@ -211,12 +211,6 @@
       "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/tecnologia/portada"
     },
     {
-      "id": "cnn-es",
-      "source": "CNN en Español",
-      "url": "https://cnnespanol.cnn.com/feed/",
-      "section": "mundo"
-    },
-    {
       "id": "rfi-es",
       "source": "RFI",
       "url": "https://www.rfi.fr/es/rss",
@@ -232,12 +226,6 @@
       "id": "euronews",
       "source": "Euronews",
       "url": "https://es.euronews.com/rss?level=theme&name=news",
-      "section": "mundo"
-    },
-    {
-      "id": "rtve-int",
-      "source": "RTVE",
-      "url": "https://api2.rtve.es/rss/temas_internacional.xml",
       "section": "mundo"
     },
     {
@@ -324,27 +312,6 @@
       "country": "co"
     },
     {
-      "id": "blu",
-      "source": "Blu Radio",
-      "url": "https://www.bluradio.com/arc/outboundfeeds/rss/?outputType=xml",
-      "section": "colombia",
-      "country": "co"
-    },
-    {
-      "id": "noticiascaracol",
-      "source": "Noticias Caracol",
-      "url": "https://www.noticiascaracol.com/arc/outboundfeeds/rss/?outputType=xml",
-      "section": "colombia",
-      "country": "co"
-    },
-    {
-      "id": "elcolombiano",
-      "source": "El Colombiano",
-      "url": "https://www.elcolombiano.com/arc/outboundfeeds/rss/?outputType=xml",
-      "section": "colombia",
-      "country": "co"
-    },
-    {
       "id": "eluniversal",
       "source": "El Universal",
       "url": "https://www.eluniversal.com.co/arc/outboundfeeds/rss/?outputType=xml",
@@ -363,13 +330,6 @@
       "source": "Infobae",
       "url": "https://www.infobae.com/arc/outboundfeeds/rss/category/colombia/?outputType=xml",
       "section": "colombia",
-      "country": "co"
-    },
-    {
-      "id": "espectador-politica",
-      "source": "El Espectador",
-      "url": "https://www.elespectador.com/arc/outboundfeeds/rss/category/politica/?outputType=xml",
-      "section": "politica",
       "country": "co"
     },
     {
@@ -398,13 +358,6 @@
       "source": "Verdad Abierta",
       "url": "https://verdadabierta.com/feed/",
       "section": "colombia",
-      "country": "co"
-    },
-    {
-      "id": "cambio",
-      "source": "Cambio",
-      "url": "https://cambiocolombia.com/rss.xml",
-      "section": "politica",
       "country": "co"
     }
   ]
