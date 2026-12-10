@@ -15,6 +15,8 @@ Diario digital en https://blancinternational.co. Todo se escribe en **español**
 
 **Quién paga el diario (pedido del dueño, 10 dic. 2026):** no hay publicidad ni patrocinadores; todo sale del bolsillo de quienes lo hacen. Se dice en el pie de todas las páginas y en `/quienes-somos/`. No añadir anuncios, contenido patrocinado ni enlaces pagados.
 
+**Quién hace el diario (dato del dueño, 10 dic. 2026):** la redacción son dos personas y herramientas de inteligencia artificial. Así lo dice `/quienes-somos/`. No escribir «nuestros periodistas» ni «nuestros reporteros», ni dar a entender que hay un equipo grande.
+
 **Compartir:** cada noticia y cada página llevan un solo botón «Compartir». En el teléfono abre la hoja de compartir del propio teléfono; en el computador abre un menú (WhatsApp, Telegram, correo, Facebook, X y copiar enlace). Tiene que ser fácil: no añadir más botones.
 
 **Seguridad:** no publicar en la web ni en este repositorio direcciones, NIT, teléfonos ni nombres del equipo. Única excepción, ordenada por el dueño el 10 de diciembre de 2026: los dos nombres que figuran en `/nuestra-propuesta/` (ver esa sección). En ningún otro sitio se publican nombres. En el pie solo va «© Blanc International · Contacto». El único correo del diario es **redaccion@blancinternational.co** (para derecho de respuesta, rectificaciones y denuncias); no usar ningún otro.
