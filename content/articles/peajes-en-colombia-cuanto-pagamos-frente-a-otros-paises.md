@@ -7,6 +7,7 @@ kicker: "Bolsillo"
 temas: [vias, bolsillo]
 seo_title: "Peajes en Colombia frente a otros países: cuánto pagamos"
 date: 2026-12-10T17:55:00-05:00
+updated: 2026-12-10T18:55:00-05:00
 segunda: true
 dek: "Los peajes de las vías en concesión recogieron $5,75 billones en 2025, un 164 % más que en 2014. Ir en carro de Bogotá a Villavicencio cuesta $67.700 solo en peajes: más de un día de salario mínimo."
 description: "¿Cuánto se paga de peajes en Colombia y cómo estamos frente a otros países? Los peajes de la ANI recaudaron $5,75 billones en 2025, hay casetas a 4,8 km una de otra y España dejó sin peaje más de 1.100 km de autopistas. Datos, comparación y qué se puede hacer."
@@ -44,10 +45,17 @@ sources:
   - {name: "La República — En 2022 ya se propuso una distancia de 150 kilómetros entre peajes", url: "https://www.larepublica.co/globoeconomia/mexico-uruguay-y-chile-tienen-las-tarifas-de-peajes-mas-costosas-de-america-latina-3468481"}
   - {name: "DANE — Índice de precios al consumidor (inflación)", url: "https://www.dane.gov.co/index.php/estadisticas-por-tema/precios-y-costos/indice-de-precios-al-consumidor-ipc"}
   - {name: "Reuters Institute — Colombia en el Digital News Report 2026 (53 millones de habitantes)", url: "https://reutersinstitute.politics.ox.ac.uk/es/digital-news-report/2026/colombia"}
+  - {name: "Valora Analitik — Coviandina (Corficolombiana) asumirá concesión de la vía al Llano a partir de noviembre (hasta 2054)", url: "https://www.valoraanalitik.com/coviandina-corficolombiana-asumira-concesion-de-la-via-al-llano-a-partir-de-noviembre/"}
+  - {name: "Ministerio de Transporte — proyecto de resolución: peajes Boquerón I, Boquerón II, Naranjal y Pipiral del contrato 005 de 2015", url: "https://www.redjurista.com/Compilaciones2018/tablas_ProyectosNormas/2025/07/18/pr_mt_0037aj_2025.pdf"}
+  - {name: "La República — Coviandina: las tarifas de peajes actuales no son las acordadas (enero de 2025)", url: "https://www.larepublica.co/empresas/ricardo-postarini-gerente-general-de-coviandina-aseguro-que-las-tarifas-de-peajes-actuales-no-son-las-acordadas-4034393"}
+  - {name: "La República — Proindesa (Grupo Aval): participación en seis concesiones viales", url: "https://www.larepublica.co/empresas/concesionarios-hemos-cumplido-pero-estamos-encontrando-dificultades-en-la-ani-4121619"}
+  - {name: "La República — El Cóndor, Conconcreto y Odinsa, los jugadores destacados de las 4G (abril de 2025)", url: "https://www.larepublica.co/empresas/el-condor-conconcreto-y-odinsa-los-jugadores-destacados-entre-las-concesiones-4g-4117644"}
+  - {name: "La República — Sacyr se quedó con tres concesiones viales en el país (junio de 2025)", url: "https://www.larepublica.co/concesiones"}
+  - {name: "Semana — la ANI debe $8,9 billones por sentencias y laudos, según Proindesa", url: "https://www.semana.com/opinion/articulo/el-mal-olor-de-la-agencia-nacional-de-infraestructura-ani/202647/"}
 reply: "La ANI dice que devolver una vía al Estado no implica por sí solo quitar sus peajes, y que cerca del 70 % de sus peajes ya tiene tarifas más bajas para los vecinos. El Ministerio de Transporte explica que la subida de cada año sigue la inflación y sirve para mantener y mejorar las carreteras. La ministra Elsa Noguera dijo en septiembre que no hay planes de aumentar las tarifas."
 simple:
   - "Los peajes de las vías en concesión recogieron $5,75 billones en 2025, y hay casetas a menos de 5 kilómetros una de otra."
-  - "Ir en carro de Bogotá a Villavicencio cuesta $67.700 solo en peajes, más de un día de salario mínimo."
+  - "Los cuatro peajes de la vía al Llano, $67.700 en total, los cobra Coviandina, del Grupo Aval, hasta 2054."
   - "España dejó sin peaje más de 1.100 kilómetros de autopistas cuando vencieron sus contratos; aquí, un proyecto de ley pide 150 kilómetros entre peajes."
 adivina:
   pregunta: "¿A cuántos kilómetros están los dos peajes más cercanos de Colombia?"
@@ -78,6 +86,17 @@ Cada vez que un carro frena en una caseta, paga un pedazo de la carretera. En Co
 - **22 casetas**, el 17 % de las que funcionan, se llevan el **26 %** de la plata: unos $1,5 billones. Muchas están alrededor de Bogotá.
 
 > [!dato] **Para dimensionarlo.** Los $5,75 billones de 2025 equivalen a unos **$108.000 por cada colombiano** (somos unos 53 millones). Alcanzarían para unas **36.000 viviendas de interés prioritario**, a su precio tope de 2026 ($157.581.450).
+
+## ¿De quién son los peajes?
+
+- En la vía al Llano, los cuatro puntos de cobro (**Boquerón I, Boquerón II, Naranjal y Pipiral**) son del contrato 005 de 2015 entre la ANI y **Coviandina**.
+- Coviandina es una filial de **Corficolombiana**, del **Grupo Aval**. Tiene a su cargo la vía al Llano **hasta 2054**, según lo pactado en 2015.
+- Con lo que se cobra se pagan la obra, el mantenimiento y la ganancia de la empresa, como dice cada contrato. En el caso de Coviandina, los peajes son **todos sus ingresos**, según su gerente.
+- El Grupo Aval participa en **seis concesiones viales** a través de su empresa Proindesa: Coviandina, Coviandes, Covipacífico, Covioriente, Covimar y Pisa.
+- En las autopistas 4G, las empresas con más proyectos son **El Cóndor, Conconcreto y Odinsa** (del Grupo Argos). También hay extranjeras: la española **Sacyr** se quedó con tres concesiones en 2025, tras vender las de Pamplona-Cúcuta, Mar 1 y Rumichaca-Pasto.
+- En los peajes del **Invías** no hay empresa dueña: la plata va al presupuesto del propio Invías.
+
+> [!respuesta] **Lo que dice la concesionaria.** Coviandina afirma que sus tarifas en Boquerón, Naranjal y Pipiral están por debajo de lo pactado en el contrato desde el primer día. Y el presidente de Proindesa dice que la ANI les debe a los concesionarios unos $8,9 billones por fallos y laudos.
 
 ## Lo que cuesta en el bolsillo
 
