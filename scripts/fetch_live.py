@@ -287,7 +287,7 @@ def _plano(t):
 OF_CATS = [
     ("empleo", re.compile(r"\bempleos?\b|\bvacantes?\b|concurso de meritos|\bcnsc\b|ofertas? labora|feria (de|del) empleo|hoja de vida|carrera administrativa|convocatoria laboral")),
     ("ayudas", re.compile(r"subsidi|\bayudas?\b|apoyos? (economic|financier)|\bbonos?\b|transferencias? (monetaria|economica)|renta ciudadana|renta joven|colombia mayor|devolucion del iva|compensacion del iva|beneficiari|damnificad|mejoramiento de vivienda|\bviviendas?\b|arriendo|\balivios?\b|auxilio|\bsisben\b|adultos? mayor|incentivo|kits? (escolar|alimentari)|alimentacion escolar")),
-    ("convocatorias", re.compile(r"convocatori|\bbecas?\b|\bcursos?\b|formacion|inscripci|estimulos?|\bpremios?\b|\bconcursos?\b|credito educativo|\bicetex\b|matricula|\bcupos\b|diplomado|capacitaci|estudi(ar|os) (en el|al) exterior|\bsena\b")),
+    ("convocatorias", re.compile(r"convocatori|\bbecas?\b|\bcursos?\b|formacion|inscripci|estimulos?|\bconcursos?\b|credito educativo|\bicetex\b|matricula|\bcupos\b|diplomado|capacitaci|estudi(ar|os) (en el|al) exterior|\bsena\b.*\b(curso|cursos|formacion|inscri|oferta|programas?|tecnic|tecnolog|virtual|gratis)")),
     ("leyes", re.compile(r"\bley(es)?\b|decreto|resolucion|proyecto de ley|sancion(o|a|ada)\b|\breforma\b|plenaria|\baprob(o|ada|ado|aron)\b|acto legislativo|\bcircular\b|ordenanza|reglament|normativ|\bnorma\b")),
 ]
 
