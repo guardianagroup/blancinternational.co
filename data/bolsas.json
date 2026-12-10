@@ -1,0 +1,23 @@
+{
+  "_nota": "Bolsas, materias primas y grandes empresas del mundo en la franja de arriba (pedido del dueño, 10 dic. 2026). Los precios llegan solos cada vez que se publica, como mucho cada 10 minutos, con al menos 15 minutos de retraso. Cada dato lleva a su página oficial para comprobarlo. «div» divide el precio (el café llega en centavos de dólar por libra).",
+  "datos": "Yahoo Finanzas",
+  "items": [
+    {"sym": "^GSPC", "k": "S&P 500", "dec": 0, "nota": "Índice de las 500 mayores empresas de Estados Unidos.", "fuente": "S&P Dow Jones Indices", "url": "https://www.spglobal.com/spdji/es/indices/equity/sp-500/"},
+    {"sym": "^IXIC", "k": "Nasdaq", "dec": 0, "nota": "Índice de la bolsa Nasdaq, la de las empresas de tecnología.", "fuente": "Nasdaq", "url": "https://www.nasdaq.com/market-activity/index/comp"},
+    {"sym": "^DJI", "k": "Dow Jones", "dec": 0, "nota": "Índice de 30 grandes empresas de Estados Unidos.", "fuente": "S&P Dow Jones Indices", "url": "https://www.spglobal.com/spdji/es/indices/equity/dow-jones-industrial-average/"},
+    {"sym": "^GDAXI", "k": "DAX (Alemania)", "dec": 0, "nota": "Índice de las 40 mayores empresas de Alemania.", "fuente": "Deutsche Börse", "url": "https://www.boerse-frankfurt.de/index/dax"},
+    {"sym": "^STOXX50E", "k": "Euro Stoxx 50", "dec": 0, "nota": "Índice de 50 grandes empresas de los países del euro.", "fuente": "STOXX", "url": "https://stoxx.com/index/sx5e/"},
+    {"sym": "^IBEX", "k": "IBEX 35 (España)", "dec": 0, "nota": "Índice de las 35 mayores empresas de la bolsa de España.", "fuente": "Bolsas y Mercados Españoles", "url": "https://www.bolsasymercados.es/bme-exchange/es/Indices/Ibex/Ficha/IBEX-35-ES0SI0000005"},
+    {"sym": "^FTSE", "k": "FTSE 100 (Reino Unido)", "dec": 0, "nota": "Índice de las 100 mayores empresas de la bolsa de Londres.", "fuente": "Bolsa de Londres", "url": "https://www.londonstockexchange.com/indices/ftse-100"},
+    {"sym": "^N225", "k": "Nikkei (Japón)", "dec": 0, "nota": "Índice de 225 grandes empresas de Japón.", "fuente": "Nikkei Inc.", "url": "https://indexes.nikkei.co.jp/en/nkave/index/profile?idx=nk225"},
+    {"sym": "BZ=F", "k": "Petróleo Brent", "pre": "US$", "suf": " el barril", "dec": 2, "nota": "Precio del barril de petróleo Brent, la referencia del petróleo que vende Colombia.", "fuente": "ICE Futures Europe", "url": "https://www.ice.com/products/219/Brent-Crude-Futures"},
+    {"sym": "KC=F", "k": "Café", "pre": "US$", "suf": " la libra", "div": 100, "dec": 2, "nota": "Precio del café arábigo en la bolsa de Nueva York, en dólares por libra.", "fuente": "ICE Futures U.S.", "url": "https://www.ice.com/products/15/Coffee-C-Futures"},
+    {"sym": "GC=F", "k": "Oro", "pre": "US$", "suf": " la onza", "dec": 0, "nota": "Precio de la onza de oro (unos 31 gramos).", "fuente": "CME Group", "url": "https://www.cmegroup.com/markets/metals/precious/gold.html"},
+    {"sym": "EC", "k": "Ecopetrol (Nueva York)", "pre": "US$", "dec": 2, "nota": "Acción de Ecopetrol en la bolsa de Nueva York.", "fuente": "Bolsa de Nueva York (NYSE)", "url": "https://www.nyse.com/quote/XNYS:EC"},
+    {"sym": "NVDA", "k": "Nvidia", "pre": "US$", "dec": 2, "nota": "Acción de Nvidia, la empresa de los chips de inteligencia artificial.", "fuente": "Nasdaq", "url": "https://www.nasdaq.com/market-activity/stocks/nvda"},
+    {"sym": "AAPL", "k": "Apple", "pre": "US$", "dec": 2, "nota": "Acción de Apple.", "fuente": "Nasdaq", "url": "https://www.nasdaq.com/market-activity/stocks/aapl"},
+    {"sym": "MSFT", "k": "Microsoft", "pre": "US$", "dec": 2, "nota": "Acción de Microsoft.", "fuente": "Nasdaq", "url": "https://www.nasdaq.com/market-activity/stocks/msft"},
+    {"sym": "GOOGL", "k": "Alphabet (Google)", "pre": "US$", "dec": 2, "nota": "Acción de Alphabet, la dueña de Google.", "fuente": "Nasdaq", "url": "https://www.nasdaq.com/market-activity/stocks/googl"},
+    {"sym": "AMZN", "k": "Amazon", "pre": "US$", "dec": 2, "nota": "Acción de Amazon.", "fuente": "Nasdaq", "url": "https://www.nasdaq.com/market-activity/stocks/amzn"}
+  ]
+}

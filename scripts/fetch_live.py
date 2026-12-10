@@ -251,7 +251,50 @@ def fetch_feeds(cfg):
     log(f"Titulares guardados: {len(allitems)} ({ok}/{len(feeds)} fuentes)")
 
 
-def fetch_markets():
+def fetch_world(old, base_url=""):
+    """Bolsas, materias primas y grandes empresas (data/bolsas.json). Como mucho cada 10 minutos:
+    si lo publicado es más nuevo, se reutiliza. Precios con al menos 15 minutos de retraso."""
+    now = datetime.now(timezone.utc)
+    try:
+        conf = json.load(open(os.path.join(DATA, "bolsas.json"), encoding="utf-8"))
+    except Exception as e:
+        log("ERR bolsas (configuración):", e)
+        return old
+    if not (old and old.get("updated")) and base_url:
+        try:
+            old = json.loads(get(base_url.rstrip("/") + "/data/markets.json", 15)).get("world") or old
+        except Exception:
+            pass
+    if old and old.get("updated"):
+        try:
+            if now - datetime.fromisoformat(old["updated"]) < timedelta(minutes=10):
+                return old
+        except Exception:
+            pass
+    syms = ",".join(i["sym"] for i in conf.get("items", []))
+    q = {}
+    for host in ("query1", "query2"):
+        try:
+            raw = get(f"https://{host}.finance.yahoo.com/v8/finance/spark?symbols={syms}&range=1d&interval=1d", 15)
+            j = json.loads(raw)
+            for sym, v in (j or {}).items():
+                closes = [c for c in (v.get("close") or []) if c is not None]
+                prev = v.get("chartPreviousClose") or v.get("previousClose")
+                if closes and prev:
+                    last = closes[-1]
+                    ts = (v.get("timestamp") or [None])[-1]
+                    q[sym] = {"p": round(last, 4), "prev": round(prev, 4), "ch": round((last - prev) / prev * 100, 2), "t": ts}
+            if q:
+                break
+        except Exception as e:
+            log(f"ERR bolsas ({host}):", e)
+    if not q:
+        return old
+    log(f"Bolsas: {len(q)} de {len(conf.get('items', []))}")
+    return {"updated": now.isoformat(), "source": conf.get("datos", ""), "q": q}
+
+
+def fetch_markets(base_url=""):
     out = {"updated": datetime.now(timezone.utc).isoformat()}
     try:
         raw = get("https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml")
@@ -286,6 +329,12 @@ def fetch_markets():
     for k in ("ecb", "trm"):
         if k not in out and k in old:
             out[k] = old[k]
+    try:
+        w = fetch_world(old.get("world"), base_url)
+        if w:
+            out["world"] = w
+    except Exception as e:
+        log("ERR bolsas:", e)
     json.dump(out, open(p, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 
 
@@ -445,5 +494,5 @@ if __name__ == "__main__":
         fetch_oficial(cfg)
     except Exception as e:
         log("ERR avisos oficiales:", e)
-    fetch_markets()
+    fetch_markets(cfg.get("base_url", ""))
     fetch_comments(cfg)

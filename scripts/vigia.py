@@ -23,7 +23,7 @@ import fetch_live as fl  # noqa: E402
 MINUTOS = float(os.environ.get("VIGIA_MINUTOS", "55"))   # cuánto dura un turno
 CADA = 120            # segundos entre dos vueltas por las fuentes
 ESPACIO = 120         # mínimo entre dos publicaciones pedidas (de día): cada 2 minutos (pedido del dueño, 10 dic. 2026)
-ESPACIO_NOCHE = 300   # de 0:00 a 5:00 en Bogotá, como mucho una cada 5 minutos
+ESPACIO_NOCHE = 120   # también de noche, cada 2 minutos: noticias las 24 horas (pedido del dueño, 10 dic. 2026)
 SIN_DATOS = 900       # si no se puede leer lo publicado, se pide publicar cada 15 minutos
 BOGOTA = timezone(timedelta(hours=-5))
 

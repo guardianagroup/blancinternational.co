@@ -45,14 +45,14 @@ Escribimos para que nos entienda **un niño de 10 años y una persona de 90**, s
 - Nada de abreviaturas en cifras: «$54.589 millones», no «$54.589 M»; «billones», no «B»; «31 veces», no «31×».
 - Titular directo con la cifra clave, redondeada si ayuda («$55 millones al mes», «2 de cada 10»).
 - Listas con viñetas para enumerar datos; tablas solo si se entienden de un vistazo.
-- Cada artículo lleva `simple`: 3 frases de «En pocas palabras» que resumen lo esencial.
+- Cada artículo lleva `simple`: 3 frases que resumen lo esencial. Salen justo debajo del titular como «Lo más importante» (pedido del dueño, 10 dic. 2026: quien no quiera leerla toda, lee lo más importante).
 - Traducir las cifras a cosas cotidianas: viviendas, salarios mínimos, pesos por colombiano.
 
 ## Interacción con el lector (obligatorio)
 
 Somos un diario de nueva generación: el lector participa.
 
-- Cada artículo lleva `adivina`: una pregunta de 4 opciones sobre el dato más sorprendente de la nota, con la respuesta correcta (`correcta`, contando desde 0) y una explicación con su fuente (`explica`). Sale arriba en el artículo.
+- Cada artículo lleva `adivina`: una pregunta de 4 opciones sobre el dato más sorprendente de la nota, con la respuesta correcta (`correcta`, contando desde 0) y una explicación con su fuente (`explica`). Sale al final del texto, como «¿Te quedó claro?» (desde el 10 dic. 2026: arriba va el resumen, que daría la respuesta).
 - La respuesta correcta debe estar verificada y aparecer en el cuerpo de la nota. Las opciones falsas deben ser creíbles, no absurdas.
 - Cerrar siempre con una pregunta concreta que invite a comentar.
 
@@ -109,6 +109,7 @@ Pedido del dueño (10 dic. 2026): la página del movimiento, con su diseño prop
 
 - **El reto se quitó el 10 dic. 2026, de momento** (pedido del dueño): ya no hay franja del reto en la portada y `/reto/` lleva a la portada. **No se ofrecen premios ni dinero**: ningún diario serio lo hace. Las preguntas `adivina` de cada noticia se quedan.
 - `data/indicadores.json`: inflación, tasa del Banco de la República, usura y salario mínimo que salen en la franja de arriba junto al dólar y al euro. Cada edición revisa si salió un dato nuevo y lo cambia ahí.
+- `data/bolsas.json`: bolsas, materias primas y grandes empresas del mundo en la misma franja (pedido del dueño, 10 dic. 2026: S&P 500, Nasdaq, Dow Jones, DAX, IBEX, Nikkei, Brent, café, oro, Ecopetrol, Nvidia, Apple…). Los precios llegan solos (`fetch_live.py`, como mucho cada 10 minutos, con al menos 15 minutos de retraso) y cada uno lleva a su página oficial. Si en 4 días no llega ningún dato, no se muestran. Con tantos datos, la franja pasa sola también en el computador y se para al poner el ratón encima.
 - **Cada dato de la franja lleva a su fuente oficial** (pedido del dueño, 10 dic. 2026): al tocarlo se abre la página donde se comprueba (DANE, Banco de la República, Superintendencia Financiera, el decreto, el Banco Central Europeo). Por eso cada dato de `indicadores.json` lleva `fuente` y `url`. Al cambiar un dato, cambiar también su `url`, y que sea la página oficial, no una noticia.
 
 ### Investigaciones pendientes (pedidas por el dueño, dic. 2026)
@@ -256,4 +257,4 @@ Cuerpo en Markdown. Usa subtítulos ##, tablas y cajas:
 2. Commit en español y `git push` a `main`. GitHub Actions publica en 1 o 2 minutos y regenera `sitemap.xml` y `news-sitemap.xml` (Google los lee solo).
 3. No tocar `config.json` (claves y ajustes de Supabase) ni el DNS del dominio.
 
-**Última hora al instante (pedido del dueño, 10 dic. 2026: «que seamos los primeros»).** El reloj de GitHub para `site.yml` casi nunca se cumple (corría 1 o 2 veces al día). Por eso existe el **vigía** (`.github/workflows/vigia.yml` y `scripts/vigia.py`): mira las fuentes de `data/feeds.json` cada 2 minutos y, en cuanto hay un titular que la web no tiene, pide publicar el diario (como mucho una vez cada 2 minutos, pedido del dueño del 10 dic. 2026; de 0:00 a 5:00, cada 5). Cada turno dura unos 55 minutos y deja pedido el siguiente. Para pararlo: `gh workflow disable vigia.yml`. El teléfono pide siempre las páginas frescas (`root/sw.js`) y el minuto a minuto se refresca solo cada minuto sin recargar. Las fuentes se leen en paralelo; si una deja de responder, sale «ERR» en el registro de «Publicar diario»: cambiarla o quitarla de `data/feeds.json`.
+**Última hora al instante (pedido del dueño, 10 dic. 2026: «que seamos los primeros»).** El reloj de GitHub para `site.yml` casi nunca se cumple (corría 1 o 2 veces al día). Por eso existe el **vigía** (`.github/workflows/vigia.yml` y `scripts/vigia.py`): mira las fuentes de `data/feeds.json` cada 2 minutos y, en cuanto hay un titular que la web no tiene, pide publicar el diario (como mucho una vez cada 2 minutos, las 24 horas: pedido del dueño del 10 dic. 2026). Cada turno dura unos 55 minutos y deja pedido el siguiente. Para pararlo: `gh workflow disable vigia.yml`. El teléfono pide siempre las páginas frescas (`root/sw.js`) y el minuto a minuto se refresca solo cada minuto sin recargar. Las fuentes se leen en paralelo; si una deja de responder, sale «ERR» en el registro de «Publicar diario»: cambiarla o quitarla de `data/feeds.json`.

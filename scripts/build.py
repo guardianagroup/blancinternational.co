@@ -73,6 +73,30 @@ def miles(n, dec=0):
     s = f"{n:,.{dec}f}"
     return s.replace(",", "X").replace(".", ",").replace("X", ".")
 
+def bolsas_franja(markets, now):
+    """Bolsas del mundo para la franja de arriba (pedido del dueño, 10 dic. 2026). Si los datos tienen
+    más de 4 días (fin de semana largo incluido) o no llegaron, no se muestran: mejor nada que un dato viejo."""
+    w = (markets or {}).get("world") or {}
+    q = w.get("q") or {}
+    try:
+        if not q or now - datetime.fromisoformat(w["updated"]) > timedelta(days=4):
+            return []
+    except Exception:
+        return []
+    out = []
+    for i in load_json("bolsas.json", {}).get("items", []):
+        d = q.get(i["sym"])
+        if not d:
+            continue
+        p = d["p"] / i.get("div", 1)
+        ch = d.get("ch", 0.0)
+        out.append({"k": i["k"], "v": (i.get("pre", "") + miles(p, i.get("dec", 0)) + i.get("suf", "")).strip(),
+                    "pct": miles(abs(ch), 2) + " %", "cls": "up" if ch > 0.004 else ("dn" if ch < -0.004 else "eq"),
+                    "flecha": "▲" if ch > 0.004 else ("▼" if ch < -0.004 else "="),
+                    "nota": i.get("nota", ""), "fuente": i.get("fuente", ""), "url": i.get("url", "")})
+    return out
+
+
 
 MD = markdown.Markdown(extensions=["extra", "sane_lists", "smarty"], extension_configs={"smarty": {"substitutions": {"left-double-quote": "«", "right-double-quote": "»"}}})
 
@@ -431,7 +455,7 @@ def main():
                   fonts_preload=fonts_preload, fonts_url=cfg.get("fonts_url", ""),
                   robots="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
                   arreglos=arreglos, arreglos_top=arreglos_top[:3], fix_recent=fix_recent[:6],
-                  indicadores=load_json("indicadores.json", {}).get("items", []),
+                  indicadores=load_json("indicadores.json", {}).get("items", []), bolsas=bolsas_franja(markets, now),
                   mercados_src=load_json("indicadores.json", {}).get("mercados", {}),
                   ed="co", nav_co=nav_co, nav_on="", breaking=breaking)
 

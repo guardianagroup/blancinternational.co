@@ -98,15 +98,17 @@
       {%- if src and src.url -%}<a class="tk" href="{{ src.url }}" target="_blank" rel="noopener" title="{{ src.nota }} Toca para comprobarlo. Fuente: {{ src.fuente }}."{% if dup %} tabindex="-1"{% endif %}><b>{{ k }}</b> {{ v }}</a>
       {%- else -%}<span class="tk"{% if src and src.nota %} title="{{ src.nota }}"{% endif %}><b>{{ k }}</b> {{ v }}</span>{%- endif -%}
       {%- endmacro -%}
+      {%- macro tkbolsa(b, dup) -%}<a class="tk tkb" href="{{ b.url }}" target="_blank" rel="noopener" title="{{ b.nota }} Con al menos 15 minutos de retraso. Toca para comprobarlo. Fuente: {{ b.fuente }}."{% if dup %} tabindex="-1"{% endif %}><b>{{ b.k }}</b> {{ b.v }} <i class="{{ b.cls }}"><span aria-hidden="true">{{ b.flecha }}</span><span class="sr">{{ 'sube' if b.cls == 'up' else ('baja' if b.cls == 'dn' else 'igual') }}</span> {{ b.pct }}</i></a>{%- endmacro -%}
       {%- macro tktrack(dup, ms, edi) -%}
       {% if markets.trm %}{{ tkitem('Dólar (TRM)', '$' ~ markets.trm.value|miles(2), ms.trm, dup) }}{% endif %}
       {% if markets.trm and markets.ecb and markets.ecb.rates.USD %}{{ tkitem('Euro', '$' ~ (markets.trm.value * markets.ecb.rates.USD)|miles(0), ms.euro, dup) }}{% endif %}
       {% for i in indicadores %}{{ tkitem(i.k, i.v, i, dup) }}{% endfor %}
       {% if markets.ecb and markets.ecb.rates.USD %}{{ tkitem('Euro/dólar', markets.ecb.rates.USD|miles(4), ms.eurusd, dup) }}{% endif %}
-      <span class="tk-note">Toca un dato para comprobarlo{% if edi != 'int' %} · <a href="/economia/"{% if dup %} tabindex="-1"{% endif %}>Economía →</a>{% endif %}</span>
+      {% if bolsas %}<span class="tk-sep">Bolsas del mundo</span>{% for b in bolsas %}{{ tkbolsa(b, dup) }}{% endfor %}{% endif %}
+      <span class="tk-note">Toca un dato para comprobarlo{% if bolsas %} · bolsas con 15 minutos de retraso{% endif %}{% if edi != 'int' %} · <a href="/economia/"{% if dup %} tabindex="-1"{% endif %}>Economía →</a>{% endif %}</span>
       {%- endmacro -%}
-      <div class="tk-track">{{ tktrack(false, mercados_src or {}, ed) }}</div>
-      <div class="tk-track dup" aria-hidden="true">{{ tktrack(true, mercados_src or {}, ed) }}</div>
+      <div class="tk-track" style="--tk-dur:{{ 38 + (bolsas|length) * 5 }}s">{{ tktrack(false, mercados_src or {}, ed) }}</div>
+      <div class="tk-track dup" aria-hidden="true" style="--tk-dur:{{ 38 + (bolsas|length) * 5 }}s">{{ tktrack(true, mercados_src or {}, ed) }}</div>
     </div>
   </div>
 </header>

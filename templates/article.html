@@ -17,22 +17,23 @@
   {% if a.dek %}<p class="dek">{{ a.dek }}</p>{% endif %}
   <div class="byline"><b>{{ a.author }}</b><span>{{ a.date|fecha_larga }}, {{ a.date|hora }}</span>{% if a.updated > a.date %}<span>Actualizado {{ a.updated|fecha_corta }}</span>{% endif %}<span>{{ a.read_min }} min de lectura</span>{% if a.sources %}<span class="verified">✓ {{ a.sources|length }} {{ 'fuente verificada' if a.sources|length == 1 else 'fuentes verificadas' }}</span>{% endif %}<a href="#comentarios">Comentar</a></div>
   {{ share(a.abs_url, a.title, top=True) }}
+  {# Resumen arriba (pedido del dueño, 10 dic. 2026): quien no quiera leerla toda lee lo más importante #}
+  {% if a.simple %}<section class="simple" aria-label="Lo más importante"><h2 class="simple-h"><span>Lo más importante</span><small>Si solo tienes 30 segundos</small></h2><ol>{% for t in a.simple %}<li>{{ t }}</li>{% endfor %}</ol></section>{% endif %}
   {% if a.photo %}<figure class="art-photo"><img src="{{ a.photo.src }}" srcset="{{ a.photo.srcset }}" sizes="(max-width: 820px) 100vw, 780px" width="1600" height="900" alt="{{ a.photo.alt }}" fetchpriority="high" decoding="async"><figcaption>{{ a.photo.caption }} <span class="credit">Foto: <a href="{{ a.photo.page }}" target="_blank" rel="noopener nofollow">{{ a.photo.author }}</a>, <a href="{{ a.photo.license_url }}" target="_blank" rel="noopener nofollow">{{ a.photo.license }}</a>, vía Wikimedia Commons (recortada).</span></figcaption></figure>{% endif %}
   {# Vídeo propio de la noticia (dueño, 10 dic. 2026): nunca de otros medios y nunca se reproduce solo #}
   {% if a.video %}<figure class="art-video" id="video" data-vid="{{ a.video.src }}" data-vid-name="{{ a.slug }}.mp4" data-vid-title="{{ a.seo_title or a.title }}"><video controls playsinline preload="none" poster="{{ a.video.poster }}" width="540" height="960"><source src="{{ a.video.src }}" type="video/mp4">Tu navegador no puede mostrar este vídeo.</video><figcaption>{{ a.video.caption or 'La noticia en menos de 30 segundos.' }}</figcaption><button class="vid-send" type="button" data-vid-send><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 3 10 14M21 3l-7 18-4-7-7-4 18-7Z"/></svg><span>Enviar el vídeo</span></button></figure>{% endif %}
-  {% if a.adivina %}{% set q = a.adivina %}<section class="quiz" data-quiz data-ok="{{ q.correcta }}" aria-label="Pon a prueba lo que sabes">
-    <h2 class="quiz-h">¿Adivinas? <span>Antes de leer, pon a prueba lo que sabes</span></h2>
+  {% if a.facts %}<div class="art-cover">{% for f in a.facts %}<div class="f"><div class="fn">{{ f.n }}</div>{% if f.u %}<div class="fu">{{ f.u }}</div>{% endif %}<div class="fl">{{ f.l }}</div></div>{% endfor %}</div>{% endif %}
+  {% block before_body %}{% endblock %}
+  <div class="body">{{ a.body|safe }}</div>
+  {% block after_body %}{% endblock %}
+  {% if a.adivina %}{% set q = a.adivina %}<section class="quiz" data-quiz data-ok="{{ q.correcta }}" aria-label="Pon a prueba lo que leíste">
+    <h2 class="quiz-h">¿Te quedó claro? <span>Pon a prueba lo que leíste y reta a un amigo</span></h2>
     <p class="quiz-q">{{ q.pregunta }}</p>
     <div class="quiz-opts">{% for o in q.opciones %}<button type="button" data-i="{{ loop.index0 }}">{{ o }}</button>{% endfor %}</div>
     <p class="quiz-res" data-res hidden></p>
     <p class="quiz-exp" data-exp hidden>{{ q.explica }}</p>
     <a class="quiz-share" data-qshare hidden href="https://wa.me/?text={{ ('¿Adivinas? ' ~ q.pregunta ~ ' ' ~ a.abs_url)|urlencode }}" target="_blank" rel="noopener">Reta a un amigo por WhatsApp</a>
   </section>{% endif %}
-  {% if a.simple %}<section class="simple" aria-label="En pocas palabras"><h2 class="simple-h"><span>En pocas palabras</span></h2><ol>{% for t in a.simple %}<li>{{ t }}</li>{% endfor %}</ol></section>{% endif %}
-  {% if a.facts %}<div class="art-cover">{% for f in a.facts %}<div class="f"><div class="fn">{{ f.n }}</div>{% if f.u %}<div class="fu">{{ f.u }}</div>{% endif %}<div class="fl">{{ f.l }}</div></div>{% endfor %}</div>{% endif %}
-  {% block before_body %}{% endblock %}
-  <div class="body">{{ a.body|safe }}</div>
-  {% block after_body %}{% endblock %}
   {% if a.glosario %}<section class="glos" aria-label="Palabras que conviene entender"><h2>Palabras que conviene entender</h2><dl>{% for g in a.glosario %}<div><dt>{{ g.t }}</dt><dd>{{ g.d }}</dd></div>{% endfor %}</dl></section>{% endif %}
   {% if a.reply %}<div class="reply-note"><b>Derecho de respuesta.</b> {{ a.reply }}</div>{% endif %}
   {% if a.temas_info %}<nav class="temas" aria-label="Más sobre estos temas"><span>Más sobre</span>{% for t in a.temas_info %}<a href="/tema/{{ t.slug }}/">{{ t.name }}</a>{% endfor %}</nav>{% endif %}

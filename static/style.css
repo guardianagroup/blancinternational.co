@@ -931,4 +931,32 @@ html[data-theme="dark"] .share-menu i[style*="#111"]{background:#f6f1e7 !importa
 .art-video .vid-send svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 .art-video .vid-send:disabled{opacity:.75;cursor:progress}
 html[data-theme="dark"] .art-video .vid-send{background:#f2c230;color:#0a0f1e}
+/* «Lo más importante» justo debajo del titular (10 dic. 2026) */
+.simple-h{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:4px 12px}
+.simple-h small{font-size:12px;font-weight:600;letter-spacing:.02em;text-transform:none;color:var(--muted)}
+.art .simple{margin:14px 0 22px}
+.art .body + .quiz,.art .quiz{margin-top:26px}
+/* Bolsas del mundo en la franja (pedido del dueño, 10 dic. 2026). Con tantos datos, la franja pasa sola
+   también en el computador (se para al poner el ratón encima, para poder tocar un dato). */
+.tk i{font-style:normal;font-weight:700;margin-left:3px}
+.tk i.up{color:#13804a}
+.tk i.dn{color:#c8202f}
+.tk i.eq{color:var(--muted)}
+html[data-theme="dark"] .tk i.up{color:#4fd08a}
+html[data-theme="dark"] .tk i.dn{color:#ff7a7a}
+.tk .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.tk-sep{flex:none;white-space:nowrap;font-size:11px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:#fff;background:#0f2250;border-radius:999px;padding:3px 9px}
+html[data-theme="dark"] .tk-sep{background:#f2c230;color:#0a0f1e}
+.tk-track,.tk-track.dup{animation-duration:var(--tk-dur,38s)}
+@media (min-width:641px){
+  .ticker-in{display:flex;flex-wrap:nowrap;justify-content:flex-start;gap:0;overflow:hidden;padding:0;height:34px;min-height:0;white-space:nowrap}
+  .tk-track,.tk-track.dup{display:flex;flex:none;align-items:center;gap:26px;padding:0 13px;animation:tk var(--tk-dur,38s) linear infinite}
+  .tk-track .tk-note{display:none}
+  .ticker-in:hover .tk-track,.ticker-in:focus-within .tk-track{animation-play-state:paused}
+}
+@media (prefers-reduced-motion:reduce){
+  .ticker-in{overflow-x:auto;scrollbar-width:none}
+  .tk-track{animation:none}
+  .tk-track.dup{display:none}
+}
 
