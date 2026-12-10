@@ -735,3 +735,16 @@ html.fx .rv.in{opacity:1;transform:none}
 .cnt{display:inline-block;text-align:left;font-variant-numeric:tabular-nums}
 .readbar{position:fixed;left:0;right:0;top:0;height:3px;z-index:90;pointer-events:none}
 .readbar i{display:block;width:100%;height:100%;transform-origin:0 50%;transform:scaleX(0);background:linear-gradient(90deg,#f2c230 0 50%,#2b57c8 50% 75%,#e2313f 75%)}
+
+
+/* ---------- Actualizar como en las mejores apps: aviso «Actualizado» y tirar hacia abajo ---------- */
+.fresh{position:fixed;left:50%;top:calc(12px + env(safe-area-inset-top,0px));z-index:120;display:inline-flex;align-items:center;gap:10px;padding:10px 18px 10px 12px;border-radius:999px;background:var(--ink);color:var(--paper);font-family:var(--sans);font-size:14.5px;font-weight:700;white-space:nowrap;box-shadow:0 10px 30px rgba(0,0,0,.28);pointer-events:none;opacity:0;transform:translate(-50%,-80px);transition:transform .45s var(--ease),opacity .3s}
+.fresh.on{opacity:1;transform:translate(-50%,0)}
+.fresh i{flex:none;width:22px;height:22px;border-radius:50%;background:#f2c230;display:flex;align-items:center;justify-content:center}
+.fresh i::before{content:"";width:9px;height:5px;margin-top:-2px;border-left:2.5px solid #0a0f1e;border-bottom:2.5px solid #0a0f1e;transform:rotate(-45deg)}
+.ptr{position:fixed;left:50%;top:calc(-60px + env(safe-area-inset-top,0px));z-index:119;width:46px;height:46px;margin-left:-23px;border-radius:50%;background:var(--card);box-shadow:0 6px 20px rgba(0,0,0,.25);display:flex;align-items:center;justify-content:center;pointer-events:none;opacity:0}
+.ptr svg{width:26px;height:26px}
+.ptr.spin svg{animation:ptrspin .7s linear infinite}
+@keyframes ptrspin{to{transform:rotate(360deg)}}
+@media (display-mode:standalone){html{overscroll-behavior-y:contain}}
+@media print{.fresh,.ptr{display:none}}

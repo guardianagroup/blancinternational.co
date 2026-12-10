@@ -7,6 +7,7 @@ kicker: "Congreso"
 temas: [congreso]
 seo_title: "Congresistas que llegan tarde o faltan: qué dice la ley y cuánto cuesta"
 date: 2026-12-10T10:44:00-05:00
+updated: 2026-12-10T12:40:00-05:00
 dek: "Un congresista liberal regañó a sus colegas por llegar hasta una hora tarde. La ley dice que quien falta sin excusa no cobra ese día. Solo encontramos un descuento aplicado, en 2015. Un día de sueldos de todo el Congreso vale $525 millones."
 description: "El representante José Octavio Cardona reclamó a sus colegas por llegar tarde a una sesión citada a las 8:00 a. m. Qué dice la ley sobre faltar al Congreso, quiénes faltan más, cuánto cuesta un día de sueldos ($525 millones) y cómo lo castigan en Europa."
 cover: {number: "$525 millones", unit: "cuesta un día de sueldos de los 286 congresistas", tone: red}
@@ -38,6 +39,7 @@ sources:
   - {name: "Asamblea Nacional de Francia — Reglamento", url: "https://www.assemblee-nationale.fr/connaissance/reglement.pdf"}
   - {name: "Public Sénat — Las sanciones por ausencia en la Asamblea francesa", url: "https://www.publicsenat.fr/actualites/politique/rugy-veut-appliquer-les-sanctions-financieres-aux-multirecidivistes-de-l-absence"}
   - {name: "La FM — La ley de ausentismo se hundió por falta de quórum (2016)", url: "https://www.lafm.com.co/politica/ley-de-ausentismo-se-hundio-en-el-congreso-por-falta-de-quorum"}
+  - {name: "Semana — Senadores ausentes del debate contra el ausentismo (2016)", url: "https://www.semana.com/nacion/articulo/ausentismo-en-el-congreso-hunde-proyecto-de-ley/477727"}
   - {name: "El Heraldo — El Congreso hunde la reducción de sus vacaciones (2021)", url: "https://www.elheraldo.co/politica/2021/12/16/congreso-hunde-reduccion-de-sus-vacaciones-873733/"}
   - {name: "El Universal — Así quedaron las mesas directivas del Senado y la Cámara", url: "https://www.eluniversal.com.co/politica/2026/07/21/asi-quedaron-las-mesas-directivas-en-el-senado-y-la-camara-para-el-2026-2027/"}
 reply: "No encontramos una respuesta del presidente del Senado, Honorio Henríquez (Centro Democrático), ni del presidente de la Cámara, Nicolás Barguil (Partido Conservador), al reclamo de José Octavio Cardona. Los congresistas suelen explicar que el receso lo dedican a trabajar en sus regiones. Las cifras de ausencias que citamos no separan las faltas con excusa de las faltas sin excusa. Si el Congreso o los congresistas nombrados quieren precisar algo, escríbanos a redaccion@blancinternational.co."
@@ -49,7 +51,7 @@ adivina:
   pregunta: "En 2016, el Senado iba a debatir una ley para castigar a los congresistas que faltan. ¿Por qué no se debatió?"
   opciones: ["Porque faltaron congresistas", "Porque el Gobierno la retiró", "Porque una corte la tumbó", "Porque ya existía otra igual"]
   correcta: 0
-  explica: "Porque faltaron congresistas: solo llegaron 5 de los 19 miembros de la Comisión Primera del Senado, según La FM (junio de 2016). La ley contra el ausentismo se hundió por ausentismo."
+  explica: "Porque faltaron congresistas. La Comisión Primera del Senado tenía 19 miembros: llegaron 5 según La FM y 9 según Semana (14 de junio de 2016). No hubo quórum, y la ley contra el ausentismo se hundió por ausentismo."
 glosario:
   - {t: "Quórum", d: "El número mínimo de congresistas que deben estar presentes para poder votar. Si no se completa, la sesión se cierra."}
   - {t: "Plenaria", d: "La reunión de todos los senadores o de todos los representantes, donde se votan las leyes."}
@@ -124,7 +126,7 @@ Eso en el papel. En la práctica:
 
 ## La ley contra las faltas se hundió… por faltas
 
-- **2016:** una ley contra el ausentismo no se pudo debatir. Solo llegaron 5 de los 19 congresistas de la comisión (La FM).
+- **2016:** una ley contra el ausentismo no se pudo debatir. De los 19 senadores de la comisión llegaron 5 según La FM y 9 según Semana. En los dos casos faltó más de la mitad y no hubo quórum.
 - **2021:** un proyecto para pagarles solo por sesión asistida se hundió sin debate.
 - **2021:** el recorte de las vacaciones se hundió por falta de quórum el último día (El Heraldo). Se aprobó después, en 2023.
 

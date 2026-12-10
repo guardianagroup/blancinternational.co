@@ -128,6 +128,7 @@ El diario y la página del movimiento comparten la misma mano (pedido del dueño
 - **Franjas de color** (`.scene` con `data-scene="gold|blue|night"`, en `templates/home.html`): el reto va en dorado, «¿Cómo se arregla?» en azul profundo y el contador del saqueo en azul noche. Van a todo el ancho y se encienden una sola vez, al llegar a ellas.
 - **Movimiento**: los bloques suben al aparecer, las cifras grandes cuentan hasta su valor y cada noticia lleva una barra de lectura con los colores de la bandera. Está al final de `static/app.js` y de `static/style.css`.
 - **Reglas**: sin librerías ni vídeos automáticos. Solo se anima lo que está más abajo de la pantalla; lo que ya se ve no se toca. Sin JavaScript, o si el lector pide menos movimiento, todo se ve completo y con su color. Las cifras terminan siempre en el texto exacto.
+- **Actualizar**: al recargar sale arriba un aviso corto, «Actualizado · hora». En la app instalada, tirar hacia abajo desde arriba recarga la página con un indicador propio (en el navegador se deja el gesto del navegador).
 - Antes de publicar un cambio de diseño, comprobar en móvil (320, 360 y 390 px), en tableta y en computador que no se corta nada, en modo día y en modo noche.
 
 ## Formato de artículo
