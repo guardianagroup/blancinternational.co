@@ -88,6 +88,7 @@
       </details>{% endif %}
     </div>
   </div>
+  {% if breaking and breaking.url != path and ((breaking.co and ed != 'int') or (breaking.int and ed == 'int')) %}<a class="breaking" href="{{ breaking.url }}" data-until="{{ breaking.until }}"><span class="wrap br-in"><b class="br-tag"><i aria-hidden="true"></i>Última hora</b><span class="br-t">{{ breaking.title }}</span><span class="br-go" aria-hidden="true">→</span></span></a>{% endif %}
   {# La edición Internacional no tiene menú ni secciones: todas sus noticias van mezcladas en /internacional/ #}
   {% if ed != 'int' %}<a class="lgcbar" href="/la-gran-colombia/" aria-label="Entrar en La Gran Colombia, el movimiento ciudadano">
     <span class="wrap lgc-in"><svg class="lgc-i" viewBox="0 0 100 100" aria-hidden="true"><path d="M32 57 A18 18 0 0 1 68 57 Z" fill="#F2C230"/><g fill="#F2C230"><circle cx="27.1" cy="45.8" r="2.6"/><circle cx="35.7" cy="35.9" r="2.6"/><circle cx="50" cy="31.5" r="2.6"/><circle cx="64.3" cy="35.9" r="2.6"/><circle cx="72.9" cy="45.8" r="2.6"/></g><line x1="22" y1="63" x2="78" y2="63" stroke="#6E93F0" stroke-width="4" stroke-linecap="round"/><line x1="22" y1="71" x2="78" y2="71" stroke="#E2313F" stroke-width="4" stroke-linecap="round"/></svg><span class="lgc-t"><b>La Gran Colombia</b><small>Movimiento ciudadano</small></span><span class="lgc-go">Entrar <i aria-hidden="true">→</i></span></span>

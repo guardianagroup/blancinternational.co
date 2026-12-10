@@ -15,7 +15,7 @@
     <article class="hero">
       <div class="hero-text{{ ' has-photo' if hero.photo }}">
         {% if hero.photo %}<img class="hero-bg" src="{{ hero.photo.src }}" srcset="{{ hero.photo.srcset }}" sizes="(max-width: 980px) 100vw, 700px" width="1024" height="576" alt="" fetchpriority="high" decoding="async">{% endif %}
-        <span class="kicker hero-kicker">{{ hero.kicker or 'En foco' }}</span>
+        {% if hero.uh_until %}<span class="uh-badge" data-until="{{ hero.uh_until }}">Última hora</span>{% endif %}<span class="kicker hero-kicker">{{ hero.kicker or 'En foco' }}</span>
         <h2 class="hero-title"><a href="{{ hero.url }}">{{ hero.title }}</a></h2>
         <p class="dek">{{ hero.dek }}</p>
         <span class="meta">Redacción Blanc · {{ hero.date|fecha_corta }} · Datos verificados con {{ hero.sources|length }} fuentes</span>

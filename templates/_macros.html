@@ -9,7 +9,7 @@
 {% macro card(a, big=False, show_cover=True) -%}
 <article class="card{{ ' big' if big }}">
   {% if show_cover %}{{ cover(a) }}{% endif %}
-  <span class="kicker">{{ a.kicker or 'Blanc' }}</span>
+  {% if a.uh_until %}<span class="uh-badge" data-until="{{ a.uh_until }}">Última hora</span>{% endif %}<span class="kicker">{{ a.kicker or 'Blanc' }}</span>
   <h3><a href="{{ a.url }}">{{ a.title }}</a></h3>
   {% if a.dek %}<p>{{ a.dek }}</p>{% endif %}
   <span class="meta">{{ a.date|fecha_corta }} · {{ a.read_min }} min</span>

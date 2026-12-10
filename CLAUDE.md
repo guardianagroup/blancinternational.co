@@ -226,6 +226,8 @@ Cuerpo en Markdown. Usa subtítulos ##, tablas y cajas:
 > [!arreglo] **¿Cómo se arregla?** Lo que funcionó en otro lugar, con fuente, y enlace a /colombia/como-se-arregla/
 ```
 
+**Última hora** (pedido del dueño, 10 dic. 2026: «cuando haya noticias importantes, dale más importancia»): `ultima_hora: true` en una noticia pone una franja roja «Última hora» bajo la cabecera de todas las páginas de su edición y una etiqueta roja en la noticia, durante 12 horas desde su `date` (o hasta `ultima_hora_hasta`; `ultima_hora_texto` cambia el texto de la franja). Solo una a la vez: manda la más nueva. Úsala solo para lo de verdad importante que acaba de pasar (un atentado, una decisión del Gobierno o de la justicia que afecta a todos, un desastre), nunca para dar empujón a una nota vieja. Sin signos de exclamación ni palabras alarmistas.
+
 `featured: true` pone el artículo como noticia principal de portada (solo uno a la vez). Al poner una apertura nueva, la anterior **no desaparece**: a esa le quitas `featured` y le pones `segunda: true`, y así se ve justo debajo, como en los diarios. Solo puede haber una `segunda`: quítasela a la que la tuviera antes.
 
 ## Datos de referencia verificados (actualizar si cambian)

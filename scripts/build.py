@@ -412,6 +412,18 @@ def main():
             if fam and sty and url and latin and sty.group(1) == "normal" and fam.group(1) in ("Inter", "Newsreader", "Playfair Display"):
                 if url.group(1) not in fonts_preload:
                     fonts_preload.append(url.group(1))
+    # Última hora (pedido del dueño, 10 dic. 2026): la noticia con `ultima_hora: true` sale en una franja roja
+    # arriba de todas las páginas de su edición durante 12 horas (o hasta `ultima_hora_hasta`). Solo una a la vez.
+    breaking = None
+    for _a in sorted(articles, key=lambda x: x["date"], reverse=True):
+        if not _a.get("ultima_hora"):
+            continue
+        _hasta = to_dt(_a["ultima_hora_hasta"]) if _a.get("ultima_hora_hasta") else _a["date"] + timedelta(hours=12)
+        if _a["date"] <= now <= _hasta:
+            _a["uh_until"] = _hasta.isoformat()
+            breaking = {"title": _a.get("ultima_hora_texto") or _a["title"], "url": _a["url"], "until": _a["uh_until"],
+                        "co": bool(_a.get("ed_co")), "int": bool(_a.get("ed_int"))}
+        break
     common = dict(cfg=cfg, sections=cfg["sections"], base=BASE, now=now, today=fecha_larga(now),
                   today_dow=fecha_movil(now)[0], today_short=fecha_movil(now)[1],
                   markets=markets, public_cfg=public_cfg, live_updated=live.get("updated"),
@@ -421,7 +433,7 @@ def main():
                   arreglos=arreglos, arreglos_top=arreglos_top[:3], fix_recent=fix_recent[:6],
                   indicadores=load_json("indicadores.json", {}).get("items", []),
                   mercados_src=load_json("indicadores.json", {}).get("mercados", {}),
-                  ed="co", nav_co=nav_co, nav_on="")
+                  ed="co", nav_co=nav_co, nav_on="", breaking=breaking)
 
     def by_section(slug):
         return [a for a in articles if slug in a["sections_all"]]

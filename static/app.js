@@ -678,3 +678,12 @@ document.addEventListener("keydown", function (e) {
   if(more) more.addEventListener('click',function(){ limit+=PAGE; apply(); });
   apply();
 })();
+
+/* Última hora: si la página quedó guardada y ya pasó su hora, la franja y la etiqueta se quitan solas */
+(function () {
+  var now = Date.now();
+  Array.prototype.forEach.call(document.querySelectorAll(".breaking[data-until], .uh-badge[data-until]"), function (el) {
+    var t = Date.parse(el.getAttribute("data-until"));
+    if (t && now > t) el.parentNode.removeChild(el);
+  });
+})();
