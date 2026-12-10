@@ -59,6 +59,11 @@ Hacer una por edición, con datos verificados y su ficha de «¿Cómo se arregla
 4. **Energía**: cuánto se paga de luz en la Costa y en el resto del país, subsidios y qué hacen los países con mucho sol.
 5. **Los grandes saqueos de los últimos 30 o 40 años**: ampliar `data/casos.json` con su estado judicial real y qué se habría hecho con esa plata.
 6. **Cárceles y casa por cárcel**: quién la recibe y por qué, con cifras. Presunción de inocencia siempre: de ninguna persona se dice que es culpable sin condena en firme.
+7. **Las cuentas del país, a la vista**: cuánta plata entra, cuánta se gasta, cuánto se debe y a quién, explicado con 100 pesos. Qué países publican sus cuentas en tiempo real.
+8. **Salud**: qué cubre hoy el sistema, cuánto paga la gente de su bolsillo y cómo lo resuelven países de ingreso parecido.
+9. **Educación cara**: cuánto cuesta estudiar (colegio y universidad) frente al ingreso de una familia, y modelos que la abarataron.
+10. **La factura de la luz**: por qué es tan cara en la Costa, cuánto bajaría con energía solar y eólica (La Guajira) y qué países lograron bajar la cuenta. No prometer porcentajes: publicar solo lo que esté medido.
+11. **Gasolina y vecinos**: precios, subsidios y qué tan viable es comprar combustible a países vecinos, con lo que digan Ecopetrol, el Ministerio de Minas y los expertos.
 
 ## Google y buscadores (crecimiento orgánico)
 
