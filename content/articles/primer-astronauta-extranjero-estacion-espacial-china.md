@@ -4,6 +4,7 @@ slug: primer-astronauta-extranjero-estacion-espacial-china
 section: ciencia
 also: [tecnologia, curiosidades]
 kicker: "Espacio"
+temas: [espacio]
 seo_title: "Estación espacial china: vuelve el primer astronauta extranjero"
 date: 2026-12-01T07:50:00-05:00
 dek: "La nave Shenzhou-23 aterrizó en el desierto de Gobi con Muhammad Zeeshan Ali, de Pakistán, y dos astronautas chinos que pasaron 189 días arriba. Una de ellos es la primera persona de Hong Kong en ir al espacio."

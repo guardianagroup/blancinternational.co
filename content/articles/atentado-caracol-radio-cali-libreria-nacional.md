@@ -4,7 +4,7 @@ slug: atentado-caracol-radio-cali-libreria-nacional
 section: colombia
 also: [politica]
 kicker: "Ataque en Cali"
-temas: [prensa, justicia]
+temas: [prensa, justicia, seguridad]
 seo_title: "Atentado contra Caracol Radio en Cali: lo que se sabe"
 date: 2026-12-02T07:20:00-05:00
 dek: "El artefacto, al parecer una granada, dañó la Librería Nacional que funciona en el mismo edificio. No hubo heridos. La sede de RCN en Cali ya había sido atacada al menos cuatro veces desde noviembre de 2025."

@@ -6,7 +6,6 @@ also: [colombia, politica]
 kicker: "Impuestos"
 temas: [presupuesto, congreso]
 seo_title: "Ley de Rescate aprobada en primer debate: qué se cayó y qué quedó"
-segunda: true
 date: 2026-12-04T07:15:00-05:00
 dek: "A las 4:22 de la mañana, las comisiones de economía aprobaron la ley. Se hundieron los impuestos a las remesas y a los CDT, y el alza a los licores. Quedaron la cerveza a $40 por grado de alcohol, 40 % de renta para las grandes empresas y poderes al presidente para recortar el Estado."
 description: "Qué se aprobó y qué se cayó de la Ley de Rescate en el primer debate del 4 de diciembre de 2026: sin impuesto de 3 % a las remesas ni a los CDT, con $40 por grado a la cerveza, sobretasa de renta a grandes empresas, renta desde unos $5,5 millones al mes y facultades para fusionar entidades."

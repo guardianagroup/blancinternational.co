@@ -68,6 +68,21 @@
     </div>
   </section>
 
+
+  {% if arreglos_top %}
+  <section class="fixband" aria-label="¿Cómo se arregla?">
+    <div class="fixband-head">
+      <span class="kicker">Nuevo · ¿Cómo se arregla?</span>
+      <h2>La Colombia de tus hijos: ya sabemos qué falla, esto es lo que funcionó en otros países</h2>
+      <p>{{ arreglos['items']|length }} cambios con resultados medidos, con sus límites y con sus fuentes. Lee, compara y apoya los que quieres para Colombia.</p>
+    </div>
+    <div class="fixband-grid">
+      {% for it in arreglos_top %}<a class="fixcard" href="/colombia/como-se-arregla/#{{ it.id }}"><span class="n">{{ it.cifra.n }}</span><span class="l">{{ it.cifra.l }}</span><b>{{ it.titulo }}</b><span class="go">Ver cómo se arregla →</span></a>{% endfor %}
+    </div>
+    <a class="btn" href="/colombia/como-se-arregla/">Ver los {{ arreglos['items']|length }} cambios y apoyar los tuyos →</a>
+  </section>
+  {% endif %}
+
   {% if sabias['items'] %}
   <div class="sec-head"><h2 class="h-sec">¿Sabías que…?</h2><a class="more" href="/colombia/sabias-que/">Todos los datos →</a></div>
   <div class="sabias">{% for s in sabias['items'][:3] %}{{ sabia(s, base) }}{% endfor %}</div>

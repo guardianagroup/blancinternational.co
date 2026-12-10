@@ -1,0 +1,213 @@
+{
+  "_nota": "«¿Cómo se arregla?» (/colombia/como-se-arregla/). Cada ficha: un problema de Colombia con su cifra y fuente, uno o dos lugares donde algo funcionó con resultados medidos, lo que Colombia ya tiene, los límites del modelo (obligatorio: nada de propaganda) y el cambio que el lector puede apoyar. El `id` no se cambia nunca: los votos van atados a él.",
+  "portada": ["contratos-a-la-vista", "leer-a-tiempo", "sueldo-del-congreso"],
+  "categorias": [
+    {"id": "plata", "name": "Plata pública"},
+    {"id": "educacion", "name": "Educación"},
+    {"id": "social", "name": "Hambre y desigualdad"},
+    {"id": "seguridad", "name": "Seguridad"},
+    {"id": "justicia", "name": "Justicia"},
+    {"id": "politica", "name": "Política"}
+  ],
+  "items": [
+    {
+      "id": "contratos-a-la-vista",
+      "cat": "plata",
+      "titulo": "Contratos públicos a la vista de todos",
+      "cifra": {"n": "64 de cada 100", "l": "contratos públicos se entregan sin concurso (FMI, datos de 2020 a 2024)"},
+      "problema": "De cada 100 contratos públicos, 64 se dan por contratación directa: la entidad escoge a quién contratar, sin concurso. Además, el sistema oficial de contratos (SECOP) solo muestra entre el 38 % y el 44 % de las compras del Estado, según el FMI. Después del terremoto, el 82 % de los contratos de emergencia fue directo, y casi todos eran de alcaldías y gobernaciones (Transparencia por Colombia).",
+      "modelos": [
+        {"lugar": "Eslovaquia", "que": "Desde 2011, un contrato público no vale hasta que se publica en internet. Si no se publica en tres meses, es como si nunca hubiera existido.", "resultado": "Las licitaciones con un solo competidor bajaron de más de la mitad a menos de un tercio. Los competidores por contrato pasaron de 1,6 a 3,7 entre 2010 y 2014."},
+        {"lugar": "Ucrania", "que": "Todas las compras públicas pasan por una plataforma abierta, llamada ProZorro, que cualquier persona puede revisar.", "resultado": "Un estudio independiente encontró precios entre 3,5 % y 5,8 % más bajos."}
+      ],
+      "colombia": "Colombia ya tiene SECOP II y pliegos tipo para las obras. Pero un contrato vale aunque no esté publicado, y muchas entidades tienen reglas especiales que las dejan por fuera.",
+      "ojo": "Publicar no basta si nadie castiga. En Eslovaquia, casi 1 de cada 5 contratos revisados no se publicó completo. Y Transparencia Internacional advierte que la plataforma de Ucrania no evita por sí sola la corrupción.",
+      "cambio": "Que ningún contrato público valga hasta que esté publicado completo en internet.",
+      "fuentes": [
+        ["FMI, evaluación de la inversión pública en Colombia (2025)", "https://infrastructuregovern.imf.org/content/dam/PIMA/Countries/Colombia/Documents/ColombiaPIMATAR.pdf"],
+        ["Transparencia por Colombia, contratos del terremoto", "https://transparenciacolombia.org.co/se-necesitan-mas-garantias-de-transparencia-en-la-reconstruccion/"],
+        ["CMS Law, la ley eslovaca de 2011", "https://cms.law/en/svk/legal-updates/slovakia-new-transparency-for-state-contracts"],
+        ["Open Society, resultados en Eslovaquia", "https://www.opensocietyfoundations.org/voices/once-riddled-corruption-slovakia-sets-new-standard-transparency"],
+        ["GovLab, estudio de caso de Eslovaquia", "https://odimpact.org/files/case-study-slovakia.pdf"],
+        ["Center for Global Development, impacto de ProZorro", "https://www.cgdev.org/sites/default/files/examining-impact-e-procurement-ukraine.pdf"],
+        ["Transparencia Internacional Ucrania", "https://ti-ukraine.org/en/blogs/they-have-not-stolen-everything-what-public-procurement-in-ukraine-is-really-like/"]
+      ]
+    },
+    {
+      "id": "estudiar-antes-de-construir",
+      "cat": "plata",
+      "titulo": "Estudiar la obra antes de poner el primer ladrillo",
+      "cifra": {"n": "$77,8 billones", "l": "en obras con alertas de la Contraloría entre 2022 y 2026"},
+      "problema": "La Contraloría tiene unas 3.015 alertas sobre obras que suman más de $77,8 billones. Una alerta no es plata perdida: es una señal de riesgo. El contralor habló de más de 1.050 obras sin terminar. Y el FMI dice que en Colombia nadie les hace seguimiento a los atrasos y a los sobrecostos de los proyectos.",
+      "modelos": [
+        {"lugar": "Corea del Sur", "que": "Desde 1999, toda obra grande pasa un examen antes de recibir plata. Lo hace un instituto independiente, no el ministerio que quiere la obra.", "resultado": "Antes del examen se aprobaban 32 de cada 33 proyectos. Entre 1999 y 2017 solo pasó el 63 %. El instituto calcula que así se evitó gastar unos 101.000 millones de dólares."},
+        {"lugar": "Chile", "que": "Ningún proyecto recibe plata sin el visto bueno de un ministerio distinto al que lo propone.", "resultado": "Entre 2003 y 2006, solo entre el 52 % y el 59 % de los proyectos consiguió ese visto bueno cada año."}
+      ],
+      "colombia": "El DNP tiene un banco de proyectos y la Contraloría lleva un registro de obras sin terminar. Pero cada ministerio escoge sus obras por su cuenta y no hay un examen independiente obligatorio, según el FMI.",
+      "ojo": "En Corea, los gobiernos se saltan el examen cada vez más: en enero de 2019 eximieron 23 proyectos de una sola vez. En Chile, el 42 % de la inversión pública de 2010 a 2021 no pasó por el examen. El ahorro coreano lo calcula el mismo instituto que hace los estudios.",
+      "cambio": "Que ninguna obra grande reciba plata sin un estudio independiente que diga si vale la pena.",
+      "fuentes": [
+        ["Portafolio, alertas de la Contraloría por $77,8 billones", "https://www.portafolio.co/economia/infraestructura/contraloria-advierte-riesgos-en-obras-de-infraestructura-por-mas-de-77-8-billones-entre-los-anos-2022-y-507410"],
+        ["Blu Radio, obras inconclusas", "https://www.bluradio.com/economia/contraloria-alerta-por-77-billones-en-riesgo-y-1-800-obras-inconclusas-en-colombia-rg10"],
+        ["FMI, evaluación de la inversión pública en Colombia (2025)", "https://infrastructuregovern.imf.org/content/dam/PIMA/Countries/Colombia/Documents/ColombiaPIMATAR.pdf"],
+        ["Banco Mundial, el examen previo de Corea", "https://cfrr.worldbank.org/sites/default/files/2024-06/11_30_2_Sung-Jin.pdf"],
+        ["Global Infrastructure Hub, resultados en Corea", "https://www.gihub.org/articles/project-preparation-in-the-republic-of-korea/"],
+        ["Dirección de Presupuestos de Chile, evaluación del sistema", "https://www.dipres.gob.cl/597/articles-139620_r_ejecutivo_institucional.pdf"],
+        ["Comisión de Evaluación y Productividad de Chile (2025)", "https://cnep.cl/wp-content/uploads/2025/11/Recomendaciones_sistema_evaluacion.pdf"],
+        ["The Korea Times, proyectos eximidos en 2019", "https://www.koreatimes.co.kr/economy/20190129/govt-unveils-w24-tril-projects-for-regional-economies"]
+      ],
+      "nota_blanc": ["Las obras con alertas por $77,8 billones", "/colombia/obras-inconclusas-contraloria-77-billones/"]
+    },
+    {
+      "id": "leer-a-tiempo",
+      "cat": "educacion",
+      "titulo": "Que todos los niños lean bien al terminar segundo grado",
+      "cifra": {"n": "7 de cada 10", "l": "estudiantes de 15 años no alcanzan el nivel mínimo en matemáticas (PISA 2025, OCDE)"},
+      "problema": "En las pruebas PISA de 2025, el 71 % de los estudiantes colombianos no llegó al nivel mínimo en matemáticas. En los países de la OCDE es el 35 %. Y según el Banco Mundial, 6 de cada 10 niños colombianos de 10 años no entienden un texto sencillo.",
+      "modelos": [
+        {"lugar": "Sobral (Brasil)", "que": "Una ciudad pobre de 200.000 habitantes se puso una sola meta: que todos los niños lean al terminar segundo grado. Evaluó a todos con frecuencia, preparó a los maestros y escogió a los rectores por mérito, no por política.", "resultado": "Entre 2005 y 2017 pasó del puesto 1.366 al primero entre los 5.570 municipios de Brasil. Y gastando menos por estudiante que el promedio del país."},
+        {"lugar": "Ceará (Brasil)", "que": "El estado entero, de 9 millones de habitantes, copió a Sobral: les da más plata a los municipios cuyos niños aprenden más.", "resultado": "Hoy tiene 10 de los 20 mejores municipios de Brasil en primaria, según el Banco Mundial."}
+      ],
+      "colombia": "Colombia ya tiene las pruebas Saber, que miden colegio por colegio. Falta usarlas como Sobral: con una meta clara de lectura y apoyo al maestro. En PISA, matemáticas y lectura están hoy por debajo de 2018.",
+      "ojo": "En Sobral, la mejora en bachillerato fue pequeña. Y casi toda la evidencia la publicó el Banco Mundial, que apoyó el modelo.",
+      "cambio": "Que cada municipio tenga una meta pública: todos los niños leen bien al terminar segundo grado, y se mide cada año.",
+      "fuentes": [
+        ["OCDE, PISA 2025: nota de Colombia", "https://www.oecd.org/en/publications/pisa-2025-results-volume-i-country-notes_2d4ff9ea-en/colombia_d64a60a2-en.html"],
+        ["Forbes Colombia, resultados de PISA 2025", "https://forbes.co/2026/09/08/actualidad/7-de-cada-10-estudiantes-en-colombia-no-alcanzan-el-nivel-minimo-en-matematicas-pruebas-pisa-2025/"],
+        ["Banco Mundial, la brecha educativa de Colombia", "https://blogs.worldbank.org/en/developmenttalk/beyond-bogota-confronting-colombias-education-divide"],
+        ["Banco Mundial, el caso de Sobral", "https://documents1.worldbank.org/curated/en/143291593675433703/pdf/%E2%80%8BAchieving-World-Class-Education-in-Adverse-Socioeconomic-Conditions-The-Case-of-Sobral-in-Brazil.pdf"],
+        ["Banco Mundial, el estado de Ceará", "https://www.worldbank.org/en/country/brazil/publication/state-ceara-brazil-role-model-reducing-learning-poverty"]
+      ]
+    },
+    {
+      "id": "hambre-con-metas",
+      "cat": "social",
+      "titulo": "Metas contra el hambre, con la plata atada a los resultados",
+      "cifra": {"n": "12 millones", "l": "de personas no tenían asegurada la comida en 2025 (DANE)"},
+      "problema": "En 2025, 12 millones de colombianos, casi 1 de cada 4, no tenían asegurada la comida. El dato mejoró frente a 2024. Pero en Chocó empeoró mucho: llegó a 56,8 %. En La Guajira es 47,8 %.",
+      "modelos": [
+        {"lugar": "Perú", "que": "En 2006, los candidatos a la presidencia firmaron una meta pública. El Estado les dio más plata a las regiones que cumplían, y ayudas a las familias a cambio de llevar a los niños a controles de salud.", "resultado": "La desnutrición crónica de los niños menores de 5 años bajó de 28 % a 13,1 % entre 2008 y 2016."},
+        {"lugar": "Brasil", "que": "Ayudas en plata a las familias pobres, comida en los colegios y compras de alimentos a los pequeños campesinos.", "resultado": "Salió del Mapa del Hambre de la ONU en 2014. Volvió a entrar en 2021 y salió otra vez en 2025."}
+      ],
+      "colombia": "Colombia mide el hambre cada año y tiene el Programa de Alimentación Escolar. No encontramos una meta pública por departamento con plata atada a resultados, como la de Perú.",
+      "ojo": "Brasil recayó cuando cambió de prioridades: lo ganado se puede perder. En Perú, la anemia de los niños no bajó, y el buen momento de la economía también ayudó.",
+      "cambio": "Que cada departamento tenga una meta pública contra el hambre y reciba más plata solo si la cumple.",
+      "fuentes": [
+        ["DANE, inseguridad alimentaria 2025", "https://www.dane.gov.co/files/operaciones/FIES/bol-FIES-2025.pdf"],
+        ["Banco Mundial, cómo bajó Perú la desnutrición", "https://www.worldbank.org/en/results/2018/04/18/fighting-malnutrition-in-peru"],
+        ["FAO, Brasil vuelve a salir del Mapa del Hambre", "https://www.fao.org/brasil/news/detail/Brasil-voltou-a-sair-do-Mapa-da-Fome/pt"]
+      ]
+    },
+    {
+      "id": "subsidios-por-ingreso",
+      "cat": "social",
+      "titulo": "Subsidios según lo que gana el hogar, no según el estrato",
+      "cifra": {"n": "Más de la mitad", "l": "de los hogares de estratos 1, 2 y 3 recibe subsidios sin necesitarlos (Contraloría, 2026)"},
+      "problema": "En Colombia, el subsidio de la luz, el agua y el gas depende del estrato de la casa, no de lo que gana la familia. La Contraloría dice que más de la mitad de los hogares de estratos 1, 2 y 3 recibe ayuda sin necesitarla. Mientras tanto, falta plata: los subsidios de energía de 2027 necesitan unos $6 billones y el proyecto de presupuesto les asigna $1,4 billones.",
+      "modelos": [
+        {"lugar": "Chile", "que": "Desde 1990 subsidia la cuenta del agua a los hogares que gastan mucho de su ingreso en ella. Los escoge con un registro de lo que gana cada hogar, no por el barrio.", "resultado": "7 de cada 10 beneficiarios sí cumplen el requisito, según una evaluación oficial de 2017."}
+      ],
+      "colombia": "Colombia ya tiene el Sisbén y, desde 2026, un Registro Universal de Ingresos. Pero la factura de servicios sigue atada al estrato por la Ley 142 de 1994.",
+      "ojo": "El modelo chileno deja gente por fuera: solo llega a 1 de cada 3 hogares que lo necesitarían. Cambiar de sistema exige un registro muy bien hecho, para no quitarle la ayuda a quien sí la necesita.",
+      "cambio": "Que los subsidios de servicios públicos lleguen según el ingreso real del hogar y no según el estrato de la casa.",
+      "fuentes": [
+        ["DANE, qué es la estratificación", "https://www.dane.gov.co/index.php/component/content/article/2421-estratificacion-socioeconomica-preguntas-frecuentes"],
+        ["Portafolio, alerta de la Contraloría sobre subsidios", "https://www.portafolio.co/energia/contraloria-alerta-que-mas-de-la-mitad-de-hogares-de-estratos-1-2-y-3-recibe-subsidios-sin-necesitarlos-498015"],
+        ["La Silla Vacía, el faltante de los subsidios de energía", "https://www.lasillavacia.com/silla-nacional/empresas-de-luz-asumen-en-silencio-recorte-de-subsidios-de-energia-de-abelardo/"],
+        ["Dirección de Presupuestos de Chile, evaluación del subsidio al agua", "https://www.dipres.gob.cl/597/articles-163133_r_ejecutivo_institucional.pdf"],
+        ["El Tiempo, el Registro Universal de Ingresos", "https://www.eltiempo.com/economia/finanzas-personales/arranco-la-ventanilla-social-para-consulta-del-registro-universal-de-ingresos-que-reemplaza-al-sisben-3575658"]
+      ]
+    },
+    {
+      "id": "ir-por-los-que-mas-matan",
+      "cat": "seguridad",
+      "titulo": "Ir por los pocos grupos que más matan: castigo seguro y una salida",
+      "cifra": {"n": "1 cada 38 minutos", "l": "un homicidio en Colombia en 2025 (Ministerio de Defensa)"},
+      "problema": "En 2025 hubo 13.726 homicidios, según el Ministerio de Defensa: uno cada 38 minutos. Fueron más que en 2024. Medicina Legal, que cuenta distinto, registró 14.780: la cifra más alta en diez años.",
+      "modelos": [
+        {"lugar": "Boston (Estados Unidos)", "que": "La Policía, la comunidad y los servicios sociales identifican a los pocos grupos que causan la mayoría de las muertes. Les dicen de frente dos cosas: qué les va a pasar si siguen y qué ayuda hay si paran.", "resultado": "Los homicidios de jóvenes bajaron 63 %. Una revisión de 24 evaluaciones de este método encontró reducciones claras en 19."}
+      ],
+      "colombia": "Colombia ya bajó la violencia en sus ciudades: Bogotá pasó de 80 homicidios por cada 100.000 habitantes en 1993 a 12,7 en 2018. Pero en todo el país los homicidios volvieron a subir en 2025.",
+      "ojo": "Casi toda la evidencia de este método viene de ciudades de Estados Unidos, no de zonas con grupos armados como los de Colombia. Otro camino divide opiniones: El Salvador bajó de 6.656 homicidios en 2015 a 82 en 2025, según su Gobierno; pero lo hizo con más de 90.000 detenidos y al menos 458 muertes bajo custodia, según Human Rights Watch.",
+      "cambio": "Que cada ciudad identifique a los grupos que más matan y les aplique castigo seguro y una oferta real para salir.",
+      "fuentes": [
+        ["El Tiempo, homicidios de 2025 (Ministerio de Defensa)", "https://www.eltiempo.com/justicia/conflicto-y-narcotrafico/en-2025-se-perdio-la-lucha-contra-el-homicidio-en-colombia-en-promedio-hubo-un-caso-cada-38-minutos-3525299"],
+        ["El Colombiano, homicidios de 2025 (Medicina Legal)", "https://www.elcolombiano.com/colombia/14780-homicidios-2025-ano-mas-violento-decada-colombia-HE34653136"],
+        ["Revisión Campbell sobre disuasión focalizada", "https://pmc.ncbi.nlm.nih.gov/articles/PMC8356499"],
+        ["El Tiempo, homicidios en Bogotá en 25 años", "https://www.eltiempo.com/bogota/tasa-de-homicidios-diarios-en-bogota-en-los-ultimos-25-anos-310878"],
+        ["Diario El Mundo, homicidios de 2025 en El Salvador", "https://diario.elmundo.sv/nacionales/seguridad-oficializa-82-homicidios-durante-el-2025"],
+        ["Human Rights Watch, Informe Mundial 2026: El Salvador", "https://www.hrw.org/es/world-report/2026/country-chapters/el-salvador"]
+      ],
+      "nota_blanc": ["Drones con explosivos en Pasto y El Tarra", "/colombia/drones-explosivos-pasto-el-tarra-tres-muertos/"]
+    },
+    {
+      "id": "justicia-que-investigue",
+      "cat": "justicia",
+      "titulo": "Una justicia que investigue en vez de archivar",
+      "cifra": {"n": "8 de cada 10", "l": "casos penales terminan archivados (Corporación Excelencia en la Justicia, 2024)"},
+      "problema": "En 2024 entraron 1.871.244 denuncias al sistema penal. De los casos tramitados, 8 de cada 10 terminaron archivados y solo el 3,7 % llegó a la decisión de un juez. Colombia tiene unos 11 jueces por cada 100.000 habitantes. En Europa, el promedio es 21.",
+      "modelos": [
+        {"lugar": "Estonia", "que": "Un solo expediente digital conecta a policías, fiscales, jueces y cárceles. Los datos se escriben una sola vez y cada persona sigue su caso por internet.", "resultado": "Un caso penal se resuelve en unos 55 días en primera instancia. En Europa, lo normal son 142 días (Consejo de Europa, datos provisionales de 2025)."}
+      ],
+      "colombia": "Colombia ya tiene juicios orales, pero el trancón está antes: en la investigación. Hay 8,9 fiscales por cada 100.000 habitantes, y el plan para conectar por computador a las entidades de justicia quedó pendiente.",
+      "ojo": "Estonia tiene 1,3 millones de habitantes y más jueces por persona que Colombia. Y sus casos civiles se volvieron más lentos: pasaron de 158 a 261 días entre 2022 y 2025.",
+      "cambio": "Que haya un solo expediente digital para Policía, Fiscalía y jueces, y que cada víctima pueda seguir su caso por internet.",
+      "fuentes": [
+        ["El Colombiano, ocho de cada diez procesos penales quedan archivados", "https://www.elcolombiano.com/colombia/procesos-penales-ocho-quedan-archivados-BC30543741"],
+        ["Corporación Excelencia en la Justicia, radiografía", "https://cej.org.co/wp-content/uploads/2022/03/RADIOGRAFIA-CEJ.pdf"],
+        ["Consejo de Europa (CEPEJ), ficha de Estonia", "https://www.coe.int/en/web/cepej-report/estonia"],
+        ["e-Estonia, justicia digital", "https://e-estonia.com/service/e-governance/justice-public-safety/"],
+        ["Consejo Privado de Competitividad, informe de justicia 2025", "https://compite.com.co/wp-content/uploads/INC-2025_-JUSTICIA.pdf"]
+      ]
+    },
+    {
+      "id": "sueldo-del-congreso",
+      "cat": "politica",
+      "titulo": "Que el Congreso no decida su propio sueldo",
+      "cifra": {"n": "31 veces", "l": "el salario mínimo gana un congresista cada mes: $55,1 millones"},
+      "problema": "Un congresista gana $55,1 millones al mes: más de 31 salarios mínimos. Y es el propio Congreso el que decide sobre ese sueldo. En 2019, 37 de los 38 congresistas de la comisión que debía votar la rebaja dijeron que no podían votar, y el proyecto se hundió. En 2025 se cayó otro porque no hubo suficientes senadores en la sala.",
+      "modelos": [
+        {"lugar": "Suecia", "que": "El sueldo de los parlamentarios lo fija una junta independiente, no ellos. Quien vive lejos recibe un apartamento básico del Parlamento. Los viajes se hacen con un pase anual de tren, y el taxi solo se paga si no hay otra opción.", "resultado": "El sueldo es de 81.400 coronas al mes en 2026, antes de impuestos, y cada regla está publicada en la web del Parlamento."},
+        {"lugar": "Reino Unido", "que": "Un órgano independiente del Parlamento y del Gobierno fija el sueldo y revisa los gastos de los diputados. Publica los reembolsos cada dos meses.", "resultado": "Según ese órgano, el 99 % de las solicitudes de gasto cumple las reglas."}
+      ],
+      "colombia": "La Consulta Anticorrupción de 2018 pidió bajar ese sueldo y tuvo 11,6 millones de votos. Le faltaron 465.391 para ser obligatoria, y la rebaja nunca se aprobó.",
+      "ojo": "Independiente no significa barato: el órgano británico les subió el sueldo 5 % a los diputados en 2026. La ventaja no es que ganen poco, sino que no lo deciden ellos mismos.",
+      "cambio": "Que el sueldo y los gastos de los congresistas los fije un órgano independiente y se publiquen uno por uno.",
+      "fuentes": [
+        ["Parlamento de Suecia, sueldo de los parlamentarios", "https://www.riksdagen.se/en/how-the-riksdag-works/the-members-pay-and-conditions/members-pay/"],
+        ["Parlamento de Suecia, alojamiento", "https://www.riksdagen.se/en/members-and-parties/the-members-pay-and-conditions/the-members-overnight-accommodation/"],
+        ["Parlamento de Suecia, viajes oficiales", "https://www.riksdagen.se/en/members-and-parties/the-members-pay-and-conditions/the-members-official-journeys/"],
+        ["IPSA, qué hace el órgano británico", "https://theipsa.org.uk/what-we-do"],
+        ["IPSA, datos de 2024-25", "https://www.theipsa.org.uk/news/supporting-democracy-understanding-our-2024-25-data"],
+        ["IPSA, sueldo de los diputados en 2026-27", "https://www.theipsa.org.uk/news/ipsa-confirms-decision-on-mps-pay-for-2026-27"],
+        ["El Heraldo, qué pasó con los puntos de la consulta (2019)", "https://www.elheraldo.co/colombia/2019/08/26/aprobado-solo-uno-de-los-siete-puntos-de-la-consulta-anticorrupcion-660661/"],
+        ["Cambio, se hundió la rebaja de salarios (2025)", "https://cambiocolombia.com/poder/se-hundio-proyecto-reduccion-salarios-congresistas-cuantas-veces-se-ha-caido"],
+        ["Semana, resultados definitivos de la Consulta Anticorrupción", "https://www.semana.com/nacion/articulo/resultados-definitivos-de-la-consulta-anticorrupcion-1785-votos-mas/581323"]
+      ],
+      "nota_blanc": ["¿Cuánto gana un congresista?", "/politica/cuanto-gana-un-congresista/"]
+    }
+  ],
+  "camino": {
+    "titulo": "¿Y cómo se vuelve realidad?",
+    "pasos": [
+      "Tu apoyo en esta página no tiene valor legal. Sirve para saber qué cambios pide más la gente. Publicaremos los resultados y les preguntaremos a quienes deciden qué piensan hacer.",
+      "Para que una propuesta ciudadana llegue al Congreso por ley hacen falta las firmas del 5 % de las personas que pueden votar. Hoy son unas 2.071.000 firmas. Se recogen a mano, en formularios de la Registraduría, en un plazo de 6 meses.",
+      "No es fácil: entre 1994 y 2017 se registraron 16 iniciativas populares de ley y el Congreso no aprobó ninguna, según un estudio de la Universidad de Antioquia.",
+      "Pero la presión sí funciona. La Consulta Anticorrupción de 2018 tuvo 11.674.951 votos. Le faltaron 465.391 para ser obligatoria. Aun así, de ella salieron varias leyes, como la que obliga a los elegidos a publicar sus bienes y sus ingresos."
+    ],
+    "fuentes": [
+      ["Ley 1757 de 2015 (Función Pública)", "https://funcionpublica.gov.co/eva/gestornormativo/norma_pdf.php?i=65335"],
+      ["El Espectador, censo electoral de 2026", "https://www.elespectador.com/politica/elecciones-colombia-2026/41-millones-de-colombianos-podran-votar-en-la-primera-vuelta-presidencial-segun-la-registraduria-noticias-hoy/"],
+      ["Universidad de Antioquia, las iniciativas populares en Colombia", "https://revistas.udea.edu.co/index.php/estudiospoliticos/article/download/334429/20792094?inline=1"],
+      ["Semana, resultados de la Consulta Anticorrupción", "https://www.semana.com/nacion/articulo/resultados-definitivos-de-la-consulta-anticorrupcion-1785-votos-mas/581323"],
+      ["Transparencia por Colombia, balance de las leyes anticorrupción", "https://transparenciacolombia.org.co/wp-content/uploads/balance-legislativo-vf-2.pdf"]
+    ]
+  },
+  "pronto": [
+    "Bancos y créditos: cuánto se cobra por prestar plata en Colombia y cuánto en otros países, y cómo salir del «gota a gota».",
+    "Luz más barata: qué hacen los países con mucho sol para bajar la cuenta de la energía.",
+    "Discapacidad: qué ayudas dan otros países de ingreso parecido y qué da Colombia.",
+    "Alcaldías: los contratos y los gastos de tu municipio, pueblo por pueblo.",
+    "Salud, cárceles y campo: cuéntanos en los comentarios qué problema quieres que investiguemos primero."
+  ]
+}

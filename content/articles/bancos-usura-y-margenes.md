@@ -5,6 +5,7 @@ section: economia
 also:
 - colombia
 kicker: Tu bolsillo
+temas: [bolsillo]
 date: 2026-11-30 08:40:00-05:00
 dek: Las ganancias de los bancos en Colombia subieron 71 % en 2025. En una tarjeta de crédito te pueden cobrar hasta 28,34 % de interés al año. Te explicamos por qué y cómo pagar menos.
 description: Tasa de usura en Colombia (28,34 % en noviembre de 2026), margen de intermediación frente a Chile y utilidades de los bancos. Lo que dicen los bancos y lo que deberías saber antes de endeudarte.

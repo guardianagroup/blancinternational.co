@@ -156,6 +156,69 @@ function boot() {
     });
   });
 
+  /* ---------- «¿Cómo se arregla?»: apoyos del lector a cada cambio (Supabase) ----------
+     Un apoyo por dispositivo y por cambio. Si el conteo público todavía no está activo,
+     el apoyo se guarda en el dispositivo y se envía solo cuando se active. */
+  var vBox = $("[data-votes]");
+  if (vBox) {
+    var vMine = {};
+    try { vMine = JSON.parse(store.get("blanc_votos") || "{}") || {}; } catch (e) { vMine = {}; }
+    var vDev = store.get("blanc_dev");
+    if (!/^[a-z0-9]{16,40}$/.test(vDev || "")) {
+      vDev = (Date.now().toString(36) + Math.random().toString(36).slice(2) + Math.random().toString(36).slice(2)).slice(0, 28);
+      store.set("blanc_dev", vDev);
+    }
+    var vLive = false, vStatus = $("[data-vstatus]", vBox);
+    /* El aviso sale justo debajo del botón que se tocó */
+    var vSay = function (t, b) {
+      var host = b && b.closest(".fix-vote"), m = host && host.querySelector(".fix-msg");
+      if (host && !m) { m = document.createElement("p"); m.className = "fix-msg"; m.setAttribute("role", "status"); host.appendChild(m); }
+      if (m) m.textContent = t; else if (vStatus) { vStatus.textContent = t; vStatus.hidden = false; }
+    };
+    var vSave = function () { store.set("blanc_votos", JSON.stringify(vMine)); };
+    var vPaint = function (counts) {
+      $$("[data-vote]", vBox).forEach(function (b) {
+        var id = b.getAttribute("data-vote"), mine = !!vMine[id];
+        b.classList.toggle("done", mine);
+        b.disabled = mine;
+        b.textContent = mine ? "✓ Ya lo apoyaste" : "Apoyo este cambio";
+        var c = $('[data-vcount="' + id + '"]', vBox);
+        if (c && counts) { var n = +counts[id] || 0; c.textContent = n === 1 ? "1 persona lo apoya" : n.toLocaleString("es-CO") + " personas lo apoyan"; }
+      });
+    };
+    var vSend = function (id) { return sbFetch("/rest/v1/rpc/cast_vote", { method: "POST", body: JSON.stringify({ p_item: id, p_device: vDev }) }); };
+    var vCounts = function () {
+      return sbFetch("/rest/v1/rpc/vote_counts", { method: "POST", body: "{}" }).then(function (rows) {
+        var c = {}; (rows || []).forEach(function (r) { c[r.item] = r.n; });
+        vLive = true; vPaint(c);
+      });
+    };
+    vPaint(null);
+    if (sbOn) {
+      vCounts().then(function () {
+        var pend = Object.keys(vMine).filter(function (k) { return vMine[k] === "p"; });
+        if (!pend.length) return;
+        return Promise.all(pend.map(function (k) { return vSend(k).then(function () { vMine[k] = 1; }, function () {}); }))
+          .then(function () { vSave(); return vCounts(); });
+      }).catch(function () { vLive = false; });
+    }
+    vBox.addEventListener("click", function (e) {
+      var b = e.target.closest && e.target.closest("[data-vote]");
+      if (!b || b.disabled) return;
+      var id = b.getAttribute("data-vote");
+      b.disabled = true;
+      var local = function () {
+        vMine[id] = "p"; vSave(); vPaint(null);
+        vSay("Tu apoyo quedó guardado en este dispositivo. El conteo público se está activando: se sumará solo cuando abra.", b);
+      };
+      if (!sbOn || !vLive) { local(); return; }
+      vSend(id).then(function () { vMine[id] = 1; vSave(); return vCounts(); }, function (err) {
+        if (/rapido/i.test(String(err))) { b.disabled = false; vSay("Hay demasiados apoyos seguidos desde esta conexión. Inténtalo más tarde.", b); }
+        else local();
+      });
+    });
+  }
+
   /* ---------- Buscador ---------- */
   var sIn = $("[data-search]");
   if (sIn) {

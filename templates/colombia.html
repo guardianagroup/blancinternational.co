@@ -11,6 +11,7 @@
     <h1>Colombia</h1>
     <p>Un país riquísimo que vive como si fuera pobre. Aquí contamos qué pasa, adónde va la plata pública y qué se hizo mal, con datos, fuentes y sin colores políticos.</p>
     <nav class="subnav">
+      <a class="fix" href="/colombia/como-se-arregla/">¿Cómo se arregla?</a>
       <a href="/colombia/memoria/">Memoria del saqueo</a>
       <a href="/colombia/donde-esta-la-plata-del-terremoto/">¿Dónde está la plata del terremoto?</a>
       <a href="/colombia/donde-deberia-estar/">Dónde debería estar Colombia</a>
@@ -25,6 +26,13 @@
       <span class="note"><a href="/colombia/cuanto-nos-roba-la-corrupcion/">Qué se sabe y qué no de esa cifra →</a></span></div>
     <div class="eq"><b>{{ casos.casos|length }} casos</b>en la memoria del saqueo, de todos los gobiernos y todos los partidos. <div style="margin-top:10px"><a class="btn ghost" href="/colombia/memoria/">Recordarlos todos</a></div></div>
   </section>
+  {% if arreglos_top %}
+  <section class="fixband" aria-label="¿Cómo se arregla?">
+    <div class="fixband-head"><span class="kicker">¿Cómo se arregla?</span><h2>Lo que ya funcionó en otros países</h2><p>{{ arreglos['items']|length }} cambios con resultados medidos, con sus límites y con sus fuentes.</p></div>
+    <div class="fixband-grid">{% for it in arreglos_top %}<a class="fixcard" href="/colombia/como-se-arregla/#{{ it.id }}"><span class="n">{{ it.cifra.n }}</span><span class="l">{{ it.cifra.l }}</span><b>{{ it.titulo }}</b><span class="go">Ver cómo se arregla →</span></a>{% endfor %}</div>
+    <a class="btn" href="/colombia/como-se-arregla/">Ver todos y apoyar los tuyos →</a>
+  </section>
+  {% endif %}
   <div class="cols">
     <div>
       <div class="grid g2 top3">{% for a in articles[:4] %}{{ card(a, big=loop.first) }}{% endfor %}</div>

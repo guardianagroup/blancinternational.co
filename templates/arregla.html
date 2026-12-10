@@ -1,0 +1,62 @@
+{% extends "article.html" %}
+{# «¿Cómo se arregla?»: fichas de data/arreglos.json, ordenadas por tema, con apoyo del lector #}
+{% block after_body %}
+<nav class="fix-nav" aria-label="Temas de esta página">
+  {% for c in arreglos.categorias %}{% if arreglos['items']|selectattr('cat', 'equalto', c.id)|list %}<a href="#cat-{{ c.id }}">{{ c.name }}</a>{% endif %}{% endfor %}
+  <a href="#camino">¿Cómo se vuelve realidad?</a>
+</nav>
+<div data-votes>
+  <p class="fix-status" data-vstatus hidden></p>
+  {% for c in arreglos.categorias %}
+  {% set its = arreglos['items']|selectattr('cat', 'equalto', c.id)|list %}
+  {% if its %}
+  <h2 class="h-sec fix-cat" id="cat-{{ c.id }}">{{ c.name }}</h2>
+  {% for it in its %}
+  <section class="fix" id="{{ it.id }}">
+    <div class="fix-head">
+      <span class="kicker">El problema</span>
+      <div class="fix-n">{{ it.cifra.n }}</div>
+      <p class="fix-nl">{{ it.cifra.l }}</p>
+    </div>
+    <h3>{{ it.titulo }}</h3>
+    <p>{{ it.problema }}</p>
+    <div class="fix-models">
+      {% for m in it.modelos %}
+      <div class="fix-model">
+        <span class="tag green">Dónde funcionó · {{ m.lugar }}</span>
+        <p><b>Qué hicieron.</b> {{ m.que }}</p>
+        <p><b>Qué lograron.</b> {{ m.resultado }}</p>
+      </div>
+      {% endfor %}
+    </div>
+    <p><b>Lo que Colombia ya tiene.</b> {{ it.colombia }}</p>
+    <p class="fix-ojo"><b>Ojo, los límites.</b> {{ it.ojo }}</p>
+    <div class="fix-vote">
+      <p class="fix-cambio"><span>El cambio</span>{{ it.cambio }}</p>
+      <div class="fix-actions">
+        <button type="button" class="btn" data-vote="{{ it.id }}">Apoyo este cambio</button>
+        <span class="fix-count" data-vcount="{{ it.id }}"></span>
+        <a class="fix-wa" href="https://wa.me/?text={{ ('¿Cómo se arregla? ' ~ it.cambio ~ ' Mira dónde ya funcionó: ' ~ a.abs_url ~ '#' ~ it.id)|urlencode }}" target="_blank" rel="noopener">Compartir por WhatsApp</a>
+      </div>
+    </div>
+    {% if it.nota_blanc %}<p class="fix-more">Lee la noticia: <a href="{{ it.nota_blanc[1] }}">{{ it.nota_blanc[0] }}</a></p>{% endif %}
+    <details class="fix-src"><summary>Fuentes ({{ it.fuentes|length }})</summary><ol>{% for f in it.fuentes %}<li><a href="{{ f[1] }}" target="_blank" rel="noopener">{{ f[0] }}</a></li>{% endfor %}</ol></details>
+  </section>
+  {% endfor %}
+  {% endif %}
+  {% endfor %}
+</div>
+{% if arreglos.camino %}
+<section class="panel fix-camino" id="camino">
+  <h3>{{ arreglos.camino.titulo }}</h3>
+  <ol>{% for p in arreglos.camino.pasos %}<li>{{ p }}</li>{% endfor %}</ol>
+  <div class="srcs">Fuentes: {% for f in arreglos.camino.fuentes %}<a href="{{ f[1] }}" target="_blank" rel="noopener">{{ f[0] }}</a>{{ ', ' if not loop.last }}{% endfor %}</div>
+</section>
+{% endif %}
+{% if arreglos.pronto %}
+<section class="panel">
+  <h3>Lo próximo que vamos a investigar</h3>
+  <ul class="fix-pronto">{% for p in arreglos.pronto %}<li>{{ p }}</li>{% endfor %}</ul>
+</section>
+{% endif %}
+{% endblock %}

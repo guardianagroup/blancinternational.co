@@ -75,7 +75,7 @@ def render_md(text):
     MD.reset()
     h = MD.convert(text or "")
     # Bloques especiales: > [!dato] ... -> caja destacada
-    h = re.sub(r"<blockquote>\s*<p>\[!(dato|clave|pregunta|respuesta)\]\s*", lambda m: f'<blockquote class="box box-{m.group(1)}"><p>', h)
+    h = re.sub(r"<blockquote>\s*<p>\[!(dato|clave|pregunta|respuesta|arreglo)\]\s*", lambda m: f'<blockquote class="box box-{m.group(1)}"><p>', h)
     return h
 
 
@@ -302,6 +302,10 @@ def main():
     casos = load_json("casos.json", {"casos": []})
     latam = load_json("latam_gdp.json", {})
     sabias = load_json("sabias.json", {"items": []})
+    # «¿Cómo se arregla?»: fichas de lo que funcionó en otros países (data/arreglos.json)
+    arreglos = load_json("arreglos.json", {"items": [], "categorias": []})
+    _top = arreglos.get("portada") or []
+    arreglos_top = [i for k in _top for i in arreglos.get("items", []) if i["id"] == k] or arreglos.get("items", [])[:3]
 
     items = live.get("items", [])
     for it in items:
@@ -341,7 +345,8 @@ def main():
                   markets=markets, public_cfg=public_cfg, live_updated=live.get("updated"),
                   build_id=now.strftime("%Y%m%d%H%M"), inline_css=css, fonts_css=fonts_css,
                   fonts_preload=fonts_preload, fonts_url=cfg.get("fonts_url", ""),
-                  robots="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1")
+                  robots="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+                  arreglos=arreglos, arreglos_top=arreglos_top[:3])
 
     def by_section(slug):
         return [a for a in articles if slug in a["sections_all"]]

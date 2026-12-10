@@ -13,6 +13,9 @@ Diario digital en https://blancinternational.co. Todo se escribe en **español**
 - **Derecho de respuesta**: en notas sobre personas o entidades concretas, incluir lo que dijeron (campo `reply` o caja `> [!respuesta]`).
 - **Derechos de autor**: nunca copiar párrafos de otros medios. Todo se reescribe con palabras propias. Como máximo una cita corta (menos de 15 palabras) por fuente.
 - **Nunca una noticia plana o aburrida.** Cada nota necesita un gancho: qué se habría podido hacer con esa plata, comparaciones que sorprendan, el antes y el después, lo que nadie está contando, el dato que el lector va a repetir en la mesa. Interesante siempre, pero sin exagerar ni inventar.
+- **No basta con denunciar: hay que decir cómo se arregla.** Toda nota de Colombia sobre un problema (plata pública, violencia, educación, justicia, salud, bolsillo) lleva una caja `> [!arreglo]` con lo que ya funcionó en otro país o ciudad, o con lo que proponen los expertos, siempre con fuente. Ver «¿Cómo se arregla?» más abajo.
+- **Violencia y orden público**: se cubre siempre, con cifras de todos los gobiernos medidas con la misma vara (este, el anterior y los de antes), con lo que dicen las comunidades y sin dar por probado lo que solo es versión oficial.
+- **Alcaldías y gobernaciones**: buscar cada semana contratos, gastos y obras de municipios y departamentos (SECOP, contralorías, Transparencia por Colombia, veedurías), no solo del Gobierno nacional. Preguntar siempre qué se habría podido hacer con esa plata.
 - Estilo atrapante pero veraz: titular claro con la cifra clave, `dek` con los 2 o 3 datos más fuertes, cajas «¿Sabías que…?» o «Para dimensionarlo» que traduzcan las cifras a cosas cotidianas (viviendas, hospitales, salarios mínimos, pesos por colombiano). Cerrar con una pregunta que invite a comentar.
 
 ## Lenguaje sencillo (obligatorio)
@@ -35,6 +38,28 @@ Somos un diario de nueva generación: el lector participa.
 - La respuesta correcta debe estar verificada y aparecer en el cuerpo de la nota. Las opciones falsas deben ser creíbles, no absurdas.
 - Cerrar siempre con una pregunta concreta que invite a comentar.
 
+## ¿Cómo se arregla? (obligatorio)
+
+La sección grande del diario es `/colombia/como-se-arregla/`: lo que ya funcionó en otros países para los problemas de Colombia. El lector apoya cada cambio con un botón y comenta. Sus fichas están en `data/arreglos.json`.
+
+- **Solo lo que se midió.** Cada ficha lleva: la cifra del problema en Colombia con su fuente, uno o dos lugares donde algo funcionó con el resultado medido (años y cifras), lo que Colombia ya tiene, y el campo `ojo` con los límites y las críticas del modelo. El campo `ojo` es obligatorio: nada de propaganda ni de recetas mágicas.
+- **Sin partido.** Se proponen ideas, no personas ni partidos. Vale igual una idea que guste a la derecha o a la izquierda si tiene resultados. No se pide el voto por nadie.
+- **Clasificado por temas** (`categorias`): plata pública, educación, hambre y desigualdad, seguridad, justicia, política. Se pueden añadir: economía y bancos, salud, energía, discapacidad, campo.
+- **El `id` de una ficha no se cambia nunca**: los apoyos de los lectores van atados a él. `portada` elige las 3 fichas que salen en la portada.
+- **Cada edición** intenta añadir una ficha nueva o mejorar una con un dato más reciente, y enlaza desde la noticia del día a su ficha (`nota_blanc` en la ficha y caja `> [!arreglo]` en la noticia).
+- Los apoyos se guardan en Supabase (tabla `votes`, en `supabase/schema.sql`). No tienen valor legal y la página lo dice. No se piden nombres, correos ni cédulas.
+
+### Investigaciones pendientes (pedidas por el dueño, dic. 2026)
+
+Hacer una por edición, con datos verificados y su ficha de «¿Cómo se arregla?»:
+
+1. **Congreso**: asistencia, llegadas tarde, sesiones levantadas por falta de quórum y lo que cuesta cada sesión. Comparar con otros parlamentos.
+2. **Bancos y usura**: tasas de crédito y de tarjetas en Colombia frente a otros países, el «gota a gota» y qué hicieron otros para abaratar el crédito. Actualizar `bancos-usura-y-margenes`.
+3. **Discapacidad**: ayudas y pensiones en Colombia frente a países de ingreso parecido. Actualizar `discapacidad-colombia`.
+4. **Energía**: cuánto se paga de luz en la Costa y en el resto del país, subsidios y qué hacen los países con mucho sol.
+5. **Los grandes saqueos de los últimos 30 o 40 años**: ampliar `data/casos.json` con su estado judicial real y qué se habría hecho con esa plata.
+6. **Cárceles y casa por cárcel**: quién la recibe y por qué, con cifras. Presunción de inocencia siempre: de ninguna persona se dice que es culpable sin condena en firme.
+
 ## Google y buscadores (crecimiento orgánico)
 
 Cada nota debe poder encontrarse buscando en Google lo que la gente escribe de verdad.
@@ -52,7 +77,7 @@ Cada nota debe poder encontrarse buscando en Google lo que la gente escribe de v
 Las noticias principales (la de portada y las primeras de cada sección) **siempre** van con foto, como en los diarios serios. La portada muestra el segundo nivel solo con titular, así que la foto nunca se puede saltar en una nota nueva.
 
 
-Cada artículo debe tener foto. Se añade en `data/photos.json` con el nombre exacto de un archivo de **Wikimedia Commons** con licencia libre (CC BY, CC BY-SA, CC0 o dominio público), un pie (`caption`) y un texto alternativo (`alt`). GitHub Actions la descarga, la recorta a 16:9 y pone autor y licencia en el pie. Nunca usar fotos de otros medios ni de agencias, ni retratos de personas reales: mejor lugares, edificios y objetos. Si la foto no es del hecho, el pie dice «Foto de archivo» o «Imagen de referencia».
+Cada artículo debe tener foto. Se añade en `data/photos.json` con el nombre exacto de un archivo de **Wikimedia Commons** con licencia libre (CC BY, CC BY-SA, CC0 o dominio público), un pie (`caption`) y un texto alternativo (`alt`). GitHub Actions la descarga, la recorta a 16:9 y pone autor y licencia en el pie. Nunca usar fotos de otros medios ni de agencias, ni retratos de personas reales: mejor lugares, edificios y objetos. Si no se puede consultar Wikimedia Commons para comprobar un archivo nuevo, usa uno que ya esté en `data/photos.json` y que encaje, o comprueba después del push, en el registro de GitHub Actions, que salga «Foto OK» y no «Foto ERROR». Si la foto no es del hecho, el pie dice «Foto de archivo» o «Imagen de referencia».
 
 ## Formato de artículo
 
@@ -93,6 +118,7 @@ Cuerpo en Markdown. Usa subtítulos ##, tablas y cajas:
 > [!dato] **Para dimensionarlo.** …
 > [!pregunta] Preguntas abiertas…
 > [!respuesta] Lo que dice la otra parte…
+> [!arreglo] **¿Cómo se arregla?** Lo que funcionó en otro lugar, con fuente, y enlace a /colombia/como-se-arregla/
 ```
 
 `featured: true` pone el artículo como noticia principal de portada (solo uno a la vez). Al poner una apertura nueva, la anterior **no desaparece**: a esa le quitas `featured` y le pones `segunda: true`, y así se ve justo debajo, como en los diarios. Solo puede haber una `segunda`: quítasela a la que la tuviera antes.
@@ -108,6 +134,7 @@ Cuerpo en Markdown. Usa subtítulos ##, tablas y cajas:
 ## Datos y especiales
 
 - `data/casos.json`: memoria del saqueo (`/colombia/memoria/`). Añadir casos con fuentes y su estado real.
+- `data/arreglos.json`: fichas de «¿Cómo se arregla?» (`/colombia/como-se-arregla/`). Ver las reglas arriba.
 - `data/sabias.json`: tarjetas «¿Sabías que…?». Cada una con fuente y URL. El texto continúa la pregunta: «…?».
 - `data/feeds.json`: fuentes RSS del minuto a minuto (solo titular + medio + enlace).
 
