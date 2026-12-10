@@ -2093,5 +2093,72 @@ priv.addEventListener('click', e => { if (e.target === priv) priv.close(); });
 
 onScroll();
 </script>
+<style>
+.lgc-fresh{position:fixed;left:50%;top:calc(12px + env(safe-area-inset-top,0px));z-index:120;display:inline-flex;align-items:center;gap:10px;padding:10px 18px 10px 12px;border-radius:999px;background:#0A0F1E;color:#fff;font:700 14.5px/1.2 "Instrument Sans",system-ui,sans-serif;white-space:nowrap;box-shadow:0 10px 30px rgba(0,0,0,.28);pointer-events:none;opacity:0;transform:translate(-50%,-80px);transition:transform .45s cubic-bezier(.2,.8,.2,1),opacity .3s}
+.lgc-fresh.on{opacity:1;transform:translate(-50%,0)}
+.lgc-fresh i{flex:none;width:22px;height:22px;border-radius:50%;background:#f2c230;display:flex;align-items:center;justify-content:center}
+.lgc-fresh i::before{content:"";width:9px;height:5px;margin-top:-2px;border-left:2.5px solid #0a0f1e;border-bottom:2.5px solid #0a0f1e;transform:rotate(-45deg)}
+.lgc-ptr{position:fixed;left:50%;top:calc(-60px + env(safe-area-inset-top,0px));z-index:119;width:46px;height:46px;margin-left:-23px;border-radius:50%;background:#fff;box-shadow:0 6px 20px rgba(0,0,0,.25);display:flex;align-items:center;justify-content:center;pointer-events:none;opacity:0}
+.lgc-ptr svg{width:26px;height:26px}
+.lgc-ptr.spin svg{animation:lgcptrspin .7s linear infinite}
+@keyframes lgcptrspin{to{transform:rotate(360deg)}}
+</style>
+<script>
+/* Actualizar como en el diario: aviso «Actualizado · hora» y, en la app instalada, tirar hacia abajo para recargar */
+(function () {
+  var KEY = "blanc_fresh";
+  function hhmm() { try { return new Date().toLocaleTimeString("es-CO", { hour: "2-digit", minute: "2-digit", hour12: false }); } catch (e) { return ""; } }
+  function toast(txt) {
+    var el = document.createElement("div"); el.className = "lgc-fresh"; el.setAttribute("role", "status");
+    el.innerHTML = "<i></i><span></span>"; el.lastChild.textContent = txt; document.body.appendChild(el);
+    requestAnimationFrame(function () { requestAnimationFrame(function () { el.classList.add("on"); }); });
+    setTimeout(function () { el.classList.remove("on"); setTimeout(function () { if (el.parentNode) el.parentNode.removeChild(el); }, 600); }, 2800);
+  }
+  var flag = null; try { flag = sessionStorage.getItem(KEY); sessionStorage.removeItem(KEY); } catch (e) {}
+  var nav = (window.performance && performance.getEntriesByType && performance.getEntriesByType("navigation")[0]) || {};
+  if (flag || nav.type === "reload") {
+    var say = function () { setTimeout(function () { toast("Actualizado · " + hhmm()); }, 300); };
+    if (document.readyState === "complete") say(); else window.addEventListener("load", say);
+  }
+  var standalone = !!((window.matchMedia && matchMedia("(display-mode: standalone)").matches) || navigator.standalone === true);
+  if (!standalone || !("ontouchstart" in window)) return;
+  var ind = document.createElement("div"); ind.className = "lgc-ptr"; ind.setAttribute("aria-hidden", "true");
+  ind.innerHTML = '<svg viewBox="0 0 36 36" fill="none" stroke-width="4" stroke-linecap="round"><path d="M18 4a14 14 0 0 1 14 14" stroke="#f2c230"/><path d="M32 18a14 14 0 0 1-14 14" stroke="#2b57c8"/><path d="M18 32A14 14 0 0 1 4 18" stroke="#e2313f"/></svg>';
+  document.body.appendChild(ind);
+  var HID = 60, MAX = 104, GO = 68, x0 = 0, y0 = null, pull = 0, armed = false, busy = false, mine = false;
+  function top() { return (window.scrollY || document.documentElement.scrollTop || 0) <= 0; }
+  function place(p, anim) {
+    ind.style.transition = anim ? "transform .3s, opacity .3s" : "none";
+    ind.style.opacity = p > 6 ? Math.min(1, p / 36) : 0;
+    ind.style.transform = "translateY(" + (p ? p + HID : 0) + "px) rotate(" + Math.round(p * 3.4) + "deg) scale(" + (armed ? 1.14 : 1) + ")";
+  }
+  window.addEventListener("touchstart", function (e) {
+    y0 = null; mine = false;
+    if (busy || e.touches.length !== 1 || !top()) return;
+    if (e.target.closest && e.target.closest("dialog,.sheet,.duo-track,input,textarea,select")) return;
+    x0 = e.touches[0].clientX; y0 = e.touches[0].clientY; pull = 0; armed = false;
+  }, { passive: true });
+  window.addEventListener("touchmove", function (e) {
+    if (y0 === null || busy) return;
+    var dx = e.touches[0].clientX - x0, dy = e.touches[0].clientY - y0;
+    if (!mine) {
+      if (dy > 10 && dy > Math.abs(dx) * 1.5 && top()) mine = true;
+      else { if (dy < -6 || Math.abs(dx) > 14) y0 = null; return; }
+    }
+    if (e.cancelable) e.preventDefault();
+    pull = Math.max(0, Math.min(MAX, (dy - 10) * 0.5)); armed = pull >= GO; place(pull, false);
+  }, { passive: false });
+  function end() {
+    if (y0 === null || busy || !mine) { y0 = null; return; }
+    y0 = null; mine = false;
+    if (!armed) { pull = 0; place(0, true); return; }
+    busy = true; armed = false;
+    ind.style.transition = "transform .2s"; ind.style.opacity = 1; ind.style.transform = "translateY(" + (HID + 58) + "px)"; ind.classList.add("spin");
+    try { sessionStorage.setItem(KEY, "1"); } catch (e2) {}
+    setTimeout(function () { location.reload(); }, 480);
+  }
+  window.addEventListener("touchend", end); window.addEventListener("touchcancel", end);
+})();
+</script>
 </body>
 </html>
