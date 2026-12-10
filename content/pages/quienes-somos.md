@@ -33,6 +33,10 @@ Quienes hacemos este diario también tenemos una opinión sobre cómo arreglar l
 
 ## Cómo trabajamos
 
-Nuestra redacción combina periodistas y herramientas de inteligencia artificial supervisadas, que buscan, contrastan y redactan bajo nuestros [principios editoriales](/principios-editoriales/). Cuando nos equivocamos, lo corregimos a la vista.
+La redacción somos dos personas y herramientas de inteligencia artificial.
+
+La inteligencia artificial busca, contrasta y redacta bajo nuestros [principios editoriales](/principios-editoriales/). Nosotros dos la supervisamos y respondemos por lo que se publica.
+
+Cuando nos equivocamos, lo corregimos a la vista.
 
 Contacto: [redaccion@blancinternational.co](mailto:redaccion@blancinternational.co).
