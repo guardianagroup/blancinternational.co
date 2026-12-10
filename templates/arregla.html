@@ -58,6 +58,10 @@
   <div class="srcs">Fuentes: {% for f in arreglos.camino.fuentes %}<a href="{{ f[1] }}" target="_blank" rel="noopener">{{ f[0] }}</a>{{ ', ' if not loop.last }}{% endfor %}</div>
 </section>
 {% endif %}
+<section class="panel">
+  <h3>Nuestra propuesta</h3>
+  <p class="help" style="font-size:15px;margin:0">Estas fichas son datos. Lo que opinamos quienes hacemos el diario está aparte, marcado como opinión: <a href="/nuestra-propuesta/" style="font-weight:700;text-decoration:underline">lee nuestra propuesta →</a></p>
+</section>
 {% if arreglos.pronto %}
 <section class="panel">
   <h3>Lo próximo que vamos a investigar</h3>

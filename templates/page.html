@@ -3,7 +3,7 @@
 {% block main %}
 <article class="art">
   <div class="art-top"><a class="back-btn" href="/" data-back><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg><span>Volver</span></a></div>
-  <span class="kicker">Blanc International</span>
+  <span class="kicker">{{ p.kicker or 'Blanc International' }}</span>
   <h1>{{ p.title }}</h1>
   {% if p.dek %}<p class="dek">{{ p.dek }}</p>{% endif %}
   <div class="body">{{ p.body|safe }}</div>

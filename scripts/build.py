@@ -346,7 +346,8 @@ def main():
                   build_id=now.strftime("%Y%m%d%H%M"), inline_css=css, fonts_css=fonts_css,
                   fonts_preload=fonts_preload, fonts_url=cfg.get("fonts_url", ""),
                   robots="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
-                  arreglos=arreglos, arreglos_top=arreglos_top[:3])
+                  arreglos=arreglos, arreglos_top=arreglos_top[:3],
+                  indicadores=load_json("indicadores.json", {}).get("items", []))
 
     def by_section(slug):
         return [a for a in articles if slug in a["sections_all"]]
@@ -390,29 +391,9 @@ def main():
         write(f"/tema/{t}/", "section.html", section={"slug": f"tema/{t}", "name": info["name"], "desc": info["desc"], "label": "Tema"},
               articles=arts, live=[], title=f"{info['name']}: todas las noticias · Blanc International", description=info["desc"])
 
-    # Edición España
-    ES = {"slug": "espana", "name": "España",
-          "desc": "Lo que pasa en España, contado claro y con datos: política, economía, sociedad y deporte."}
-    live_es = [i for i in items if i.get("country") == "es" or i.get("section") == "espana"]
-    def es_kw(words):
-        out = []
-        for i in live_es:
-            low = " " + i["title"].lower() + " "
-            if any(w in low for w in words):
-                out.append(i)
-        return out
-    es_blocks = [
-        {"key": "pol", "name": "Política", "items": es_kw([" pp ", "psoe", "vox", "feijóo", "sánchez", "gobierno", "congreso", "senado",
-                                                            "elecciones", "ministr", "investidura", "sumar", "junts", "erc", "podemos", "moncloa"])},
-        {"key": "eco", "name": "Economía y bolsillo", "items": es_kw(["econom", "paro", "empleo", "ibex", "bolsa", "precio", "vivienda", "alquiler",
-                                                                       "inflación", "ipc", "banco", "salario", "pensi", "hacienda", "impuesto", "luz"])},
-        {"key": "dep", "name": "Deportes", "items": es_kw(["real madrid", "barça", "barcelona", "atlético", "laliga", "liga", "fútbol", "alcaraz",
-                                                           "nadal", "champions", "selección", "baloncesto", "fórmula 1", "gol"])},
-    ]
-    es_blocks = [b for b in es_blocks if b["items"]]
-    write("/espana/", "espana.html", section=ES, articles=by_section("espana"), live=live_es[:60], blocks=es_blocks,
-          title="España hoy: política, economía y deporte, al minuto · Blanc International",
-          description="Noticias de España al minuto y explicadas claro: política, economía, sociedad y deporte. Edición España de Blanc International.")
+    quiz = [a for a in articles if a.get("adivina")]
+    write("/reto/", "reto.html", quiz=quiz, title="¿Cuánto sabes de Colombia? El reto de Blanc International",
+          description="Pon a prueba lo que sabes de Colombia: 10 preguntas al azar sobre plata pública, política y economía, con respuestas verificadas y su fuente.")
 
     write("/ultima-hora/", "live.html", live=items, title="Minuto a minuto · Última hora · Blanc International",
           description="Cronología de titulares de Colombia y el mundo, actualizada automáticamente cada pocos minutos.")
@@ -449,7 +430,7 @@ def main():
     make_og({"title": cfg["tagline"]}, fonts_dir, os.path.join(OUT, "og", f"blanc-v{OG_V}.png"), generic=True)
 
     # Sitemaps
-    urls = [("/", now), ("/colombia/", now), ("/espana/", now), ("/ultima-hora/", now)] + [(f"/{s['slug']}/", now) for s in cfg["sections"] if s["slug"] != "colombia"]
+    urls = [("/", now), ("/colombia/", now), ("/ultima-hora/", now), ("/reto/", now)] + [(f"/{s['slug']}/", now) for s in cfg["sections"] if s["slug"] != "colombia"]
     urls += [(f"/tema/{t}/", max(a["updated"] for a in arts)) for t, arts in by_tema.items()]
     urls += [(a["url"], a["updated"]) for a in articles] + [(p["url"], None) for p in pages]
     sm = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']

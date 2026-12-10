@@ -61,7 +61,7 @@ Se discutía el bono escolar. Los congresistas del Pacto Histórico se salieron 
 
 Ya con el Congreso elegido en marzo, llegó de visita el caricaturista Julio César González, *Matador*. Congresistas de varios partidos le gritaron y no lo dejaron hablar. Le recordaban denuncias de violencia contra mujeres y sus insultos a la primera dama. El presidente del Senado, Honorio Henríquez, tuvo que pedir orden y advertir sanciones.
 
-> [!dato] **Lo que cuesta una sesión perdida.** Hay unos 290 congresistas y cada uno gana unos $55 millones al mes. Solo en sueldos, el país paga unos **$16.000 millones al mes**, sin contar sus equipos, camionetas y escoltas. Cada sesión que se cierra sin decidir nada también la pagamos todos. [Así se suma lo que cuesta un congresista](/politica/cuanto-gana-un-congresista/).
+> [!dato] **Lo que cuesta una sesión perdida.** Hay 286 congresistas y cada uno gana unos $55 millones al mes. Solo en sueldos, el país paga unos **$15.800 millones al mes**, sin contar sus equipos, camionetas y escoltas. Cada sesión que se cierra sin decidir nada también la pagamos todos. [Así se suma lo que cuesta un congresista](/politica/cuanto-gana-un-congresista/).
 
 ## Lo que pedimos
 

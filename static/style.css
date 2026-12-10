@@ -430,15 +430,6 @@ a,button,summary,[role="button"]{-webkit-tap-highlight-color:transparent}
 :focus:not(:focus-visible){outline:none}
 .logo:focus-visible,a:focus-visible,button:focus-visible{outline:2px solid var(--red);outline-offset:3px;border-radius:4px}
 
-/* Edición España */
-.flag-es{height:6px;background:linear-gradient(90deg,#aa151b 0 25%,#f1bf00 25% 75%,#aa151b 75%)}
-.es-top{margin:6px 0 34px}
-.es-side{display:flex;flex-direction:column;gap:26px}
-.es-blk{border-top:3px solid var(--ink);padding-top:10px}
-.es-blk .h-sec{margin:0 0 6px}
-@media (max-width:980px){.es-side{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}}
-@media (max-width:640px){.es-side{grid-template-columns:1fr}}
-
 /* Listas que se actualizan solas: altura fija, sin mover la página */
 .live-list.locked{overflow:hidden;-webkit-mask-image:linear-gradient(#000 85%,transparent);mask-image:linear-gradient(#000 85%,transparent)}
 /* Fotos: hueco reservado y aparición suave */
@@ -608,3 +599,4 @@ html[data-theme="dark"] .fix-ojo,html[data-theme="dark"] .fix-status,html[data-t
 .fix-sum li{margin:.5em 0}
 .fix-sum a{font-weight:600;text-decoration:underline;text-decoration-color:var(--green);text-underline-offset:3px}
 .fix-sum p{margin:14px 0 0;font-size:13.5px;color:var(--muted)}
+.reto-page{margin-top:20px}

@@ -2,6 +2,8 @@
 
 Diario digital en https://blancinternational.co. Todo se escribe en **español** (Colombia).
 
+**Ediciones:** solo dos, Internacional y Colombia (la edición España se eliminó en diciembre de 2026). El diario sale solo en español, sin selector de idioma.
+
 **Seguridad:** no publicar en la web ni en este repositorio direcciones, NIT, teléfonos ni nombres del equipo. En el pie solo va «© Blanc International · Contacto». El único correo del diario es **redaccion@blancinternational.co** (para derecho de respuesta, rectificaciones y denuncias); no usar ningún otro.
 
 ## Línea editorial (obligatoria)
@@ -49,6 +51,20 @@ La sección grande del diario es `/colombia/como-se-arregla/`: lo que ya funcion
 - **Cada edición** intenta añadir una ficha nueva o mejorar una con un dato más reciente, y enlaza desde la noticia del día a su ficha (`nota_blanc` en la ficha y caja `> [!arreglo]` en la noticia).
 - Los apoyos se guardan en Supabase (tabla `votes`, en `supabase/schema.sql`). No tienen valor legal y la página lo dice. No se piden nombres, correos ni cédulas.
 
+### «Nuestra propuesta» (opinión)
+
+`/nuestra-propuesta/` (`content/pages/nuestra-propuesta.md`) es la opinión de quienes hacen el diario: los cambios que proponen, enlazados a las fichas. Reglas:
+
+- Es **opinión** y lo dice arriba. Nunca se mezcla con las noticias ni se cita en ellas como si fuera un hecho.
+- **No se pide el voto** por ninguna persona ni partido, ni se anuncia ninguna candidatura. Eso solo lo decide y lo redacta el dueño.
+- **Sin nombres propios** del equipo mientras el dueño no lo ordene de forma expresa (regla de seguridad de arriba).
+- Las noticias siguen midiendo a todos con la misma vara. Si una noticia toca a alguien del diario, se dice.
+
+### El reto y los indicadores
+
+- `/reto/` («¿Cuánto sabes de Colombia?») saca 10 preguntas al azar del `adivina` de todas las noticias. Por eso cada `adivina` debe entenderse sola, sin haber leído la nota, y su respuesta debe seguir siendo cierta con el tiempo (poner el año en la pregunta si el dato caduca).
+- `data/indicadores.json`: inflación, tasa del Banco de la República, usura y salario mínimo que salen en la franja de arriba junto al dólar y al euro. Cada edición revisa si salió un dato nuevo y lo cambia ahí.
+
 ### Investigaciones pendientes (pedidas por el dueño, dic. 2026)
 
 Hacer una por edición, con datos verificados y su ficha de «¿Cómo se arregla?»:
@@ -63,7 +79,12 @@ Hacer una por edición, con datos verificados y su ficha de «¿Cómo se arregla
 8. **Salud**: qué cubre hoy el sistema, cuánto paga la gente de su bolsillo y cómo lo resuelven países de ingreso parecido.
 9. **Educación cara**: cuánto cuesta estudiar (colegio y universidad) frente al ingreso de una familia, y modelos que la abarataron.
 10. **La factura de la luz**: por qué es tan cara en la Costa, cuánto bajaría con energía solar y eólica (La Guajira) y qué países lograron bajar la cuenta. No prometer porcentajes: publicar solo lo que esté medido.
-11. **Gasolina y vecinos**: precios, subsidios y qué tan viable es comprar combustible a países vecinos, con lo que digan Ecopetrol, el Ministerio de Minas y los expertos.
+11. **Partidos políticos, uno por uno**: qué prometió cada partido, qué hizo cuando gobernó o legisló, y sus casos judiciales con su estado real. La misma ficha y las mismas preguntas para todos los partidos. Resumen de 5 líneas y un «¿Adivinas?» por partido.
+12. **Los presidentes de los últimos 30 años** (desde 1994): qué prometió cada uno y qué cumplió, con cifras del inicio y del final de cada gobierno (pobreza, homicidios, deuda, empleo). Misma tabla para todos.
+13. **Los escándalos por ciudad y departamento**: la memoria del saqueo ordenada por regiones, para que cada lector encuentre los de su tierra.
+14. **Países que salieron adelante**: qué hicieron Singapur, Corea del Sur, Estonia o Irlanda, cuánto tardaron, qué costó y qué no se puede copiar.
+15. **Cómo trabajan los mejores diarios del mundo** (correcciones a la vista, datos abiertos, explicadores, periodismo de soluciones) y qué falta aplicar aquí.
+16. **Gasolina y vecinos**: precios, subsidios y qué tan viable es comprar combustible a países vecinos, con lo que digan Ecopetrol, el Ministerio de Minas y los expertos.
 
 ## Google y buscadores (crecimiento orgánico)
 
@@ -131,8 +152,9 @@ Cuerpo en Markdown. Usa subtítulos ##, tablas y cajas:
 ## Datos de referencia verificados (actualizar si cambian)
 
 - Salario mínimo 2026: $1.750.905 (+ auxilio de transporte = $2.000.000). Tope VIP 2026: $157.581.450.
-- Congreso: ≈ $55,1 millones/mes (prima especial vigente tras la suspensión del Decreto 030 por el Consejo de Estado, 16 jul. 2026). UTL: hasta 50 salarios mínimos/mes.
+- Congreso: 286 curules (103 senadores y 183 representantes) en 2026-2030. Sueldo ≈ $55,1 millones/mes (prima especial vigente tras la suspensión del Decreto 030 por el Consejo de Estado, 16 jul. 2026). UTL: hasta 50 salarios mínimos/mes.
 - Presupuesto 2027: $634,9 billones (aprobado el 20 oct. 2026): funcionamiento $396 billones, deuda $144 billones, inversión $94,8 billones.
+- Inflación: 6,62 % anual en noviembre de 2026 (DANE). Tasa del Banco de la República: 12,25 % (próxima junta, 18 dic. 2026). Usura de diciembre de 2026: 29,27 % (Superfinanciera, Resolución 1908).
 - Corrupción estimada (Contraloría): ~$50 billones/año (estimación, no medición).
 - Terremoto del 10 ago. 2026: magnitud 7,4, 331 muertos, 776.119 afectados (RUD, 3 nov.).
 

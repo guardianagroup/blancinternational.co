@@ -1,0 +1,38 @@
+{% extends "base.html" %}
+{# Reto: 10 preguntas al azar sacadas del «¿Adivinas?» de todas las noticias. Cada respuesta enlaza a su noticia y a sus fuentes. #}
+{% block main %}
+<div class="flag-line"></div>
+<div class="wrap">
+  <header class="sec-hero">
+    <span class="kicker">El reto</span>
+    <h1>¿Cuánto sabes de Colombia?</h1>
+    <p>10 preguntas al azar sobre plata pública, política, economía y el mundo. Todas salen de noticias verificadas. Responde, mira tu puntaje y reta a tus amigos.</p>
+  </header>
+  <section class="reto reto-page" data-reto data-reto-pick="10" data-total="{{ quiz|length }}" data-url="{{ base }}/reto/">
+    <ol class="reto-list">
+      {% for a in quiz %}{% set q = a.adivina %}
+      <li class="quiz mini" data-quiz data-ok="{{ q.correcta }}">
+        <p class="quiz-q"><span class="reto-n">{{ loop.index }}</span>{{ q.pregunta }}</p>
+        <div class="quiz-opts">{% for o in q.opciones %}<button type="button" data-i="{{ loop.index0 }}">{{ o }}</button>{% endfor %}</div>
+        <p class="quiz-res" data-res hidden></p>
+        <p class="quiz-exp" data-exp hidden>{{ q.explica }} <a href="{{ a.url }}">Lee la noticia →</a></p>
+      </li>
+      {% endfor %}
+    </ol>
+    <div class="reto-final" data-reto-res hidden><p data-reto-score></p><a class="quiz-share" data-reto-share href="https://wa.me/" target="_blank" rel="noopener">Reta a tus amigos por WhatsApp</a> <a class="btn ghost" href="/reto/">Otras 10 preguntas</a></div>
+  </section>
+  <p class="help" style="margin:18px 0 40px;font-size:13.5px;color:var(--muted)">Hay {{ quiz|length }} preguntas en total y cada día se suman más. Cada respuesta lleva su fuente en la noticia.</p>
+</div>
+{% endblock %}
+{% block scripts %}
+<script>
+(function(){
+  var R=document.querySelector("[data-reto-pick]"); if(!R) return;
+  var n=+R.getAttribute("data-reto-pick"), li=[].slice.call(R.querySelectorAll("[data-quiz]"));
+  for(var i=li.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1)),t=li[i];li[i]=li[j];li[j]=t;}
+  var list=R.querySelector(".reto-list");
+  li.forEach(function(el,k){ if(k<n){ el.querySelector(".reto-n").textContent=k+1; list.appendChild(el);} else el.remove(); });
+  R.setAttribute("data-total", Math.min(n, li.length));
+})();
+</script>
+{% endblock %}

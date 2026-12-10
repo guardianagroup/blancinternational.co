@@ -7,7 +7,9 @@ description: "Principios editoriales de Blanc International: independencia, veri
 
 ## 1. Independencia
 
-Blanc International no pertenece a ningún partido, gobierno, candidato ni grupo económico. No publicamos propaganda ni contenido pagado disfrazado de noticia.
+Blanc International no pertenece a ningún partido, gobierno ni grupo económico. No publicamos propaganda ni contenido pagado disfrazado de noticia.
+
+Quienes hacemos el diario tenemos una propuesta propia de cambios para Colombia. Está publicada en [Nuestra propuesta](/nuestra-propuesta/), marcada como opinión y separada de las noticias. Si alguien de este diario aspira a un cargo público, lo diremos allí y en cada noticia que lo toque. En las noticias medimos a todos con la misma vara, también a nosotros.
 
 ## 2. Verificación
 

@@ -1,0 +1,25 @@
+{
+  "_nota": "Indicadores de Colombia que salen en la franja de arriba, junto al dólar y el euro (que se actualizan solos). Cada edición revisa si salió un dato nuevo y lo cambia aquí, con su fuente en «nota».",
+  "items": [
+    {
+      "k": "Inflación",
+      "v": "6,62 %",
+      "nota": "Subida de precios en un año. Noviembre de 2026, DANE."
+    },
+    {
+      "k": "Tasa Banco de la República",
+      "v": "12,25 %",
+      "nota": "Tasa de interés del banco central. Vigente desde octubre de 2026; próxima reunión: 18 de diciembre."
+    },
+    {
+      "k": "Usura",
+      "v": "29,27 %",
+      "nota": "Interés máximo legal para créditos de consumo y tarjetas. Diciembre de 2026, Superintendencia Financiera."
+    },
+    {
+      "k": "Salario mínimo",
+      "v": "$1.750.905",
+      "nota": "Salario mínimo mensual de 2026, sin auxilio de transporte."
+    }
+  ]
+}

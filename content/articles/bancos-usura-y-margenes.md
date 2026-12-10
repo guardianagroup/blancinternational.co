@@ -7,6 +7,7 @@ also:
 kicker: Tu bolsillo
 temas: [bolsillo]
 date: 2026-11-30 08:40:00-05:00
+updated: 2026-12-10T10:44:00-05:00
 dek: Las ganancias de los bancos en Colombia subieron 71 % en 2025. En una tarjeta de crédito te pueden cobrar hasta 28,34 % de interés al año. Te explicamos por qué y cómo pagar menos.
 description: Tasa de usura en Colombia (28,34 % en noviembre de 2026), margen de intermediación frente a Chile y utilidades de los bancos. Lo que dicen los bancos y lo que deberías saber antes de endeudarte.
 cover:
@@ -57,6 +58,8 @@ glosario:
   d: Un préstamo que se paga solo, con un descuento directo de tu sueldo o pensión.
 ---
 
+**Actualización del 10 de diciembre de 2026.** La tasa de usura de diciembre subió a **29,27 %**. Comparamos lo que cuesta un crédito en Colombia con siete países: [mira la comparación](/economia/tasa-de-usura-credito-colombia-comparado-otros-paises/).
+
 Si tienes una tarjeta de crédito, el banco te puede cobrar hasta **28,34 % de interés al año** por lo que compres en noviembre de 2026. Ese es el máximo que permite la ley. Se llama **tasa de usura**.
 
 - En julio estaba en 28,79 %.
@@ -86,7 +89,7 @@ Según Felaban, la federación de bancos de América Latina:
 
 > [!respuesta] Los bancos tienen sus razones. Asobancaria, el gremio de los bancos, dice que pagan **40 % de impuesto de renta**, la tasa más alta para bancos entre los países de la OCDE. El Banco de la República ha mostrado que sus ganancias, frente a lo que tienen, son **más bajas** que las de los bancos de Perú, México y Chile. Y como mucha gente dejó de pagar sus deudas, tuvieron que guardar más plata para cubrir pérdidas.
 
-Las dos cosas son ciertas a la vez: los bancos colombianos no son los que más ganan en la región, **y** el colombiano común paga uno de los créditos más caros. El problema de fondo: los bancos cuestan mucho de operar, hay poca competencia y la tasa máxima termina siendo la que casi todos cobran.
+Las dos cosas son ciertas a la vez: los bancos colombianos no son los que más ganan en la región, **y** el crédito en Colombia cuesta casi el triple que en España, aunque menos que en Chile o México. El problema de fondo: los bancos cuestan mucho de operar, hay poca competencia y la tasa máxima termina siendo la que casi todos cobran.
 
 ## Lo que puedes hacer hoy
 

@@ -2,7 +2,7 @@
 title: "Quiénes somos"
 slug: quienes-somos
 dek: "Un diario internacional hecho en Colombia. Ni de derechas ni de izquierdas: de las cosas bien hechas."
-description: "Blanc International es un diario internacional hecho en Colombia, independiente de partidos, centrado en datos verificados y en la transparencia del dinero público."
+description: "Blanc International es un diario internacional hecho en Colombia, que no pertenece a ningún partido, centrado en datos verificados y en la transparencia del dinero público."
 ---
 
 **Blanc International** es un diario digital, independiente, gratuito y abierto, hecho en Colombia para lectores de todo el mundo.
@@ -18,6 +18,10 @@ No somos de derechas ni de izquierdas. Somos de **las cosas bien hechas**, de la
 - **Colombia primero, el mundo siempre.** Cubrimos la actualidad de todos los países, con una mirada especial a Colombia.
 - **Minuto a minuto.** Leemos automáticamente las agencias y los grandes medios para que sepas lo que pasa en cuanto pasa, con enlace a la fuente original.
 - **La voz del lector.** Todas nuestras publicaciones tienen comentarios abiertos, sin registro.
+
+## Nuestra propuesta
+
+Quienes hacemos este diario también tenemos una opinión sobre cómo arreglar lo que contamos. Está en [Nuestra propuesta](/nuestra-propuesta/), separada de las noticias y marcada como opinión. Queremos llevar esos cambios a la política. Cuando demos ese paso, lo diremos allí primero.
 
 ## Cómo trabajamos
 

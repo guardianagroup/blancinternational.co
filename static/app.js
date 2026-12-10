@@ -18,7 +18,6 @@ function boot() {
   function filterItems(items, key) {
     if (key === "all") return items;
     if (key === "co") return items.filter(function (i) { return i.country === "co" || i.section === "colombia"; });
-    if (key === "es") return items.filter(function (i) { return i.country === "es" || i.section === "espana"; });
     return items.filter(function (i) { return i.section === key; });
   }
   function renderLive(items) {

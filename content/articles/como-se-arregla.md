@@ -1,6 +1,6 @@
 ---
-title: "La Colombia de tus hijos: 8 cambios que ya funcionaron en otros países"
-seo_title: "¿Cómo se arregla Colombia? 8 cambios que ya funcionaron en otros países"
+title: "La Colombia de tus hijos: los cambios que ya funcionaron en otros países"
+seo_title: "¿Cómo se arregla Colombia? Cambios que ya funcionaron en otros países"
 slug: como-se-arregla
 url: /colombia/como-se-arregla/
 template: arregla.html
@@ -10,9 +10,10 @@ kicker: "¿Cómo se arregla?"
 temas: [soluciones]
 wide: true
 date: 2026-12-10T09:48:00-05:00
+updated: 2026-12-10T10:44:00-05:00
 dek: "Ya sabemos qué falla. Aquí está lo que otros países hicieron para arreglarlo, con resultados medidos y con sus límites. Lee, compara y apoya los cambios que quieres para Colombia."
-description: "Qué hicieron otros países frente a los mismos problemas de Colombia: contratos a dedo, obras sin terminar, educación, hambre, estratos, violencia, justicia lenta y privilegios del Congreso. Con resultados medidos, límites y fuentes. Vota los cambios que apoyas."
-cover: {number: "8 cambios", unit: "que ya funcionaron en otros países", tone: green}
+description: "Qué hicieron otros países frente a los mismos problemas de Colombia: contratos a dedo, obras sin terminar, Congreso, créditos, luz, educación, hambre, estratos, discapacidad, violencia y justicia lenta. Con resultados medidos, límites y fuentes. Vota los cambios que apoyas."
+cover: {number: "12 cambios", unit: "que ya funcionaron en otros países", tone: green}
 sources:
   - {name: "Cada cambio lleva sus propias fuentes, dentro de su ficha", url: ""}
 simple:

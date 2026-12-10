@@ -40,7 +40,7 @@
   {% set reto = (([hero] if hero else []) + otras)|selectattr('adivina')|list %}
   {% if reto %}{% set reto = reto[:5] %}
   <section class="reto" data-reto data-total="{{ reto|length }}" data-url="{{ base }}/">
-    <div class="reto-head"><span class="kicker">El reto de hoy</span><h2>¿Cuánto sabes de lo que pasó hoy?</h2><p>{{ reto|length }} preguntas sobre las noticias del día. Responde, mira tu puntaje y reta a tus amigos.</p></div>
+    <div class="reto-head"><span class="kicker">El reto de hoy</span><h2>¿Cuánto sabes de lo que pasó hoy?</h2><p>{{ reto|length }} preguntas sobre las noticias del día. Responde, mira tu puntaje y reta a tus amigos. <a href="/reto/" style="font-weight:700;text-decoration:underline">¿Quieres más? Juega con todas las preguntas →</a></p></div>
     <ol class="reto-list">
       {% for a in reto %}{% set q = a.adivina %}
       <li class="quiz mini" data-quiz data-ok="{{ q.correcta }}">
