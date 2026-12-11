@@ -28,7 +28,7 @@ Los textos, los datos ordenados, los gráficos y el diseño son de GUARDIANA GRO
 
 - Las noticias llevan datos y fuentes, y miden a todos con la misma vara.
 - «Nuestra propuesta» es opinión, y lo dice arriba.
-- «La Gran Colombia» es un movimiento ciudadano que nació en este diario. Sus páginas no son noticias. El diario lo trata con la misma vara que a los demás.
+- «La Gran Colombia» es el movimiento ciudadano de las dos personas que hacen el diario. Sus páginas no son noticias. El diario lo trata con la misma vara que a los demás.
 - No hay publicidad, patrocinios ni contenido pagado.
 
 ## 5. Rectificaciones y derecho de respuesta
