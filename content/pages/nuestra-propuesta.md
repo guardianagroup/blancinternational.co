@@ -157,7 +157,10 @@ Se puede, y es difícil. En 2018, la Consulta Anticorrupción tuvo 11,6 millones
 Sobre estos temas todavía no tenemos datos suficientes para proponer nada. Los estamos investigando. Los publicaremos como noticias, con sus fuentes:
 
 - Las carreteras, los huecos y las muertes en las vías.
-- Los peajes: cuántos hay, quién los cobra y a dónde va esa plata.
+- **Quitar los peajes por ley.** Ya contamos [cuántos hay y quién los cobra](/colombia/peajes-en-colombia-cuanto-pagamos-frente-a-otros-paises/). Falta la cuenta más difícil: cuánto habría que pagarles a las empresas que tienen contrato, algunas hasta 2054.
+- **Un gran proyecto de viento y de sol en La Guajira para bajar la luz.** Dónde, cuánto cuesta y cuánto bajaría el recibo. Producir la energía es cerca de 30 de cada 100 pesos de la factura: por eso no prometemos la mitad hasta tener la cuenta hecha.
+- **Combustible más barato, también comprándole a Venezuela.** Cuánto costaría de verdad puesto en Colombia y qué dice la ley.
+- **Bajar por ley el tope de usura a niveles de España.** Qué pasó en los países que lo bajaron mucho: si el crédito se abarató o si la gente terminó en el «gota a gota».
 - El orden y la atención en las sesiones del Congreso.
 - Los casos de corrupción, municipio por municipio, con su estado real ante los jueces.
 - La «vacuna»: la extorsión a tiendas, negocios y vendedores de la calle.
