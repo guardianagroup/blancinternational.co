@@ -7,6 +7,7 @@ kicker: "Orden público"
 temas: [seguridad]
 seo_title: "Atentado con dron en Pasto y El Tarra: qué se sabe y qué no"
 date: 2026-12-10T10:08:00-05:00
+updated: 2026-12-11T12:25:00-05:00
 dek: "El miércoles 9 de diciembre un explosivo mató a una modista en Pasto, cerca de donde aterrizaba el presidente. Horas después, siete explosiones mataron a un niño de 14 años y a un hombre en El Tarra. En 2026 hubo un ataque con dron cada 20 horas."
 description: "Qué se sabe del atentado con explosivos en Pasto durante la visita del presidente De la Espriella y del ataque con drones en El Tarra: 3 civiles muertos, entre 16 y 20 heridos, quiénes son los presuntos responsables y por qué Colombia no tiene escudo antidrones."
 cover: {number: "1 cada 20 horas", unit: "un ataque con dron en Colombia en 2026 (Fundación Ideas para la Paz)", tone: red}
@@ -18,6 +19,8 @@ facts:
 sources:
   - {name: "El Tiempo — Hugo Riascos está vivo: este es su estado de salud tras el atentado en Pasto", url: "https://www.eltiempo.com/colombia/cali/hugo-riascos-esta-vivo-este-es-su-estado-de-salud-tras-el-atentado-con-explosivo-sobre-su-casa-en-pasto-durante-visita-presidencial-3608326"}
   - {name: "El Tiempo — Esta es la identidad de la mujer que murió en el atentado con dron", url: "https://www.eltiempo.com/colombia/otras-ciudades/esta-es-la-identidad-de-mujer-que-murio-en-atentado-con-dron-que-iba-dirigido-al-presidente-abelardo-de-la-espriella-hay-un-hombre-en-estado-critico-3608265"}
+  - {name: "El Tiempo — El Hospital San Pedro confirma que Hugo Riascos sigue en UCI (11 dic.)", url: "https://www.eltiempo.com/colombia/cali/hospital-san-pedro-confirma-que-hugo-riascos-sigue-en-uci-en-condicion-critica-tras-ataque-con-dron-en-su-casa-de-pasto-este-es-el-parte-medico-3608451"}
+  - {name: "Diario del Sur — Capturan a cuatro presuntos implicados en el atentado (11 dic.)", url: "http://diariodelsur.com.co/noticias/capturan-a-cuatro-presuntos-implicados-en-atentado-contra-de-la-espriella-en-pasto"}
   - {name: "El Tiempo — Presidente De la Espriella rechaza atentado en Pasto: «No vamos a retroceder»", url: "https://www.eltiempo.com/politica/gobierno/presidente-de-la-espriella-rechaza-atentado-en-pasto-envia-mensaje-a-familia-de-padre-e-hija-asesinados-y-hace-advertencia-no-vamos-a-retroceder-3608293"}
   - {name: "El Colombiano — MinDefensa señala a las disidencias por el atentado en Pasto", url: "https://www.elcolombiano.com/colombia/mindefensa-disidencias-farc-atentado-de-la-espriella-pasto-DD44654610"}
   - {name: "Diario La Libertad — Defensoría del Pueblo rechaza atentado en Pasto", url: "https://diariolalibertad.com/2026/12/09/defensoria-del-pueblo-rechaza-atentado-en-pasto-y-advierte-sobre-amenazas-contra-la-institucionalidad-democratica/"}
@@ -81,7 +84,7 @@ El miércoles 9 de diciembre hubo dos ataques con explosivos en dos puntas del p
 - Su padre, **Hugo Riascos, de 87 años**, quedó herido de gravedad.
 - A esa hora, el presidente Abelardo de la Espriella llegaba en helicóptero a la ciudad. Era su primera visita oficial a Nariño.
 
-**Una corrección importante.** El presidente, varios medios y la oficina de Derechos Humanos de la ONU dieron por muerto al padre. No era cierto. El hospital y la Alcaldía de Pasto aclararon este jueves que sigue vivo, en cuidados intensivos (El Tiempo, 9:08 de la mañana). El balance oficial en Pasto es de **una persona muerta**.
+**Una corrección importante.** El presidente, varios medios y la oficina de Derechos Humanos de la ONU dieron por muerto al padre. No era cierto. El hospital y la Alcaldía de Pasto aclararon este jueves que sigue vivo, en cuidados intensivos (El Tiempo, 9:08 de la mañana). **El viernes 11, el Hospital San Pedro confirmó que sigue en la unidad de cuidados intensivos, en estado crítico** (El Tiempo). Algunos medios siguen diciendo que murió: según el parte médico, no es así. El balance oficial en Pasto es de **una persona muerta**.
 
 ## ¿El explosivo iba contra el presidente?
 
@@ -90,7 +93,8 @@ Eso dicen el presidente y el ministro de Defensa, el general retirado Jorge Mora
 Pero la justicia todavía no lo ha confirmado:
 
 - La **Defensoría del Pueblo** dijo que falta establecer si el ataque apuntaba al presidente.
-- La **Fiscalía** abrió una investigación. No hay capturados.
+- La **Fiscalía** abrió una investigación.
+- **Actualización, 11 de diciembre:** el jueves 10, la Policía capturó a **cuatro personas** señaladas de participar en el ataque. Según la Policía, serían de la estructura Franco Benavides. Alias «Caregato», a quien el Gobierno señala de ordenarlo, no está entre ellos (El Tiempo y Diario del Sur). Son capturados, no condenados: un juez decidirá.
 - Las versiones no coinciden en la distancia entre la casa y el sitio de aterrizaje. El presidente habló de unas cuadras. El ministro, de unos 3 kilómetros. El Tiempo calcula unos 150 metros.
 
 **¿Quién fue?** El ministro Mora dijo que la principal pista lleva al frente Franco Benavides. Es parte de las disidencias que manda alias «Iván Mordisco». Es una hipótesis: nadie ha sido acusado.

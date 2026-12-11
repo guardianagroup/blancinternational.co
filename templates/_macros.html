@@ -83,3 +83,17 @@
   <div class="share">{{ share_item(base ~ '/colombia/sabias-que/#' ~ s.id, ('¿Sabías que ' ~ s.text)|truncate(230)) }}</div>
 </div>
 {%- endmacro %}
+
+{# «Al minuto»: una noticia corta propia, con su hora, sus fuentes y su «Compartir» (enlace directo a ella) #}
+{% macro breve(b, pagina) -%}
+<li class="am" id="{{ b.id }}">
+  <time class="am-h" datetime="{{ b.hora_iso }}">{{ b.cuando }}</time>
+  <div class="am-c">
+    <h3 class="am-t">{{ b.titular }}</h3>
+    <p class="am-x">{{ b.texto }}</p>
+    {% if b.nota %}<p class="am-n"><a href="{{ b.nota[1] }}">{{ b.nota[0] }} →</a></p>{% endif %}
+    <p class="am-f"><span>Fuentes:</span> {% for f in b.fuentes %}<a href="{{ f[1] }}" target="_blank" rel="noopener">{{ f[0] }}</a>{{ ' · ' if not loop.last }}{% endfor %}</p>
+    {{ share_item(base ~ pagina ~ '#' ~ b.id, b.titular) }}
+  </div>
+</li>
+{%- endmacro %}

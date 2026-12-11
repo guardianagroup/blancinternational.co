@@ -1,5 +1,5 @@
 {% extends "base.html" %}
-{% from "_macros.html" import card, sabia, cover, headline %}
+{% from "_macros.html" import card, sabia, cover, headline, breve %}
 {# Portada de cada edición. ed == 'co': solo Colombia. ed == 'int': solo lo que pasa fuera de Colombia. #}
 {% block head %}
 {% if ed != 'int' %}<script type="application/ld+json">{{ {"@context":"https://schema.org","@type":"WebSite","@id":base ~ "/#website","name":cfg.site_name,"alternateName":["Blanc","Blanc International Colombia","blancinternational.co"],"url":base ~ "/","inLanguage":"es-CO","publisher":{"@id":base ~ "/#org"}}|tojson_safe|safe }}</script>
@@ -35,6 +35,16 @@
     </section>
     {% endif %}
     {# El tiempo ya no va aquí: gira en la franja de arriba, con el dólar y la usura (dueño, 11 dic. 2026, 11:35). #}
+    {% set brs = breves_int if ed == 'int' else breves_co %}
+    {% set brpag = '/internacional/al-minuto/' if ed == 'int' else '/al-minuto/' %}
+    {% if brs %}
+    <section class="almin" aria-labelledby="almin-h">
+      <div class="sec-head"><h2 class="h-sec" id="almin-h"><i class="almin-dot" aria-hidden="true"></i>Al minuto</h2><a class="more" href="{{ brpag }}">Todo →</a></div>
+      <p class="almin-sub">Lo último, contado por la redacción de Blanc. Toca una noticia para leerla con sus fuentes.</p>
+      <ol class="almin-list almin-corta">{% for b in brs[:5] %}<li><a class="amc" href="{{ brpag }}#{{ b.id }}"><time datetime="{{ b.hora_iso }}">{{ b.cuando }}</time><b>{{ b.titular }}</b></a></li>{% endfor %}</ol>
+      <p class="almin-mas"><a class="btn ghost" href="{{ brpag }}">Ver todas las noticias de «Al minuto» →</a></p>
+    </section>
+    {% endif %}
   </div>
 </div>
 

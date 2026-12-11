@@ -1,0 +1,21 @@
+{% extends "base.html" %}
+{% from "_macros.html" import share, breve %}
+{# «Al minuto»: todas las noticias cortas propias de una edición, de la más nueva a la más antigua #}
+{% block main %}
+<div class="wrap almin-page">
+  <header class="sec-hero">
+    <span class="kicker">{{ 'Edición Internacional' if ed == 'int' else 'Edición Colombia' }}</span>
+    <h1><i class="almin-dot" aria-hidden="true"></i>Al minuto</h1>
+    <p>{{ 'Lo que pasa en el mundo' if ed == 'int' else 'Lo que pasa en Colombia' }}, en pocas palabras. Lo escribe la redacción de Blanc y cada noticia lleva sus fuentes. Si algo cambia, lo ponemos al día.</p>
+    {{ share(canonical, title, top=True) }}
+  </header>
+  {% if items %}
+  <ol class="almin-list almin-full">
+    {% for b in items %}{{ breve(b, pagina) }}{% endfor %}
+  </ol>
+  {% else %}
+  <p class="sec-vacia">Todavía no hay noticias aquí. <a href="{{ '/internacional/' if ed == 'int' else '/' }}">Ir a la portada →</a></p>
+  {% endif %}
+  <p class="saber-nota">Solo publicamos lo que confirma una fuente oficial o dos medios serios. Nunca damos por culpable a nadie sin una condena. ¿Ves un error? Escríbenos a <a href="mailto:redaccion@blancinternational.co">redaccion@blancinternational.co</a>.</p>
+</div>
+{% endblock %}

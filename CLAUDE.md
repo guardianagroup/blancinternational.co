@@ -255,6 +255,21 @@ Pedido del dueño (10 dic. 2026), «importantísima»: como el BOE de España, p
 - **Siempre visible:** los trámites del Estado son gratis; nunca pagar a intermediarios ni dar claves. Nada de enlaces a páginas que no sean oficiales, salvo las fuentes de la guía.
 - **Nunca subir a git un `data/oficial.json` de prueba.**
 
+## Al minuto: noticias cortas propias (`/al-minuto/` y `/internacional/al-minuto/`)
+
+Pedido del dueño (11 dic. 2026, 11:28: «tener noticias propias… con la redacción de Blanc… siempre actualizados, para que no se nos pierda una noticia… muy rápidos»; «noticias minuto a minuto, propias nuestras»). Es lo contrario del minuto a minuto que se quitó: aquí **todo lo escribe la redacción** y los medios solo aparecen como fuente.
+
+- **Dónde:** `data/breves.json` (`items`: `id`, `hora`, `ed` co o int, `titular`, `texto`, `fuentes` [[nombre, enlace]…], `nota` opcional [título, enlace a una noticia del diario]). `build.py` las ordena, quita las de hora futura y las pasa a las plantillas. En la portada de cada edición, debajo de la segunda noticia, salen **solo hora y titular** de las 5 últimas (la portada no se alarga); cada una lleva a su página, donde está el texto completo con fuentes y su «Compartir» (enlace directo `#id`). Macro `breve` en `_macros.html`; página `templates/breves.html`; estilos `.almin`, `.am-*` y `.amc` al final de `style.css` (no usar `.br-*`: es la franja de «Última hora»). No tiene entrada en el menú (regla: no añadir entradas sin quitar otra).
+- **Reglas de cada noticia corta:**
+  1. **Solo lo confirmado:** una fuente oficial o dos medios serios. Si solo hay la versión del Gobierno (o de una de las partes), se dice: «Por ahora solo hay la versión del Gobierno».
+  2. **Primero se mira el propio diario** y sus correcciones. Ejemplo del 11 dic. 2026: varios medios seguían diciendo que el padre de la víctima de Pasto había muerto; el hospital decía que seguía en cuidados intensivos. Manda el último parte oficial.
+  3. **Palabras propias**, de 2 a 4 frases, unas 80 palabras como mucho. Ninguna cita de más de 15 palabras.
+  4. **Presunción de inocencia:** «capturados», «señalados», «presuntos»; nunca «culpables» sin condena. Sin nombres de personas privadas salvo que sea necesario.
+  5. **La hora es la de publicación**, en hora de Bogotá: mirar el reloj (`TZ=America/Bogota date`) antes de escribirla. Nunca una hora futura.
+  6. Si la noticia corta toca una noticia del diario, se enlaza con `nota` y **la noticia se pone al día** (`updated:` y el dato nuevo).
+  7. **X y las redes sirven de alarma, no de fuente.** Nada se publica solo porque salió en X. Las otras IA (ChatGPT, Gemini, Grok) pueden ayudar a encontrar noticias; cada dato se comprueba en su fuente.
+- **Primeras noticias** (11 dic. 2026, 12:20-12:22): capturas por el ataque de Pasto, el bombardeo «Dunkerque» en Antioquia, la mesa del salario mínimo, el nuevo primer ministro de Israel, el G20 de Miami y los impuestos al tabaco en la Unión Europea.
+
 ## El tiempo (`/el-tiempo/`)
 
 Pedido del dueño (11 dic. 2026, 10:32: «El pronóstico del tiempo en Colombia tendría que estar. Un diario siempre da el pronóstico del tiempo»).

@@ -549,6 +549,22 @@ def main():
                 if _f in _vol or _f.endswith((".mp4", ".jpg", ".jpeg", ".png", ".webp", ".woff2")): continue
                 _p = os.path.join(_dp, _f); _h.update(os.path.relpath(_p, ROOT).encode()); _h.update(open(_p, "rb").read())
     ed_id = _h.hexdigest()[:12]
+    # «Al minuto» (dueño, 11 dic. 2026: «noticias minuto a minuto, propias nuestras»): noticias cortas escritas por la
+    # redacción, con sus fuentes, en data/breves.json. Nada con hora futura; la más nueva primero.
+    breves = []
+    for _b in load_json("breves.json", {}).get("items", []):
+        try:
+            _h = to_dt(_b["hora"]).astimezone(BOG)
+        except Exception:
+            continue
+        if _h > now + timedelta(minutes=5) or not _b.get("titular") or not _b.get("fuentes"):
+            continue
+        _d = (now.date() - _h.date()).days
+        _cuando = ("Hoy" if _d == 0 else "Ayer" if _d == 1 else f"{_h.day} de {MESES[_h.month-1][:3]}") + f" · {_h:%H:%M}"
+        breves.append(dict(_b, _h=_h, cuando=_cuando, hora_iso=_h.isoformat()))
+    breves.sort(key=lambda b: b["_h"], reverse=True)
+    breves_co = [b for b in breves if b.get("ed") == "co"]
+    breves_int = [b for b in breves if b.get("ed") == "int"]
     common = dict(cfg=cfg, sections=cfg["sections"], base=BASE, now=now, today=fecha_larga(now),
                   today_dow=fecha_movil(now)[0], today_short=fecha_movil(now)[1],
                   markets=markets, clima=clima, public_cfg=public_cfg, live_updated=live.get("updated"),
@@ -559,7 +575,7 @@ def main():
                   indicadores=load_json("indicadores.json", {}).get("items", []), bolsas=bolsas_franja(markets, now),
                   mercados_src=load_json("indicadores.json", {}).get("mercados", {}),
                   ed="co", nav_co=nav_co, nav_on="", breaking=breaking, saber_cats=saber_cats,
-                  imperdibles=imperdibles, inv_q=inv_q)
+                  imperdibles=imperdibles, inv_q=inv_q, breves_co=breves_co, breves_int=breves_int)
 
     def by_section(slug):
         return [a for a in articles if slug in a["sections_all"]]
@@ -665,6 +681,14 @@ def main():
           description="Las noticias que no se pueden quedar en un día: cuánto ganan los congresistas, cuánto se pierde "
                       "en obras y corrupción y cómo se compara Colombia con otros países. Con cifras verificadas y sus fuentes.")
     extra_urls.append("/investigaciones/")
+    # Las dos páginas de «Al minuto»: una por edición, como manda la regla de las ediciones separadas
+    write("/al-minuto/", "breves.html", ed="co", items=breves_co[:150], pagina="/al-minuto/",
+          title="Al minuto: noticias de Colombia contadas por Blanc · Blanc International",
+          description="Las noticias de Colombia de última hora, en pocas palabras y con sus fuentes. Escritas por la redacción de Blanc International.")
+    write("/internacional/al-minuto/", "breves.html", ed="int", items=breves_int[:150], pagina="/internacional/al-minuto/",
+          title="Al minuto: el mundo contado por Blanc · Blanc International",
+          description="Las noticias del mundo de última hora, en pocas palabras y con sus fuentes. Escritas por la redacción de Blanc International.")
+    extra_urls += ["/al-minuto/", "/internacional/al-minuto/"]
 
     secciones_co = []
     for s in cfg["sections"]:

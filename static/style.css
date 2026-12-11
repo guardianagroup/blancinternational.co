@@ -1427,3 +1427,39 @@ html[data-theme="dark"] .tk-sep.tk-sep-t{background:#9db8ff;color:#0a0f1e}
 /* Botón de Investigaciones: solo la palabra, grande */
 .inv-top-t b{font-size:25px}
 @media (max-width:360px){.inv-top-t b{font-size:22px}}
+
+/* «Al minuto»: noticias cortas propias (dueño, 11 dic. 2026). Minimalista: rayas finas; el rojo solo en el punto que late. */
+.almin{margin:26px 0 8px}
+.almin .sec-head{margin-bottom:2px}
+.almin-sub{margin:0 0 6px;font-size:16px;color:var(--ink2)}
+.almin-dot{display:inline-block;width:11px;height:11px;margin:0 10px 3px 0;border-radius:50%;background:var(--red);vertical-align:middle;animation:alminlat 1.8s ease-in-out infinite}
+@keyframes alminlat{0%,100%{box-shadow:0 0 0 0 rgba(200,32,47,.45)}50%{box-shadow:0 0 0 7px rgba(200,32,47,0)}}
+@media (prefers-reduced-motion:reduce){.almin-dot{animation:none}}
+.almin-list{list-style:none;margin:0;padding:0}
+.am{display:grid;grid-template-columns:112px 1fr;gap:6px 18px;padding:16px 0 14px;border-top:1px solid var(--rule)}
+.am:first-child{border-top:2px solid var(--ink)}
+.am-h{font-size:14.5px;font-weight:700;color:var(--red);padding-top:4px;font-variant-numeric:tabular-nums}
+.am-t{margin:0 0 6px;font-family:var(--serif);font-size:22px;line-height:1.22;color:var(--ink)}
+.am-x{margin:0 0 8px;font-size:17px;line-height:1.5;color:var(--ink2)}
+.am-n{margin:0 0 6px;font-size:16px;font-weight:700}
+.am-n a{color:var(--ink);text-decoration:underline;text-underline-offset:3px}
+.am-f{margin:0;font-size:14.5px;line-height:1.5;color:var(--muted)}
+.am-f span{font-weight:700}
+.am-f a{color:var(--ink2);text-decoration:underline;text-underline-offset:2px}
+.am .share-item{margin-top:10px}
+.almin-mas{margin:14px 0 0}
+.almin-mas .btn{min-height:48px;font-size:16px;padding:0 20px}
+.almin-page .sec-hero h1{display:flex;align-items:center}
+.almin-full .am-t{font-size:24px}
+@media (max-width:640px){.am{grid-template-columns:1fr;gap:4px}.am-h{padding-top:0}.am-t{font-size:21px}.almin-full .am-t{font-size:22px}}
+html[data-theme="dark"] .am-h{color:#ff8a94}
+
+/* En la portada, «Al minuto» va corto: hora y titular (la portada no se alarga). El texto completo, en su página. */
+.almin-corta li{border-top:1px solid var(--rule)}
+.almin-corta li:first-child{border-top:2px solid var(--ink)}
+.amc{display:grid;grid-template-columns:112px 1fr;gap:4px 16px;align-items:baseline;padding:13px 0;color:var(--ink);min-height:56px}
+.amc time{font-size:14.5px;font-weight:700;color:var(--red);font-variant-numeric:tabular-nums}
+.amc b{font-family:var(--serif);font-size:20px;line-height:1.25;font-weight:600}
+.amc:hover b{text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:1px}
+html[data-theme="dark"] .amc time{color:#ff8a94}
+@media (max-width:640px){.amc{grid-template-columns:1fr;gap:3px}.amc b{font-size:19px}}
