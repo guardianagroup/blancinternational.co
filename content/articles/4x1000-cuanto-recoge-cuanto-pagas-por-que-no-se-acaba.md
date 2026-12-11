@@ -14,6 +14,7 @@ saber_t: "El 4×1000: cuánto pagas y por qué no se acaba"
 saber_orden: 3
 featured: true
 date: 2026-12-11T14:44:00-05:00
+updated: 2026-12-11T15:13:00-05:00
 dek: "Se creó en 1998 como un cobro de 2 pesos por cada 1.000, por un año. Tres leyes prometieron quitarlo y ninguna lo cumplió. En 2025 recogió $16,2 billones. La Ley de Rescate, que el Congreso vota desde el lunes, solo alivia a las empresas."
 description: "El 4×1000 (GMF) recogió $16,2 billones en 2025, según la DIAN. Cuánto pagas, cuánto puedes mover sin pagarlo ($18,3 millones al mes en 2026), cómo nació en 1998 y qué hace con él la Ley de Rescate. Comparado con Perú y Brasil."
 cover: {number: "$16,2 billones", unit: "recogió el 4×1000 en 2025 (DIAN). Nació en 1998 «por un año»", tone: gold}
@@ -51,6 +52,8 @@ sources:
   - {name: "Agência Senado (Brasil) — El Senado rechaza seguir cobrando la CPMF de 0,38 % (13 dic. 2007)", url: "https://www12.senado.leg.br/noticias/materias/2007/12/13/prorrogacao-da-cpmf-e-rejeitada-dru-e-aprovada-e-vai-a-segundo-turno"}
   - {name: "Congresso em Foco — La CPMF recogía unos 40.000 millones de reales al año", url: "https://www.congressoemfoco.com.br/noticia/3541/raupp-senado-aprovaria-cpmf-se-tivesse-mais-30-dias"}
   - {name: "El Heraldo — Reemplazar el 4×1000 obligaría a subir otros impuestos", url: "https://www.elheraldo.co/economia/asobancaria-esta-de-acuerdo-con-eliminar-el-4x1000-862975"}
+  - {name: "La República — A dónde va el 4×1000: a la caja del Gobierno, como cualquier otro impuesto", url: "https://www.larepublica.co/finanzas-personales/como-afecta-el-4x1-000-a-sus-finanzas-y-a-donde-va-a-parar-el-dinero-que-se-recoge-3308606"}
+  - {name: "El País (Cali) — El 4×1000 es uno de los ingresos corrientes del Presupuesto General de la Nación", url: "https://www.elpais.com.co/economia/en-que-se-usa-el-dinero-recaudado-en-la-declaracion-de-renta-por-la-dian-esto-explica-un-experto-2338.html"}
 simple:
   - "El 4×1000 cobra 4 pesos por cada 1.000 que salen de una cuenta. Nació en 1998 para durar un año y nunca se fue."
   - "En 2025 recogió $16,2 billones: 5 de cada 100 pesos de todos los impuestos."
@@ -102,6 +105,20 @@ En 2025, el 4×1000 recogió $16,2 billones. La DIAN recogió en total $296 bill
 Y sigue creciendo: en el primer semestre de 2026 dejó $8,4 billones, frente a $7,5 billones en el mismo semestre de 2025 ([El Colombiano, con cifras de la DIAN](https://www.elcolombiano.com/inicio/gobierno-desmonte-4x1000-ley-de-rescate-octubre-CF41337270)).
 
 > [!dato] **Para dimensionarlo.** Con $16,2 billones se pagarían unos 771.000 salarios mínimos de todo un año. Es una cuenta de Blanc International con el mínimo de 2026: $1.750.905.
+
+## ¿A dónde va la plata?
+
+No tiene un destino fijo. Entra a la caja común del Estado, el Presupuesto General de la Nación, junto con la renta y el IVA ([La República](https://www.larepublica.co/finanzas-personales/como-afecta-el-4x1-000-a-sus-finanzas-y-a-donde-va-a-parar-el-dinero-que-se-recoge-3308606), [El País](https://www.elpais.com.co/economia/en-que-se-usa-el-dinero-recaudado-en-la-declaracion-de-renta-por-la-dian-esto-explica-un-experto-2338.html)). Al principio sí tenía un uso: la crisis de los bancos de 1998. Hoy ya no.
+
+Por eso, cada $4 que te cobran se reparten como todo el presupuesto. Con el de 2027, que es de $634,9 billones:
+
+- **Unos $2,50 van a funcionamiento:** sueldos, pensiones y la plata que se gira a las regiones para salud y educación.
+- **Unos $0,90 van a pagar la deuda.**
+- **Unos $0,60 van a inversión:** obras y programas.
+
+Es una cuenta de Blanc International con el presupuesto aprobado: de cada 100 pesos, 62 son para funcionamiento, 23 para la deuda y 15 para inversión. Lee también: [el presupuesto de 2027, explicado con 100 pesos](/colombia/adonde-va-cada-peso/).
+
+> [!dato] **Otra forma de verlo.** Lo que dejó el 4×1000 en 2025 alcanza para pagar unos **dos meses** de los intereses de la deuda del país, que en 2027 costarán unos $259.000 millones al día ([Las cuentas de Colombia](/colombia/cuentas-de-colombia-cuanto-entra-cuanto-se-gasta-cuanto-se-debe/)). Es una cuenta de Blanc International.
 
 ## Así lo hacen otros países
 

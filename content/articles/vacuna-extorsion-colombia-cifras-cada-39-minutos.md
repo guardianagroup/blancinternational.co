@@ -13,7 +13,7 @@ saber: seguridad
 saber_t: "La «vacuna»: la extorsión, en cifras"
 saber_orden: 1
 date: 2026-12-10T14:30:00-05:00
-updated: 2026-12-11T15:30:00-05:00
+updated: 2026-12-11T15:10:00-05:00
 dek: "En 2025 se denunciaron 13.428 extorsiones: 37 % más que en 2022. Planeación Nacional calcula que se denuncia menos de 1 de cada 5. Cartagena casi dobló sus casos en un año. El Gobierno dice que desde agosto bajan. Los expertos lo dudan."
 description: "Extorsión o «vacuna» en Colombia: 13.428 denuncias en 2025, una cada 39 minutos, según Planeación Nacional. Cifras por ciudad (Bogotá, Medellín, Barranquilla, Cali, Cartagena), cuántas llamadas salen de las cárceles y qué proponen los expertos."
 cover: {number: "39 minutos", unit: "pasan entre una extorsión denunciada y la siguiente (Planeación Nacional, datos de 2025)", tone: red}
