@@ -154,7 +154,7 @@ Datos ya comprobados para la 10 (10 dic. 2026): la línea Colectora mide 475 km,
 
 Pedido del dueño (10 dic. 2026): «hay noticias que van cambiando cada día, pero hay otras de interés general que quiero que estén siempre, por secciones… para que la gente coja conciencia y sepa». Son **guías fijas**: no se pierden entre las noticias del día.
 
-- **Temas** en `data/saber.json` (servicios, transporte, bolsillo, congreso, plata pública, seguridad, ayudas y derechos). Se pueden añadir más (salud, educación, gasolina…).
+- **Temas** en `data/saber.json` (servicios, transporte, bolsillo, congreso, democracia, plata pública, seguridad, ayudas y derechos). Se pueden añadir más (salud, educación, gasolina…). «Tu voto y la democracia» nació el 10 dic. 2026 con «¿Se puede sacar a un presidente en Colombia?» (pregunta del dueño por la recogida de firmas de la exfiscal Angélica Monsalve): vale para cualquier presidente, con las dos versiones de su captura y sin tomar partido.
 - **Una noticia entra** con `saber: <tema>`, `saber_t: "título corto"` y `saber_orden` (1 = la primera de su tema: es la que sale en la portada). Si el tema no existe, `build.py` se para con un aviso.
 - **Dónde sale:** su página `/lo-que-hay-que-saber/`, el primer lugar de «Especiales» en el menú, el pie, la página de Colombia, una franja corta en la portada (una guía por tema, debajo de «Más de Colombia»), el recuadro «Siempre a mano» arriba de cada sección y una etiqueta en la propia noticia.
 - **No caducan:** cuando sale un dato nuevo se pone al día la guía (con `updated:` y el dato nuevo), en vez de escribir otra nota igual.
