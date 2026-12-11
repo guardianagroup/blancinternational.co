@@ -52,14 +52,16 @@ Casi nada de esto es un invento nuestro: ya funcionó en algún país. En cada p
 
 Hoy un congresista gana $55,1 millones al mes. Son 31 salarios mínimos.
 
-- **Quien gobierna gana lo que gana su gente: el salario mínimo.** En 2026 son $1.750.905 al mes. Vale para la Presidencia, los ministros, los congresistas y los altos cargos.
-- **Nos lo aplicamos primero.** Si algún día uno de nosotros ocupa un cargo público, ganará el salario mínimo. Si la ley no deja cobrar menos, donará la diferencia y publicará el recibo. Queda escrito aquí.
+- **Quien gobierna gana dos salarios mínimos.** En 2026 son $3.501.810 al mes. Vale para la Presidencia, los ministros, los congresistas y los altos cargos.
+- **Los jueces y los magistrados, también.** De todos los niveles. Hoy ganan [entre $16 y $55 millones al mes](/colombia/cuanto-gana-un-juez-en-colombia/).
+- **Nos lo aplicamos primero.** Si algún día uno de nosotros ocupa un cargo público, ganará dos salarios mínimos. Si la ley no deja cobrar menos, donará la diferencia y publicará el recibo. Queda escrito aquí.
 - **Nadie decide su propio sueldo.** Lo fija un órgano independiente y cada gasto se publica. [Dónde funcionó](/colombia/como-se-arregla/#sueldo-del-congreso).
 - **El que no va a trabajar, no cobra.** También en el Congreso. [Dónde funcionó](/colombia/como-se-arregla/#no-trabaja-no-cobra).
 
-**Ojo.** El salario mínimo para los políticos no lo copiamos de ningún país. Es una decisión nuestra, para dar ejemplo. Lo más parecido lo hizo José Mujica cuando fue presidente de Uruguay: [donaba cerca del 90 % de su sueldo](https://cooperativa.cl/noticias/mundo/uruguay/jose-mujica-no-soy-un-presidente-po/2012-09-07/235809.html). Tiene tres límites:
+**Ojo.** Los dos salarios mínimos para los políticos y los jueces no los copiamos de ningún país. Es una decisión nuestra, para dar ejemplo. Lo más parecido lo hizo José Mujica cuando fue presidente de Uruguay: [donaba cerca del 90 % de su sueldo](https://cooperativa.cl/noticias/mundo/uruguay/jose-mujica-no-soy-un-presidente-po/2012-09-07/235809.html). Tiene tres límites:
 
-- **Ahorra poco.** Si los 286 congresistas ganaran el salario mínimo, serían unos $183.000 millones al año. Son 3 de cada 10.000 pesos del presupuesto (cálculo de Blanc International).
+- **Con los jueces el riesgo es mayor.** Un juez mal pagado es más fácil de presionar o de comprar, y los buenos abogados pueden no querer el cargo. Bajarle el sueldo a quien ya está en el cargo exige cambiar leyes: hay que revisarlo con un abogado.
+- **Ahorra poco.** Si los 286 congresistas ganaran dos salarios mínimos, serían unos $177.000 millones al año. Son 3 de cada 10.000 pesos del presupuesto (cálculo de Blanc International).
 - **Pagar poco puede alejar a gente capaz que no tiene plata propia.** Un [estudio hecho en Brasil](https://www.nber.org/papers/w14906) encontró que mejores sueldos atrajeron a concejales más preparados.
 - **No se hace de un día para otro.** Una [ley de 1992](https://apps.procuraduria.gov.co/guia/gd_734/docs/l0004_92.html) prohíbe desmejorar el sueldo de los servidores públicos. Y la regla del sueldo de los congresistas está en [la Constitución](https://colombia.justia.com/nacionales/constitucion-politica-de-colombia/titulo-vi/capitulo-6). Habría que cambiar las dos.
 
