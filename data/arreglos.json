@@ -765,6 +765,56 @@
       ]
     },
     {
+      "id": "licencia-por-puntos",
+      "cat": "seguridad",
+      "titulo": "Licencia por puntos: quien más infringe, deja de manejar",
+      "cifra": {
+        "n": "7.468",
+        "l": "muertos en las vías entre enero y septiembre de 2026, 19 % más que en 2025 (Agencia Nacional de Seguridad Vial)"
+      },
+      "problema": "En 2025 murieron 8.697 personas en las vías de Colombia: 164 por cada millón de habitantes. En los nueve primeros meses de 2026 ya iban 7.468, un 19 % más que el año anterior. Casi 7 de cada 10 iban en moto.",
+      "modelos": [
+        {
+          "lugar": "España",
+          "que": "Desde el 1 de julio de 2006, cada conductor empieza con 12 puntos (8 si es nuevo) y los pierde por correr, manejar borracho, pasarse un semáforo en rojo o usar el celular. Sin puntos, se queda sin permiso y tiene que volver a clases.",
+          "resultado": "Pasó de 101 muertos en las vías por cada millón de habitantes en 2005 a 37 en 2024, y a 36 en 2025, por debajo del promedio europeo (43). La DGT calcula unas 10.000 vidas salvadas en 20 años."
+        }
+      ],
+      "colombia": "El Senado aprobó una licencia por puntos en junio de 2026 (26 puntos, de 4 a 10 menos por infracción y nueve meses sin licencia al llegar a cero), pero la Cámara no aprobó la conciliación y se archivó. Antes, la Corte Constitucional había tumbado una versión anterior. En noviembre, el Ministerio de Transporte la presentó como idea para reformar el Código de Tránsito.",
+      "ojo": "En España la caída también vino con radares, mejores carreteras y carros más seguros: no todo se debe a los puntos. En Colombia casi 7 de cada 10 muertos van en moto, y los puntos solo sirven si hay control en la vía y un registro de infracciones que funcione. La Corte ya tumbó una versión anterior: una ley nueva tiene que hacerse bien desde el principio.",
+      "cambio": "Que quien acumule infracciones graves pierda la licencia por un tiempo y vuelva a clases, con un sistema de puntos como el de España.",
+      "fuentes": [
+        [
+          "Noticias RCN, muertos de enero a septiembre de 2026 (ANSV)",
+          "https://www.noticiasrcn.com/colombia/cada-hora-muere-una-persona-en-las-vias-de-colombia-motociclistas-representan-casi-7-de-cada-10-victimas-1083878"
+        ],
+        [
+          "Fasecolda, 8.697 muertos en 2025 (ANSV)",
+          "https://revista.fasecolda.com/index.php/revfasecolda/article/download/1144/1081/1987"
+        ],
+        [
+          "Revista de la DGT, 20 años del permiso por puntos",
+          "https://revista.dgt.es/Galerias/hemeroteca/revista/N278_SUP_.pdf"
+        ],
+        [
+          "DGT, balance de seguridad vial de 2025",
+          "https://www.dgt.es/comunicacion/notas-de-prensa/20261015-balance-de-seguridad-vial-2025/"
+        ],
+        [
+          "Motorpasión, 10.000 vidas salvadas según la DGT",
+          "https://www.motorpasion.com/seguridad/carnet-conducir-puntos-cumple-20-anos-espana-dgt-ha-hecho-balance-no-puede-estar-satisfecha-este-sistema/amp"
+        ],
+        [
+          "La República, el proyecto hundido y la propuesta del Ministerio de Transporte",
+          "https://www.larepublica.co/economia/conductores-podrian-perder-su-licencia-por-puntos-si-cometen-infracciones-de-transito-4516186"
+        ]
+      ],
+      "nota_blanc": [
+        "7.468 muertos en las vías hasta septiembre: 19 % más que en 2025",
+        "/colombia/muertes-en-las-vias-colombia-2026-licencia-por-puntos-espana/"
+      ]
+    },
+    {
       "id": "justicia-que-investigue",
       "cat": "justicia",
       "titulo": "Una justicia que investigue en vez de archivar",

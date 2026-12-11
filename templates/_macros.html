@@ -2,7 +2,7 @@
 {% set c = a.cover or {} %}
 <a class="cover t-{{ c.tone or 'blue' }}{{ ' photo' if a.photo }} {{ cls }}" href="{{ a.url }}" aria-hidden="true" tabindex="-1">
   {% if a.photo %}<img src="{{ a.photo.small }}" srcset="{{ a.photo.srcset }}" sizes="(max-width: 640px) 100vw, (max-width: 980px) 50vw, 400px" width="640" height="360" alt="{{ a.photo.alt or '' }}" loading="lazy" decoding="async">
-  {% elif c.number %}<span class="cn">{{ c.number }}</span><span class="cu">{{ c.unit }}</span>{% else %}<span class="cn" style="font-size:26px">{{ a.kicker or 'Blanc' }}</span>{% endif %}
+  {% elif c.number %}<span class="cn{{ ' cn-l' if (c.number|string)|length > 9 }}">{{ c.number }}</span><span class="cu">{{ c.unit }}</span>{% else %}<span class="cn" style="font-size:26px">{{ a.kicker or 'Blanc' }}</span>{% endif %}
 </a>
 {%- endmacro %}
 
