@@ -343,6 +343,8 @@ Pedido del dueño (11 dic. 2026, 11:13: «revisa que todo esté bien, que no hay
 
 Primera pasada, 11 dic. 2026 (98 páginas; 320, 360, 390, 768, 1024 y 1280 px; día y noche). Encontrado y arreglado: dos enlaces rotos a «Cuánto gana un congresista» (está en `/politica/`, no en `/colombia/`: **mirar el `section` antes de enlazar una noticia**); la etiqueta «Lo que hay que saber · Tu bolsillo / El Congreso» abría otra lista (las guías usan ahora el ancla `#guia-<tema>`); dos tablas se salían de la pantalla en el teléfono (todas las tablas van ya en `.table-wrap`, que se desliza); en modo noche se leían mal «Apoyo este cambio» y «El tiempo hoy»; y un programa de La Gran Colombia fallaba al quitar el plan viejo. Los enlaces de fuera se revisan con el flujo «Revisar enlaces» de GitHub (`gh workflow run revisar.yml`). **Los programas no ven lo que ve un iPhone de verdad**: lo del iPhone lo confirma el dueño.
 
+Segunda pasada, 11 dic. 2026, 13:25 (dueño, 13:20: «ponte en modo espectador… a ver si sobra algo, falta algo»): 140 revisiones en el teléfono y 210 en tableta y computador, más 26 pruebas de botones, sin fallos. Arreglado: «Más de Colombia» repetía tres noticias de la franja de Investigaciones, justo encima (ahora no repite nada de lo que ya salió arriba: `ns.shown` en `home.html`); «Al minuto» no tenía entrada en ninguna parte fuera de la portada (va en el pie, columna «Secciones»); y el enlace «Cómo cuidamos tus datos» del movimiento era muy bajo para tocarlo con el dedo.
+
 ## Formato de artículo
 
 Archivo `content/articles/<slug>.md`:
