@@ -1055,4 +1055,6 @@ html[data-theme="dark"] .saber-card:hover{box-shadow:0 8px 22px rgba(0,0,0,.35)}
 .share-pop a:hover,.share-pop button:hover{border-color:var(--ink);color:var(--ink)}
 .share-pop i{width:9px;height:9px;border-radius:50%;display:inline-block;flex:none}
 .sec-hero .share-box.share-top{margin-top:14px}
+.live-aviso{margin-top:10px;font-size:14px;line-height:1.5;color:var(--muted)}
+.live-aviso a{color:var(--blue);font-weight:600}
 

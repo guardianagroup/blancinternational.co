@@ -269,7 +269,7 @@ Cuerpo en Markdown. Usa subtítulos ##, tablas y cajas:
 - `data/casos.json`: memoria del saqueo (`/colombia/memoria/`). Añadir casos con fuentes y su estado real.
 - `data/arreglos.json`: fichas de «¿Cómo se arregla?» (`/colombia/como-se-arregla/`). Ver las reglas arriba.
 - `data/sabias.json`: tarjetas «¿Sabías que…?». Cada una con fuente y URL. El texto continúa la pregunta: «…?».
-- `data/feeds.json`: fuentes RSS del minuto a minuto (solo titular + medio + enlace).
+- `data/feeds.json`: fuentes RSS del minuto a minuto (solo titular + medio + enlace). Nunca su texto ni sus fotos. La página del minuto a minuto avisa que si un medio no quiere aparecer, se le quita ese mismo día (pregunta del dueño, 10 dic. 2026: «¿no pasa nada por publicar noticias de otros medios?»). Si un medio lo pide, se borra su fuente de `feeds.json` y se anota aquí. **Repetidos:** `fetch_live.py` quita los titulares repetidos aunque lleguen cortados, con una palabra de más o con el nombre del medio al final (`es_repetido`).
 
 ## Publicar
 
