@@ -83,6 +83,10 @@ La sección grande del diario es `/colombia/como-se-arregla/`: lo que ya funcion
 - **Enlace al movimiento:** desde el 10 dic. 2026 la página del movimiento vive en el diario, en `/la-gran-colombia/`, y «Nuestra propuesta» la enlaza.
 - Las noticias siguen midiendo a todos con la misma vara. Si una noticia toca a alguien del diario, se dice.
 
+### «Dos en uno»: diario y movimiento (`/diario-y-movimiento/`)
+
+Pedido del dueño (10 dic. 2026: «explicar por qué somos 2 en 1, diario y partido político para solucionar»). Explica por qué el diario cuenta los problemas y el movimiento lleva las soluciones a la política, y las reglas que separan las dos cosas (noticia y opinión separadas, nunca pedir el voto en las noticias, la misma vara, presunción de inocencia, derecho de respuesta, errores a la vista, sin publicidad, sin datos personales, la ley al pie de la letra para el socio extranjero). **Dice «movimiento ciudadano», nunca «partido»**, aunque el dueño lo llame así: para ser partido hace falta la personería jurídica del CNE. Sin nombres (van solo en «Nuestra propuesta»). La enlazan «Quiénes somos», «Nuestra propuesta», el pie del diario y el pie del movimiento (`to_diario.py`, paso 9l).
+
 ### La Gran Colombia: la página del movimiento (`/la-gran-colombia/`)
 
 Pedido del dueño (10 dic. 2026): la página del movimiento, con su diseño propio (la que cambia de color al bajar), dentro del diario y con acceso en la barra de arriba.

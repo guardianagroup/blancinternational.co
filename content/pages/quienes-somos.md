@@ -29,7 +29,7 @@ Nadie nos paga por lo que publicamos. Por eso podemos medir a todos con la misma
 
 ## Nuestra propuesta
 
-Quienes hacemos este diario también tenemos una opinión sobre cómo arreglar lo que contamos. Está en [Nuestra propuesta](/nuestra-propuesta/), separada de las noticias y marcada como opinión. Queremos llevar esos cambios a la política con un movimiento ciudadano. Allí decimos quiénes somos, con nombre y apellido.
+Quienes hacemos este diario también tenemos una opinión sobre cómo arreglar lo que contamos. Está en [Nuestra propuesta](/nuestra-propuesta/), separada de las noticias y marcada como opinión. Queremos llevar esos cambios a la política con un movimiento ciudadano. Allí decimos quiénes somos, con nombre y apellido. Por qué somos un diario y también un movimiento, y qué reglas nos ponemos, está en [Dos en uno](/diario-y-movimiento/).
 
 ## Cómo trabajamos
 
