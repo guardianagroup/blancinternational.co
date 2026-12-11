@@ -1145,3 +1145,45 @@ html[data-theme="dark"] .barras .c4,html[data-theme="dark"] .barras .cien-l .c4{
 .imp-meta{font-family:var(--sans);font-size:12.5px;color:var(--muted)}
 @media (max-width:640px){.imp-item{grid-template-columns:1fr;gap:8px;padding:20px 0}.imp-item .imp-n{font-size:29px}.imp-tx b{font-size:21px}.imp-dek{font-size:16px}.imp-hub .sec-hero p{font-size:18px}}
 .navpanel a.np-imp{font-weight:800}
+
+/* Menú «Secciones» con orden de color (queja del dueño, 10 dic. 2026: «se ve toda del mismo color, no veo orden
+   visual ni de color»). Tres grupos, tres colores de la bandera: dorado para «Lo importante», azul para «Noticias»
+   y rojo para «Para ti». Cada grupo lleva su raya de color y una marca en cada enlace; «Lo importante» va más grande
+   y con serifa. Sin cajas ni fondos: el color solo ordena. */
+.navpanel{--g1:#8a6500;--g1b:#f2c230;--g2:#2b57c8;--g2b:#2b57c8;--g3:#c8202f;--g3b:#c8202f}
+html[data-theme="dark"] .navpanel{--g1:#f2c230;--g1b:#f2c230;--g2:#9db8ff;--g2b:#5b84f0;--g3:#ff7d85;--g3b:#ff5c66}
+.navpanel .g1{--gc:var(--g1);--gb:var(--g1b)}
+.navpanel .g2{--gc:var(--g2);--gb:var(--g2b)}
+.navpanel .g3{--gc:var(--g3);--gb:var(--g3b)}
+.navpanel .np-h{display:flex;align-items:center;gap:9px;margin:28px 0 2px;padding-bottom:9px;border-bottom:3px solid var(--gb,var(--rule));font-size:12.5px;font-weight:800;letter-spacing:.16em;color:var(--gc,var(--muted))}
+.navpanel .np-h.g1{margin-top:20px}
+.navpanel .np-h::before{content:"";width:9px;height:9px;flex:none;background:var(--gb,var(--muted))}
+.navpanel a.g1,.navpanel a.g2,.navpanel a.g3{gap:11px;min-height:52px;font-size:16px}
+.navpanel a.g1::before,.navpanel a.g2::before,.navpanel a.g3::before{content:"";width:3px;height:17px;flex:none;background:var(--gb)}
+.navpanel a.g1{grid-column:1/-1;min-height:54px;font-family:var(--serif);font-size:20.5px;font-weight:700;line-height:1.18;letter-spacing:-.1px}
+.navpanel a.g1.np-imp{font-weight:700}
+.navpanel a.g1:hover,.navpanel a.g2:hover,.navpanel a.g3:hover,.navpanel a.g1.on,.navpanel a.g2.on,.navpanel a.g3.on{color:var(--gc)}
+.navpanel a.g1.on::before,.navpanel a.g2.on::before,.navpanel a.g3.on::before{width:6px}
+@media (max-width:359px){.navpanel a.g1{font-size:19px}.navpanel a.g2,.navpanel a.g3{font-size:15px}}
+
+/* Imperdibles con orden de color (queja del dueño, 10 dic. 2026, 21:25: «aquí también todo está en el mismo tono»).
+   La cifra lleva el color de su noticia (rojo, dorado, azul o verde), el titular va en tinta y el resumen en gris.
+   Sigue sin cajas ni fondos: el color solo marca la cifra y una raya corta encima. */
+.imp-n{color:var(--red)}
+.imp-n.t-gold{color:var(--gold-ink,#8a6500)}
+.imp-n.t-blue{color:var(--blue)}
+.imp-n.t-green{color:var(--green)}
+html[data-theme="dark"] .imp-n.t-blue{color:#9db8ff}
+.imp-item .imp-n::before,.imp-card .imp-n::before,.imp-box .imp-n::before{content:"";display:block;width:26px;height:3px;margin:0 0 10px;background:currentColor}
+.imp-box .imp-n::before{width:20px;margin-bottom:7px}
+.imp-item{align-items:start}
+.imp-dek{color:var(--muted)}
+.imp-tx b,.imp-card b,.imp-box b{color:var(--ink)}
+.imp-card b,.imp-box b{font-weight:600}
+.imp-list li:first-child .imp-item{border-top:2px solid var(--red)}
+.imp-box{border-top-color:var(--red)}
+.imp-box h2::after,.imp-band .sec-head h2::after{content:""}
+@media (max-width:999px){.imp-card{align-items:start}}
+.imp-box li a{align-items:start}
+/* Modo noche: más distancia entre el titular (claro) y el texto secundario (gris), para que no se vea todo en un tono */
+html[data-theme="dark"]{--ink:#f3f6fa;--ink2:#b9c4d1}

@@ -75,18 +75,18 @@
         <div class="navpanel" role="dialog" aria-label="Secciones">
           <div class="np-top"><span class="np-logo">BLANC</span><button type="button" class="np-x" data-np-close aria-label="Cerrar el menú"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg><span>Cerrar</span></button></div>
           <a class="np-search" href="/buscar/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.6-3.6"/></svg>Buscar una noticia</a>
-          <p class="np-h">Lo importante</p>
-          <a href="/imperdibles/" class="np-imp {{ 'on' if path == '/imperdibles/' else '' }}">Imperdibles</a>
-          <a href="/lo-que-hay-que-saber/" class="{{ 'on' if path == '/lo-que-hay-que-saber/' else '' }}">Lo que hay que saber</a>
-          <a href="/colombia/como-se-arregla/" class="{{ 'on' if path == '/colombia/como-se-arregla/' else '' }}">¿Cómo se arregla?</a>
-          <a href="/colombia/memoria/" class="{{ 'on' if path == '/colombia/memoria/' else '' }}">Memoria del saqueo</a>
-          <p class="np-h">Noticias</p>
-          {% for s in nav_co %}<a href="{{ s.url }}" class="{{ 'on' if (nav_on == s.slug or path.startswith(s.url)) and path != '/colombia/como-se-arregla/' and path != '/colombia/memoria/' else '' }}">{{ s.name }}</a>{% endfor %}
-          <a href="/ultima-hora/" class="{{ 'on' if path == '/ultima-hora/' else '' }}">Minuto a minuto</a>
-          <p class="np-h">Para ti</p>
-          <a href="/ayudas-y-convocatorias/" class="{{ 'on' if path == '/ayudas-y-convocatorias/' else '' }}">Ayudas y convocatorias</a>
-          <a href="/la-gran-colombia/">La Gran Colombia</a>
-          <a href="/quienes-somos/" class="{{ 'on' if path == '/quienes-somos/' else '' }}">Quiénes somos</a>
+          <p class="np-h g1">Lo importante</p>
+          <a href="/imperdibles/" class="g1 np-imp {{ 'on' if path == '/imperdibles/' else '' }}">Imperdibles</a>
+          <a href="/lo-que-hay-que-saber/" class="g1 {{ 'on' if path == '/lo-que-hay-que-saber/' else '' }}">Lo que hay que saber</a>
+          <a href="/colombia/como-se-arregla/" class="g1 {{ 'on' if path == '/colombia/como-se-arregla/' else '' }}">¿Cómo se arregla?</a>
+          <a href="/colombia/memoria/" class="g1 {{ 'on' if path == '/colombia/memoria/' else '' }}">Memoria del saqueo</a>
+          <p class="np-h g2">Noticias</p>
+          {% for s in nav_co %}<a href="{{ s.url }}" class="g2 {{ 'on' if (nav_on == s.slug or path.startswith(s.url)) and path != '/colombia/como-se-arregla/' and path != '/colombia/memoria/' else '' }}">{{ s.name }}</a>{% endfor %}
+          <a href="/ultima-hora/" class="g2 {{ 'on' if path == '/ultima-hora/' else '' }}">Minuto a minuto</a>
+          <p class="np-h g3">Para ti</p>
+          <a href="/ayudas-y-convocatorias/" class="g3 {{ 'on' if path == '/ayudas-y-convocatorias/' else '' }}">Ayudas y convocatorias</a>
+          <a href="/la-gran-colombia/" class="g3">La Gran Colombia</a>
+          <a href="/quienes-somos/" class="g3 {{ 'on' if path == '/quienes-somos/' else '' }}">Quiénes somos</a>
         </div>
       </details>{% endif %}
     </div>

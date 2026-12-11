@@ -14,7 +14,7 @@
   </header>
   <ol class="imp-list">
     {% for a in imperdibles %}
-    <li><a class="imp-item" href="{{ a.url }}"><span class="imp-n">{{ a.cover.number if a.cover else '' }}</span><span class="imp-tx"><b>{{ a.title }}</b><span class="imp-dek">{{ a.dek }}</span><span class="imp-meta">{{ a.date|fecha_corta }}{% if a.updated > a.date %} · Actualizado {{ a.updated|fecha_corta }}{% endif %}</span></span></a></li>
+    <li><a class="imp-item" href="{{ a.url }}"><span class="imp-n t-{{ a.cover.tone if a.cover and a.cover.tone else 'red' }}">{{ a.cover.number if a.cover else '' }}</span><span class="imp-tx"><b>{{ a.title }}</b><span class="imp-dek">{{ a.dek }}</span><span class="imp-meta">{{ a.date|fecha_corta }}{% if a.updated > a.date %} · Actualizado {{ a.updated|fecha_corta }}{% endif %}</span></span></a></li>
     {% endfor %}
   </ol>
   <p class="saber-nota">Cada cifra lleva su fuente. Si una cambia, la ponemos al día y lo decimos arriba de la noticia. ¿Falta alguna? Escríbenos a <a href="mailto:redaccion@blancinternational.co">redaccion@blancinternational.co</a>.</p>

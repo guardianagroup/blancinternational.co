@@ -48,7 +48,7 @@
 {% if imp %}<aside class="imp-box" aria-label="Imperdibles">
   <h2>Imperdibles</h2>
   <p>Cifras verificadas sobre el poder y la plata pública.</p>
-  <ul>{% for r in imp[:3] %}<li><a href="{{ r.url }}"><span class="imp-n">{{ r.cover.number if r.cover else '' }}</span><b>{{ r.imperdible_t or r.title }}</b></a></li>{% endfor %}</ul>
+  <ul>{% for r in imp[:3] %}<li><a href="{{ r.url }}"><span class="imp-n t-{{ r.cover.tone if r.cover and r.cover.tone else 'red' }}">{{ r.cover.number if r.cover else '' }}</span><b>{{ r.imperdible_t or r.title }}</b></a></li>{% endfor %}</ul>
   <a class="imp-all" href="/imperdibles/">Ver todos los imperdibles</a>
 </aside>{% endif %}{% endif %}
 {{ comments_block(a.slug, a.title, comments) }}
