@@ -155,6 +155,52 @@
       ]
     },
     {
+      "id": "deuda-que-baja",
+      "cat": "plata",
+      "titulo": "Una deuda que baja, con un acuerdo que todos vigilan",
+      "cifra": {
+        "n": "$259.000 millones",
+        "l": "paga Colombia cada día de 2027 solo en intereses de su deuda (Corficolombiana; cuenta de Blanc)"
+      },
+      "problema": "El Gobierno debe $1.169 billones: el 60,6 % de lo que produce el país en un año (Ministerio de Hacienda, agosto de 2026). En 2027, solo los intereses costarán $94,4 billones: más que la salud y más que la educación. De cada 100 pesos que le entran al Gobierno, casi 32 se irán en intereses. En 2019 eran 17. El Comité Autónomo de la Regla Fiscal calcula que, si no se hace nada, la deuda neta llegará al 75 % del PIB en 2028.",
+      "modelos": [
+        {
+          "lugar": "Jamaica",
+          "que": "En 2013, el gobierno, la oposición, los sindicatos y los empresarios firmaron un acuerdo para bajar la deuda. Un comité de 11 personas, con sindicatos, empresas y bancos, revisa las cuentas y cuenta en público si se cumple. Una ley fijó la meta: deber el 60 % del PIB.",
+          "resultado": "La deuda bajó del 144 % del PIB en 2012 al 72 % en 2023, según un estudio publicado por Brookings. El país ahorró cada año más del 6 % de su PIB durante más de una década, según el Fondo Monetario Internacional."
+        }
+      ],
+      "colombia": "Colombia ya tiene una regla fiscal, que le pone un límite a la deuda, y un comité independiente que la vigila y publica sus alertas. Pero la regla está suspendida desde 2025 y hasta 2027.",
+      "ojo": "Jamaica es un país pequeño. Los autores del estudio advierten que un acuerdo así es más difícil en un país grande y dividido. Ahorrar más del 6 % del PIB cada año exige gastar menos durante mucho tiempo. Y un huracán, en octubre de 2025, obligó a suspender la meta: los daños se calculan en el 41 % de su PIB.",
+      "cambio": "Que gobierno, oposición, sindicatos y empresas firmen un acuerdo para bajar la deuda, con un comité que revise las cuentas y las cuente en público.",
+      "fuentes": [
+        [
+          "Brookings, «La excepción de Jamaica» (Arslanalp, Eichengreen y Henry, 2024)",
+          "https://www.brookings.edu/articles/sustained-debt-reduction-the-jamaica-exception/"
+        ],
+        [
+          "Fondo Monetario Internacional, lecciones de Jamaica (marzo de 2026)",
+          "https://www.imf.org/en/publications/fandd/issues/2026/03/debt-reduction-lessons-from-jamaica"
+        ],
+        [
+          "Portafolio, Corficolombiana: los intereses de la deuda en 2027",
+          "https://www.portafolio.co/economia/corficolombiana-pago-de-intereses-de-la-deuda-publica-absorberia-el-31-6-de-los-ingresos-del-gobierno-en-504841"
+        ],
+        [
+          "La República, la deuda pública llegó a $1.169 billones",
+          "https://www.larepublica.co/economia/con-corte-a-agosto-la-deuda-publica-alcanzo-1-169-billones-equivale-a-60-6-del-pib-4501969"
+        ],
+        [
+          "Comité Autónomo de la Regla Fiscal, pronunciamiento 20 (23 nov. 2026)",
+          "https://www.valoraanalitik.com/wp-content/uploads/2026/11/Pronunciamiento-Ley-de-Rescate-Economico.pdf"
+        ]
+      ],
+      "nota_blanc": [
+        "Las cuentas de Colombia: $259.000 millones al día solo en intereses de la deuda",
+        "/colombia/cuentas-de-colombia-cuanto-entra-cuanto-se-gasta-cuanto-se-debe/"
+      ]
+    },
+    {
       "id": "sueldo-del-congreso",
       "cat": "politica",
       "titulo": "Que el Congreso no decida su propio sueldo",
