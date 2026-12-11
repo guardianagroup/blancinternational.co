@@ -445,6 +445,17 @@ document.addEventListener("click", function (e) {
   var meta = document.querySelector('meta[name="blanc-build"]');
   if (!meta) return;
   var mine = meta.content, hiddenAt = 0, busy = false, shown = false, lastCheck = 0;
+  /* Al volver a la app tras unos minutos fuera, la portada se pone al día sola (pedido del dueño, 10 dic. 2026:
+     «que se actualice solo, automático»). Con freno: como mucho una recarga sola cada 10 minutos, así una copia
+     vieja del servidor nunca puede volver a crear el bucle que hacía temblar la página. Leyendo, nunca. */
+  var FUERA = 3 * 60 * 1000, FRENO = 10 * 60 * 1000;
+  function puedeSola() {
+    try { return Date.now() - (+sessionStorage.getItem("blanc_auto") || 0) > FRENO; } catch (e) { return false; }
+  }
+  function ponerAlDia(sola) {
+    try { sessionStorage.setItem("blanc_fresh", "nueva"); if (sola) sessionStorage.setItem("blanc_auto", String(Date.now())); } catch (e) {}
+    location.replace(location.pathname + "?r=" + Date.now() + location.hash);
+  }
   if (/[?&]r=\d+/.test(location.search)) {
     try { history.replaceState(null, "", location.pathname + location.hash); } catch (e) {}
   }
@@ -454,14 +465,12 @@ document.addEventListener("click", function (e) {
     var b = document.createElement("button");
     b.type = "button"; b.className = "newer";
     b.innerHTML = '<i aria-hidden="true"></i>Hay noticias nuevas · <b>Actualizar</b>';
-    b.onclick = function () {
-      try { sessionStorage.setItem("blanc_fresh", "nueva"); } catch (e) {}
-      location.replace(location.pathname + "?r=" + Date.now() + location.hash);
-    };
+    b.onclick = function () { ponerAlDia(false); };
     document.body.appendChild(b);
     requestAnimationFrame(function () { b.classList.add("show"); });
   }
-  function check() {
+  function check(sola) {
+    if (shown && sola && puedeSola()) { ponerAlDia(true); return; }
     if (busy || shown || (navigator.onLine === false) || Date.now() - lastCheck < 60000) return;
     busy = true; lastCheck = Date.now();
     fetch("/version.json?t=" + Date.now(), { cache: "no-store" })
@@ -470,13 +479,15 @@ document.addEventListener("click", function (e) {
         busy = false;
         if (!v || !v.build || v.build <= mine) return;     /* solo si es más nueva, nunca por una copia vieja */
         var p = location.pathname.split("/").filter(Boolean);
-        if (p.length <= 1 || p[0] === "tema") offer();
+        if (!(p.length <= 1 || p[0] === "tema")) return;
+        if (sola && puedeSola()) ponerAlDia(true); else offer();
       })
       .catch(function () { busy = false; });
   }
   document.addEventListener("visibilitychange", function () {
     if (document.hidden) { hiddenAt = Date.now(); return; }
-    if (hiddenAt && Date.now() - hiddenAt > 45000) check();
+    var fuera = hiddenAt ? Date.now() - hiddenAt : 0;
+    if (fuera > 45000) check(fuera > FUERA);
   });
   window.addEventListener("pageshow", function (e) { if (e.persisted) check(); });
 })();
