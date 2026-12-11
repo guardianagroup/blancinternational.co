@@ -7,6 +7,7 @@
   <span class="kicker">{{ p.kicker or 'Blanc International' }}</span>
   <h1>{{ p.title }}</h1>
   {% if p.dek %}<p class="dek">{{ p.dek }}</p>{% endif %}
+  {{ share(canonical, p.title, top=True) }}
   <div class="body">{{ p.body|safe }}</div>
   {{ share(canonical, p.title) }}
 </article>

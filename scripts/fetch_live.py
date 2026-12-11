@@ -154,6 +154,59 @@ def norm_key(title):
     return hashlib.sha1(t[:90].encode()).hexdigest()[:16]
 
 
+# Titulares repetidos (pedido del dueño, 10 dic. 2026: «vigila que no se repitan noticias, veo una repetida en cultura»).
+# La misma noticia llega de varias fuentes (o de Google Noticias) con el titular cortado, con una palabra de más
+# o con el nombre del medio al final. Se considera repetida si un titular es el otro cortado, o si comparten
+# casi todas sus palabras importantes. Se queda la primera; si esa venía cortada, se toma el titular completo.
+_VACIAS = {"el", "la", "los", "las", "de", "del", "y", "en", "a", "que", "un", "una", "por", "con", "para", "al",
+           "se", "su", "sus", "lo", "es", "o", "como", "mas", "tras", "sobre", "ya", "sin", "pero", "este", "esta"}
+
+
+def _plano_titulo(t):
+    t = unicodedata.normalize("NFD", t or "").encode("ascii", "ignore").decode().lower()
+    t = re.sub(r"[^a-z0-9 ]", " ", t)
+    return re.sub(r"\s+", " ", t).strip()
+
+
+def _palabras(t):
+    return {w for w in _plano_titulo(t).split() if w not in _VACIAS and len(w) > 2}
+
+
+def quitar_medio_al_final(t, source):
+    """«Titular | Señal Colombia» → «Titular», solo si lo de después de la raya es el nombre del medio."""
+    m = re.match(r"^(.{25,}?)\s+[|\-–—]\s+([^|\-–—]{2,45})$", t or "")
+    if not m:
+        return t
+    fin, med = _palabras(m.group(2)), _palabras(source or "")
+    if fin and med and (fin <= med or med <= fin):
+        return m.group(1).strip()
+    return t
+
+
+def es_repetido(a, b, wa=None, wb=None):
+    pa, pb = _plano_titulo(a), _plano_titulo(b)
+    if not pa or not pb:
+        return False
+    corto, largo = (pa, pb) if len(pa) <= len(pb) else (pb, pa)
+    if len(corto) >= 25 and largo.startswith(corto[:max(25, len(corto) - 6)]):
+        return True
+    wa = wa if wa is not None else _palabras(a)
+    wb = wb if wb is not None else _palabras(b)
+    if len(wa) < 4 or len(wb) < 4:
+        return False
+    comun = len(wa & wb)
+    return comun / min(len(wa), len(wb)) >= 0.8 and comun / max(len(wa), len(wb)) >= 0.6
+
+
+def parece_cortado(corto, largo):
+    """¿El titular «corto» es el «largo» cortado a mitad de palabra?"""
+    pc, pl = _plano_titulo(corto), _plano_titulo(largo)
+    if not pl.startswith(pc) or len(pl) <= len(pc):
+        return False
+    ultima = pc.split(" ")[-1] if pc else ""
+    return ultima not in pl.split(" ")
+
+
 GENERALES = {"gn-co", "espectador", "semana", "eltiempo", "elpais", "bbc", "dw", "f24",
              "cnn-es", "rfi-es", "euronews", "rtve-int", "europapress-int", "elmundo-int", "lavanguardia-int",
              "elpais-america", "elpais-int", "clarin-mundo", "abc-int", "caracol", "blu", "elcolombiano",
@@ -218,15 +271,29 @@ def fetch_feeds(cfg):
     prev = load_previous(cfg.get("base_url"))
     now = datetime.now(timezone.utc)
     seen = {}
+    palabras_de, indice, repetidos = {}, {}, 0
     for it in items + prev:
         # También se limpian los guardados: fuera publicaciones de redes sociales y adornos del titular
         if es_red_social(it.get("source", "")):
             continue
-        it["title"] = clean_title(it.get("title", ""))
+        it["title"] = quitar_medio_al_final(clean_title(it.get("title", "")), it.get("source", ""))
         if not it["title"]:
             continue
         k = norm_key(it["title"])
         if k in seen:
+            continue
+        # ¿La misma noticia con otro titular (cortado, con una palabra de más…)? Solo se compara con los que
+        # comparten al menos dos palabras importantes, para que sea rápido.
+        w = _palabras(it["title"])
+        cuenta = {}
+        for x in w:
+            for j in indice.get(x, ()):
+                cuenta[j] = cuenta.get(j, 0) + 1
+        gemelo = next((j for j, c in cuenta.items() if c >= 2 and es_repetido(it["title"], seen[j]["title"], w, palabras_de[j])), None)
+        if gemelo:
+            repetidos += 1
+            if parece_cortado(seen[gemelo]["title"], it["title"]):
+                seen[gemelo]["title"] = it["title"]
             continue
         d = parse_date(it["date"]) or now
         if d > now + timedelta(minutes=10):
@@ -236,6 +303,10 @@ def fetch_feeds(cfg):
             continue
         it["id"] = k
         seen[k] = it
+        palabras_de[k] = w
+        for x in w:
+            indice.setdefault(x, []).append(k)
+    log(f"Titulares repetidos quitados: {repetidos}")
     ordered = sorted(seen.values(), key=lambda x: x["date"], reverse=True)
     count, allitems = {}, []
     for it in ordered:

@@ -1,5 +1,5 @@
 {% extends "base.html" %}
-{% from "_macros.html" import card %}
+{% from "_macros.html" import card, share %}
 {% block head %}
 <script type="application/ld+json">{{ {"@context":"https://schema.org","@type":"CollectionPage","name":"Lo que hay que saber","url":base ~ "/lo-que-hay-que-saber/","inLanguage":"es-CO","description":description,"isPartOf":{"@type":"WebSite","@id":base ~ "/#website"}}|tojson_safe|safe }}</script>
 {% endblock %}
@@ -11,6 +11,7 @@
     <h1>Lo que hay que saber</h1>
     <p>{{ saber_intro }}</p>
     <nav class="subnav saber-nav" aria-label="Temas">{% for c in saber_cats %}<a href="#{{ c.id }}">{{ c.name }}</a>{% endfor %}</nav>
+    {{ share(canonical, 'Lo que hay que saber: la luz, los peajes, los créditos y el Congreso, explicados fácil', top=True) }}
   </header>
   {% for c in saber_cats %}
   <section class="saber-tema" id="{{ c.id }}" aria-labelledby="t-{{ c.id }}">

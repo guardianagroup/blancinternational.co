@@ -127,6 +127,49 @@ function boot() {
     });
   });
 
+  /* ---------- «Compartir» de una pieza (un caso, una ficha, una ayuda…) ----------
+     Pedido del dueño (10 dic. 2026): que todo se pueda compartir, una cosa por una. En el teléfono abre la hoja de
+     compartir del propio teléfono; en el computador, un menú pequeño debajo del botón. Manda el enlace directo (#id). */
+  (function () {
+    var pop = null;
+    function close() { if (pop) { pop.parentNode && pop.parentNode.removeChild(pop); pop = null; } }
+    function menu(btn, url, title) {
+      close();
+      var e = encodeURIComponent;
+      pop = document.createElement("div");
+      pop.className = "share-pop";
+      pop.innerHTML = '<a target="_blank" rel="noopener" href="https://wa.me/?text=' + e(title + " " + url) + '"><i style="background:#25d366"></i>WhatsApp</a>' +
+        '<a target="_blank" rel="noopener" href="https://t.me/share/url?url=' + e(url) + "&text=" + e(title) + '"><i style="background:#2aabee"></i>Telegram</a>' +
+        '<a href="mailto:?subject=' + e(title) + "&body=" + e(title + "\n\n" + url) + '"><i style="background:#c8402a"></i>Correo</a>' +
+        '<a target="_blank" rel="noopener" href="https://www.facebook.com/sharer/sharer.php?u=' + e(url) + '"><i style="background:#1877f2"></i>Facebook</a>' +
+        '<a target="_blank" rel="noopener" href="https://twitter.com/intent/tweet?url=' + e(url) + "&text=" + e(title) + '"><i style="background:#111"></i>X</a>' +
+        '<button type="button" data-pop-copy><i style="background:#7a8696"></i><span>Copiar enlace</span></button>';
+      btn.insertAdjacentElement("afterend", pop);
+      var cp = pop.querySelector("[data-pop-copy]");
+      cp.addEventListener("click", function () {
+        var lab = cp.querySelector("span");
+        copyText(url).then(function () { lab.textContent = "¡Enlace copiado!"; }, function () { lab.textContent = "No se pudo copiar"; })
+          .then(function () { setTimeout(close, 1400); });
+      });
+      Array.prototype.forEach.call(pop.querySelectorAll("a"), function (a) { a.addEventListener("click", function () { setTimeout(close, 300); }); });
+    }
+    document.addEventListener("click", function (ev) {
+      var t = ev.target, btn = t && t.closest ? t.closest("[data-share-item]") : null;
+      if (!btn) { if (pop && !(t && t.closest && t.closest(".share-pop"))) close(); return; }
+      ev.preventDefault();
+      var url = btn.getAttribute("data-url"), title = btn.getAttribute("data-title");
+      if (navigator.share && touch) {
+        navigator.share({ title: title, text: title, url: url }).catch(function (err) {
+          if (!err || err.name !== "AbortError") menu(btn, url, title);
+        });
+        return;
+      }
+      if (pop && pop.previousElementSibling === btn) { close(); return; }
+      menu(btn, url, title);
+    });
+    document.addEventListener("keydown", function (e) { if (e.key === "Escape") close(); });
+  })();
+
   /* ---------- Comentarios (Supabase) ---------- */
   var sb = B.supabase || {};
   var sbOn = !!(sb.url && sb.anon_key);

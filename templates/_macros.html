@@ -49,6 +49,13 @@
 </details>
 {%- endmacro %}
 
+{# «Compartir» de una sola pieza de una página (un caso, una ficha, una ayuda…), pedido del dueño el 10 dic. 2026:
+   «revisa todas las secciones para que sean compartibles todas una por una». En el teléfono abre la hoja de
+   compartir; en el computador, el mismo menú que el botón grande. Comparte el enlace directo a esa pieza (#id). #}
+{% macro share_item(url, title) -%}
+<button type="button" class="share-item" data-share-item data-url="{{ url }}" data-title="{{ title }}"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12v7a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-7M16 6l-4-4-4 4M12 2v14"/></svg>Compartir</button>
+{%- endmacro %}
+
 {% macro comments_block(slug, title, comments) -%}
 <section class="comments" id="comentarios" data-comments="{{ slug }}" data-title="{{ title }}">
   <h2>Comentarios <span class="c-count" data-ccount>{{ comments|length if comments else '' }}</span></h2>
@@ -83,9 +90,6 @@
   {% if s.n %}<span class="n">{{ s.n }}</span>{% endif %}
   <p>{{ s.text }}</p>
   <span class="src">Fuente: {% if s.url %}<a href="{{ s.url }}" target="_blank" rel="noopener">{{ s.src }}</a>{% else %}{{ s.src }}{% endif %}</span>
-  <div class="share">
-    <a href="https://wa.me/?text={{ ('¿Sabías que ' ~ s.text ~ ' ' ~ base ~ '/colombia/sabias-que/#' ~ s.id)|urlencode }}" target="_blank" rel="noopener">Compartir por WhatsApp</a>
-    <a href="https://twitter.com/intent/tweet?text={{ ('¿Sabías que ' ~ s.text)|truncate(220)|urlencode }}&url={{ (base ~ '/colombia/sabias-que/#' ~ s.id)|urlencode }}" target="_blank" rel="noopener">X</a>
-  </div>
+  <div class="share">{{ share_item(base ~ '/colombia/sabias-que/#' ~ s.id, ('¿Sabías que ' ~ s.text)|truncate(230)) }}</div>
 </div>
 {%- endmacro %}

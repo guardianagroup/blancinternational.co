@@ -1,8 +1,10 @@
 {% extends "base.html" %}
+{% from "_macros.html" import share, share_item %}
 {% block main %}
 <div class="wrap" style="max-width:920px">
   <header class="sec-hero"><span class="kicker">Al día con el Estado</span><h1>Ayudas, convocatorias y leyes nuevas</h1>
-  <p>Lo que publican las entidades públicas, en un solo lugar. Para que nadie se quede sin una ayuda, una beca o un empleo por no enterarse.</p></header>
+  <p>Lo que publican las entidades públicas, en un solo lugar. Para que nadie se quede sin una ayuda, una beca o un empleo por no enterarse.</p>
+  {{ share(canonical, 'Ayudas, convocatorias y leyes nuevas en Colombia', top=True) }}</header>
   <p class="of-warn"><b>Los trámites del Estado son gratis.</b> Nunca le pagues a un intermediario ni le des tus claves a nadie. Antes de hacer un trámite, compruébalo en la página oficial.</p>
 
   <nav class="of-jump" aria-label="En esta página"><a href="#ayudas">Ayudas que existen hoy</a><a href="#avisos">Lo último de las entidades</a><a href="#donde-mirar">Dónde mirar</a></nav>
@@ -23,6 +25,7 @@
           <dt>Cómo va</dt><dd>{{ it.estado }}</dd>
         </dl>
         <a class="of-go" href="{{ it.enlace }}"{% if it.enlace.startswith('http') %} target="_blank" rel="noopener"{% endif %}>{{ 'Ir a la página oficial' if it.enlace.startswith('http') else 'Leer la noticia' }} →</a>
+        {{ share_item(base ~ '/ayudas-y-convocatorias/#' ~ it.id, it.nombre ~ ': para quién es y cómo pedirla') }}
         <p class="of-src">Fuente: {% for f in it.fuentes %}<a href="{{ f[1] }}"{% if f[1].startswith('http') %} target="_blank" rel="noopener"{% endif %}>{{ f[0] }}</a>{{ ' · ' if not loop.last }}{% endfor %}</p>
       </article>
     {% endfor %}

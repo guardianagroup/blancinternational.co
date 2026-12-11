@@ -1,4 +1,5 @@
 {% extends "article.html" %}
+{% from "_macros.html" import share_item %}
 {# «¿Cómo se arregla?»: fichas de data/arreglos.json, ordenadas por tema, con apoyo del lector #}
 {% block after_body %}
 {% if fix_recent %}
@@ -32,6 +33,7 @@
       <p class="fix-nl">{{ it.cifra.l }}</p>
     </div>
     <h3>{{ it.titulo }}</h3>
+    {{ share_item(base ~ '/colombia/como-se-arregla/#' ~ it.id, '¿Cómo se arregla? ' ~ it.titulo) }}
     <p>{{ it.problema }}</p>
     <div class="fix-models">
       {% for m in it.modelos %}
