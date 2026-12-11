@@ -9,16 +9,13 @@ comments: true
 
 > [!clave] **Aviso al lector.** Esta página es **opinión**. No es una noticia. En las noticias seguimos midiendo a todos con la misma vara, y eso nos incluye a nosotros. Si ves que no lo hacemos, dínoslo: lo corregimos a la vista.
 
-## Quiénes lo proponemos
+## Quién lo propone
 
-Este diario lo hacemos dos personas. Estos son nuestros nombres:
+Esta propuesta la firma **Francisco Salvatierra Sánchez**, español. Vive en Colombia y la quiere como suya. Es una de las personas que hacen este diario.
 
-- **Nathalie Sierra Villalobos**, colombiana.
-- **Francisco Salvatierra Sánchez**, español, su esposo. Vive en Colombia y la quiere como suya.
+No pertenece a ningún partido.
 
-No pertenecemos a ningún partido.
-
-Queremos llevar estos cambios a la política, para que se hagan. Para eso impulsamos un movimiento ciudadano que se llama **La Gran Colombia**. Prometimos decirlo aquí primero, con nombre y apellido, y aquí está. [Conoce el movimiento →](/la-gran-colombia/)
+La idea es llevar estos cambios a la política, para que se hagan. Para eso nació en este diario un movimiento ciudadano que se llama **La Gran Colombia**. Prometimos decirlo aquí primero, con nombre y apellido, y aquí está. [Conoce el movimiento →](/la-gran-colombia/)
 
 Cómo separamos el diario y el movimiento, y qué reglas nos ponemos, lo contamos en [Dos en uno](/diario-y-movimiento/). Por eso te pedimos algo: léenos con lupa. Si en una noticia tratamos distinto a alguien por nuestras ideas, dínoslo. Lo corregimos a la vista.
 
