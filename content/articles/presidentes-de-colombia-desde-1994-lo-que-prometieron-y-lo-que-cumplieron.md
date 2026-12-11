@@ -15,12 +15,12 @@ seccion: true
 seccion_t: "Presidentes"
 seccion_d: "Los siete desde 1994, uno por uno y con la misma vara. Toca un nombre para leer su ficha."
 date: '2026-12-11T07:57:00-05:00'
-updated: '2026-12-11T11:10:00-05:00'
-dek: 'Todos juntos en una sola página y con la misma ficha: las cifras al llegar y al irse, cuatro promesas con punto verde, amarillo o rojo, y sus casos ante la justicia. Toca un nombre y lee el que quieras. Ya están Samper, Pastrana, Uribe, Santos y Duque.'
-description: 'Los presidentes de Colombia desde 1994, uno por uno y con la misma ficha: cifras al llegar y al irse, qué prometieron, qué cumplieron y sus casos ante la justicia. Ya están Samper (1994-1998), Pastrana (1998-2002), Uribe (2002-2010), Santos (2010-2018) y Duque (2018-2022). Con fuentes.'
+updated: '2026-12-11T11:45:00-05:00'
+dek: 'Todos juntos en una sola página y con la misma ficha: las cifras al llegar y al irse, cuatro promesas con punto verde, amarillo o rojo, y sus casos ante la justicia. Toca un nombre y lee el que quieras. Ya están Samper, Pastrana, Uribe, Santos, Duque y Petro.'
+description: 'Los presidentes de Colombia desde 1994, uno por uno y con la misma ficha: cifras al llegar y al irse, qué prometieron, qué cumplieron y sus casos ante la justicia. Ya están Samper (1994-1998), Pastrana (1998-2002), Uribe, Santos, Duque (2018-2022) y Petro (2022-2026). Con fuentes.'
 cover:
   number: '7'
-  unit: presidentes desde 1994, medidos con la misma ficha. Ya están Samper, Pastrana, Uribe, Santos y Duque
+  unit: presidentes desde 1994, medidos con la misma ficha. Ya están Samper, Pastrana, Uribe, Santos, Duque y Petro
   tone: blue
 facts:
 - n: De 7,6 % a 15,8 %
@@ -32,9 +32,9 @@ facts:
 - n: De 69,8 a 34
   u: ''
   l: homicidios por cada 100.000 habitantes con Uribe, de 2002 a 2010 (Policía)
-- n: 5 de 7
+- n: 6 de 7
   u: ''
-  l: fichas publicadas. Siguen Petro y De la Espriella
+  l: fichas publicadas. Falta De la Espriella
 sources:
 - name: 'DNP — Documento CONPES 3020: desempleo en las siete ciudades en 1998 (cifras del DANE)'
   url: https://colaboracion.dnp.gov.co/CDT/Conpes/Econ%C3%B3micos/3020.pdf
@@ -246,11 +246,73 @@ sources:
   url: https://cambiocolombia.com/poder/articulo/2024/9/el-senador-ivan-cepeda-denuncio-al-expresidente-duque-por-compra-del-software-pegasus
 - name: 'El Heraldo — Duque y sus exministros niegan haber comprado Pegasus (12 oct. 2024)'
   url: https://www.elheraldo.co/colombia/2024/10/12/duque-y-sus-exministros-niegan-haber-adquirido-el-programa-pegasus/
-reply: 'Ernesto Samper ha dicho siempre que no supo de la plata del narcotráfico en su campaña y que, si entró, «fue a mis espaldas». Andrés Pastrana dijo en 2002 que recibió el desempleo ya duplicado y que rompió los diálogos del Caguán por los ataques de las FARC. Álvaro Uribe dijo que su condena de 2025 fue una persecución política y cuestionó la cifra de la JEP sobre los «falsos positivos». Juan Manuel Santos ofreció en 2017 renunciar al vencimiento del plazo para que se investigara a fondo la plata de Odebrecht en su campaña. Iván Duque niega que desde la Presidencia se haya ordenado comprar el programa espía Pegasus. Si alguno de los expresidentes quiere precisar un dato, lo publicamos: redaccion@blancinternational.co.'
+- name: 'Portafolio — Petro, el presidente más votado hasta entonces: 11.281.013 votos (2022)'
+  url: https://www.portafolio.co/elecciones-2022/gustavo-petro-presidente-electo-mas-votado-en-en-la-historia-de-colombia-567198
+- name: 'DANE — Pobreza monetaria 2025: 28,0 %, y extrema 9,6 % (12 jun. 2026)'
+  url: https://www.dane.gov.co/files/operaciones/PM/cp-PM-2025.pdf
+- name: 'La Silla Vacía — La pobreza y la pobreza extrema sí cayeron con Petro'
+  url: https://www.lasillavacia.com/?p=431738
+- name: 'Noticias Caracol — La economía creció 2,6 % en 2025; desempleo de 8,9 %'
+  url: https://www.noticiascaracol.com/economia/economia-de-colombia-crecio-2-6-en-2025-por-debajo-de-lo-proyectado-cb20
+- name: 'Portafolio — Desempleo de julio de 2026: 8,1 % (DANE)'
+  url: https://www.portafolio.co/economia/desempleo-en-colombia-a-julio-del-2026-el-indicador-presento-una-baja-y-se-ubico-en-el-8-501496
+- name: 'El País (Cali) — Informalidad de 55,1 % en junio de 2026 (DANE)'
+  url: https://www.elpais.com.co/economia/tasa-de-desempleo-en-colombia-se-mantiene-estable-y-se-ubico-en-8-en-junio-de-2026-3146.html
+- name: 'DANE — Inflación de julio de 2026: 6,03 %'
+  url: https://www.dane.gov.co/files/operaciones/IPC/jul2026/cp-IPC-jul2026.pdf
+- name: 'DANE — Inflación de agosto de 2022: 10,84 %'
+  url: https://www.dane.gov.co/files/operaciones/IPC/cp-IPC-ago2023.pdf
+- name: 'El Espectador — La inflación de julio de 2026 y el pico de 13,34 % de 2023'
+  url: https://www.elespectador.com/economia/la-inflacion-da-un-respiro-en-colombia-estos-son-los-datos-de-julio-de-2026-noticias-hoy/
+- name: 'Portafolio — El hueco de las cuentas en 2025: 6,4 % del PIB'
+  url: https://www.portafolio.co/economia/finanzas/centros-de-pensamiento-respaldan-advertencias-del-carf-sobre-el-plan-fiscal-del-gobierno-para-490150
+- name: 'La República — La deuda neta del Gobierno cerró 2025 en 58,5 % del PIB'
+  url: https://www.larepublica.co/economia/deuda-neta-del-gobierno-nacional-central-llego-a-58-5-del-pib-para-el-cierre-de-2025-4340026
+- name: 'El Nuevo Siglo — Homicidios año por año, 2022-2025 (Ministerio de Defensa)'
+  url: https://www.elnuevosiglo.com.co/politica/del-boom-del-narcotrafico-la-violencia-disparada-y-el-fracaso-de-la-paz-total
+- name: 'El Colombiano — La «paz total»: de 313 a 559 secuestros (Ministerio de Defensa)'
+  url: https://www.elcolombiano.com/colombia/paz-total-dejo-1-273-actos-terroristas-y-559-secuestros-gobierno-gustavo-petro-presidente-LG32162786
+- name: 'Asocapitales — Informe sobre la «paz total»: 14.038 homicidios en 2025'
+  url: https://www.asocapitales.co/sites/default/files/files/technical_documents/informe-paz-total.pdf
+- name: 'Infobae — La «paz total» terminó sin desarmar a ningún grupo grande (13 sept. 2026)'
+  url: https://www.infobae.com/colombia/2026/09/13/la-paz-total-atravesada-entre-la-expansion-armada-y-la-defensa-de-los-dialogos-territoriales-esta-es-la-radiografia-de-un-fracaso-consumado/
+- name: 'El Tiempo — Las metas del plan de Petro: pobreza extrema de 9,6 %'
+  url: https://www.eltiempo.com/economia/sectores/plan-de-desarrollo-las-metas-del-gobierno-petro-para-los-proximos-4-anos-766047
+- name: 'Bloomberg Línea — El plan de Petro: desempleo de 8,5 % en 2026'
+  url: https://www.bloomberglinea.com/2022/12/27/pnd-de-petro-buscara-desempleo-menor-a-9-y-descarbonizar-la-economia/
+- name: 'Portafolio — La Contraloría: el plan de Petro se cumplió en 72,5 %'
+  url: https://www.portafolio.co/economia/gobierno/plan-nacional-de-desarrollo-de-petro-fue-el-mas-bajo-de-los-ultimos-tres-gobiernos-alcanzo-cumplimiento-de-72-504995
+- name: 'Vanguardia — El CNE deja en firme la sanción a la campaña de 2022 (29 abr. 2026)'
+  url: https://www.vanguardia.com/colombia/2026/04/29/cne-deja-en-firme-sancion-contra-la-campana-petro-presidente-2022-por-millonarias-irregularidades/
+- name: 'Hoy Diario del Magdalena — Dos investigadores piden llamar a Petro a indagatoria'
+  url: https://hoydiariodelmagdalena.com.co/1296984/campana-petro-presidente-dos-investigadores-piden-su-indagatoria/
+- name: 'Infobae — La Comisión de Acusación reparte los casos de Petro (25 nov. 2026)'
+  url: https://www.infobae.com/colombia/2026/11/25/comision-de-acusaciones-de-la-camara-anuncio-cambios-en-casos-clave-contra-gustavo-petro-afectan-los-procesos-sobre-los-aviones-gripen-y-los-topes-electorales/
+- name: 'Vanguardia — Petro acumula 570 investigaciones en la Comisión de Acusación'
+  url: https://www.vanguardia.com/politica/2026/11/15/despiertan-los-procesos-contra-petro-en-la-comision-de-acusacion-despues-de-meses-ya-tienen-ponentes/
+- name: 'Infobae — Petro: «Mi campaña no violó topes electorales» (4 mar. 2026)'
+  url: https://www.infobae.com/colombia/2026/03/04/aunque-esta-en-la-cuerda-floja-petro-se-defendio-de-la-sancion-del-cne-mi-campana-no-violo-topes-electorales/
+- name: 'Infobae — Caso UNGRD: cinco exfuncionarios siguen sin juicio (17 nov. 2026)'
+  url: https://www.infobae.com/colombia/2026/11/17/caso-ungrd-cinco-funcionarios-del-gobierno-petro-siguen-sin-responder-en-juicio-tras-mas-de-dos-anos-del-escandalo-de-corrupcion/
+- name: 'Zona Cero — Olmedo López se declaró culpable (20 may. 2026)'
+  url: https://zonacero.com/judiciales/olmedo-lopez-se-declaro-culpable-por-escandalo-en-la-ungrd
+- name: 'Radio Hoy — La Corte Suprema aplaza a febrero de 2027 la audiencia de Bonilla y Velasco'
+  url: https://www.radiohoy.com/2026/11/04/escandalo-ungrd-corte-suprema-aplazo-hasta-febrero-de-2027-audiencia-contra-bonilla-y-velasco/830623/
+- name: 'El Colombiano — Petro y la lista de la OFAC: una sanción, no un proceso penal'
+  url: https://www.elcolombiano.com/colombia/petro-publico-certificados-judiciales-estados-unidos-que-necesita-para-salir-lista-clinton-MG43672358
+- name: 'Semana — Petro critica la lista de la OFAC (7 oct. 2026)'
+  url: https://www.semana.com/politica/articulo/gustavo-petro-lanza-criticas-a-la-lista-ofac-luego-de-que-el-departamento-del-tesoro-no-retirara-su-nombre-mecanismo-de-persecucion/202623/
+- name: 'El Colombiano — 14.780 homicidios en 2025, según Medicina Legal'
+  url: https://www.elcolombiano.com/colombia/14780-homicidios-2025-ano-mas-violento-decada-colombia-HE34653136
+- name: 'El Tiempo — Homicidios de 2025, según el Ministerio de Defensa'
+  url: https://www.eltiempo.com/justicia/conflicto-y-narcotrafico/en-2025-se-perdio-la-lucha-contra-el-homicidio-en-colombia-en-promedio-hubo-un-caso-cada-38-minutos-3525299
+- name: 'ACNUR — El desplazamiento del Catatumbo, el mayor por un solo hecho (18 feb. 2025)'
+  url: https://www.acnur.org/node/30878
+reply: 'Ernesto Samper ha dicho siempre que no supo de la plata del narcotráfico en su campaña y que, si entró, «fue a mis espaldas». Andrés Pastrana dijo en 2002 que recibió el desempleo ya duplicado y que rompió los diálogos del Caguán por los ataques de las FARC. Álvaro Uribe dijo que su condena de 2025 fue una persecución política y cuestionó la cifra de la JEP sobre los «falsos positivos». Juan Manuel Santos ofreció en 2017 renunciar al vencimiento del plazo para que se investigara a fondo la plata de Odebrecht en su campaña. Iván Duque niega que desde la Presidencia se haya ordenado comprar el programa espía Pegasus. Gustavo Petro dice que su campaña no violó los topes y niega cualquier vínculo con el narcotráfico. Si alguno de los expresidentes quiere precisar un dato, lo publicamos: redaccion@blancinternational.co.'
 simple:
 - 'Una sola ficha para los siete presidentes desde 1994: cifras al llegar y al irse, cuatro promesas y casos ante la justicia.'
 - 'Con Uribe los homicidios bajaron a la mitad. Con Santos se firmó la paz con las FARC y bajó la pobreza.'
-- 'Con Duque llegó la pandemia y el desempleo subió hasta 19,8 %. Ninguno de los cinco tiene hoy una condena en firme.'
+- 'Con Duque el desempleo subió hasta 19,8 %. Con Petro bajó la pobreza y subieron los secuestros. Ninguno tiene hoy una condena en firme.'
 adivina:
   pregunta: ¿En qué gobierno nació el 4×1000?
   opciones:
@@ -311,11 +373,23 @@ glosario:
   d: Un programa espía que se mete en un teléfono y deja leer sus mensajes y oír sus llamadas.
 - t: Fuerza Pública
   d: La Policía y las Fuerzas Militares.
+- t: Paz total
+  d: El plan de Petro de negociar al mismo tiempo con todos los grupos armados.
+- t: Topes de campaña
+  d: Lo máximo que la ley deja gastar a un candidato en su campaña.
+- t: CNE
+  d: Consejo Nacional Electoral. Vigila a los partidos y las cuentas de las campañas.
+- t: Indagatoria
+  d: Cuando quien investiga llama a una persona a dar su versión, ya como investigada.
+- t: Lista de la OFAC (lista Clinton)
+  d: Una lista del Gobierno de Estados Unidos. A quien está en ella le cierran los bancos y los negocios con ese país.
+- t: UNGRD
+  d: La entidad del Gobierno que atiende los desastres, como inundaciones y terremotos.
 ---
 
 ## Elige un presidente
 
-Ya están Samper, Pastrana, Uribe, Santos y Duque. Los demás llegan pronto.
+Ya están Samper, Pastrana, Uribe, Santos, Duque y Petro. Falta el presidente actual.
 
 <div class="ficha-corte" id="samper" data-nombre="Samper" data-largo="Ernesto Samper" data-sub="1994-1998"></div>
 
@@ -649,8 +723,8 @@ Iván Duque Márquez, del Centro Democrático, el partido de Álvaro Uribe. Gobe
 - **Pobreza extrema: subió.** De 8,2 % en 2018 a 12,2 % en 2021, según el DANE. Ese año, 39 de cada 100 personas eran pobres por sus ingresos.
 - **Homicidios: casi iguales.** El promedio fue de 25,2 por cada 100.000 habitantes. En los últimos años de Santos había sido de 25,3.
 - **El dólar: más caro.** Pasó de 2.898 pesos a 3.967 pesos en abril de 2022.
-- **Deuda con el exterior: un récord.** Llegó a cerca de 49 % del PIB.
-- **Las cuentas del Gobierno: un hueco grande.** El último año faltaron 83 billones de pesos: 6,8 % del PIB.
+- **Deuda con el exterior: subió.** En marzo de 2022 era cerca de 49 % del PIB. En 2020 había llegado a 57 %.
+- **Las cuentas del Gobierno: un hueco grande.** En 2021 faltaron 83 billones de pesos: 7,1 % del PIB.
 
 > [!dato] **Para dimensionarlo.** En junio de 2020, una de cada cinco personas que buscaban trabajo no lo encontraba.
 
@@ -697,7 +771,91 @@ Cuando las tengamos, las añadimos aquí.
 
 > [!arreglo] **¿Cómo se arregla?** En esos años la pobreza extrema subió de 8 a 12 de cada 100 personas. Es gente a la que no le alcanza ni para comer. Hay países que bajaron el hambre poniéndose metas claras y midiéndolas cada año. Lo que hicieron, con sus resultados y sus límites, está en [esta ficha](/colombia/como-se-arregla/#hambre-con-metas).
 
-<div class="ficha-pronto" data-largo="Gustavo Petro" data-sub="2022-2026"></div>
+<div class="ficha-corte" id="petro" data-nombre="Petro" data-largo="Gustavo Petro" data-sub="2022-2026"></div>
+
+## Gustavo Petro (2022-2026)
+
+### Quién fue y cuándo gobernó
+
+Gustavo Petro Urrego, del Pacto Histórico. Fue el primer presidente de izquierda. Ganó el 19 de junio de 2022 con 11.281.013 votos: 50,44 %. Gobernó del 7 de agosto de 2022 al 7 de agosto de 2026. Antes estuvo Iván Duque. Después llegó Abelardo de la Espriella.
+
+### 1. Las cifras: al llegar y al irse
+
+<figure class="barras v-ancha">
+<figcaption>La pobreza bajó once puntos</figcaption>
+<p class="b-sub">De cada 100 personas, cuántas eran pobres por sus ingresos</p>
+<ol>
+<li class="yo"><span class="b-n">Antes de llegar (2021)</span><span class="b-t" aria-hidden="true"><span class="b-b" style="--v:100%"></span></span><span class="b-v">39,3 %</span></li>
+<li><span class="b-n">En 2024</span><span class="b-t" aria-hidden="true"><span class="b-b" style="--v:81%"></span></span><span class="b-v">31,8 %</span></li>
+<li><span class="b-n">En 2025</span><span class="b-t" aria-hidden="true"><span class="b-b" style="--v:71%"></span></span><span class="b-v">28,0 %</span></li>
+</ol>
+<p class="b-f">Fuentes: DANE (2024 y 2025) y La Silla Vacía con datos del DANE (2021).</p>
+</figure>
+
+- **Pobreza: bajó.** De 39,3 % en 2021 a 28 % en 2025. Entre 2022 y 2025 dejaron de ser pobres 3,8 millones de personas.
+- **Pobreza extrema: bajó.** De 12,2 % en 2021 a 9,6 % en 2025.
+- **Desempleo: bajó.** Lo recibió en 11,3 %. En 2025 fue de 8,9 %. En julio de 2026, su último mes completo, fue de 8,1 %.
+- **Crecimiento: poco.** La economía creció 7,3 % en 2022. Después, 0,8 % en 2023, 1,5 % en 2024 y 2,6 % en 2025.
+- **Inflación: subió y después bajó.** La recibió en 10,84 %. Llegó a 13,34 % en marzo de 2023. En julio de 2026 estaba en 6,03 %.
+- **Homicidios: subieron.** El Ministerio de Defensa contó 13.536 en 2022 y cerca de 14.000 en 2025. Medicina Legal, que cuenta distinto, registró 14.780 en 2025: la cifra más alta en diez años.
+- **Secuestros: subieron.** De 313 en 2024 a 559 en 2025, según el Ministerio de Defensa.
+- **Las cuentas del Gobierno: un hueco grande.** En 2025 faltó el equivalente a 6,4 % del PIB.
+- **Deuda del Gobierno: alta.** La deuda neta cerró 2025 en 58,5 % del PIB.
+
+> [!dato] **Para dimensionarlo.** Su plan prometía bajar la pobreza extrema a 9,6 %. El DANE midió 9,6 % en 2025: la cifra exacta.
+
+### 2. Cuatro promesas
+
+**🔴 Su bandera: la «paz total».** Prometió negociar con todos los grupos armados a la vez. Cuatro años después, ningún grupo armado grande o mediano dejó las armas. La mesa con el ELN quedó suspendida en septiembre de 2024. Los homicidios y los secuestros subieron.
+
+**🟢 El empleo.** Su plan apuntaba a un desempleo de 8,5 % en 2026. En julio de 2026 estaba en 8,1 %.
+
+**🔴 El crecimiento.** Su plan hablaba de crecer entre 3 % y 4 % al año. Después de 2022, ningún año llegó a 3 %.
+
+**🟡 La inflación.** La bajó de 10,84 % a 6,03 %. Pero la meta del Banco de la República es 3 %, y en 2026 volvió a subir.
+
+**Ojo.** La pobreza de 2021 todavía cargaba el golpe de la pandemia: parte de la caída es recuperación. El desempleo bajó, pero 55 de cada 100 trabajadores siguen sin empleo formal. Y de la inflación se encarga el Banco de la República.
+
+### 3. Lo que casi nadie recuerda
+
+- **La Contraloría midió su plan: se cumplió en 72,5 %.** Dijo que es la cifra más baja de los tres últimos gobiernos.
+- **La reforma agraria quedó muy lejos.** Entregó 90.608 hectáreas. La meta era 1,5 millones.
+- **Sí cumplió la meta de empleo formal.** Era 43 de cada 100 trabajadores. Llegó a 43,2.
+- **Y la de energías limpias.** La meta era 2.297 megavatios. Llegó a 2.466.
+- **El Catatumbo.** Desde enero de 2025, la guerra entre grupos armados sacó de sus casas a más de 52.000 personas en un mes. Es el mayor desplazamiento por un solo hecho desde que hay datos oficiales, según ACNUR.
+
+### 4. Ante la justicia
+
+**Su estado real hoy: no tiene condenas. No ha sido acusado ni llamado a juicio. Tiene investigaciones abiertas.**
+
+Lo que se investiga:
+
+- **La plata de su campaña de 2022.** En noviembre de 2025 el CNE sancionó a la campaña por gastar más de lo permitido: unos 5.300 millones de pesos de más. En abril de 2026 dejó en firme la sanción. Sancionó al gerente y a otros miembros de la campaña. A Petro no: dijo que no le correspondía juzgarlo.
+- **La Comisión de Acusación.** Es la única que puede investigarlo. En junio de 2026, dos de sus tres investigadores pidieron llamarlo a indagatoria. El tercero pidió archivar. En noviembre de 2026 el caso pasó a otro investigador. No hay decisión.
+- **Otras denuncias.** La Comisión tiene 570 investigaciones sobre él. Uno revisa la compra de 17 aviones de combate Gripen.
+
+Funcionarios de su gobierno:
+
+- **El caso de la UNGRD.** La Fiscalía dice que se usaron contratos de esa entidad para ganar votos en el Congreso. El exdirector Olmedo López se declaró culpable en mayo de 2026. Dos exministros, Ricardo Bonilla y Luis Fernando Velasco, están acusados ante la Corte Suprema. Sus defensas rechazan la acusación. La próxima audiencia es el 2 de febrero de 2027. Petro no está acusado en ese caso.
+
+Fuera de Colombia:
+
+- **La lista de la OFAC.** Estados Unidos lo incluyó el 24 de octubre de 2025. Sigue en ella. No es una condena ni un proceso penal: es una sanción de ese gobierno.
+
+> [!respuesta] **Lo que dice Petro.** Sobre la campaña: «Mi campaña no violó topes electorales». Sobre la lista de la OFAC, dice que es un castigo por sus opiniones y niega cualquier vínculo con el narcotráfico.
+
+### Lo que no pudimos comprobar todavía
+
+- **La cifra final de homicidios de 2025 del Ministerio de Defensa.** Hay cortes de 13.726 y de 14.038.
+- **La cifra final de secuestros de 2025.** Las cuentas que circulan van de 559 a 701.
+- **Cuánto crecieron los grupos armados.** Un académico calcula que pasaron de 15.120 a 28.802 integrantes. No encontramos la cifra oficial.
+- **La pena de Olmedo López** y la condena exacta del exsubdirector Sneyder Pinilla.
+- **El salario mínimo** al llegar y al irse, descontando la inflación.
+- **Los cultivos de coca** al llegar y al irse.
+
+Cuando las tengamos, las añadimos aquí.
+
+> [!arreglo] **¿Cómo se arregla?** Negociar con todos a la vez no bajó las muertes. En Boston, los homicidios de jóvenes bajaron 63 % con otra idea: ir por los pocos grupos que más matan, con castigo seguro y una salida para quien pare. Lo que hicieron, con sus resultados y sus límites, está en [esta ficha](/colombia/como-se-arregla/#ir-por-los-que-mas-matan).
 
 <div class="ficha-pronto" data-largo="Abelardo de la Espriella" data-sub="Desde 2026"></div>
 
