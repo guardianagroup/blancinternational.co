@@ -7,7 +7,7 @@ kicker: "Orden público"
 temas: [seguridad]
 seo_title: "Atentado con dron en Pasto y El Tarra: qué se sabe y qué no"
 date: 2026-12-10T10:08:00-05:00
-updated: 2026-12-11T15:19:00-05:00
+updated: 2026-12-11T16:16:00-05:00
 dek: "El miércoles 9 de diciembre un explosivo mató a una modista en Pasto, cerca de donde aterrizaba el presidente; su padre murió el viernes 11. Horas después, siete explosiones mataron a un niño de 14 años y a un hombre en El Tarra. En 2026 hubo un ataque con dron cada 20 horas."
 description: "Qué se sabe del atentado con explosivos en Pasto durante la visita del presidente De la Espriella y del ataque con drones en El Tarra: 4 civiles muertos, entre 16 y 20 heridos, quiénes son los presuntos responsables y por qué Colombia no tiene escudo antidrones."
 cover: {number: "1 cada 20 horas", unit: "un ataque con dron en Colombia en 2026 (Fundación Ideas para la Paz)", tone: red}
@@ -49,6 +49,8 @@ sources:
   - {name: "El Heraldo — MinDefensa explicó el plan del Escudo Nacional Antidrones por $6,2 billones", url: "https://www.elheraldo.co/colombia/2026/01/26/mindefensa-explico-el-plan-para-el-escudo-nacional-antidrones-por-62-billones/"}
   - {name: "La FM — Escudo Nacional Antidrones: la disputa entre Petro y De la Espriella", url: "https://www.lafm.com.co/orden-publico/escudo-nacional-antidrones-disputa-gustavo-petro-abelardo-de-la-espriella-colombia-416599"}
   - {name: "IFM Noticias — El Gobierno anunció inversión en drones y sistemas antidrones", url: "https://ifmnoticias.com/colombia/gobierno-de-la-espriella-anuncio-gran-inversion-tecnologica-en-drones-y-sistemas-anti-drones/"}
+  - {name: "El País (Cali) — Estados Unidos enviará tecnología antidrones a Colombia (11 dic.)", url: "https://www.elpais.com.co/politica/estados-unidos-enviara-tecnologia-antidrones-a-colombia-tras-intento-de-atentado-contra-el-presidente-de-la-espriella-1157.html"}
+  - {name: "Infobae — Especialistas de EE. UU. contra drones se reúnen con el ministro de Defensa (11 dic.)", url: "https://www.infobae.com/colombia/2026/12/11/especialistas-estadounidenses-en-operaciones-contra-drones-se-reuniran-con-el-ministro-de-defensa-colombiano-van-358-ataques-en-lo-corrido-del-ano/"}
   - {name: "Noticias RCN — El presidente busca recursos para un escudo antidrones", url: "https://www.noticiasrcn.com/colombia/presidente-de-la-espriella-anuncio-que-busca-recursos-para-implementar-un-escudo-antidrones-1088802"}
   - {name: "El Nuevo Siglo — Comportamiento de los principales delitos en el nuevo Gobierno", url: "https://www.elnuevosiglo.com.co/nacion/este-es-el-comportamiento-de-los-principales-delitos-en-colombia-en-el-nuevo-gobierno"}
   - {name: "El Tiempo — El secuestro registra caída en 2026", url: "https://www.eltiempo.com/justicia/investigacion/secuestro-en-colombia-registra-caida-en-2026-despues-de-cuatro-anos-de-repunte-3591154"}
@@ -149,6 +151,7 @@ Desde 2024 dejaron **31 muertos y 456 heridos**. La mayoría son militares y pol
 
 - El gobierno de **Gustavo Petro** anunció en enero de 2026 un «Escudo Nacional Antidrones» de **$6,2 billones** (El Heraldo). **Nunca se contrató.** El exministro Pedro Sánchez explicó que los técnicos recomendaron no comprar ninguno de los sistemas que probaron (La FM).
 - El gobierno de **Abelardo de la Espriella** anunció un plan de unos **$7,2 billones** (IFM Noticias). El 4 de diciembre, el presidente dijo que buscará una plata que hoy no tiene (Noticias RCN).
+- **Estados Unidos** anunció el viernes 11 de diciembre que trabaja para entregar «rápidamente» equipos contra drones a los países de su coalición contra los carteles, entre ellos Colombia. Lo dijo su Departamento de Guerra (antes, de Defensa) tras reunirse en Washington con el ministro de Defensa, Jorge Mora. No dijo qué equipos ni cuándo llegarán (El País de Cali e Infobae).
 - El alcalde de Pasto, Nicolás Toro, contó que la ciudad ha sufrido 17 atentados en dos años. Dijo que le pidió equipos al gobierno anterior y que nunca le respondieron. «No tenemos antidrones», resumió (El Heraldo).
 
 ## ¿La violencia sube o baja?

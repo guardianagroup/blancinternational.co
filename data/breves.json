@@ -2,6 +2,94 @@
   "_nota": "«Al minuto»: noticias cortas propias de la redacción Blanc (pedido del dueño, 11 dic. 2026: «noticias minuto a minuto, propias nuestras»). Reglas en CLAUDE.md, sección «Al minuto». Cada breve: id (único, sin espacios), hora (de publicación, hora de Bogotá), ed (co o int), titular, texto (de 2 a 4 frases propias, máximo unas 80 palabras), fuentes (mínimo dos medios serios o una fuente oficial) y nota (opcional: [título, enlace] a una noticia del diario). La más nueva va primero, pero el orden lo pone build.py.",
   "items": [
     {
+      "id": "eeuu-equipos-antidrones-colombia",
+      "hora": "2026-12-11T16:16:00-05:00",
+      "ed": "co",
+      "titular": "Estados Unidos dice que dará a Colombia equipos contra drones, sin decir cuáles ni cuándo",
+      "texto": "Lo anunció este viernes el Departamento de Guerra (antes, de Defensa) de Estados Unidos, tras reunirse en Washington con el ministro de Defensa, Jorge Mora. Dijo que trabaja para entregar esos equipos «rápidamente» a los países de su coalición contra los carteles, pero no dio detalles. Para dimensionarlo: hasta el 1 de octubre hubo 318 ataques con drones en Colombia, más que en todo 2025 (277), según la Fundación Ideas para la Paz.",
+      "fuentes": [
+        [
+          "El País (Cali)",
+          "https://www.elpais.com.co/politica/estados-unidos-enviara-tecnologia-antidrones-a-colombia-tras-intento-de-atentado-contra-el-presidente-de-la-espriella-1157.html"
+        ],
+        [
+          "Infobae",
+          "https://www.infobae.com/colombia/2026/12/11/especialistas-estadounidenses-en-operaciones-contra-drones-se-reuniran-con-el-ministro-de-defensa-colombiano-van-358-ataques-en-lo-corrido-del-ano/"
+        ],
+        [
+          "Fundación Ideas para la Paz",
+          "https://ideaspaz.org/publicaciones/noticias/2026-10/cada-20-horas-se-registra-un-ataque-con-drones-en-colombia-como-responder-a-esta-amenaza"
+        ]
+      ],
+      "nota": [
+        "Lo que se sabe del ataque en Pasto y de los drones en El Tarra",
+        "/colombia/drones-explosivos-pasto-el-tarra-tres-muertos/"
+      ]
+    },
+    {
+      "id": "de-la-espriella-jueces-sin-represalias",
+      "hora": "2026-12-11T16:16:00-05:00",
+      "ed": "co",
+      "titular": "De la Espriella a los jueces: ninguno debe temer represalias por fallar contra el Gobierno",
+      "texto": "Lo dijo este viernes en Bogotá, al entregar la condecoración José Ignacio de Márquez al mérito judicial a jueces y a los presidentes de las altas cortes. Prometió no usar su poder para «someter y constreñir» a las otras ramas y acatar los fallos en su contra. El mismo día, la bancada del Pacto Histórico anunció una queja ante la Comisión Interamericana de Derechos Humanos por lo que llama persecución política del Gobierno; el Gobierno no ha respondido a esa queja.",
+      "fuentes": [
+        [
+          "El Espectador",
+          "https://www.elespectador.com/politica/no-utilizare-facultades-presidenciales-para-someter-a-las-ramas-del-poder-de-la-espriella/"
+        ],
+        [
+          "Semana",
+          "https://www.semana.com/politica/articulo/de-la-espriella-les-dijo-a-los-jueces-que-no-deben-temer-por-emitir-fallos-contrarios-a-los-intereses-del-gobierno/202629/"
+        ],
+        [
+          "Infobae (queja del Pacto Histórico)",
+          "https://www.infobae.com/colombia/2026/12/11/el-pacto-historico-denuncio-ante-la-cidh-supuesta-persecucion-politica-por-parte-del-gobierno-de-abelardo-de-la-espriella-uso-de-la-fiscalia-como-arma-politica/"
+        ]
+      ]
+    },
+    {
+      "id": "gaza-diez-muertos-primer-dia-eisenkot",
+      "hora": "2026-12-11T16:16:00-05:00",
+      "ed": "int",
+      "titular": "Ataques israelíes matan al menos a diez personas en Gaza en el primer día completo de Eisenkot",
+      "texto": "Entre los muertos hay una niña de seis años, según la Defensa Civil de Gaza, que depende de Hamás, y dos hospitales. El Ejército israelí reconoce tres ataques contra milicianos y dice que revisa los demás casos. Para dimensionarlo: desde el alto el fuego de octubre de 2025 han muerto más de 1.720 palestinos, según el Ministerio de Salud de Gaza; Israel cuenta en ese tiempo siete soldados y un contratista civil muertos.",
+      "fuentes": [
+        [
+          "Middle East Eye, con AFP",
+          "https://www.middleeasteye.net/live-blog/live-blog-update/friday-death-toll-israeli-strikes-gaza-raises-nine"
+        ],
+        [
+          "Arab News, con AFP",
+          "https://www.arabnews.com/middle-east/israeli-strikes-kill-10-in-gaza-hours-after-new-government-takes-office-3016123"
+        ],
+        [
+          "Infobae",
+          "https://www.infobae.com/america/mundo/2026/12/11/bombardeos-israelies-matan-a-al-menos-nueve-personas-en-gaza/"
+        ]
+      ]
+    },
+    {
+      "id": "francia-lecornu-supera-censuras",
+      "hora": "2026-12-11T16:16:00-05:00",
+      "ed": "int",
+      "titular": "El primer ministro de Francia se salva de dos mociones de censura gracias a la ultraderecha",
+      "texto": "La izquierda quería tumbar a Sébastien Lecornu por aprobar sin votación, con un artículo de la Constitución, una parte del presupuesto de la seguridad social de 2027. Sus dos mociones sacaron 125 y 172 votos; hacían falta 288. El partido de Marine Le Pen no las apoyó, después de negociar que las pensiones suban al ritmo de la inflación. En diciembre de 2024 hizo lo contrario: votó con la izquierda y tumbó al primer ministro Michel Barnier.",
+      "fuentes": [
+        [
+          "Infobae",
+          "https://www.infobae.com/america/mundo/2026/12/11/el-primer-ministro-de-francia-supera-dos-mociones-de-censura-con-el-respaldo-de-la-ultraderecha/"
+        ],
+        [
+          "El Argentino Diario, con Xinhua",
+          "https://elargentinodiario.com.ar/mundo/11/12/2026/francia-lecornu-supero-dos-mociones-de-censura-por-el-presupuesto-social/"
+        ],
+        [
+          "France 24",
+          "https://www.france24.com/es/francia/20261211-marine-le-pen-se-convierte-en-el-salvavidas-de-lecornu-para-superar-dos-mociones-de-censura-en-francia"
+        ]
+      ]
+    },
+    {
       "id": "pasto-muere-segunda-victima",
       "hora": "2026-12-11T15:19:00-05:00",
       "ed": "co",
