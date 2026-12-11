@@ -6,6 +6,9 @@ also: [colombia]
 kicker: "Tu bolsillo"
 temas: [bolsillo, soluciones]
 seo_title: "Recibo de luz en Colombia: qué pagas y por qué es tan caro"
+saber: servicios
+saber_t: "Tu recibo de luz, peso por peso"
+saber_orden: 1
 date: 2026-12-10T18:59:00-05:00
 updated: 2026-12-10T19:25:00-05:00
 dek: "De cada 100 pesos del recibo, 30 son la energía, 47 los cables, 13 medir y cobrar, 7 la luz que se pierde y 3 ajustes de la red. En la Costa se pierden casi 3 de cada 10 kilovatios: sobre todo por conexiones ilegales y por gente que no paga."

@@ -3,6 +3,9 @@ title: '3 millones de colombianos con discapacidad: solo 2 de cada 10 tienen tra
 slug: discapacidad-colombia
 section: colombia
 kicker: Los olvidados
+saber: derechos
+saber_t: "Discapacidad: las cifras y lo que falta"
+saber_orden: 1
 date: 2026-11-30 09:00:00-05:00
 dek: 'Solo el 21 % de las personas con discapacidad tiene trabajo. En el resto de la gente es el 59,8 %. Y apenas 7 de cada 100 reciben pensión. El Gobierno prometió $5,66 billones: falta ver si llegan.'
 description: 'Discapacidad en Colombia: 3,1 millones de personas, empleo del 21 % frente a 59,8 %, solo 6,8 % con pensión. Lo que promete el CONPES 4198 y lo que falta.'

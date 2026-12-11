@@ -7,6 +7,9 @@ also:
 - colombia
 kicker: Los privilegios, con números
 temas: [congreso, presupuesto]
+saber: congreso
+saber_t: "Cuánto gana un congresista"
+saber_orden: 1
 date: 2026-11-30 07:40:00-05:00
 dek: Comparado con el salario mínimo, es el sueldo de Congreso más alto de América Latina. Además, cada congresista puede gastar hasta $87 millones al mes en su equipo y tiene camionetas blindadas. Aquí está la cuenta completa.
 description: 'Cuánto gana un congresista en Colombia en 2026: unos $55,1 millones al mes, 31 salarios mínimos. Más UTL de hasta 50 salarios mínimos, camionetas blindadas y escoltas. Comparación con otros países y cómo se podría arreglar.'

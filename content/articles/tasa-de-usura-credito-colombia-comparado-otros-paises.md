@@ -6,6 +6,9 @@ also: [colombia]
 kicker: "Tu bolsillo"
 temas: [bolsillo]
 seo_title: "Tasa de usura diciembre 2026: 29,27 %. Colombia frente a otros países"
+saber: bolsillo
+saber_t: "Cuánto te cobran por un crédito, comparado con otros países"
+saber_orden: 1
 date: 2026-12-10T10:39:00-05:00
 dek: "En diciembre, lo máximo que te pueden cobrar por una tarjeta de crédito es 29,27 % al año. Comparamos con siete países. El problema más grande no está en el banco: 6 de cada 10 adultos no tienen crédito de una entidad financiera, y el «gota a gota» cobra 382 %."
 description: "La tasa de usura de diciembre de 2026 es 29,27 % (Superfinanciera). Comparación del costo del crédito en Colombia con Chile, México, Brasil, Perú, España y Estados Unidos, cuánto cobra cada banco en tarjetas, y por qué el gota a gota llega a 382 % anual."

@@ -6,6 +6,9 @@ also: [economia]
 kicker: "Bolsillo"
 temas: [vias, bolsillo]
 seo_title: "Peajes en Colombia frente a otros países: cuánto pagamos"
+saber: transporte
+saber_t: "Peajes: cuánto pagamos y de quién son"
+saber_orden: 1
 date: 2026-12-10T17:55:00-05:00
 updated: 2026-12-10T18:44:00-05:00
 segunda: true

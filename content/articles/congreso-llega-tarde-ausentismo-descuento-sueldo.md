@@ -6,6 +6,9 @@ also: [colombia]
 kicker: "Congreso"
 temas: [congreso]
 seo_title: "Congresistas que llegan tarde o faltan: qué dice la ley y cuánto cuesta"
+saber: congreso
+saber_t: "Qué pasa si un congresista falta o llega tarde"
+saber_orden: 2
 date: 2026-12-10T10:44:00-05:00
 updated: 2026-12-10T12:40:00-05:00
 dek: "Un congresista liberal regañó a sus colegas por llegar hasta una hora tarde. La ley dice que quien falta sin excusa no cobra ese día. Solo encontramos un descuento aplicado, en 2015. Un día de sueldos de todo el Congreso vale $525 millones."

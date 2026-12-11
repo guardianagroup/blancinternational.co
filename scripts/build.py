@@ -388,6 +388,24 @@ def main():
     arts_co = [a for a in articles if a["ed_co"]]
     arts_int = [a for a in articles if a["ed_int"]]
 
+    # «Lo que hay que saber» (pedido del dueño, 10 dic. 2026): guías fijas por temas (servicios, transporte,
+    # bolsillo…) que no se pierden entre las noticias del día. Una noticia entra con `saber: <tema>`
+    # (temas en data/saber.json), `saber_t` (título corto) y `saber_orden` (1 = la primera de su tema).
+    SABER = load_json("saber.json", {"temas": []})
+    _scat = {c["id"]: c for c in SABER.get("temas", [])}
+    for a in articles:
+        if a.get("saber") and a["saber"] not in _scat:
+            sys.exit(f"«saber: {a['saber']}» no existe en data/saber.json ({a['slug']})")
+    saber_cats = []
+    for c in SABER.get("temas", []):
+        _arts = sorted([a for a in articles if a.get("saber") == c["id"]],
+                       key=lambda x: (x.get("saber_orden", 99), -x["updated"].timestamp()))
+        if _arts:
+            saber_cats.append(dict(c, arts=_arts))
+            for a in _arts:
+                a["saber_info"] = {"id": c["id"], "name": c["name"]}
+    saber_all = [a for c in saber_cats for a in c["arts"]]
+
     def live_es_co(i):
         return i.get("country") == "co" or i["section"] == "colombia"
 
@@ -457,7 +475,7 @@ def main():
                   arreglos=arreglos, arreglos_top=arreglos_top[:3], fix_recent=fix_recent[:6],
                   indicadores=load_json("indicadores.json", {}).get("items", []), bolsas=bolsas_franja(markets, now),
                   mercados_src=load_json("indicadores.json", {}).get("mercados", {}),
-                  ed="co", nav_co=nav_co, nav_on="", breaking=breaking)
+                  ed="co", nav_co=nav_co, nav_on="", breaking=breaking, saber_cats=saber_cats)
 
     def by_section(slug):
         return [a for a in articles if slug in a["sections_all"]]
@@ -534,6 +552,12 @@ def main():
           title="Colombia · Política, corrupción, economía y deporte · Blanc International",
           description=SECTIONS["colombia"]["desc"], section=SECTIONS["colombia"])
 
+    write("/lo-que-hay-que-saber/", "saber.html", saber_intro=SABER.get("intro", ""), nav_on="saber",
+          title="Lo que hay que saber: luz, peajes, créditos, Congreso y presupuesto · Blanc International",
+          description="Guías fijas, en lenguaje sencillo y con fuentes: qué pagas en el recibo de luz, cuánto cuestan los "
+                      "peajes y los créditos, cuánto gana un congresista, adónde va el presupuesto y qué ayudas hay.")
+    extra_urls.append("/lo-que-hay-que-saber/")
+
     secciones_co = []
     for s in cfg["sections"]:
         slug = s["slug"]
@@ -550,6 +574,7 @@ def main():
         write(f"/{slug}/", "section.html", ed="co", nav_on=slug,
               section=dict(s, kicker="Edición Colombia", live_key=f"co:{slug}"),
               articles=by_sec_co(slug), live=live_by_co.get(slug, [])[:60],
+              fijas=[a for a in saber_all if slug in a["sections_all"]][:4],
               title=f"{seo} · Blanc International", description=s["desc"])
         secciones_co.append(slug)
 

@@ -146,6 +146,16 @@ Hacer una por edición, con datos verificados y su ficha de «¿Cómo se arregla
 
 Datos ya comprobados para la 10 (10 dic. 2026): la línea Colectora mide 475 km, estaba hecha en un 90 % en julio de 2026 y se aplazó a abril de 2027 porque faltan por consultar 18 comunidades; ninguno de los siete parques eólicos que debe conectar (unos 1.050 megavatios, cerca del 10 % de la demanda máxima) está construido; producir la energía es cerca de un tercio de la factura.
 
+## Lo que hay que saber (`/lo-que-hay-que-saber/`)
+
+Pedido del dueño (10 dic. 2026): «hay noticias que van cambiando cada día, pero hay otras de interés general que quiero que estén siempre, por secciones… para que la gente coja conciencia y sepa». Son **guías fijas**: no se pierden entre las noticias del día.
+
+- **Temas** en `data/saber.json` (servicios, transporte, bolsillo, congreso, plata pública, seguridad, ayudas y derechos). Se pueden añadir más (salud, educación, gasolina…).
+- **Una noticia entra** con `saber: <tema>`, `saber_t: "título corto"` y `saber_orden` (1 = la primera de su tema: es la que sale en la portada). Si el tema no existe, `build.py` se para con un aviso.
+- **Dónde sale:** su página `/lo-que-hay-que-saber/`, el primer lugar de «Especiales» en el menú, el pie, la página de Colombia, una franja corta en la portada (una guía por tema, debajo de «Más de Colombia»), el recuadro «Siempre a mano» arriba de cada sección y una etiqueta en la propia noticia.
+- **No caducan:** cuando sale un dato nuevo se pone al día la guía (con `updated:` y el dato nuevo), en vez de escribir otra nota igual.
+- **Solo explicaciones de interés general** que sigan valiendo dentro de meses (qué pagas, cuánto cuesta, qué dice la regla). Una noticia del día no es una guía.
+
 ## Ayudas, convocatorias y leyes (`/ayudas-y-convocatorias/`)
 
 Pedido del dueño (10 dic. 2026), «importantísima»: como el BOE de España, para que nadie se quede sin una ayuda, una beca, un empleo o una ley nueva por no enterarse. Está en «Secciones» (Especiales) y en el pie.

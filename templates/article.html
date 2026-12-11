@@ -12,7 +12,7 @@
 <article class="art {{ 'art-wide' if a.wide }}">
   <div class="art-top"><a class="back-btn" href="{{ a.section_url }}" data-back><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg><span>Volver</span></a>
   <nav class="crumbs" aria-label="Estás en">{% if ed == 'int' %}<a href="/internacional/">Edición Internacional</a>{% else %}<a href="/">Portada</a><span aria-hidden="true">›</span><a href="{{ a.section_url }}">{{ section_name }}</a>{% endif %}</nav></div>
-  {% if a.uh_until %}<span class="uh-badge" data-until="{{ a.uh_until }}">Última hora</span>{% endif %}<span class="kicker">{{ a.kicker or 'Blanc' }}</span>
+  {% if a.uh_until %}<span class="uh-badge" data-until="{{ a.uh_until }}">Última hora</span>{% endif %}<span class="kicker">{{ a.kicker or 'Blanc' }}</span>{% if a.saber_info %}<a class="saber-tag" href="/lo-que-hay-que-saber/#{{ a.saber_info.id }}">Lo que hay que saber · {{ a.saber_info.name }}</a>{% endif %}
   <h1>{{ a.title }}</h1>
   {% if a.dek %}<p class="dek">{{ a.dek }}</p>{% endif %}
   <div class="byline"><b>{{ a.author }}</b><span>{{ a.date|fecha_larga }}, {{ a.date|hora }}</span>{% if a.updated > a.date %}<span>Actualizado {{ a.updated|fecha_corta }}</span>{% endif %}<span>{{ a.read_min }} min de lectura</span>{% if a.sources %}<span class="verified">✓ {{ a.sources|length }} {{ 'fuente verificada' if a.sources|length == 1 else 'fuentes verificadas' }}</span>{% endif %}<a href="#comentarios">Comentar</a></div>

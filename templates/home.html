@@ -74,6 +74,16 @@
     {% if col[3:6] %}<ul class="headlines cols2">{% for a in col[3:6] %}{{ headline(a) }}{% set _ = ns.shown.append(a.slug) %}{% endfor %}</ul>{% endif %}
   </div>
 </section>
+{# «Lo que hay que saber» (pedido del dueño, 10 dic. 2026): guías fijas por temas, siempre a la vista. Una sola fila corta. #}
+{% if saber_cats %}
+<section class="saber-band" aria-label="Lo que hay que saber">
+  <div class="wrap">
+    <div class="sec-head"><h2 class="h-sec">Lo que hay que saber</h2><a class="more" href="/lo-que-hay-que-saber/">Ver todo →</a></div>
+    <p class="saber-lede">Las noticias cambian cada día. Esto no: explicado fácil y puesto al día.</p>
+    <div class="saber-row">{% for c in saber_cats %}{% set a = c.arts[0] %}<a class="saber-card" href="{{ a.url }}"><span class="saber-cat">{{ c.name }}</span><b>{{ a.saber_t or a.title }}</b><span class="saber-go">Leer la guía →</span></a>{% endfor %}</div>
+  </div>
+</section>
+{% endif %}
 {% endif %}
 
 {# Franjas de color a todo el ancho («escenas»): se encienden al llegar a ellas, como en la página de La Gran Colombia #}

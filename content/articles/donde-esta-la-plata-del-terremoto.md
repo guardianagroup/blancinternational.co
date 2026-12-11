@@ -7,6 +7,9 @@ also:
 - politica
 kicker: En foco · Terremoto del 10 de agosto
 temas: [terremoto, presupuesto]
+saber: plata-publica
+saber_t: "Dónde está la plata del terremoto"
+saber_orden: 4
 date: 2026-11-30 06:30:00-05:00
 dek: Murieron 331 personas y 776.119 resultaron afectadas. La fundación de la primera dama recogió $54.589 millones y el fondo del Gobierno pagaba $765 millones al mes en sueldos. Aquí están las cuentas, claras.
 description: La fundación de la primera dama recaudó $54.589 millones, el Fondo Milagro pagaba $765 millones al mes en sueldos y 776.119 personas siguen afectadas. Las cifras, los fallos y las preguntas sin respuesta.

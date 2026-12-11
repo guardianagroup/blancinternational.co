@@ -1,0 +1,25 @@
+{% extends "base.html" %}
+{% from "_macros.html" import card %}
+{% block head %}
+<script type="application/ld+json">{{ {"@context":"https://schema.org","@type":"CollectionPage","name":"Lo que hay que saber","url":base ~ "/lo-que-hay-que-saber/","inLanguage":"es-CO","description":description,"isPartOf":{"@type":"WebSite","@id":base ~ "/#website"}}|tojson_safe|safe }}</script>
+{% endblock %}
+{% block main %}
+<div class="flag-line"></div>
+<div class="wrap saber-hub">
+  <header class="sec-hero">
+    <span class="kicker">Siempre a mano</span>
+    <h1>Lo que hay que saber</h1>
+    <p>{{ saber_intro }}</p>
+    <nav class="subnav saber-nav" aria-label="Temas">{% for c in saber_cats %}<a href="#{{ c.id }}">{{ c.name }}</a>{% endfor %}</nav>
+  </header>
+  {% for c in saber_cats %}
+  <section class="saber-tema" id="{{ c.id }}" aria-labelledby="t-{{ c.id }}">
+    <div class="sec-head"><h2 class="h-sec" id="t-{{ c.id }}">{{ c.name }}</h2></div>
+    <p class="saber-desc">{{ c.desc }}</p>
+    <div class="grid {{ 'solo' if c.arts|length == 1 else 'g2' }}">{% for a in c.arts %}{{ card(a) }}{% endfor %}</div>
+    {% if c.id == 'derechos' %}<p class="saber-mas"><a href="/ayudas-y-convocatorias/">Todas las ayudas, becas y convocatorias abiertas hoy →</a></p>{% endif %}
+  </section>
+  {% endfor %}
+  <p class="saber-nota">Estas guías no caducan: cuando sale un dato nuevo, las ponemos al día y lo decimos arriba de cada una («Actualizado»). ¿Falta algo que todo el mundo debería saber? Escríbenos a <a href="mailto:redaccion@blancinternational.co">redaccion@blancinternational.co</a>.</p>
+</div>
+{% endblock %}

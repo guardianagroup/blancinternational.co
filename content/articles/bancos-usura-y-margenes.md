@@ -6,6 +6,9 @@ also:
 - colombia
 kicker: Tu bolsillo
 temas: [bolsillo]
+saber: bolsillo
+saber_t: "Por qué los bancos te prestan tan caro"
+saber_orden: 2
 date: 2026-11-30 08:40:00-05:00
 updated: 2026-12-10T10:44:00-05:00
 dek: Las ganancias de los bancos en Colombia subieron 71 % en 2025. En una tarjeta de crédito te pueden cobrar hasta 28,34 % de interés al año. Te explicamos por qué y cómo pagar menos.

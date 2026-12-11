@@ -78,6 +78,7 @@
           <p class="np-h">Secciones</p>
           {% for s in nav_co %}<a href="{{ s.url }}" class="{{ 'on' if (nav_on == s.slug or path.startswith(s.url)) and path != '/colombia/como-se-arregla/' else '' }}">{{ s.name }}</a>{% endfor %}
           <p class="np-h">Especiales</p>
+          <a href="/lo-que-hay-que-saber/" class="{{ 'on' if path == '/lo-que-hay-que-saber/' else '' }}">Lo que hay que saber</a>
           <a href="/colombia/como-se-arregla/" class="{{ 'on' if path == '/colombia/como-se-arregla/' else '' }}">¿Cómo se arregla?</a>
           <a href="/ayudas-y-convocatorias/" class="{{ 'on' if path == '/ayudas-y-convocatorias/' else '' }}">Ayudas y convocatorias</a>
           <a href="/ultima-hora/" class="{{ 'on' if path == '/ultima-hora/' else '' }}">Minuto a minuto</a>
@@ -126,7 +127,7 @@
     </div>
     <div class="foot-cols">
       <div><h2 class="foot-h">Secciones</h2><a href="/">Edición Colombia</a><a href="/internacional/">Edición Internacional</a>{% for s in nav_co %}<a href="{{ s.url }}">{{ s.name }}</a>{% endfor %}</div>
-      <div><h2 class="foot-h">Colombia</h2><a href="/colombia/como-se-arregla/">¿Cómo se arregla?</a><a href="/ayudas-y-convocatorias/">Ayudas y convocatorias</a><a href="/la-gran-colombia/">La Gran Colombia</a><a href="/colombia/memoria/">Memoria del saqueo</a><a href="/colombia/donde-esta-la-plata-del-terremoto/">La plata del terremoto</a><a href="/colombia/donde-deberia-estar/">Dónde debería estar Colombia</a><a href="/colombia/sabias-que/">¿Sabías que…?</a><a href="/ultima-hora/">Minuto a minuto</a></div>
+      <div><h2 class="foot-h">Colombia</h2><a href="/lo-que-hay-que-saber/">Lo que hay que saber</a><a href="/colombia/como-se-arregla/">¿Cómo se arregla?</a><a href="/ayudas-y-convocatorias/">Ayudas y convocatorias</a><a href="/la-gran-colombia/">La Gran Colombia</a><a href="/colombia/memoria/">Memoria del saqueo</a><a href="/colombia/donde-esta-la-plata-del-terremoto/">La plata del terremoto</a><a href="/colombia/donde-deberia-estar/">Dónde debería estar Colombia</a><a href="/colombia/sabias-que/">¿Sabías que…?</a><a href="/ultima-hora/">Minuto a minuto</a></div>
       <div><h2 class="foot-h">El diario</h2><a href="/quienes-somos/">Quiénes somos</a><a href="/nuestra-propuesta/">Nuestra propuesta (opinión)</a><a href="/principios-editoriales/">Principios editoriales</a><a href="/normas-de-participacion/">Normas de participación</a><a href="/contacto/">Contacto y rectificaciones</a><a href="/terminos/">Términos y condiciones</a><a href="/privacidad/">Privacidad</a><a href="/feed.xml">RSS</a></div>
     </div>
   </div>

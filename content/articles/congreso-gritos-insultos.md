@@ -6,6 +6,9 @@ also:
 - colombia
 kicker: El Congreso por dentro
 temas: [congreso]
+saber: congreso
+saber_t: "Gritos, insultos y sesiones perdidas"
+saber_orden: 3
 date: 2026-11-30 08:25:00-05:00
 dek: En 2026 hubo peleas a gritos, insultos y grupos de congresistas que se salieron del salón para que no se pudiera votar. Pasó con todos los partidos. Y lo pagamos todos.
 description: 'Peleas, insultos y quórum roto en el Congreso de Colombia en 2026: los episodios documentados, de todos los partidos, y lo que cuestan las sesiones que no producen nada.'

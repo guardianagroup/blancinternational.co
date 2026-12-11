@@ -1,0 +1,13 @@
+{
+  "_nota": "«Lo que hay que saber» (pedido del dueño, 10 dic. 2026): guías fijas por temas que no se pierden entre las noticias del día. Una noticia entra con `saber: <id>` en su cabecera, `saber_t` (título corto) y `saber_orden` (1 = la primera de su tema). Cuando sale un dato nuevo, se pone al día la guía con `updated:`, no se escribe otra.",
+  "intro": "Las noticias cambian cada día. Esto no: lo que todo colombiano debería tener a mano para entender lo que paga, lo que recibe y quién decide. Explicado fácil, con fuentes, y puesto al día cada vez que sale un dato nuevo.",
+  "temas": [
+    {"id": "servicios", "name": "Servicios", "desc": "La luz, el agua y el gas: qué pagas en el recibo y por qué."},
+    {"id": "transporte", "name": "Transporte", "desc": "Peajes, gasolina y carreteras: cuánto pagas por moverte."},
+    {"id": "bolsillo", "name": "Tu bolsillo", "desc": "Bancos, créditos e intereses: cuánto te cobran y cómo se compara con otros países."},
+    {"id": "congreso", "name": "El Congreso", "desc": "Cuánto ganan, cuánto trabajan y qué reglas tienen los que hacen las leyes."},
+    {"id": "plata-publica", "name": "La plata pública", "desc": "El presupuesto, la corrupción y las obras: adónde va lo que pagas en impuestos."},
+    {"id": "seguridad", "name": "Seguridad y justicia", "desc": "La extorsión, las cárceles y lo que prometen los gobiernos."},
+    {"id": "derechos", "name": "Ayudas y derechos", "desc": "Discapacidad, universidad gratis y las ayudas que da el Estado."}
+  ]
+}

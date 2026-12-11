@@ -1008,4 +1008,42 @@ html,body{overflow-x:hidden}
 html[data-theme="dark"] .c-done{background:#10301e;border-color:#2c6b46;color:#c4f2d6}
 html[data-theme="dark"] .c-done.rev{background:#3a2f0b;border-color:#8a6d1c;color:#ffe08a}
 html[data-theme="dark"] .c-item.mine{background:rgba(242,194,48,.08);box-shadow:inset 3px 0 0 #f2c230}
+/* «Lo que hay que saber» (10 dic. 2026): guías fijas por temas */
+.saber-band{padding:0 0 8px}
+.saber-band .sec-head{margin-top:34px}
+.saber-lede{margin:-8px 0 14px;color:var(--muted);font-size:15px;line-height:1.45}
+.saber-row{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.saber-card{display:flex;flex-direction:column;gap:7px;min-height:118px;padding:14px 16px 13px;border-radius:12px;background:var(--soft);border:1px solid var(--rule);border-top:4px solid var(--gold);color:var(--ink);transition:transform .2s var(--ease),box-shadow .2s var(--ease)}
+.saber-card:nth-child(3n+2){border-top-color:var(--blue)}
+.saber-card:nth-child(3n){border-top-color:var(--red)}
+.saber-card:hover{color:var(--ink);transform:translateY(-2px);box-shadow:0 8px 22px rgba(10,15,30,.09)}
+.saber-card b{font-family:var(--serif);font-size:18px;line-height:1.25;font-weight:700}
+.saber-cat{font-size:11.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--blue)}
+.saber-go{margin-top:auto;font-size:13px;font-weight:600;color:var(--muted)}
+@media (max-width:999px){
+  .saber-row{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;scrollbar-width:none;margin:0 -20px;padding:2px 20px 8px;scroll-padding-left:20px}
+  .saber-row::-webkit-scrollbar{display:none}
+  .saber-card{flex:0 0 40%;scroll-snap-align:start}
+}
+@media (max-width:720px){
+  .saber-row{margin:0 -16px;padding:2px 16px 8px;scroll-padding-left:16px}
+  .saber-card{flex-basis:74%}
+}
+.saber-pin{margin:6px 0 26px;padding:14px 16px;border-radius:12px;background:var(--t-gold);border:1px solid var(--rule);border-left:4px solid var(--gold)}
+.saber-pin-h{display:block;font-size:12px;font-weight:800;letter-spacing:.09em;text-transform:uppercase;color:var(--ink2);margin-bottom:8px}
+.saber-pin ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:4px 18px}
+.saber-pin li a{display:flex;flex-direction:column;gap:2px;padding:7px 0;border-bottom:1px solid var(--rule)}
+.saber-pin li b{font-family:var(--serif);font-size:17px;line-height:1.3}
+.saber-pin-all{display:inline-block;margin-top:10px;font-size:14px;font-weight:700;color:var(--blue)}
+.saber-tag{display:inline-block;margin:0 0 0 10px;padding:3px 10px;border-radius:999px;background:var(--t-gold2);color:var(--ink);font-size:12.5px;font-weight:700;vertical-align:middle}
+.saber-tag:hover{color:var(--ink);background:var(--gold)}
+.saber-hub .saber-nav a{scroll-margin-top:80px}
+.saber-tema{scroll-margin-top:90px}
+.saber-desc{margin:-8px 0 16px;color:var(--muted);font-size:16px;line-height:1.5;max-width:720px}
+.saber-mas{margin:14px 0 0;font-weight:700}
+.saber-mas a{color:var(--blue)}
+.saber-nota{margin:40px 0 50px;padding-top:16px;border-top:1px solid var(--rule);color:var(--muted);font-size:15px;line-height:1.55;max-width:760px}
+.saber-nota a{color:var(--blue);font-weight:600}
+html[data-theme="dark"] .saber-cat,html[data-theme="dark"] .saber-pin-all,html[data-theme="dark"] .saber-mas a,html[data-theme="dark"] .saber-nota a{color:#8fb0ff}
+html[data-theme="dark"] .saber-card:hover{box-shadow:0 8px 22px rgba(0,0,0,.35)}
 
