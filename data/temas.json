@@ -64,6 +64,10 @@
     "presidentes": {
       "name": "Los presidentes, uno por uno",
       "desc": "Los siete presidentes de Colombia desde 1994, con la misma ficha: las cifras al llegar y al irse, lo que prometieron, lo que cumplieron y sus casos ante la justicia."
+    },
+    "guerras": {
+      "name": "Guerras en el mundo",
+      "desc": "Ucrania, Gaza e Irán: lo que pasa en las guerras que mueven el mundo, con las cifras de todas las partes y lo que se negocia para pararlas."
     }
   }
 }
