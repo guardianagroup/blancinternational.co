@@ -15,12 +15,12 @@ seccion: true
 seccion_t: "Presidentes"
 seccion_d: "Los siete desde 1994, uno por uno y con la misma vara. Toca un nombre para leer su ficha."
 date: '2026-12-11T07:57:00-05:00'
-updated: '2026-12-11T10:40:00-05:00'
-dek: 'Todos juntos en una sola página y con la misma ficha: las cifras al llegar y al irse, cuatro promesas con punto verde, amarillo o rojo, y sus casos ante la justicia. Toca un nombre y lee el que quieras. Ya están Samper, Pastrana, Uribe y Santos.'
-description: 'Los presidentes de Colombia desde 1994, uno por uno y con la misma ficha: cifras al llegar y al irse, qué prometieron, qué cumplieron y sus casos ante la justicia. Ya están Samper (1994-1998), Pastrana (1998-2002), Uribe (2002-2010) y Santos (2010-2018). Con fuentes.'
+updated: '2026-12-11T11:10:00-05:00'
+dek: 'Todos juntos en una sola página y con la misma ficha: las cifras al llegar y al irse, cuatro promesas con punto verde, amarillo o rojo, y sus casos ante la justicia. Toca un nombre y lee el que quieras. Ya están Samper, Pastrana, Uribe, Santos y Duque.'
+description: 'Los presidentes de Colombia desde 1994, uno por uno y con la misma ficha: cifras al llegar y al irse, qué prometieron, qué cumplieron y sus casos ante la justicia. Ya están Samper (1994-1998), Pastrana (1998-2002), Uribe (2002-2010), Santos (2010-2018) y Duque (2018-2022). Con fuentes.'
 cover:
   number: '7'
-  unit: presidentes desde 1994, medidos con la misma ficha. Ya están Samper, Pastrana, Uribe y Santos
+  unit: presidentes desde 1994, medidos con la misma ficha. Ya están Samper, Pastrana, Uribe, Santos y Duque
   tone: blue
 facts:
 - n: De 7,6 % a 15,8 %
@@ -32,9 +32,9 @@ facts:
 - n: De 69,8 a 34
   u: ''
   l: homicidios por cada 100.000 habitantes con Uribe, de 2002 a 2010 (Policía)
-- n: 4 de 7
+- n: 5 de 7
   u: ''
-  l: fichas publicadas. Siguen Duque, Petro y De la Espriella
+  l: fichas publicadas. Siguen Petro y De la Espriella
 sources:
 - name: 'DNP — Documento CONPES 3020: desempleo en las siete ciudades en 1998 (cifras del DANE)'
   url: https://colaboracion.dnp.gov.co/CDT/Conpes/Econ%C3%B3micos/3020.pdf
@@ -210,11 +210,47 @@ sources:
   url: https://www.vanguardia.com/colombia/441613-consejo-nacional-electoral-pidio-al-congreso-investigar-a-santos-por-odebrecht
 - name: 'El Colombiano — Se cierran las investigaciones contra Santos por Odebrecht (4 ago. 2021)'
   url: https://www.elcolombiano.com/colombia/expresidente-santos-libre-por-odebrecht-ante-el-congreso-y-el-cne-AE15330660
-reply: 'Ernesto Samper ha dicho siempre que no supo de la plata del narcotráfico en su campaña y que, si entró, «fue a mis espaldas». Andrés Pastrana dijo en 2002 que recibió el desempleo ya duplicado y que rompió los diálogos del Caguán por los ataques de las FARC. Álvaro Uribe dijo que su condena de 2025 fue una persecución política y cuestionó la cifra de la JEP sobre los «falsos positivos». Juan Manuel Santos ofreció en 2017 renunciar al vencimiento del plazo para que se investigara a fondo la plata de Odebrecht en su campaña. Si alguno de los expresidentes quiere precisar un dato, lo publicamos: redaccion@blancinternational.co.'
+- name: 'Portafolio — El crecimiento económico de Colombia, año por año'
+  url: https://www.portafolio.co/economia/gobierno/el-crecimiento-economico-de-colombia-ano-por-ano-561700
+- name: 'Portafolio — Las metas del Plan de Desarrollo 2018-2022'
+  url: https://www.portafolio.co/economia/las-metas-del-plan-de-desarrollo-2018-2022-526063
+- name: 'La República — El plan de Duque: bajar la pobreza de 26,9 % a 21 % y crecer 4,1 %'
+  url: https://www.larepublica.co/economia/consejo-nacional-de-planeacion-entrega-hoy-concepto-sobre-las-bases-del-pnd-2813291
+- name: 'Pulzo — Gobierno de Iván Duque: aciertos y desaciertos, con cifras del DANE'
+  url: https://www.pulzo.com/nacion/gobierno-ivan-duque-aciertos-desaciertos-PP1718684
+- name: 'Noticias Caracol — Balance económico de Duque a los dos años'
+  url: https://www.noticiascaracol.com/economia/balance-economico-del-presidente-ivan-duque-en-dos-anos-de-gobierno
+- name: 'Portafolio — El segundo tiempo de Duque: desempleo de 19,8 % en junio de 2020'
+  url: https://www.portafolio.co/economia/gobierno/presidente-ivan-duque-segundo-tiempo-de-mandato-seria-mas-duro-que-el-primero-543283
+- name: 'Publimetro — Balance de la gestión de Duque: la inflación y el dólar (27 may. 2022)'
+  url: https://www.publimetro.co/noticias/2022/05/27/el-proximo-7-de-agosto-ivan-duque-entrega-las-llaves-de-la-casa-de-narino-cual-es-el-balance-de-su-gestion/
+- name: 'Publimetro — El país que Duque le entrega a Petro (5 ago. 2022)'
+  url: https://www.publimetro.co/noticias/2022/08/05/el-pais-que-ivan-duque-le-entrega-a-gustavo-petro/
+- name: 'La Silla Vacía — Detector: la deuda y el hueco en las cuentas que deja Duque'
+  url: https://www.lasillavacia.com/historias/silla-nacional/detector-a-trino-de-jorge-rojas-sobre-ivan-duque/
+- name: 'La Silla Vacía — Detector: la pobreza de 2021 fue de 39,3 %'
+  url: https://www.lasillavacia.com/?p=53652
+- name: 'Semana — Promesas de campaña y gobierno: del dicho al hecho (2018)'
+  url: https://www.semana.com/nacion/articulo/cuales-promesas-del-discurso-de-posesion-podra-cumplir-ivan-duque/579195
+- name: 'El País (Cali) — Las promesas de Duque tras cien días de gobierno'
+  url: https://www.elpais.com.co/politica/que-ha-pasado-con-las-principales-promesas-de-duque-tras-cien-dias-de-gobierno.html
+- name: 'Noticias RCN — Paz y orden público en el gobierno Duque: las cifras del paro de 2021'
+  url: https://www.noticiasrcn.com/colombia/cifras-de-paz-y-orden-publico-en-gobierno-de-ivan-duque-425869
+- name: 'Noticias RCN — Archivan la investigación contra Duque por la «Ñeñepolítica» (15 dic. 2021)'
+  url: https://www.noticiasrcn.com/colombia/archivan-investigacion-por-la-nenepolitica-contra-ivan-duque-398534
+- name: 'El Tiempo — «Ñeñepolítica»: los audios y la citación al gerente de la campaña'
+  url: https://www.eltiempo.com/unidad-investigativa/nenepolitica-nueva-citacion-al-gerente-de-la-campana-del-presidente-ivan-duque-514184
+- name: 'Asuntos Legales — La Comisión de Acusación cierra otra investigación contra Duque'
+  url: https://www.asuntoslegales.com.co/actualidad/comision-de-acusaciones-cierra-investigacion-contra-ivan-duque-por-participacion-politica-3380117
+- name: 'Cambio — Iván Cepeda denuncia a Duque por la compra de Pegasus (2024)'
+  url: https://cambiocolombia.com/poder/articulo/2024/9/el-senador-ivan-cepeda-denuncio-al-expresidente-duque-por-compra-del-software-pegasus
+- name: 'El Heraldo — Duque y sus exministros niegan haber comprado Pegasus (12 oct. 2024)'
+  url: https://www.elheraldo.co/colombia/2024/10/12/duque-y-sus-exministros-niegan-haber-adquirido-el-programa-pegasus/
+reply: 'Ernesto Samper ha dicho siempre que no supo de la plata del narcotráfico en su campaña y que, si entró, «fue a mis espaldas». Andrés Pastrana dijo en 2002 que recibió el desempleo ya duplicado y que rompió los diálogos del Caguán por los ataques de las FARC. Álvaro Uribe dijo que su condena de 2025 fue una persecución política y cuestionó la cifra de la JEP sobre los «falsos positivos». Juan Manuel Santos ofreció en 2017 renunciar al vencimiento del plazo para que se investigara a fondo la plata de Odebrecht en su campaña. Iván Duque niega que desde la Presidencia se haya ordenado comprar el programa espía Pegasus. Si alguno de los expresidentes quiere precisar un dato, lo publicamos: redaccion@blancinternational.co.'
 simple:
 - 'Una sola ficha para los siete presidentes desde 1994: cifras al llegar y al irse, cuatro promesas y casos ante la justicia.'
-- 'Samper: el desempleo en las ciudades se duplicó. Pastrana: la economía cayó 4,2 % en 1999. Ninguno de los dos tiene condena.'
-- 'Uribe: los homicidios bajaron a la mitad; fue condenado y después absuelto. Santos: firmó la paz con las FARC y la pobreza bajó.'
+- 'Con Uribe los homicidios bajaron a la mitad. Con Santos se firmó la paz con las FARC y bajó la pobreza.'
+- 'Con Duque llegó la pandemia y el desempleo subió hasta 19,8 %. Ninguno de los cinco tiene hoy una condena en firme.'
 adivina:
   pregunta: ¿En qué gobierno nació el 4×1000?
   opciones:
@@ -271,11 +307,15 @@ glosario:
   d: Cuando se vence el plazo que la ley da para investigar o sancionar. El caso se cierra sin decidir quién tenía la razón.
 - t: Odebrecht
   d: Una constructora de Brasil que pagó sobornos en varios países para quedarse con contratos de obras.
+- t: Pegasus
+  d: Un programa espía que se mete en un teléfono y deja leer sus mensajes y oír sus llamadas.
+- t: Fuerza Pública
+  d: La Policía y las Fuerzas Militares.
 ---
 
 ## Elige un presidente
 
-Ya están Samper, Pastrana, Uribe y Santos. Los demás llegan pronto.
+Ya están Samper, Pastrana, Uribe, Santos y Duque. Los demás llegan pronto.
 
 <div class="ficha-corte" id="samper" data-nombre="Samper" data-largo="Ernesto Samper" data-sub="1994-1998"></div>
 
@@ -582,7 +622,80 @@ Cuando las tengamos, las añadimos aquí.
 
 > [!arreglo] **¿Cómo se arregla?** La deuda con el exterior casi se duplicó en esos años, y hoy los intereses se llevan una parte grande de la plata de todos. Hay países que lograron bajar su deuda sin dejar de crecer. Lo que hicieron, con sus resultados y sus límites, está en [esta ficha](/colombia/como-se-arregla/#deuda-que-baja).
 
-<div class="ficha-pronto" data-largo="Iván Duque" data-sub="2018-2022"></div>
+<div class="ficha-corte" id="duque" data-nombre="Duque" data-largo="Iván Duque" data-sub="2018-2022"></div>
+
+## Iván Duque (2018-2022)
+
+### Quién fue y cuándo gobernó
+
+Iván Duque Márquez, del Centro Democrático, el partido de Álvaro Uribe. Gobernó del 7 de agosto de 2018 al 7 de agosto de 2022: un solo periodo. En la mitad le tocó la pandemia. Antes estuvo Juan Manuel Santos. Después llegó Gustavo Petro.
+
+### 1. Las cifras: al llegar y al irse
+
+<figure class="barras v-ancha">
+<figcaption>El desempleo se disparó con la pandemia</figcaption>
+<p class="b-sub">De cada 100 personas que buscaban trabajo, cuántas no lo tenían</p>
+<ol>
+<li><span class="b-n">Al llegar (2018)</span><span class="b-t" aria-hidden="true"><span class="b-b" style="--v:49%"></span></span><span class="b-v">9,7 %</span></li>
+<li class="yo"><span class="b-n">Lo más alto (junio de 2020)</span><span class="b-t" aria-hidden="true"><span class="b-b" style="--v:100%"></span></span><span class="b-v">19,8 %</span></li>
+<li><span class="b-n">Al final (2022)</span><span class="b-t" aria-hidden="true"><span class="b-b" style="--v:57%"></span></span><span class="b-v">11,3 %</span></li>
+</ol>
+<p class="b-f">Fuentes: Noticias Caracol, Portafolio y Pulzo, con cifras del DANE.</p>
+</figure>
+
+- **Desempleo: empeoró.** Lo recibió en 9,7 %. En junio de 2020 llegó a 19,8 %. Al final estaba en 11,3 %.
+- **Crecimiento: la peor caída y el mayor rebote.** La economía creció 2,6 % en 2018 y 3,3 % en 2019. En 2020 cayó 6,8 %. En 2021 creció 10,6 %.
+- **Inflación: se triplicó.** De 3,23 % en septiembre de 2018 a 9,23 % en abril de 2022.
+- **Pobreza extrema: subió.** De 8,2 % en 2018 a 12,2 % en 2021, según el DANE. Ese año, 39 de cada 100 personas eran pobres por sus ingresos.
+- **Homicidios: casi iguales.** El promedio fue de 25,2 por cada 100.000 habitantes. En los últimos años de Santos había sido de 25,3.
+- **El dólar: más caro.** Pasó de 2.898 pesos a 3.967 pesos en abril de 2022.
+- **Deuda con el exterior: un récord.** Llegó a cerca de 49 % del PIB.
+- **Las cuentas del Gobierno: un hueco grande.** El último año faltaron 83 billones de pesos: 6,8 % del PIB.
+
+> [!dato] **Para dimensionarlo.** En junio de 2020, una de cada cinco personas que buscaban trabajo no lo encontraba.
+
+### 2. Cuatro promesas
+
+**🟡 Su bandera: «Más salarios, menos impuestos».** Así decían los avisos de su partido en la campaña. El salario mínimo subió 6 % en 2018 y 6 % en 2019. Pero en sus primeros cien días presentó una reforma de impuestos, a la que llamó «ley de financiamiento».
+
+**🔴 El empleo.** Su plan prometía crear 1,6 millones de empleos y bajar el desempleo de 9,4 % a 7,9 %. Terminó en 11,3 %.
+
+**🔴 El crecimiento.** Su plan apuntaba a crecer 4,1 %. En 2019 la economía creció 3,3 %. En 2020 cayó 6,8 %. El rebote de 2021 fue de 10,6 %.
+
+**🔴 La inflación.** La recibió en 3,23 % y la dejó por encima de 9 %.
+
+**Ojo.** No todo dependió de él. La pandemia paró al mundo entero en 2020. En 2022 los precios subieron en casi todos los países. Y de la inflación se encarga el Banco de la República.
+
+### 3. Lo que casi nadie recuerda
+
+- **Cumplió su meta de energías limpias.** Era una de las metas de su plan.
+- **Su gobierno dijo que cumplió 81 % de su plan.** Es la cuenta del propio Gobierno.
+- **El paro de 2021.** Hubo protestas en todo el país. La organización Indepaz contó 83 homicidios. En 44 señaló como presunta responsable a la Fuerza Pública.
+- **Su plan quería bajar la pobreza a 21 %.** No la bajó. En 2021 estaba en 39 %, aunque el DANE había cambiado la forma de medirla.
+
+### 4. Ante la justicia
+
+**Su estado real hoy: no tiene condenas.**
+
+Lo que se ha investigado:
+
+- **La «Ñeñepolítica».** Unos audios hablaban de mover plata «por debajo de la mesa» para su campaña de 2018. Se investigó una presunta compra de votos. El 15 de diciembre de 2021 la Comisión de Acusación archivó el caso, por 12 votos contra 2. Dijo que no había pruebas suficientes.
+- **Otra investigación, cerrada.** La Comisión de Acusación también cerró una denuncia por participar en política siendo presidente.
+- **El programa espía Pegasus.** En 2024 el senador Iván Cepeda lo denunció ante la Comisión de Acusación por la presunta compra de ese programa en 2021. No encontramos ninguna decisión sobre esa denuncia.
+
+> [!respuesta] **Lo que dice Duque.** Sobre Pegasus, él y sus exministros dijeron que desde la Presidencia «nunca se ordenó la adquisición» de ese programa. Sobre la campaña, su gerente declaró que no entró plata irregular.
+
+### Lo que no pudimos comprobar todavía
+
+- **En qué va la denuncia por Pegasus.**
+- **El caso de la plata de internet para los colegios** (Centros Poblados), con su estado real.
+- **Una cifra de pobreza de 2018** que se pueda comparar con la de 2021.
+- **El crecimiento final de 2022** y los cultivos de coca al llegar y al irse.
+- **El salario mínimo** de 2018 y de 2022, en pesos.
+
+Cuando las tengamos, las añadimos aquí.
+
+> [!arreglo] **¿Cómo se arregla?** En esos años la pobreza extrema subió de 8 a 12 de cada 100 personas. Es gente a la que no le alcanza ni para comer. Hay países que bajaron el hambre poniéndose metas claras y midiéndolas cada año. Lo que hicieron, con sus resultados y sus límites, está en [esta ficha](/colombia/como-se-arregla/#hambre-con-metas).
 
 <div class="ficha-pronto" data-largo="Gustavo Petro" data-sub="2022-2026"></div>
 
