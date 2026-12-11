@@ -1463,3 +1463,32 @@ html[data-theme="dark"] .am-h{color:#ff8a94}
 .amc:hover b{text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:1px}
 html[data-theme="dark"] .amc time{color:#ff8a94}
 @media (max-width:640px){.amc{grid-template-columns:1fr;gap:3px}.amc b{font-size:19px}}
+
+/* El tiempo: franja propia encima del título (pedido del dueño, 11 dic. 2026, 12:34). Gira sola, se para al poner el
+   dedo o el ratón encima, y cada ciudad lleva a su ficha de /el-tiempo/. Solo en la edición Colombia. */
+.wx{background:#eef3ff;border-bottom:1px solid var(--rule);font-size:13px;-webkit-text-size-adjust:100%;text-size-adjust:100%}
+html[data-theme="dark"] .wx{background:#101a33}
+.wx-in{display:flex;align-items:center;height:36px;overflow:hidden}
+.wx-tag{flex:none;display:inline-flex;align-items:center;height:24px;margin-right:4px;padding:0 10px;border-radius:999px;background:#2b57c8;color:#fff;font-size:11px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;white-space:nowrap}
+.wx-tag:hover{background:#0f2250;color:#fff}
+html[data-theme="dark"] .wx-tag{background:#9db8ff;color:#0a0f1e}
+.wx-mask{flex:1;min-width:0;display:flex;overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 16px,#000 calc(100% - 20px),transparent 100%);mask-image:linear-gradient(90deg,transparent 0,#000 16px,#000 calc(100% - 20px),transparent 100%)}
+.wx-track{display:flex;flex:none;align-items:center;gap:22px;padding:0 11px;animation:tk var(--wx-dur,84s) linear infinite}
+.wx-mask:hover .wx-track,.wx-mask:focus-within .wx-track,.wx-mask:active .wx-track{animation-play-state:paused}
+.wx-c{white-space:nowrap;color:var(--ink2);padding:9px 0}
+.wx-c b{font-weight:700;color:var(--ink)}
+.wx-m{color:var(--muted);font-weight:500}
+@media (prefers-reduced-motion:reduce){.wx-mask{overflow-x:auto;scrollbar-width:none}.wx-track{animation:none}.wx-track.dup{display:none}}
+
+/* Barra de arriba con la letra de Android (queja del dueño, 11 dic. 2026, 12:32: «la A se está metiendo en
+   Internacional»). Allí «Colombia | Internacional» ocupa más y los botones se le montaban. Ahora los botones tienen
+   siempre su sitio y, si falta espacio, cede la fecha. */
+@media (max-width:640px){
+  .topbar-in{grid-template-columns:minmax(0,1fr) auto minmax(max-content,1fr)}
+  .topbar .today{min-width:0;overflow:hidden}
+}
+@media (max-width:419px){.today .d-dow{display:none}.edition a{padding:7px 10px}}
+@media (max-width:359px){.edition a{padding:7px 8px;font-size:12.5px}}
+@media (max-width:339px){.topbar-in{grid-template-columns:auto auto;justify-content:space-between}}
+@media (max-width:640px){.topbar .today{max-width:100%}}
+@media (max-width:359px){.topbar .today{display:none}.topbar-in{grid-template-columns:auto auto;justify-content:space-between}}
