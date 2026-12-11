@@ -2,6 +2,98 @@
   "_nota": "«Al minuto»: noticias cortas propias de la redacción Blanc (pedido del dueño, 11 dic. 2026: «noticias minuto a minuto, propias nuestras»). Reglas en CLAUDE.md, sección «Al minuto». Cada breve: id (único, sin espacios), hora (de publicación, hora de Bogotá), ed (co o int), titular, texto (de 2 a 4 frases propias, máximo unas 80 palabras), fuentes (mínimo dos medios serios o una fuente oficial) y nota (opcional: [título, enlace] a una noticia del diario). La más nueva va primero, pero el orden lo pone build.py.",
   "items": [
     {
+      "id": "salario-minimo-2027-hay-acuerdo",
+      "hora": "2026-12-11T17:16:00-05:00",
+      "ed": "co",
+      "titular": "Hay acuerdo para el salario mínimo de 2027, el primero desde 2022, pero todavía no se sabe la cifra",
+      "texto": "El Ministerio del Trabajo anunció este viernes que las centrales obreras y los empresarios se pusieron de acuerdo sobre el aumento, pero no dijo cuánto será. Partían de 16 % (centrales) y 6,77 % (empresarios). La cifra se conocerá en los próximos días; el plazo para pactarla vence el 15 de diciembre. Para comparar: la última vez que hubo acuerdo, en diciembre de 2022, el mínimo subió 16 %; los tres aumentos siguientes salieron por decreto.",
+      "fuentes": [
+        [
+          "El Espectador",
+          "https://www.elespectador.com/economia/hay-acuerdo-para-el-incremento-del-salario-minimo-2027-mintrabajo/"
+        ],
+        [
+          "Noticias RCN",
+          "https://www.noticiasrcn.com/economia/acuerdo-para-subir-el-salario-minimo-2027-1090974"
+        ],
+        [
+          "Portafolio",
+          "https://www.portafolio.co/economia/gobierno/salario-minimo-sin-cifra-definitiva-pero-con-acuerdo-para-alcanzar-un-consenso-terminaron-reuniones-bilaterales-508157"
+        ],
+        [
+          "Cambio: el acuerdo de diciembre de 2022 (16 %)",
+          "https://cambiocolombia.com/economia/articulo/2022/12/hubo-acuerdo-salario-minimo-subira-16-por-ciento-para-2023"
+        ]
+      ],
+      "nota": [
+        "La inflación sube a 6,62 % y así arranca la pelea por el salario mínimo de 2027",
+        "/economia/inflacion-noviembre-2026-salario-minimo-2027/"
+      ]
+    },
+    {
+      "id": "fedegan-augusto-beltran-presidente",
+      "hora": "2026-12-11T17:16:00-05:00",
+      "ed": "co",
+      "titular": "Augusto Beltrán Segrera es el nuevo presidente de Fedegán, horas después de la salida de Lafaurie",
+      "texto": "Lo eligió este viernes en Bogotá la junta directiva del gremio de los ganaderos. Era el secretario técnico del fondo que maneja Fedegán para apoyar las exportaciones de carne y leche. Llega en pleno choque con el Gobierno por el Fondo Nacional del Ganado, la plata que los ganaderos pagan por ley y que administra Fedegán: el Ministerio de Agricultura pidió revisarlo con una auditoría. Su antecesor, José Félix Lafaurie, estuvo 22 años en el cargo.",
+      "fuentes": [
+        [
+          "Cambio",
+          "https://cambiocolombia.com/poder/articulo/2026/12/nuevo-presidente-de-fedegan-augusto-beltran-segrera-reemplaza-a-jose-felix-lafaurie"
+        ],
+        [
+          "El Espectador",
+          "https://www.elespectador.com/economia/fedegan-eligio-a-augusto-beltran-tras-la-salida-de-lafaurie/"
+        ],
+        [
+          "La FM",
+          "https://www.lafm.com.co/economia/fedegan-nuevo-presidente-augusto-beltran-segrera-reemplaza-jose-felix-lafaurie-419954"
+        ]
+      ]
+    },
+    {
+      "id": "zaporiyia-ataques-autobuses-25-muertos",
+      "hora": "2026-12-11T17:16:00-05:00",
+      "ed": "int",
+      "titular": "Ataques rusos contra dos autobuses matan al menos a 25 personas en Zaporiyia, Ucrania",
+      "texto": "Un ataque contra un autobús urbano mató a 20 personas y otro, contra un minibús, a cinco, según Mykhailo Semikin, jefe de la administración militar de la región. Hay más de diez heridos, entre ellos un niño. Zelenski dijo que Rusia no pudo confundir el objetivo. Por ahora solo hay la versión ucraniana. Para comparar: en octubre, un ataque contra dos minibuses en Kramatorsk mató a 33 personas.",
+      "fuentes": [
+        [
+          "ABC News, Australia (en inglés)",
+          "https://www.abc.net.au/news/2026-12-12/russian-bus-strikes-kill-25-in-kyiv/107491690"
+        ],
+        [
+          "The Kyiv Independent (en inglés), con el dato de Kramatorsk",
+          "https://kyivindependent.com/russian-attack-on-public-minibus-in-zaporizhzhia-kills-5-injures-7/"
+        ],
+        [
+          "EFE, vía Infobae",
+          "https://www.infobae.com/america/agencias/2026/12/11/suben-a-20-los-muertos-en-ataque-ruso-contra-un-autobus-de-transporte-publico-en-zaporiyia/"
+        ]
+      ]
+    },
+    {
+      "id": "wall-street-segunda-semana-en-rojo",
+      "hora": "2026-12-11T17:16:00-05:00",
+      "ed": "int",
+      "titular": "Wall Street cierra su segunda semana seguida en rojo: el S&P 500 pierde cerca de 3 %",
+      "texto": "Este viernes, el Nasdaq subió 1,09 % y el S&P 500, 0,28 %; el Dow Jones bajó 0,31 %. En la semana, el Dow y el S&P 500 cayeron cerca de 3 % y el Nasdaq, más de 2 %. Pesaron las dudas sobre la inteligencia artificial y el miedo a más alzas de tasas, tras la subida de la Reserva Federal. Para dimensionarlo: 100 dólares en el S&P 500 el lunes eran unos 97 el viernes.",
+      "fuentes": [
+        [
+          "EFE, vía Infobae",
+          "https://www.infobae.com/america/agencias/2026/12/11/wall-street-termina-en-terreno-mixto-una-semana-marcada-de-nuevo-por-el-sector-de-la-ia/"
+        ],
+        [
+          "El Tiempo Latino",
+          "https://eltiempolatino.com/2026/12/11/mercados/nasdaq-sube-1-1-con-el-rebote-tecnologico-y-el-desplome-del-petroleo-dow-jones-cede-0-3-y-s-p-500-gana-0-3-pero-la-semana-termina-en-rojo/"
+        ],
+        [
+          "La República: la Reserva Federal sube la tasa",
+          "https://www.larepublica.co/globoeconomia/fed-ajusta-la-tasa-de-interes-en-25-pbs-y-cerrara-2026-en-rango-4-4-25-4543383"
+        ]
+      ]
+    },
+    {
       "id": "eeuu-equipos-antidrones-colombia",
       "hora": "2026-12-11T16:16:00-05:00",
       "ed": "co",
