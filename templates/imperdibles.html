@@ -26,13 +26,20 @@
   {% endfor %}
   <p class="saber-nota">Cada cifra lleva su fuente. Si una cambia, la ponemos al día y lo decimos arriba de la noticia. ¿Falta alguna? Escríbenos a <a href="mailto:redaccion@blancinternational.co">redaccion@blancinternational.co</a>.</p>
   {% if saber_cats %}
-  <section class="imp-guias" id="guias" aria-labelledby="t-guias">
-    <div class="sec-head"><h2 class="h-sec" id="t-guias">Lo que hay que saber</h2></div>
-    <p class="saber-desc">Las noticias cambian cada día. Estas guías no: explican fácil lo que pagas, lo que cuesta y lo que dice la regla. Cuando sale un dato nuevo, las ponemos al día.</p>
+  {#- Guías fáciles (dueño, 11 dic. 2026, 12:51: «haz esto más ordenado y profesional»): el mismo orden que el resto de la
+      página: un título numerado, cada tema con su raya de color y cada guía en una tarjeta con su número, su resumen y
+      el botón «Leer la guía →». -#}
+  <section class="inv-g imp-guias" id="guias" aria-labelledby="t-guias">
+    <h2 id="t-guias">{{ inv_grupos|length + 1 }}. Guías fáciles</h2>
+    <p>Lo que hay que saber, explicado sencillo. Las noticias cambian cada día; estas guías no: cuando sale un dato nuevo, las ponemos al día.</p>
     {% for c in saber_cats %}
     <div class="guia-tema" id="guia-{{ c.id }}">
-      <h3 class="guia-h">{{ c.name }}</h3>
-      <ul class="guia-l">{% for a in c.arts %}<li><a href="{{ a.url }}">{{ a.saber_t or a.title }}</a></li>{% endfor %}</ul>
+      <h3 class="guia-h"><span>{{ c.name }}</span><small>{{ c.arts|length }} {{ 'guía' if c.arts|length == 1 else 'guías' }}</small></h3>
+      <ol class="guia-list">
+        {% for a in c.arts %}
+        <li><a class="guia-item" href="{{ a.url }}"><span class="guia-num" aria-hidden="true">{{ '%02d'|format(loop.index) }}</span><span class="guia-tx"><b>{{ a.saber_t or a.title }}</b>{% if a.dek %}<span class="guia-dek">{{ a.dek }}</span>{% endif %}<span class="guia-meta">Al día: {{ (a.updated if a.updated > a.date else a.date)|fecha_corta }}</span><span class="guia-ir">Leer la guía <i aria-hidden="true">→</i></span></span></a></li>
+        {% endfor %}
+      </ol>
       {% if c.id == 'derechos' %}<p class="saber-mas"><a href="/ayudas-y-convocatorias/">Todas las ayudas, becas y convocatorias abiertas hoy →</a></p>{% endif %}
     </div>
     {% endfor %}

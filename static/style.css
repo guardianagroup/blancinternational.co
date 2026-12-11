@@ -1492,3 +1492,33 @@ html[data-theme="dark"] .wx-tag{background:#9db8ff;color:#0a0f1e}
 @media (max-width:339px){.topbar-in{grid-template-columns:auto auto;justify-content:space-between}}
 @media (max-width:640px){.topbar .today{max-width:100%}}
 @media (max-width:359px){.topbar .today{display:none}.topbar-in{grid-template-columns:auto auto;justify-content:space-between}}
+
+/* Guías fáciles, ordenadas (dueño, 11 dic. 2026, 12:51: «haz esto más ordenado y profesional»). Cada tema con su raya de
+   color y cada guía en una tarjeta: número, título, resumen de dos líneas, fecha y botón «Leer la guía →». */
+.imp-guias .guia-tema{padding:22px 0 6px;border-top:0}
+.imp-guias .guia-h{display:flex;align-items:center;gap:10px;margin:0 0 12px;font:800 13px/1.2 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--ink)}
+.imp-guias .guia-h::before{content:"";width:12px;height:12px;flex:none;background:var(--gold)}
+.imp-guias .guia-tema:nth-of-type(3n+2) .guia-h::before{background:#2b57c8}
+.imp-guias .guia-tema:nth-of-type(3n) .guia-h::before{background:var(--red)}
+html[data-theme="dark"] .imp-guias .guia-tema:nth-of-type(3n+2) .guia-h::before{background:#6f93f5}
+.imp-guias .guia-h small{margin-left:auto;font-size:12.5px;font-weight:600;letter-spacing:.02em;text-transform:none;color:var(--muted)}
+.guia-list{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.guia-item{display:grid;grid-template-columns:auto minmax(0,1fr);gap:0 14px;align-items:start;padding:16px 16px 16px 14px;border:1.5px solid var(--rule);border-radius:14px;background:var(--card);color:var(--ink);text-decoration:none;min-height:56px}
+.guia-item:hover{border-color:var(--ink);color:var(--ink)}
+.guia-num{min-width:34px;padding-top:3px;font:800 15px/1.2 var(--sans);color:var(--muted);font-variant-numeric:tabular-nums}
+.guia-tx{display:flex;flex-direction:column;gap:6px;min-width:0}
+.guia-tx b{font-family:var(--serif);font-size:20px;line-height:1.22;font-weight:700;color:var(--ink)}
+.guia-dek{font-size:15px;line-height:1.45;color:var(--muted);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.guia-meta{font-size:13px;color:var(--muted)}
+.guia-ir{align-self:flex-start;display:inline-flex;align-items:center;gap:7px;margin-top:6px;min-height:44px;padding:0 16px;border:1.5px solid var(--ink);border-radius:999px;font:700 16px/1 var(--sans);color:var(--ink)}
+.guia-ir i{font-style:normal;color:var(--red)}
+.guia-item:hover .guia-ir{background:var(--ink);color:var(--paper)}
+.guia-item:hover .guia-ir i{color:var(--gold)}
+@media (min-width:860px){.guia-list{grid-template-columns:1fr 1fr}.guia-tx b{font-size:21px}}
+
+/* La zona de la hora del iPhone (captura del dueño, 11 dic. 2026, 12:51: «← Volver a los temas» se veía debajo de la
+   hora). La tapa y el margen ya no dependen de que el teléfono diga que es una app: donde no hay zona de la hora, miden 0. */
+body{padding-top:env(safe-area-inset-top,0px)}
+body::before{content:"";position:fixed;z-index:1000;top:0;left:0;right:0;height:env(safe-area-inset-top,0px);background:var(--paper);pointer-events:none}
+.sb-tapa{display:block;position:-webkit-sticky;position:sticky;top:0;z-index:1000;height:env(safe-area-inset-top,0px);margin-top:calc(-1 * env(safe-area-inset-top,0px));background:var(--paper);pointer-events:none}
+.readbar{top:env(safe-area-inset-top,0px)}
