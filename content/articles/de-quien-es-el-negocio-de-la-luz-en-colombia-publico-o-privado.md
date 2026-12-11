@@ -6,6 +6,7 @@ section: economia
 also: [colombia]
 kicker: "Investigación"
 temas: [presupuesto]
+segunda: true
 imperdible: true
 imperdible_t: "¿De quién es el negocio de la luz? Seis empresas tienen el 72 %"
 date: 2026-12-11T07:16:00-05:00

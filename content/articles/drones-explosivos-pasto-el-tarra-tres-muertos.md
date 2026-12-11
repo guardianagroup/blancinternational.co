@@ -7,7 +7,6 @@ kicker: "Orden público"
 temas: [seguridad]
 seo_title: "Atentado con dron en Pasto y El Tarra: qué se sabe y qué no"
 date: 2026-12-10T10:08:00-05:00
-segunda: true
 dek: "El miércoles 9 de diciembre un explosivo mató a una modista en Pasto, cerca de donde aterrizaba el presidente. Horas después, siete explosiones mataron a un niño de 14 años y a un hombre en El Tarra. En 2026 hubo un ataque con dron cada 20 horas."
 description: "Qué se sabe del atentado con explosivos en Pasto durante la visita del presidente De la Espriella y del ataque con drones en El Tarra: 3 civiles muertos, entre 16 y 20 heridos, quiénes son los presuntos responsables y por qué Colombia no tiene escudo antidrones."
 cover: {number: "1 cada 20 horas", unit: "un ataque con dron en Colombia en 2026 (Fundación Ideas para la Paz)", tone: red}

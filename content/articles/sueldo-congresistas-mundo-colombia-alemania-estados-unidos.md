@@ -9,7 +9,6 @@ kicker: "El mundo, con la misma vara"
 temas: [congreso, presupuesto]
 seo_title: "Sueldo de congresistas en el mundo: Colombia paga más que Alemania"
 date: 2026-12-10T20:13:00-05:00
-featured: true
 dek: "Al cambio de hoy, un congresista colombiano gana más que un diputado de Alemania, el Reino Unido, Francia, Portugal o España, y algo más que un congresista de Estados Unidos. Medido en salarios mínimos de cada país, gana 31; en Europa, entre 3 y 5."
 description: "Comparación del sueldo de los congresistas de Colombia con el de Alemania, Estados Unidos, Reino Unido, Francia, Portugal, España y Brasil en 2026. En pesos y en salarios mínimos de cada país, con cifras oficiales de cada parlamento."
 cover: {number: "31 contra 3", unit: "salarios mínimos: un congresista en Colombia frente a un diputado en España", tone: red}
