@@ -2,6 +2,7 @@
 title: "«Nos ganamos 50 millones y no cumplimos el horario»: el Congreso llega tarde y casi nunca descuenta el día"
 slug: congreso-llega-tarde-ausentismo-descuento-sueldo
 imperdible: true
+imperdible_g: congreso
 imperdible_t: "El Congreso llega tarde y casi nadie pierde un peso del sueldo"
 section: politica
 also: [colombia]

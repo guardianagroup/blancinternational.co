@@ -2,6 +2,7 @@
 title: "Peajes en Colombia: $5,75 billones en un año y casetas a 4,8 kilómetros una de otra"
 slug: peajes-en-colombia-cuanto-pagamos-frente-a-otros-paises
 imperdible: true
+imperdible_g: bolsillo
 imperdible_t: "Peajes: casetas a 4,8 kilómetros una de otra"
 section: colombia
 also: [economia]

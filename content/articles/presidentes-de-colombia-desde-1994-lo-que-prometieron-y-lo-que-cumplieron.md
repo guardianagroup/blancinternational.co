@@ -12,6 +12,7 @@ temas:
 featured: true
 sin_mas: true
 imperdible: true
+imperdible_g: presidentes
 imperdible_t: Los presidentes desde 1994, uno por uno
 date: '2026-12-11T07:57:00-05:00'
 dek: 'Todos juntos en una sola página y con la misma ficha: las cifras al llegar y al irse, cuatro promesas con punto verde, amarillo o rojo, y sus casos ante la justicia. Toca un nombre y lee el que quieras. Ya están Samper y Pastrana.'

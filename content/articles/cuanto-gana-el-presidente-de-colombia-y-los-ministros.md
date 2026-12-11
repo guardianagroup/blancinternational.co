@@ -7,6 +7,7 @@ also: [politica]
 kicker: "Lo que ganan los que mandan"
 temas: [presupuesto]
 imperdible: true
+imperdible_g: sueldos
 imperdible_t: "Lo que gana el Gobierno: del presidente al viceministro"
 date: 2026-12-11T06:54:00-05:00
 dek: "El presidente recibe unos $52 millones al mes: casi 30 salarios mínimos. El vicepresidente, $41,3 millones. Un ministro, $30,8 millones: un congresista gana casi el doble."

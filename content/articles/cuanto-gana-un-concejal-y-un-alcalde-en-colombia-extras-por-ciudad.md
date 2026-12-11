@@ -3,6 +3,7 @@ title: "Lo que cuesta un concejal: en Bogotá, 12 asesores, camioneta blindada y
 seo_title: "Cuánto gana un concejal y un alcalde en Colombia en 2026"
 slug: cuanto-gana-un-concejal-y-un-alcalde-en-colombia-extras-por-ciudad
 imperdible: true
+imperdible_g: sueldos
 imperdible_t: "Los asesores de un concejal de Bogotá cuestan más que los de un congresista"
 section: colombia
 also: [politica]

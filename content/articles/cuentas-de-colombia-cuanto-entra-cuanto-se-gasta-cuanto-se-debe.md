@@ -3,6 +3,7 @@ title: "Las cuentas de Colombia: $259.000 millones al día solo en intereses de 
 seo_title: "Cuentas de Colombia 2027: cuánto entra, cuánto se gasta y cuánto se debe"
 slug: cuentas-de-colombia-cuanto-entra-cuanto-se-gasta-cuanto-se-debe
 imperdible: true
+imperdible_g: plata
 imperdible_t: "Los intereses de la deuda ya cuestan más que la salud o la educación"
 section: colombia
 also: [economia, politica]

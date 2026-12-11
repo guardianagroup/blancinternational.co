@@ -7,6 +7,7 @@ also: [politica]
 kicker: "Lo que ganan los que mandan"
 temas: [justicia, congreso]
 imperdible: true
+imperdible_g: sueldos
 imperdible_t: "Lo que gana la justicia: de $16 a $55 millones al mes"
 date: 2026-12-11T00:07:00-05:00
 dek: "Un juez municipal recibe cerca de $16 millones al mes: 9 salarios mínimos. Un magistrado de alta corte puede llegar a unos $55 millones: 31 salarios mínimos. Su sueldo está atado por ley al de los congresistas."

@@ -1,0 +1,35 @@
+{
+  "_nota": "Grupos de la página /investigaciones/ (pedido del dueño, 11 dic. 2026: «ordena las investigaciones para que sea más fácil»). Cada noticia con imperdible: true lleva imperdible_g con uno de estos id.",
+  "grupos": [
+    {
+      "id": "presidentes",
+      "name": "Presidentes",
+      "desc": "Los siete desde 1994, con la misma ficha para todos."
+    },
+    {
+      "id": "sueldos",
+      "name": "Lo que ganan los que mandan",
+      "desc": "Sueldos y extras del poder, con su decreto oficial."
+    },
+    {
+      "id": "congreso",
+      "name": "El Congreso por dentro",
+      "desc": "Quién llega tarde, cómo se portan y qué nos cuesta."
+    },
+    {
+      "id": "plata",
+      "name": "La plata de todos",
+      "desc": "Deuda, corrupción, regalías, obras y promesas sin cumplir."
+    },
+    {
+      "id": "terremoto",
+      "name": "El terremoto",
+      "desc": "La plata de la reconstrucción, peso por peso."
+    },
+    {
+      "id": "bolsillo",
+      "name": "Tu bolsillo",
+      "desc": "La luz, los peajes y lo que pagas cada mes."
+    }
+  ]
+}

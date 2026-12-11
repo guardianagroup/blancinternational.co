@@ -3,6 +3,7 @@ title: "La plata de tu alcaldía: $146 billones al año, la mitad girada por la 
 seo_title: "Cuentas de alcaldías y gobernaciones: cuánta plata manejan y cómo vigilarla"
 slug: cuentas-de-tu-alcaldia-municipios-departamentos-plata-publica
 imperdible: true
+imperdible_g: plata
 imperdible_t: "Posibles pérdidas en proyectos de regalías de municipios y departamentos"
 section: colombia
 also: [economia, politica]

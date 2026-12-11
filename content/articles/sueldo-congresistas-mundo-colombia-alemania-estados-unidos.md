@@ -2,6 +2,7 @@
 title: "Un congresista colombiano gana $55 millones al mes: más que uno de Alemania, Francia o el Reino Unido"
 slug: sueldo-congresistas-mundo-colombia-alemania-estados-unidos
 imperdible: true
+imperdible_g: sueldos
 imperdible_t: "Un congresista colombiano gana más que uno de Alemania, Francia o el Reino Unido"
 section: politica
 also: [colombia]

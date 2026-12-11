@@ -577,7 +577,15 @@ def main():
     redirige("/politica/gobierno-de-ernesto-samper-1994-1998-lo-que-prometio-y-lo-que-cumplio/", "/politica/presidentes-de-colombia-desde-1994-lo-que-prometieron-y-lo-que-cumplieron/#samper")
     redirige("/politica/gobierno-de-andres-pastrana-1998-2002-lo-que-prometio-y-lo-que-cumplio/", "/politica/presidentes-de-colombia-desde-1994-lo-que-prometieron-y-lo-que-cumplieron/#pastrana")
 
-    write("/investigaciones/", "imperdibles.html", nav_on="imperdibles",
+    # Investigaciones por grupos (pedido del dueño, 11 dic. 2026: «ordena las investigaciones para que sea más fácil»)
+    _inv = json.load(open(os.path.join(ROOT, "data", "investigaciones.json"), encoding="utf-8"))["grupos"]
+    _ids = {g["id"] for g in _inv}
+    for x in imperdibles:
+        if x.get("imperdible_g") not in _ids:
+            raise SystemExit(f"La investigación {x['slug']} no tiene un grupo válido (imperdible_g). Grupos: {sorted(_ids)}")
+    inv_grupos = [dict(g, arts=[x for x in imperdibles if x.get("imperdible_g") == g["id"]]) for g in _inv]
+    inv_grupos = [g for g in inv_grupos if g["arts"]]
+    write("/investigaciones/", "imperdibles.html", nav_on="imperdibles", inv_grupos=inv_grupos,
           title="Investigaciones de Blanc: sueldos del poder, plata pública y guías fáciles · Blanc International",
           description="Las noticias que no se pueden quedar en un día: cuánto ganan los congresistas, cuánto se pierde "
                       "en obras y corrupción y cómo se compara Colombia con otros países. Con cifras verificadas y sus fuentes.")

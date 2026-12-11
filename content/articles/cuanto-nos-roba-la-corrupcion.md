@@ -2,6 +2,7 @@
 title: ¿Cuánto nos roba la corrupción? Unos $50 billones al año, según la Contraloría
 slug: cuanto-nos-roba-la-corrupcion
 imperdible: true
+imperdible_g: plata
 imperdible_t: "Lo que se lleva la corrupción cada año, según la Contraloría"
 section: colombia
 also:

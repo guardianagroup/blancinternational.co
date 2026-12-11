@@ -8,6 +8,7 @@ kicker: "Investigación"
 temas: [presupuesto]
 segunda: true
 imperdible: true
+imperdible_g: bolsillo
 imperdible_t: "¿De quién es el negocio de la luz? Seis empresas tienen el 72 %"
 date: 2026-12-11T07:16:00-05:00
 dek: "La luz en Colombia no es ni pública ni privada: es las dos cosas. La empresa que más energía produce, EPM, es del municipio de Medellín. Bogotá es socia de Enel. E Isagén, que era de la Nación, se vendió en 2016 a un fondo de Canadá."

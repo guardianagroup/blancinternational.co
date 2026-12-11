@@ -2,6 +2,7 @@
 title: "La Contraloría pone en alerta $77,8 billones en obras públicas atrasadas, frenadas o mal planeadas"
 slug: obras-inconclusas-contraloria-77-billones
 imperdible: true
+imperdible_g: plata
 imperdible_t: "Obras públicas atrasadas, frenadas o mal planeadas"
 section: colombia
 also: [politica]

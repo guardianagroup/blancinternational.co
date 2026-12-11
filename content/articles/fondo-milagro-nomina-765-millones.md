@@ -2,6 +2,7 @@
 title: 'Fondo Milagro: pagaba $765 millones al mes en sueldos y no tenía donaciones'
 slug: fondo-milagro-nomina-765-millones
 imperdible: true
+imperdible_g: terremoto
 imperdible_t: "Fondo Milagro: $765 millones al mes en sueldos y sin donaciones"
 section: colombia
 also:
