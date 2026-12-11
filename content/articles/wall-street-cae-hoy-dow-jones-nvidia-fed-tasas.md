@@ -5,7 +5,7 @@ section: economia
 kicker: "Bolsa"
 temas: [mercados, ia]
 seo_title: "Wall Street se desploma: el Dow cae 1.587 puntos y Nvidia 5,5 %"
-date: 2026-12-10T19:40:00-05:00
+date: 2026-12-10T18:54:00-05:00
 dek: "El Dow Jones perdió 3,1 %, su peor día desde noviembre, un día después de que la Reserva Federal subiera las tasas. Nvidia cayó 5,5 % mientras su director declaraba a puerta cerrada ante el Congreso."
 description: "¿Por qué cayó hoy Wall Street? El Dow Jones perdió 1.587 puntos (3,1 %) y el S&P 500, 2,9 %: la Fed subió las tasas, la inflación no baja y crecen las dudas sobre la inteligencia artificial. Se esfumaron unos US$1,9 billones."
 cover: {number: "US$1,9 billones", unit: "de valor perdidos en un día", tone: red}

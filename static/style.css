@@ -959,4 +959,53 @@ html[data-theme="dark"] .tk-sep{background:#f2c230;color:#0a0f1e}
   .tk-track{animation:none}
   .tk-track.dup{display:none}
 }
+/* App instalada en el iPhone (10 dic. 2026): la hora y la batería iban encima del texto. Se le deja a la barra
+   de estado su espacio, con el fondo de la página, y la barra de lectura baja con ella. En el navegador no cambia nada. */
+@media (display-mode: standalone){
+  body{padding-top:env(safe-area-inset-top,0px);padding-left:env(safe-area-inset-left,0px);padding-right:env(safe-area-inset-right,0px)}
+  body::before{content:"";position:fixed;z-index:1000;top:0;left:0;right:0;height:env(safe-area-inset-top,0px);background:var(--paper);pointer-events:none}
+  .readbar{top:env(safe-area-inset-top,0px)}
+}
+/* «Hay noticias nuevas · Actualizar» (10 dic. 2026): en vez de recargar sola, la página avisa */
+.newer{position:fixed;left:50%;top:calc(12px + env(safe-area-inset-top,0px));z-index:121;transform:translate(-50%,-140%);display:inline-flex;align-items:center;gap:8px;padding:10px 16px;border:0;border-radius:999px;background:#0a0f1e;color:#fff;font:600 14px/1.2 var(--sans);box-shadow:0 8px 24px rgba(10,15,30,.28);cursor:pointer;transition:transform .35s ease}
+.newer.show{transform:translate(-50%,0)}
+.newer b{color:#f2c230}
+.newer i{width:8px;height:8px;border-radius:50%;background:#e2313f;box-shadow:0 0 0 0 rgba(226,49,63,.6);animation:newerdot 1.6s infinite}
+@keyframes newerdot{70%{box-shadow:0 0 0 8px rgba(226,49,63,0)}100%{box-shadow:0 0 0 0 rgba(226,49,63,0)}}
+html[data-theme="dark"] .newer{background:#f2c230;color:#0a0f1e}
+html[data-theme="dark"] .newer b{color:#0a0f1e}
+@media (prefers-reduced-motion:reduce){.newer{transition:none}.newer i{animation:none}}
+/* Menú «Secciones» a pantalla completa (pedido del dueño, 10 dic. 2026: «la parte de atrás queda fija y pisada»).
+   Tapa toda la página, se recorre por dentro, la página de atrás no se mueve y se cierra con «Cerrar» o con Escape.
+   Cerrado no ocupa nada (así la página tampoco se puede mover hacia los lados). */
+.navmore:not([open]) .navpanel{display:none}
+.navmore[open] .navpanel{position:fixed;inset:0;z-index:300;margin:0;border:0;box-shadow:none;background:var(--paper);overflow-y:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;align-content:start;
+  padding:calc(10px + env(safe-area-inset-top,0px)) max(18px,env(safe-area-inset-right,0px)) calc(28px + env(safe-area-inset-bottom,0px)) max(18px,env(safe-area-inset-left,0px));
+  display:grid;grid-template-columns:1fr 1fr;gap:0 18px;animation:npin .22s ease-out}
+@media (min-width:641px){.navmore[open] .navpanel{padding-left:max(18px,calc(50% - 360px));padding-right:max(18px,calc(50% - 360px))}}
+@keyframes npin{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+.np-top{grid-column:1/-1;display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:54px;margin-bottom:6px;border-bottom:1px solid var(--rule)}
+.np-logo{font-family:var(--serif);font-weight:700;font-size:26px;letter-spacing:.02em;color:var(--ink)}
+.np-x{display:inline-flex;align-items:center;gap:8px;padding:9px 16px;border:0;border-radius:999px;background:var(--ink);color:var(--paper);font:700 14px/1 var(--sans);cursor:pointer}
+.np-x svg{width:18px;height:18px}
+html.menu-open,html.menu-open body{overflow:hidden}
+@media (prefers-reduced-motion:reduce){.navmore[open] .navpanel{animation:none}}
+/* La página solo se mueve hacia arriba y hacia abajo */
+html,body{overflow-x:hidden}
+@supports (overflow:clip){html,body{overflow-x:clip}}
+/* Comentario publicado (10 dic. 2026) */
+.c-form[hidden],.c-done[hidden],.c-see[hidden]{display:none !important}
+.c-msg.err{color:#c8202f;font-weight:600}
+.c-done{margin:14px 0 8px;padding:18px 20px;border-radius:12px;background:#e9f7ef;border:1px solid #9fd9b5;color:#0f5132;font-family:var(--sans)}
+.c-done.rev{background:#fff7e0;border-color:#f2c230;color:#6b4e00}
+.c-done-t{display:flex;align-items:center;gap:10px;margin:0;font-size:18px}
+.c-done-t svg{width:26px;height:26px;flex:none}
+.c-done-s{margin:6px 0 14px;font-size:15.5px;line-height:1.45}
+.c-done-b{display:flex;flex-wrap:wrap;align-items:center;gap:10px 18px}
+.c-see{font-weight:700;color:inherit;text-decoration:underline;text-underline-offset:3px}
+.c-again{padding:10px 16px;border-radius:999px;border:1.5px solid currentColor;background:transparent;color:inherit;font:700 14.5px/1 var(--sans);cursor:pointer}
+.c-item.mine{background:rgba(43,87,200,.07);box-shadow:inset 3px 0 0 #2b57c8;border-radius:8px;padding-left:12px}
+html[data-theme="dark"] .c-done{background:#10301e;border-color:#2c6b46;color:#c4f2d6}
+html[data-theme="dark"] .c-done.rev{background:#3a2f0b;border-color:#8a6d1c;color:#ffe08a}
+html[data-theme="dark"] .c-item.mine{background:rgba(242,194,48,.08);box-shadow:inset 3px 0 0 #f2c230}
 

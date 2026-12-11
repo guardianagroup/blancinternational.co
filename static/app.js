@@ -164,9 +164,9 @@ function boot() {
       $$("input,textarea,button", form).forEach(function (e) { e.disabled = true; });
       return;
     }
-    function load() {
+    function load(cb) {
       sbFetch("/rest/v1/comments?select=id,slug,parent_id,name,body,created_at&slug=eq." + encodeURIComponent(slug) + "&approved=eq.true&order=created_at.asc&limit=500")
-        .then(function (rows) { renderComments(box, rows || []); }).catch(function () {});
+        .then(function (rows) { renderComments(box, rows || []); if (cb) cb(); }).catch(function () {});
     }
     load();
     box.addEventListener("click", function (e) {
@@ -175,18 +175,51 @@ function boot() {
       var rep = e.target.getAttribute("data-report");
       if (rep) { sbFetch("/rest/v1/rpc/report_comment", { method: "POST", body: JSON.stringify({ p_id: rep }) }).then(function () { e.target.textContent = "Reportado. Gracias."; }, function () { e.target.textContent = "Reportado"; }); }
     });
+    /* Publicar (rehecho el 10 dic. 2026, pedido del dueño: «que ponga publicado, profesional como los demás»).
+       Al publicar, el formulario se cambia por un aviso verde «Tu comentario está publicado», con «Ver mi comentario»
+       (que lo resalta en la lista) y «Escribir otro comentario». Sin las burbujas del navegador («Llena este campo»). */
+    var done = $("[data-cdone]", box), btn = $("button[type=submit]", form), BTN = "Publicar comentario";
+    var BASE = "Sin registro. Tu comentario se publica al instante.";
+    function say(t, bad) { msg.textContent = t; msg.classList.toggle("err", !!bad); }
+    function showForm() { if (done) done.hidden = true; form.hidden = false; say(BASE); }
     form.addEventListener("submit", function (e) {
       e.preventDefault();
       var name = form.name.value.trim(), body = form.body.value.trim();
       if (form.website.value) return;
-      if (name.length < 2 || body.length < 3) { msg.textContent = "Escribe tu nombre y un comentario."; return; }
-      var btn = $("button[type=submit]", form); btn.disabled = true; msg.textContent = "Publicando…";
+      if (name.length < 2) { say("Escribe tu nombre o un apodo para publicar.", true); form.name.focus(); return; }
+      if (body.length < 3) { say("Escribe tu comentario antes de publicar.", true); form.body.focus(); return; }
+      if (btn.disabled) return;
+      btn.disabled = true; btn.textContent = "Publicando…"; say("Publicando…");
       store.set("blanc_name", name);
       sbFetch("/rest/v1/rpc/post_comment", { method: "POST", body: JSON.stringify({ p_slug: slug, p_name: name, p_body: body, p_parent: replyTo }) })
-        .then(function (st) { form.body.value = ""; replyTo = null; msg.textContent = st === "revision" ? "Gracias. Tu comentario quedó en revisión por su lenguaje o sus enlaces." : "¡Publicado! Gracias por participar."; load(); })
-        .catch(function (err) { msg.textContent = /rapido|rate/i.test(String(err)) ? "Espera un minuto antes de volver a comentar." : (/vacio/i.test(String(err)) ? "Escribe tu nombre y un comentario." : "No se pudo publicar. Inténtalo de nuevo."); })
-        .then(function () { btn.disabled = false; });
+        .then(function (st) {
+          var rev = st === "revision";
+          form.body.value = ""; replyTo = null; say(BASE);
+          if (done) {
+            $("[data-cdone-t]", done).textContent = rev ? "Tu comentario quedó en revisión" : "Tu comentario está publicado";
+            $("[data-cdone-s]", done).textContent = rev ? "Por su lenguaje o sus enlaces, lo revisamos antes de mostrarlo." : "Gracias por participar. Ya lo puede leer todo el mundo.";
+            done.classList.toggle("rev", rev);
+            $("[data-csee]", done).hidden = rev;
+            form.hidden = true; done.hidden = false;
+            try { done.scrollIntoView({ block: "nearest", behavior: "smooth" }); } catch (x) {}
+          }
+          load(function () {
+            var items = $$(".c-item .txt", box).filter(function (x) { return x.textContent.trim() === body; });
+            var mine = items.length ? items[items.length - 1].closest(".c-item") : null;
+            if (mine) mine.classList.add("mine");
+          });
+        })
+        .catch(function (err) { say(/rapido|rate/i.test(String(err)) ? "Espera un minuto antes de volver a comentar." : (/vacio/i.test(String(err)) ? "Escribe tu nombre y un comentario." : "No se pudo publicar. Revisa tu conexión e inténtalo de nuevo."), true); })
+        .then(function () { btn.disabled = false; btn.textContent = BTN; });
     });
+    if (done) {
+      $("[data-cagain]", done).addEventListener("click", function () { showForm(); form.body.focus(); });
+      $("[data-csee]", done).addEventListener("click", function (e) {
+        e.preventDefault();
+        var m = $(".c-item.mine", box);
+        if (m) m.scrollIntoView({ behavior: "smooth", block: "center" });
+      });
+    }
   });
 
   /* ---------- «¿Cómo se arregla?»: apoyos del lector a cada cambio (Supabase) ----------
@@ -403,28 +436,41 @@ document.addEventListener("click", function (e) {
   try { ta.setSelectionRange(ta.value.length, ta.value.length); } catch (err) {}
 });
 
-/* Modo aplicación (y pestañas que se quedan abiertas): al volver, si hay una edición más nueva,
-   la portada y las secciones se recargan solas. Los artículos no, para no perder la lectura. */
+/* Versión nueva del diario (cambiado el 10 dic. 2026). Antes la portada se recargaba sola al ver una versión
+   nueva; con el diario publicando cada 2 minutos, en la app instalada eso podía repetirse sin parar (la página
+   «temblaba» y no dejaba leer). Ahora nunca se recarga sola: si hay una edición más nueva, sale arriba un aviso
+   pequeño, «Hay noticias nuevas · Actualizar», y solo se recarga si el lector lo toca. El minuto a minuto se
+   actualiza solo, sin recargar. */
 (function () {
   var meta = document.querySelector('meta[name="blanc-build"]');
   if (!meta) return;
-  var mine = meta.content, hiddenAt = 0, busy = false;
+  var mine = meta.content, hiddenAt = 0, busy = false, shown = false, lastCheck = 0;
   if (/[?&]r=\d+/.test(location.search)) {
     try { history.replaceState(null, "", location.pathname + location.hash); } catch (e) {}
   }
+  function offer() {
+    if (shown) return;
+    shown = true;
+    var b = document.createElement("button");
+    b.type = "button"; b.className = "newer";
+    b.innerHTML = '<i aria-hidden="true"></i>Hay noticias nuevas · <b>Actualizar</b>';
+    b.onclick = function () {
+      try { sessionStorage.setItem("blanc_fresh", "nueva"); } catch (e) {}
+      location.replace(location.pathname + "?r=" + Date.now() + location.hash);
+    };
+    document.body.appendChild(b);
+    requestAnimationFrame(function () { b.classList.add("show"); });
+  }
   function check() {
-    if (busy || (navigator.onLine === false)) return;
-    busy = true;
+    if (busy || shown || (navigator.onLine === false) || Date.now() - lastCheck < 60000) return;
+    busy = true; lastCheck = Date.now();
     fetch("/version.json?t=" + Date.now(), { cache: "no-store" })
       .then(function (r) { return r.ok ? r.json() : null; })
       .then(function (v) {
         busy = false;
-        if (!v || !v.build || v.build === mine) return;
+        if (!v || !v.build || v.build <= mine) return;     /* solo si es más nueva, nunca por una copia vieja */
         var p = location.pathname.split("/").filter(Boolean);
-        if (p.length <= 1 || p[0] === "tema") {
-          try { sessionStorage.setItem("blanc_fresh", "nueva"); } catch (e) {}
-          location.replace(location.pathname + "?r=" + Date.now() + location.hash);
-        }
+        if (p.length <= 1 || p[0] === "tema") offer();
       })
       .catch(function () { busy = false; });
   }
@@ -433,8 +479,6 @@ document.addEventListener("click", function (e) {
     if (hiddenAt && Date.now() - hiddenAt > 45000) check();
   });
   window.addEventListener("pageshow", function (e) { if (e.persisted) check(); });
-  window.addEventListener("focus", function () { if (hiddenAt && Date.now() - hiddenAt > 45000) check(); });
-  if (window.matchMedia && matchMedia("(display-mode: standalone)").matches || navigator.standalone) check();
 })();
 
 /* Menús desplegables («Secciones» en el móvil y «Compartir»): se cierran al tocar fuera o con Escape */
@@ -760,5 +804,18 @@ document.addEventListener("keydown", function (e) {
       });
     });
   })(figs[i]);
+})();
+
+/* Menú «Secciones» a pantalla completa: mientras está abierto, la página de atrás no se mueve */
+(function () {
+  var d = document.querySelector("details.navmore");
+  if (!d) return;
+  function sync() { document.documentElement.classList.toggle("menu-open", d.open); }
+  d.addEventListener("toggle", sync);
+  document.addEventListener("click", function (e) {
+    var x = e.target.closest && e.target.closest("[data-np-close]");
+    if (x) { e.preventDefault(); d.removeAttribute("open"); sync(); }
+  });
+  window.addEventListener("pageshow", function () { if (d.open) { d.removeAttribute("open"); } sync(); });
 })();
 

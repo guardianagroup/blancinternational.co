@@ -1,19 +1,20 @@
 ---
-title: "Tu recibo de luz: de cada $100, $40 son por los cables y solo $30 por la energía"
+title: "Recibo de luz: de cada 100 pesos, 30 pagan la energía y 47 los cables que la traen"
 slug: recibo-de-luz-colombia-que-pagas-cables-cobre-aluminio
 section: economia
 also: [colombia]
 kicker: "Tu bolsillo"
 temas: [bolsillo, soluciones]
 seo_title: "Recibo de luz en Colombia: qué pagas y por qué es tan caro"
-date: 2026-12-10T20:10:00-05:00
-dek: "Producir la energía es menos de un tercio de la tarifa: llevarla hasta tu casa pesa más. En la Costa se pierden casi 3 de cada 10 kilovatios. Y el aluminio en los cables de las casas está permitido desde 2013, pero con reglas duras."
-description: "¿Qué pagas en el recibo de luz en Colombia? La generación es cerca del 30 % de la tarifa y la distribución el 40 %. En la Costa se pierde casi el 30 % de la energía. Si se usa aluminio en vez de cobre y qué dice el RETIE."
-cover: {number: "$40 de cada $100", unit: "se van en llevar la luz hasta tu casa", tone: gold}
+date: 2026-12-10T18:59:00-05:00
+updated: 2026-12-10T19:25:00-05:00
+dek: "De cada 100 pesos del recibo, 30 son la energía, 47 los cables, 13 medir y cobrar, 7 la luz que se pierde y 3 ajustes de la red. En la Costa se pierden casi 3 de cada 10 kilovatios: sobre todo por conexiones ilegales y por gente que no paga."
+description: "¿Qué pagas en el recibo de luz en Colombia? De cada 100 pesos, 30 son la energía y 47 los cables. Qué quiere decir que la energía «se pierde», por qué en la Costa se pierde casi el 30 % y si se usa aluminio en vez de cobre."
+cover: {number: "47 de cada 100 pesos", unit: "se van en los cables que traen la luz", tone: gold}
 facts:
-  - {n: "40 %", u: "de la tarifa", l: "es la distribución: postes, cables y transformadores de tu ciudad (La República, julio de 2026)"}
+  - {n: "47 de cada 100", u: "pesos", l: "se van en los cables: 40 en los de tu ciudad y 7 en las grandes líneas (La República, julio de 2026)"}
   - {n: "28,9 %", u: "", l: "de la energía de Afinia se pierde, el doble del promedio del país (Afinia, abril de 2026)"}
-  - {n: "28.290", u: "robos", l: "a la red de Enel en Bogotá y Cundinamarca en 2025 (Enel Colombia)"}
+  - {n: "13.436", u: "conexiones ilegales", l: "encontró Air-e en 2024, con transformadores puestos sin permiso (Portafolio)"}
 sources:
   - {name: "La República — Huila, Caquetá y Tolima, donde el recibo de energía llega más caro (peso de cada parte de la tarifa, julio de 2026)", url: "https://www.larepublica.co/economia/huila-caqueta-y-tolima-donde-el-recibo-de-energia-electrica-llega-mas-caro-4437837"}
   - {name: "Valora Analitik — Las empresas y tarifas de energía más caras para el estrato 4 (junio de 2026)", url: "https://www.valoraanalitik.com/?p=610477"}
@@ -36,16 +37,21 @@ sources:
   - {name: "Agência Gov (Brasil) — La tarifa social de la luz", url: "https://agenciagov.ebc.com.br/noticias/202602/novo-desconto-social-ja-beneficia-mais-de-4-1-milhoes-de-familias-no-brasil"}
   - {name: "Gobierno de Australia — Paneles solares en los techos", url: "https://minister.dcceew.gov.au/bowen/media-releases/australias-rooftop-solar-revolution-reaches-astonishing-new-heights"}
   - {name: "Ministerio de Minas y Energía — Colombia Solar en Barranquilla", url: "https://minenergia.gov.co/es/sala-de-prensa/noticias-index/colombia-solar-comienza-a-reducir-las-facturas-de-energia-en-barranquilla-hogares-registran-ahorros-de-hasta-el-98/"}
+  - {name: "Portafolio — El «cartel de los transformadores»: Air-e encontró 13.436 usuarios conectados de forma ilegal (2024)", url: "https://www.portafolio.co/energia/cartel-de-los-transformadores-air-e-denuncia-cuantiosas-perdidas-por-conexion-ilegal-621780"}
+  - {name: "La República — Air-e y Afinia, las empresas con más pérdida de energía por hurto; promedio de Asocodis, 15,5 % (2022)", url: "https://www.larepublica.co/empresas/air-e-y-afinia-son-las-empresas-con-el-mayor-indice-de-perdida-de-energia-por-hurto-3297960"}
+  - {name: "Portafolio — Editorial «Pagar dos veces»: la CREG le impidió a Air-e seguir cobrando pérdidas no técnicas", url: "https://www.portafolio.co/opinion/editorial/pagar-dos-veces-498661"}
+  - {name: "Portafolio — Hogares de ciudades con clima parecido al de la Costa consumen hasta 52 % menos luz", url: "https://www.portafolio.co/energia/hogares-de-ciudades-con-climas-similares-a-la-costa-consumen-hasta-un-52-menos-energia-electrica-484875"}
+  - {name: "Superintendencia de Servicios Públicos — Seguimiento a Afinia, que recibió parte del mercado de Electricaribe", url: "https://www.superservicios.gov.co/sites/default/files/inline-files/Informe-de-Seguimiento-16-4to-Trimestre-2024-AFINIA.pdf"}
 reply: "La CREG dice que está cambiando cómo se paga cada parte de la tarifa: la generación, la transmisión, la distribución y la comercialización. Afinia pide reglas especiales para el Caribe, donde dice que está el 92 % de los barrios con conexiones informales del país."
 simple:
-  - "De cada $100 del recibo de luz, unos $30 pagan la energía y $40 los cables que la traen hasta tu casa."
-  - "En la Costa se pierden casi 3 de cada 10 kilovatios, sobre todo por robo: el doble del promedio del país."
+  - "De cada 100 pesos del recibo: 30 son la energía, 47 los cables, 13 medir y cobrar, 7 lo que se pierde y 3 ajustes de la red."
+  - "En la Costa se pierden casi 3 de cada 10 kilovatios, sobre todo por conexiones ilegales y por gente que no paga."
   - "El aluminio se puede usar en las casas desde 2013, pero solo una aleación especial y con conectores certificados."
 adivina:
-  pregunta: "De cada $100 de la tarifa de luz, ¿cuánto se va en producir la energía?"
-  opciones: ["Unos $30", "Unos $50", "Unos $70", "Unos $90"]
+  pregunta: "De cada 100 pesos del recibo de luz, ¿cuántos pagan la energía que se produce?"
+  opciones: ["Unos 30", "Unos 50", "Unos 70", "Unos 90"]
   correcta: 0
-  explica: "Unos $30: la generación pesa cerca del 30 % de la tarifa. Llevarla hasta la casa (la distribución) pesa el 40 % (La República, julio de 2026)."
+  explica: "Unos 30: producir la energía pesa cerca del 30 % de la tarifa. Llevarla por los cables pesa 47 (La República, julio de 2026)."
 glosario:
   - {t: "Tarifa o costo unitario", d: "Lo que cuesta cada kilovatio que llega a tu casa. Lo calcula cada empresa con las reglas de la CREG."}
   - {t: "CREG", d: "La Comisión de Regulación de Energía y Gas. Pone las reglas de lo que se puede cobrar."}
@@ -53,44 +59,53 @@ glosario:
   - {t: "Comercialización", d: "Medir lo que gastas, hacer la factura y cobrarla."}
   - {t: "Pérdidas", d: "La energía que se pierde por el camino, por el calor de los cables o porque se la roban."}
   - {t: "RETIE", d: "El Reglamento Técnico de Instalaciones Eléctricas: las reglas de seguridad de cables, tomas y conexiones."}
+  - {t: "Pérdidas técnicas", d: "Energía que se convierte en calor al pasar por cables y transformadores. Pasa en todas las redes del mundo."}
+  - {t: "Pérdidas no técnicas", d: "Energía que se usa pero nadie paga: conexiones ilegales, medidores manipulados o barrios sin redes legales."}
 ---
 
 Cuando pagas la luz, crees que pagas la energía. Pero producirla es menos de un tercio de lo que cuesta. **Lo que más pesa es traerla hasta tu casa.**
 
-## Así se arma tu recibo
+## Tu recibo, peso por peso
 
-La tarifa tiene seis partes. Este es su peso promedio en el país, según La República (julio de 2026). Cada empresa tiene su propia cuenta.
+La tarifa tiene seis partes. Este es su peso promedio en el país, según La República (julio de 2026). Cada empresa tiene su propia cuenta, así que en tu ciudad puede cambiar un poco.
 
-| Parte | Qué pagas | De cada $100 |
-|---|---|---|
-| Generación | Producir la energía: agua, gas, carbón, sol o viento | $30 |
-| Transmisión | Las grandes líneas de alta tensión | $7 |
-| Distribución | Los postes, cables y transformadores de tu ciudad | $40 |
-| Comercialización | Medir, facturar y cobrar | $13 |
-| Pérdidas | La energía que se pierde o se roba (la parte que se permite cobrar) | $7 |
-| Restricciones | Ajustes para que la red no colapse | $3 |
+| Parte | Qué pagas | De cada 100 pesos | En un recibo de $100.000 |
+|---|---|---|---|
+| Generación | Producir la energía: agua, gas, carbón, sol o viento | 30 | $30.000 |
+| Distribución | Los postes, cables y transformadores de tu ciudad | 40 | $40.000 |
+| Transmisión | Las grandes torres y líneas que cruzan el país | 7 | $7.000 |
+| Comercialización | Medir lo que gastas, hacer la factura y cobrarla | 13 | $13.000 |
+| Pérdidas | La parte de la energía perdida que se permite cobrar | 7 | $7.000 |
+| Restricciones | Ajustes para que la red no se caiga | 3 | $3.000 |
+| **Total** | | **100** | **$100.000** |
 
-> [!dato] **Para dimensionarlo.** Llevar la luz por los cables (transmisión y distribución) cuesta **$47 de cada $100**. Producirla, $30.
+> [!dato] **Para dimensionarlo.** Los cables (los de tu ciudad y las grandes líneas) se llevan **47 de cada 100 pesos**. Producir la energía, 30.
 
-## Dónde falla, según los datos
+## ¿Qué quiere decir que la energía «se pierde»?
 
-**1. El robo y las deudas en la Costa.**
+Piensa en una manguera con huecos. Sale el agua de la llave, pero no toda llega al jardín. Con la luz pasa igual: no todo lo que sale de las centrales llega pagado a una casa. Se pierde de dos maneras:
 
-- Afinia, que lleva la luz a Bolívar, Cesar, Córdoba, Sucre y parte del Magdalena, pierde el **28,9 %** de su energía. Es el doble del promedio del país, según la propia empresa (abril de 2026).
-- Air-e, intervenida por el Estado, tiene pérdidas cercanas al **30 %**. Recauda el 74 % de lo que factura y más de la mitad de sus usuarios está atrasada, según un editorial de El Heraldo.
-- Afinia dice que el Caribe tiene el **92 %** de los barrios del país con conexiones informales.
+1. **Por el camino (pérdidas técnicas).** Al pasar por los cables y los transformadores, una parte de la energía se vuelve calor. Pasa en todas las redes del mundo. Con cables viejos o recargados, se pierde más.
+2. **Porque se la roban (pérdidas no técnicas).** Son las conexiones ilegales, los famosos «ganchos», los medidores manipulados y los transformadores puestos sin permiso. Esa energía sí se usa, pero nadie la paga.
 
-**2. El robo de cables.**
+**¿Y quién paga lo que se pierde?** Una parte entra en tu tarifa: son esos 7 pesos de cada 100, con un tope que pone la CREG. Si la empresa no cumple sus planes para bajar las pérdidas, la CREG le puede prohibir cobrarlas, como le pasó a Air-e. Lo demás lo pierde la empresa, y eso le quita plata para arreglar las redes.
 
-- La red de Enel en Bogotá y Cundinamarca tuvo **28.290 casos de hurto** en 2025. Se robaron más de 56 gigavatios hora, según la empresa.
-- EPM calcula más de **$25.000 millones** en daños por robo de cables y vandalismo en 2026. Y en el primer semestre perdió $300.000 millones por robo de energía, agua y gas.
+## ¿Por qué en la Costa se pierde tanto?
 
-**3. Precios muy distintos según dónde vivas.**
+En la Costa se pierden casi **3 de cada 10 kilovatios**. Afinia, que lleva la luz a Bolívar, Cesar, Córdoba, Sucre y parte del Magdalena, pierde el **28,9 %**: el doble del promedio del país, según la propia empresa (abril de 2026). Air-e tiene pérdidas cercanas al **30 %**. Las razones:
 
-- Huila, Caquetá y Tolima tienen la luz más cara del país, según La República. Electrohuila cobraba **$1.046 por kilovatio** al estrato 4 en junio de 2026.
-- En la zona de Air-e, el kilovatio pasó de $796 en junio a **$936 en noviembre**. En diciembre sube $76 más.
+- **Conexiones ilegales.** En 2024, Air-e encontró **13.436 usuarios** conectados de forma ilegal, con transformadores puestos sin permiso. Lo llamó el «cartel de los transformadores» y calculó un perjuicio de más de $8.500 millones (Portafolio).
+- **Barrios sin redes legales.** Afinia dice que el Caribe tiene el **92 %** de las zonas del país donde la luz llega sin redes formales.
+- **El robo pesa más que el desgaste.** En 2022, Air-e tenía un índice de pérdida por hurto del 32 %. El promedio de las empresas del país era 15,5 %, según Asocodis, el gremio de las distribuidoras.
+- **Gente que no paga.** Air-e recauda 74 de cada 100 pesos que factura, y más de la mitad de sus usuarios está atrasada, según un editorial de El Heraldo.
+- **Más calor, más consumo.** Los hogares de ciudades con un clima parecido al de la Costa gastan hasta 52 % menos luz, según Portafolio. Las redes trabajan al límite.
+- **Una herencia.** La Costa la tenía Electricaribe, que terminó intervenida por el Estado. Su mercado se repartió entre Air-e y Afinia.
 
-**4. Las líneas que no llegan.** El **55 %** de los proyectos de transmisión está retrasado, según Portafolio. La línea Colectora de La Guajira, hecha en un 90 %, se aplazó a abril de 2027.
+## Otros puntos donde falla
+
+- **Robo de cables.** La red de Enel en Bogotá y Cundinamarca tuvo **28.290 casos de hurto** en 2025: se robaron más de 56 gigavatios hora. EPM calcula más de **$25.000 millones** en daños por robo de cables y vandalismo en 2026.
+- **Precios muy distintos según dónde vivas.** Huila, Caquetá y Tolima tienen la luz más cara del país, según La República. Electrohuila cobraba **$1.046 por kilovatio** al estrato 4 en junio de 2026. En la zona de Air-e, el kilovatio pasó de $796 en junio a **$936 en noviembre**, y en diciembre sube $76 más.
+- **Las líneas que no llegan.** El **55 %** de los proyectos de transmisión está retrasado, según Portafolio. La línea Colectora de La Guajira, hecha en un 90 %, se aplazó a abril de 2027.
 
 Lee también: [La brisa de La Guajira: una línea de 475 kilómetros al 90 % y ni un parque eólico listo para conectarse](/economia/energia-eolica-la-guajira-colectora-parques-factura-luz/).
 

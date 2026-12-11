@@ -7,7 +7,7 @@ kicker: "Bolsillo"
 temas: [vias, bolsillo]
 seo_title: "Peajes en Colombia frente a otros países: cuánto pagamos"
 date: 2026-12-10T17:55:00-05:00
-updated: 2026-12-10T18:55:00-05:00
+updated: 2026-12-10T18:44:00-05:00
 segunda: true
 dek: "Los peajes de las vías en concesión recogieron $5,75 billones en 2025, un 164 % más que en 2014. Ir en carro de Bogotá a Villavicencio cuesta $67.700 solo en peajes: más de un día de salario mínimo."
 description: "¿Cuánto se paga de peajes en Colombia y cómo estamos frente a otros países? Los peajes de la ANI recaudaron $5,75 billones en 2025, hay casetas a 4,8 km una de otra y España dejó sin peaje más de 1.100 km de autopistas. Datos, comparación y qué se puede hacer."

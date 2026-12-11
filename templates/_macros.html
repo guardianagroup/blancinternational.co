@@ -53,7 +53,7 @@
 <section class="comments" id="comentarios" data-comments="{{ slug }}" data-title="{{ title }}">
   <h2>Comentarios <span class="c-count" data-ccount>{{ comments|length if comments else '' }}</span></h2>
   <p class="c-intro">Opina con respeto y con argumentos. Aquí se discuten ideas, no se insulta a personas. <a href="/normas-de-participacion/">Normas de participación</a>.</p>
-  <form class="c-form" data-cform autocomplete="on">
+  <form class="c-form" data-cform autocomplete="on" novalidate>
     <input name="name" maxlength="60" placeholder="Tu nombre o apodo" aria-label="Tu nombre o apodo" autocomplete="nickname" autocapitalize="words" enterkeyhint="next" required>
     <div class="c-starts" aria-label="Ideas para empezar tu comentario">{% for s in ['Estoy de acuerdo porque', 'No estoy de acuerdo porque', 'Con esa plata yo haría', 'Tengo una pregunta:'] %}<button type="button" data-cstart="{{ s }} ">{{ s }}…</button>{% endfor %}</div>
     <textarea name="body" maxlength="2000" placeholder="¿Qué opinas? ¿Qué harías tú con ese dinero?" aria-label="Tu comentario" required></textarea>
@@ -61,6 +61,11 @@
     <div class="row"><span class="c-msg" data-cmsg>Sin registro. Tu comentario se publica al instante.</span><button class="btn" type="submit">Publicar comentario</button></div>
     <p class="c-legal">Se publican tu nombre o apodo y tu comentario. No pedimos correo ni teléfono. Responsable: GUARDIANA GROUP S.A.S. Tus derechos, en <a href="/privacidad/">Privacidad</a>.</p>
   </form>
+  <div class="c-done" data-cdone hidden role="status" aria-live="polite">
+    <p class="c-done-t"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M7.5 12.5l3 3 6-6.5"/></svg><b data-cdone-t>Tu comentario está publicado</b></p>
+    <p class="c-done-s" data-cdone-s>Gracias por participar. Ya lo puede leer todo el mundo.</p>
+    <div class="c-done-b"><a href="#" class="c-see" data-csee>Ver mi comentario ↓</a><button type="button" class="c-again" data-cagain>Escribir otro comentario</button></div>
+  </div>
   <ul class="c-list" data-clist>
     {% for c in comments if not c.parent_id %}
     <li class="c-item" id="c-{{ c.id }}"><span class="who">{{ c.name }}</span><span class="when">{{ c.created_at[:10] }}</span><div class="txt">{{ c.body }}</div>
