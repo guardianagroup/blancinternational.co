@@ -9,7 +9,7 @@ kicker: Investigación · Los presidentes, uno por uno
 temas:
 - presidentes
 - justicia
-featured: true
+segunda: true
 sin_mas: true
 seccion: true
 seccion_t: "Presidentes"

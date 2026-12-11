@@ -6,7 +6,6 @@ section: economia
 also: [colombia]
 kicker: "Investigación"
 temas: [presupuesto]
-segunda: true
 imperdible: true
 imperdible_g: bolsillo
 imperdible_t: "¿De quién es el negocio de la luz? Seis empresas tienen el 72 %"
