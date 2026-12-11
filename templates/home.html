@@ -20,7 +20,7 @@
         <p class="dek">{{ hero.dek }}</p>
         <span class="meta">Redacción Blanc · {{ hero.date|fecha_corta }} · Datos verificados con {{ hero.sources|length }} fuentes</span>
       </div>
-      <div class="hero-data">
+      <div class="hero-data t-{{ hero.cover.tone if hero.cover and hero.cover.tone else 'red' }}">
         {% for f in (hero.facts or [])[:3] %}
         <div class="hd-row"><div class="hd-num">{{ f.n }}{% if f.u %} <small>{{ f.u }}</small>{% endif %}</div><div class="hd-lab">{{ f.l }}</div></div>
         {% endfor %}

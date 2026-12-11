@@ -1187,3 +1187,32 @@ html[data-theme="dark"] .imp-n.t-blue{color:#9db8ff}
 .imp-box li a{align-items:start}
 /* Modo noche: más distancia entre el titular (claro) y el texto secundario (gris), para que no se vea todo en un tono */
 html[data-theme="dark"]{--ink:#f3f6fa;--ink2:#b9c4d1}
+
+/* Orden de color en toda la web (pedido del dueño, 10 dic. 2026, 21:26: «revisa toda la web»; se veía todo en un tono).
+   Regla: la cifra en color, el titular en tinta y lo secundario en gris. Aquí van los sitios que estaban de un solo tono. */
+/* 1) Las cifras de cada noticia y las de la noticia principal de la portada: van sobre fondo oscuro, con el color de la noticia */
+.art-cover .fn,.hero-data .hd-num{color:#ff7d85}
+.art-cover.t-gold .fn,.hero-data.t-gold .hd-num{color:#f2c230}
+.art-cover.t-blue .fn,.hero-data.t-blue .hd-num{color:#9db8ff}
+.art-cover.t-green .fn,.hero-data.t-green .hd-num{color:#6fd9a3}
+.hero-data .hd-num small{color:#fff}
+.art-cover .f{padding-top:12px;border-top:2px solid rgba(255,255,255,.16)}
+.art-cover .f:first-child{border-top-color:currentColor}
+.art-cover.t-red .f:first-child,.art-cover:not(.t-gold):not(.t-blue):not(.t-green) .f:first-child{border-top-color:#ff7d85}
+.art-cover.t-gold .f:first-child{border-top-color:#f2c230}
+.art-cover.t-blue .f:first-child{border-top-color:#9db8ff}
+.art-cover.t-green .f:first-child{border-top-color:#6fd9a3}
+/* 2) La calculadora de la memoria del saqueo */
+.calc-out .on{color:var(--gold-ink,#8a6500)}
+/* 3) El pie: un color por columna */
+.foot-cols .foot-h{padding-bottom:8px;border-bottom:2px solid currentColor}
+.foot-cols>div:nth-child(1) .foot-h{color:#f2c230}
+.foot-cols>div:nth-child(2) .foot-h{color:#9db8ff}
+.foot-cols>div:nth-child(3) .foot-h{color:#ff7d85}
+/* 4) «Lo que hay que saber»: cada tema con su marca de color */
+.saber-tema .h-sec{display:flex;align-items:center;gap:11px}
+.saber-tema .h-sec::before{content:"";width:11px;height:11px;flex:none;background:var(--gold)}
+.saber-tema:nth-of-type(3n+2) .h-sec::before{background:#2b57c8}
+.saber-tema:nth-of-type(3n) .h-sec::before{background:var(--red)}
+html[data-theme="dark"] .saber-tema:nth-of-type(3n+2) .h-sec::before{background:#6f93f5}
+.saber-tema .saber-desc{color:var(--muted)}
