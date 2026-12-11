@@ -676,7 +676,19 @@ def main():
         f"User-agent: *\nAllow: /\n\nSitemap: {BASE}/sitemap.xml\nSitemap: {BASE}/news-sitemap.xml\n")
     open(os.path.join(OUT, "CNAME"), "w").write(BASE.replace("https://", "") + "\n")
     open(os.path.join(OUT, ".nojekyll"), "w").write("")
-    print(f"Listo: {len(articles)} artículos, {len(pages)} páginas, {len(items)} titulares en vivo.")
+    # Ninguna foto se repite entre noticias (queja del dueño, 10 dic. 2026): si pasa, se avisa aquí.
+    rep = ""
+    try:
+        _ph = json.load(open(os.path.join(ROOT, "data", "photos.json"), encoding="utf-8")).get("photos", {})
+        _cnt = {}
+        for _slug, _v in _ph.items():
+            _cnt.setdefault(_v.get("commons"), []).append(_slug)
+        _dup = {c: ss for c, ss in _cnt.items() if c and len(ss) > 1}
+        if _dup:
+            rep = " · AVISO, FOTOS REPETIDAS: " + "; ".join(f"{c} ({', '.join(ss)})" for c, ss in _dup.items())
+    except Exception as e:
+        rep = f" · AVISO: no se pudo revisar si hay fotos repetidas ({e})"
+    print(f"Listo: {len(articles)} artículos, {len(pages)} páginas, {len(items)} titulares en vivo.{rep}")
 
 
 if __name__ == "__main__":
