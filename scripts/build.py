@@ -569,13 +569,15 @@ def main():
           description=SECTIONS["colombia"]["desc"], section=SECTIONS["colombia"])
 
     # «Lo que hay que saber» se unió a «Imperdibles» (pedido del dueño, 11 dic. 2026: «para hacer la web más corta»).
-    redirige("/lo-que-hay-que-saber/", "/imperdibles/#guias")
+    redirige("/lo-que-hay-que-saber/", "/investigaciones/#guias")
+    # «Imperdibles y guías» pasó a llamarse «Investigaciones» (pedido del dueño, 11 dic. 2026).
+    redirige("/imperdibles/", "/investigaciones/")
 
-    write("/imperdibles/", "imperdibles.html", nav_on="imperdibles",
-          title="Imperdibles y lo que hay que saber: sueldos, plata pública y guías fáciles · Blanc International",
+    write("/investigaciones/", "imperdibles.html", nav_on="imperdibles",
+          title="Investigaciones de Blanc: sueldos del poder, plata pública y guías fáciles · Blanc International",
           description="Las noticias que no se pueden quedar en un día: cuánto ganan los congresistas, cuánto se pierde "
                       "en obras y corrupción y cómo se compara Colombia con otros países. Con cifras verificadas y sus fuentes.")
-    extra_urls.append("/imperdibles/")
+    extra_urls.append("/investigaciones/")
 
     secciones_co = []
     for s in cfg["sections"]:

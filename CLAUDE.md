@@ -155,7 +155,9 @@ Hacer una por edición, con datos verificados y su ficha de «¿Cómo se arregla
 
 Datos ya comprobados para la 10 (10 dic. 2026): la línea Colectora mide 475 km, estaba hecha en un 90 % en julio de 2026 y se aplazó a abril de 2027 porque faltan por consultar 18 comunidades; ninguno de los siete parques eólicos que debe conectar (unos 1.050 megavatios, cerca del 10 % de la demanda máxima) está construido; producir la energía es cerca de un tercio de la factura.
 
-## Imperdibles (`/imperdibles/`)
+## Investigaciones (antes «Imperdibles»; `/investigaciones/`)
+
+**Cambio de nombre** (pedido del dueño, 11 dic. 2026, 07:10: «quiero una sección que se llame Investigaciones… sustituye a Imperdibles y guías»): la sección se llama «Investigaciones» en el menú, en la portada, al final de cada noticia y en su página, que ahora es `/investigaciones/` (`/imperdibles/` lleva sola allí). Enlaza a la memoria del saqueo para los grandes casos. Las noticias se siguen marcando con `imperdible: true`; lo que sigue vale igual.
 
 Pedido del dueño (10 dic. 2026, al ver la comparación de sueldos de congresistas): «las noticias escandalosas son las que quiero que la gente pueda ver enseguida y que no se las pierda… que quede para verla junto con otras en una sección para siempre después de ser noticia en portada».
 

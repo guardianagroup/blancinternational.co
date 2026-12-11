@@ -1,16 +1,16 @@
 {% extends "base.html" %}
 {% from "_macros.html" import card, share %}
 {% block head %}
-<script type="application/ld+json">{{ {"@context":"https://schema.org","@type":"CollectionPage","name":"Imperdibles","url":base ~ "/imperdibles/","inLanguage":"es-CO","description":description,"isPartOf":{"@type":"WebSite","@id":base ~ "/#website"}}|tojson_safe|safe }}</script>
+<script type="application/ld+json">{{ {"@context":"https://schema.org","@type":"CollectionPage","name":"Investigaciones","url":base ~ "/investigaciones/","inLanguage":"es-CO","description":description,"isPartOf":{"@type":"WebSite","@id":base ~ "/#website"}}|tojson_safe|safe }}</script>
 {% endblock %}
 {% block main %}
 <div class="flag-line"></div>
 <div class="wrap imp-hub">
   <header class="sec-hero">
     <span class="kicker">Para siempre</span>
-    <h1>Imperdibles</h1>
+    <h1>Investigaciones</h1>
     <p>Hay noticias que no deben durar un día. Aquí permanecen las cifras verificadas sobre los sueldos del poder, los privilegios y el uso de la plata pública. A todos los gobiernos y a todos los partidos los medimos con la misma vara.</p>
-    {{ share(canonical, 'Imperdibles de Blanc: sueldos, privilegios y plata pública de Colombia, con cifras', top=True) }}
+    {{ share(canonical, 'Investigaciones de Blanc: sueldos, privilegios y plata pública de Colombia, con cifras', top=True) }}
   </header>
   <ol class="imp-list">
     {% for a in imperdibles %}
@@ -18,6 +18,7 @@
     {% endfor %}
   </ol>
   <p class="saber-nota">Cada cifra lleva su fuente. Si una cambia, la ponemos al día y lo decimos arriba de la noticia. ¿Falta alguna? Escríbenos a <a href="mailto:redaccion@blancinternational.co">redaccion@blancinternational.co</a>.</p>
+  <p class="saber-mas"><a href="/colombia/memoria/">Los grandes casos de corrupción, uno por uno: la memoria del saqueo →</a></p>
   {% if saber_cats %}
   <section class="imp-guias" id="guias" aria-labelledby="t-guias">
     <div class="sec-head"><h2 class="h-sec" id="t-guias">Lo que hay que saber</h2></div>
@@ -31,6 +32,6 @@
     {% endfor %}
   </section>
   {% endif %}
-  {{ share(canonical, 'Imperdibles de Blanc: sueldos, privilegios y plata pública de Colombia, con cifras') }}
+  {{ share(canonical, 'Investigaciones de Blanc: sueldos, privilegios y plata pública de Colombia, con cifras') }}
 </div>
 {% endblock %}
