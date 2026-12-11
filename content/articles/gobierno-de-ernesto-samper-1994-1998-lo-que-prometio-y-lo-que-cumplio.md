@@ -6,7 +6,7 @@ section: politica
 also: [colombia]
 kicker: "Los presidentes, uno por uno · 1 de 7"
 temas: [presidentes, justicia]
-featured: true
+segunda: true
 imperdible: true
 imperdible_t: "Los presidentes, uno por uno: Samper (1994-1998)"
 date: 2026-12-11T07:35:00-05:00
@@ -64,6 +64,7 @@ Esta es la primera entrega de una serie. Empieza por Ernesto Samper.
 
 - **La misma ficha para los siete.** Las mismas preguntas y la misma vara, sea del partido que sea.
 - **Tres partes:** las cifras al llegar y al irse, cuatro promesas y los casos ante la justicia.
+- **Las mismas cuatro promesas para todos:** su bandera principal, el empleo, el crecimiento y la inflación.
 - **Tres colores.** 🟢 Cumplió. 🟡 Cumplió a medias. 🔴 No cumplió.
 - **Cada dato lleva su fuente.** Lo que no pudimos comprobar, lo decimos al final.
 
@@ -130,7 +131,7 @@ Cuando las tengamos, las añadimos aquí.
 
 Lee también: [cuánto ganan hoy el presidente y los ministros](/colombia/cuanto-gana-el-presidente-de-colombia-y-los-ministros/) y [¿se puede sacar a un presidente en Colombia?](/politica/se-puede-sacar-a-un-presidente-en-colombia/).
 
-**Próxima entrega:** Andrés Pastrana (1998-2002).
+**Siguiente entrega:** [Andrés Pastrana (1998-2002)](/politica/gobierno-de-andres-pastrana-1998-2002-lo-que-prometio-y-lo-que-cumplio/).
 
 > [!arreglo] **¿Cómo se arregla?** Este caso lo cerró el Congreso, no un juez. Y casi nadie quedó conforme. Hay países que lograron que la justicia investigue a fondo en vez de archivar. Lo que hicieron, con sus resultados y sus límites, está en [esta ficha](/colombia/como-se-arregla/#justicia-que-investigue).
 
