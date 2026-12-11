@@ -45,7 +45,7 @@ glosario:
 
 El dato que sorprende: **un congresista gana más que todos ellos.** Y gana casi el doble que un ministro.
 
-Es la segunda entrega de «Lo que ganan los que mandan». Lee también: [cuánto gana un juez](/colombia/cuanto-gana-un-juez-en-colombia/) y [cuánto gana un congresista](/colombia/cuanto-gana-un-congresista/).
+Es la segunda entrega de «Lo que ganan los que mandan». Lee también: [cuánto gana un juez](/colombia/cuanto-gana-un-juez-en-colombia/) y [cuánto gana un congresista](/politica/cuanto-gana-un-congresista/).
 
 ## Antes de empezar: cómo leer estas cifras
 

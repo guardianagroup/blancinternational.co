@@ -1386,3 +1386,36 @@ h1.h1-sec+.dek{margin-bottom:6px}
 .tp-pie{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:12px}
 .tp-volver{display:inline-flex;align-items:center;min-height:44px;font-weight:700;font-size:15px;color:var(--ink);text-decoration:underline;text-underline-offset:3px}
 .tp-fuente{margin:34px 0 10px;padding-top:14px;border-top:1px solid var(--rule);font-size:14.5px;line-height:1.55;color:var(--muted)}
+
+/* Investigaciones, a la vista en la portada (dueño, 11 dic. 2026: «hay que darle en primera plana un botón») */
+.inv-top{display:flex;align-items:center;justify-content:space-between;gap:14px;min-height:60px;margin:14px 0 0;padding:10px 12px 10px 16px;border-radius:10px;background:var(--gold);color:#0a0f1e;border:1px solid #c99a00}
+.inv-top:hover{color:#0a0f1e;filter:brightness(1.04)}
+.inv-top-t{display:flex;flex-direction:column;gap:2px;min-width:0}
+.inv-top-t b{font-family:var(--serif);font-size:22px;line-height:1.1;font-weight:600;letter-spacing:-.2px}
+.inv-top-t span{font-size:15px;line-height:1.3;font-weight:500;color:#2a2410}
+.inv-top-b{flex:none;display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:0 16px;border-radius:999px;background:#0a0f1e;color:#fff;font-weight:700;font-size:16px;white-space:nowrap}
+.inv-top + .home-top{margin-top:14px}
+@media (max-width:360px){.inv-top-t b{font-size:20px}.inv-top-t span{font-size:14.5px}.inv-top-b{padding:0 12px;font-size:15px}}
+.quiz.inv-quiz{margin:14px 0 6px;padding:18px 18px 16px;border-radius:10px;border:1px solid var(--rule);border-top:3px solid var(--red)}
+.inv-quiz-k{margin:0 0 8px;font-size:14.5px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--red)}
+.inv-quiz .quiz-q{font-family:var(--serif);font-size:23px;line-height:1.25;font-weight:600;letter-spacing:-.2px}
+.inv-quiz .quiz-opts button{min-height:56px;font-size:17px;overflow-wrap:anywhere}
+.inv-quiz .quiz-exp{font-size:17px}
+.inv-quiz-ir{display:inline-flex;align-items:center;gap:6px;min-height:48px;margin-top:12px;padding:0 18px;border-radius:999px;border:1.5px solid var(--ink);color:var(--ink);font-weight:700;font-size:16px}
+.inv-quiz-ir:hover{background:var(--ink);color:var(--paper)}
+@media (min-width:900px){.inv-quiz .quiz-opts{grid-template-columns:repeat(4,minmax(0,1fr))}.inv-quiz .quiz-q{font-size:26px}}
+@media (max-width:420px){.inv-quiz .quiz-q{font-size:21px}}
+
+/* Tablas: nunca se salen de la pantalla. Si una es más ancha, se desliza dentro de su caja (11 dic. 2026). */
+.body .table-wrap{margin:1.2em 0;overflow-x:auto;-webkit-overflow-scrolling:touch;max-width:100%}
+.body .table-wrap>table{margin:0}
+.body td,.body th{overflow-wrap:break-word}
+@media (max-width:520px){.body th,.body td{padding:9px 6px}.body th{letter-spacing:0}.body table{font-size:14px}}
+.share-item{min-height:40px}
+/* Modo noche: dos textos se leían mal (revisión del 11 dic. 2026) */
+html[data-theme="dark"] .fix-actions .btn{color:#06130c}
+html[data-theme="dark"] .fix-actions .btn:hover{color:var(--paper)}
+html[data-theme="dark"] .fix-actions .btn.done,html[data-theme="dark"] .fix-actions .btn:disabled{color:var(--green)}
+html[data-theme="dark"] .tp-franja .h{color:#9db8ff}
+/* La lista de ciudades se desliza: el borde derecho se desvanece para que no parezca un texto cortado */
+.tp-franja .cs{-webkit-mask-image:linear-gradient(90deg,#000 86%,transparent);mask-image:linear-gradient(90deg,#000 86%,transparent)}

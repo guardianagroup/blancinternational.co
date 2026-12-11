@@ -61,7 +61,7 @@
   <div class="c-done" data-cdone hidden role="status" aria-live="polite">
     <p class="c-done-t"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M7.5 12.5l3 3 6-6.5"/></svg><b data-cdone-t>Tu comentario está publicado</b></p>
     <p class="c-done-s" data-cdone-s>Gracias por participar. Ya lo puede leer todo el mundo.</p>
-    <div class="c-done-b"><a href="#" class="c-see" data-csee>Ver mi comentario ↓</a><button type="button" class="c-again" data-cagain>Escribir otro comentario</button></div>
+    <div class="c-done-b"><a href="#comentarios" class="c-see" data-csee>Ver mi comentario ↓</a><button type="button" class="c-again" data-cagain>Escribir otro comentario</button></div>
   </div>
   <ul class="c-list" data-clist>
     {% for c in comments if not c.parent_id %}

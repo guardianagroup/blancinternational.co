@@ -106,6 +106,9 @@ def render_md(text):
     h = MD.convert(text or "")
     # Bloques especiales: > [!dato] ... -> caja destacada
     h = re.sub(r"<blockquote>\s*<p>\[!(dato|clave|pregunta|respuesta|arreglo)\]\s*", lambda m: f'<blockquote class="box box-{m.group(1)}"><p>', h)
+    # Las tablas van en una caja que se puede deslizar: en el teléfono, una tabla ancha se salía de la pantalla
+    # y se cortaba por la derecha (revisión del 11 dic. 2026).
+    h = re.sub(r"<table>(.*?)</table>", lambda m: '<div class="table-wrap"><table>' + m.group(1) + '</table></div>', h, flags=re.S)
     return h
 
 
@@ -470,6 +473,11 @@ def main():
     imperdibles = sorted([a for a in articles if a.get("imperdible")],
                          key=lambda x: (x.get("imperdible_orden", 99), -x["date"].timestamp()))
 
+    # La pregunta de la portada (dueño, 11 dic. 2026: «empezaría todo con datos interesantes… hazle una pregunta
+    # y que salgan las respuestas»): el «adivina» de una investigación, una distinta cada día.
+    _con_q = [a for a in imperdibles if a.get("adivina") and a["adivina"].get("opciones")]
+    inv_q = _con_q[now.timetuple().tm_yday % len(_con_q)] if _con_q else None
+
     def live_es_co(i):
         return i.get("country") == "co" or i["section"] == "colombia"
 
@@ -539,7 +547,7 @@ def main():
                   indicadores=load_json("indicadores.json", {}).get("items", []), bolsas=bolsas_franja(markets, now),
                   mercados_src=load_json("indicadores.json", {}).get("mercados", {}),
                   ed="co", nav_co=nav_co, nav_on="", breaking=breaking, saber_cats=saber_cats,
-                  imperdibles=imperdibles)
+                  imperdibles=imperdibles, inv_q=inv_q)
 
     def by_section(slug):
         return [a for a in articles if slug in a["sections_all"]]

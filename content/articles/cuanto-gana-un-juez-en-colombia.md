@@ -49,7 +49,7 @@ glosario:
 
 El dato que casi nadie cuenta: el sueldo más alto de la justicia **está atado por ley al de los congresistas**.
 
-Lee también: [cuánto gana un congresista](/colombia/cuanto-gana-un-congresista/) y [lo que cuestan un concejal y un alcalde](/colombia/cuanto-gana-un-concejal-y-un-alcalde-en-colombia-extras-por-ciudad/).
+Lee también: [cuánto gana un congresista](/politica/cuanto-gana-un-congresista/) y [lo que cuestan un concejal y un alcalde](/colombia/cuanto-gana-un-concejal-y-un-alcalde-en-colombia-extras-por-ciudad/).
 
 ## Antes de empezar: cómo leer estas cifras
 
