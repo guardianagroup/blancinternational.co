@@ -898,41 +898,56 @@ document.addEventListener("keydown", function (e) {
   });
 })();
 
-/* Fichas que se pasan (pedido del dueño, 11 dic. 2026): una noticia con varias fichas (los presidentes) y el lector elige
-   cuál leer. En el texto, cada ficha empieza con <div class="ficha-corte" id="…" data-nombre="…" data-sub="…"></div> y la
-   última termina con <div class="ficha-fin"></div>. Sin JavaScript se ven todas seguidas. */
+/* Fichas con lista (pedido del dueño, 11 dic. 2026): una noticia con varias fichas (los presidentes). Arriba sale la lista
+   de TODAS como botones grandes; al tocar una se abre su ficha debajo, y desde la ficha se vuelve a la lista o se pasa a la
+   siguiente. En el texto: cada ficha empieza con <div class="ficha-corte" id="…" data-nombre="…" data-largo="…" data-sub="…"></div>;
+   las que aún no están van como <div class="ficha-pronto" data-largo="…" data-sub="…"></div>; y todo termina con
+   <div class="ficha-fin"></div>. Sin JavaScript se ven todas las fichas seguidas. */
 (function(){
-  var cortes=[].slice.call(document.querySelectorAll(".body .ficha-corte"));
-  if(cortes.length<2)return;
-  var cuerpo=cortes[0].parentNode;
-  var secs=cortes.map(function(c){
+  var marcas=[].slice.call(document.querySelectorAll(".body .ficha-corte, .body .ficha-pronto"));
+  var cortes=marcas.filter(function(m){return m.classList.contains("ficha-corte");});
+  if(cortes.length<1)return;
+  var cuerpo=cortes[0].parentNode,secs=[],filas=[];
+  marcas.forEach(function(c){
+    var largo=c.getAttribute("data-largo")||c.getAttribute("data-nombre")||"",sub=c.getAttribute("data-sub")||"";
+    if(c.classList.contains("ficha-pronto")){filas.push({largo:largo,sub:sub,sec:null});return;}
     var s=document.createElement("section");s.className="ficha";s.id=c.id;c.removeAttribute("id");
-    s.setAttribute("data-nombre",c.getAttribute("data-nombre")||"");s.setAttribute("data-sub",c.getAttribute("data-sub")||"");
+    s.setAttribute("data-nombre",c.getAttribute("data-nombre")||largo);
     cuerpo.insertBefore(s,c);var n=c.nextSibling;
-    while(n&&!(n.nodeType===1&&n.classList&&(n.classList.contains("ficha-corte")||n.classList.contains("ficha-fin")))){var sig=n.nextSibling;s.appendChild(n);n=sig;}
-    cuerpo.removeChild(c);return s;
+    while(n&&!(n.nodeType===1&&n.classList&&(n.classList.contains("ficha-corte")||n.classList.contains("ficha-pronto")||n.classList.contains("ficha-fin")))){var sig=n.nextSibling;s.appendChild(n);n=sig;}
+    cuerpo.removeChild(c);secs.push(s);filas.push({largo:largo,sub:sub,sec:s});
   });
-  var nav=document.createElement("nav");nav.className="ficha-nav";nav.setAttribute("aria-label","Elige a quién quieres leer");
-  var bots=secs.map(function(s,i){
-    var b=document.createElement("button");b.type="button";b.appendChild(document.createTextNode(s.getAttribute("data-nombre")));
-    var sm=document.createElement("small");sm.textContent=s.getAttribute("data-sub");b.appendChild(sm);
-    b.addEventListener("click",function(){ver(i,true);});nav.appendChild(b);return b;
+  var lista=document.createElement("ol");lista.className="ficha-lista";
+  var bots=[];
+  filas.forEach(function(f){
+    var li=document.createElement("li"),b=document.createElement("button");b.type="button";
+    b.appendChild(document.createTextNode(f.largo));
+    var sm=document.createElement("small");sm.textContent=f.sub;b.appendChild(sm);
+    var ir=document.createElement("i");ir.setAttribute("aria-hidden","true");b.appendChild(ir);
+    if(f.sec){ir.textContent="Leer →";var k=secs.indexOf(f.sec);b.addEventListener("click",function(){ver(k,true);});bots[k]=b;}
+    else{ir.textContent="Pronto";b.disabled=true;}
+    li.appendChild(b);lista.appendChild(li);
   });
-  cuerpo.insertBefore(nav,secs[0]);
+  cuerpo.insertBefore(lista,secs[0]);
   secs.forEach(function(s,i){
+    var v=document.createElement("button");v.type="button";v.className="ficha-volver";v.textContent="← Ver todos";v.addEventListener("click",function(){ver(-1,true);});
+    s.insertBefore(v,s.firstChild);
     var pie=document.createElement("div");pie.className="ficha-pie";
     function boton(j,txt,cls){var b=document.createElement("button");b.type="button";b.className=cls;b.textContent=txt;b.addEventListener("click",function(){ver(j,true);});pie.appendChild(b);}
     if(i>0)boton(i-1,"← "+secs[i-1].getAttribute("data-nombre"),"ant");
     if(i<secs.length-1)boton(i+1,secs[i+1].getAttribute("data-nombre")+" →","sig");
-    else{var a=document.createElement("button");a.type="button";a.className="sig arriba";a.textContent="Volver a la lista ↑";a.addEventListener("click",function(){sube();});pie.appendChild(a);}
+    else boton(-1,"Ver todos ↑","sig arriba");
     s.appendChild(pie);
   });
-  function sube(){var y=nav.getBoundingClientRect().top+(window.pageYOffset||0)-14;try{window.scrollTo({top:y,behavior:"auto"});}catch(e){window.scrollTo(0,y);}}
+  function ir(el,margen){var y=el.getBoundingClientRect().top+(window.pageYOffset||0)-(margen||14);try{window.scrollTo({top:y,behavior:"auto"});}catch(e){window.scrollTo(0,y);}}
   function ver(i,mover){
     secs.forEach(function(s,k){if(k===i){s.removeAttribute("hidden");}else{s.setAttribute("hidden","");}});
     bots.forEach(function(b,k){if(k===i){b.setAttribute("aria-current","true");}else{b.removeAttribute("aria-current");}});
-    try{bots[i].scrollIntoView({block:"nearest",inline:"center"});}catch(e){}
-    if(mover){try{history.replaceState(null,"","#"+secs[i].id);}catch(e){}sube();}
+    if(mover){
+      try{history.replaceState(null,"",i<0?location.pathname+location.search:"#"+secs[i].id);}catch(e){}
+      if(i<0){var h=lista.previousElementSibling;while(h&&!/^H[23]$/.test(h.tagName))h=h.previousElementSibling;ir(h||lista);}
+      else ir(secs[i]);
+    }
   }
   function deHash(){
     var id="";try{id=decodeURIComponent(location.hash.slice(1));}catch(e){}
@@ -940,7 +955,7 @@ document.addEventListener("keydown", function (e) {
     for(var i=0;i<secs.length;i++){if(secs[i].id===id)return i;var el=document.getElementById(id);if(el&&secs[i].contains(el))return i;}
     return -1;
   }
-  var ini=deHash();ver(ini<0?0:ini,false);
-  if(ini>=0)setTimeout(sube,120);
+  var ini=deHash();ver(ini,false);
+  if(ini>=0)setTimeout(function(){ir(secs[ini]);},120);
   window.addEventListener("hashchange",function(){var i=deHash();if(i>=0)ver(i,true);});
 })();

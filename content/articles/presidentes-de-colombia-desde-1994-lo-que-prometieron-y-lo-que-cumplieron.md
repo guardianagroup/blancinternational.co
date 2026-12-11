@@ -11,9 +11,9 @@ temas:
 - justicia
 featured: true
 sin_mas: true
-imperdible: true
-imperdible_g: presidentes
-imperdible_t: Los presidentes desde 1994, uno por uno
+seccion: true
+seccion_t: "Presidentes"
+seccion_d: "Los siete desde 1994, uno por uno y con la misma vara. Toca un nombre para leer su ficha."
 date: '2026-12-11T07:57:00-05:00'
 dek: 'Todos juntos en una sola página y con la misma ficha: las cifras al llegar y al irse, cuatro promesas con punto verde, amarillo o rojo, y sus casos ante la justicia. Toca un nombre y lee el que quieras. Ya están Samper y Pastrana.'
 description: 'Los presidentes de Colombia desde 1994, uno por uno y con la misma ficha: cifras al llegar y al irse, qué prometieron, qué cumplieron y sus casos ante la justicia. Ya están Samper (1994-1998) y Pastrana (1998-2002). Con fuentes.'
@@ -147,21 +147,11 @@ glosario:
   d: La primera etapa de una investigación penal. Todavía no hay acusación ni juicio.
 ---
 
-Colombia ha tenido siete presidentes desde 1994. De cada uno se dice de todo. Aquí van los datos, con la misma ficha para todos.
+## Elige un presidente
 
-**Toca un nombre y lee su ficha.** Puedes pasar de uno a otro cuando quieras.
+Ya están Samper y Pastrana. Los demás llegan pronto.
 
-## Cómo leer estas fichas
-
-- **La misma ficha para los siete.** Las mismas preguntas y la misma vara, sea del partido que sea.
-- **Tres partes:** las cifras al llegar y al irse, cuatro promesas y los casos ante la justicia.
-- **Las mismas cuatro promesas para todos:** su bandera principal, el empleo, el crecimiento y la inflación.
-- **Tres colores.** 🟢 Cumplió. 🟡 Cumplió a medias. 🔴 No cumplió.
-- **Cada dato lleva su fuente.** Lo que no pudimos comprobar, lo decimos al final de cada ficha.
-
-Ya están **Samper** y **Pastrana**. Siguen Uribe, Santos, Duque, Petro y De la Espriella.
-
-<div class="ficha-corte" id="samper" data-nombre="Samper" data-sub="1994-1998"></div>
+<div class="ficha-corte" id="samper" data-nombre="Samper" data-largo="Ernesto Samper" data-sub="1994-1998"></div>
 
 ## Ernesto Samper (1994-1998)
 
@@ -228,7 +218,7 @@ Cuando las tengamos, las añadimos aquí.
 
 > [!arreglo] **¿Cómo se arregla?** Este caso lo cerró el Congreso, no un juez. Y casi nadie quedó conforme. Hay países que lograron que la justicia investigue a fondo en vez de archivar. Lo que hicieron, con sus resultados y sus límites, está en [esta ficha](/colombia/como-se-arregla/#justicia-que-investigue).
 
-<div class="ficha-corte" id="pastrana" data-nombre="Pastrana" data-sub="1998-2002"></div>
+<div class="ficha-corte" id="pastrana" data-nombre="Pastrana" data-largo="Andrés Pastrana" data-sub="1998-2002"></div>
 
 ## Andrés Pastrana (1998-2002)
 
@@ -306,6 +296,24 @@ Cuando las tengamos, las añadimos aquí.
 
 > [!arreglo] **¿Cómo se arregla?** En esos años Colombia tuvo su peor cifra de secuestros. Hoy el miedo se llama extorsión y homicidio. Hay ciudades y países que bajaron la violencia yendo primero por los pocos grupos que más matan, con castigo seguro y rápido. Lo que hicieron, con sus resultados y sus límites, está en [esta ficha](/colombia/como-se-arregla/#ir-por-los-que-mas-matan).
 
+<div class="ficha-pronto" data-largo="Álvaro Uribe" data-sub="2002-2010"></div>
+
+<div class="ficha-pronto" data-largo="Juan Manuel Santos" data-sub="2010-2018"></div>
+
+<div class="ficha-pronto" data-largo="Iván Duque" data-sub="2018-2022"></div>
+
+<div class="ficha-pronto" data-largo="Gustavo Petro" data-sub="2022-2026"></div>
+
+<div class="ficha-pronto" data-largo="Abelardo de la Espriella" data-sub="Desde 2026"></div>
+
 <div class="ficha-fin"></div>
+
+## Cómo leer estas fichas
+
+- **La misma ficha para los siete.** Las mismas preguntas y la misma vara, sea del partido que sea.
+- **Tres partes:** las cifras al llegar y al irse, cuatro promesas y los casos ante la justicia.
+- **Las mismas cuatro promesas para todos:** su bandera principal, el empleo, el crecimiento y la inflación.
+- **Tres colores.** 🟢 Cumplió. 🟡 Cumplió a medias. 🔴 No cumplió.
+- **Cada dato lleva su fuente.** Lo que no pudimos comprobar, lo decimos al final de cada ficha.
 
 > [!pregunta] ¿Qué presidente quieres leer primero de los que faltan? ¿Qué dato te sorprendió? Cuéntanos en los comentarios.

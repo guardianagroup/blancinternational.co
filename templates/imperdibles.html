@@ -12,14 +12,14 @@
     <p>Lo que no debe durar un día: cifras verificadas, ordenadas por temas. A todos los gobiernos y a todos los partidos los medimos con la misma vara.</p>
     {{ share(canonical, 'Investigaciones de Blanc: sueldos, privilegios y plata pública de Colombia, con cifras', top=True) }}
   </header>
-  <nav class="inv-nav" aria-label="Elige un tema"><span>Elige un tema</span>{% for g in inv_grupos %}<a href="#{{ g.id }}">{{ g.name }} <small>{{ g.arts|length }}</small></a>{% endfor %}{% if saber_cats %}<a href="#guias">Guías fáciles</a>{% endif %}</nav>
+  <nav class="inv-nav" aria-label="Elige un tema"><span>Elige un tema</span>{% for g in inv_grupos %}<a href="#{{ g.id }}"><b>{{ loop.index }}. {{ g.name }}</b><small>{{ g.arts|length }} investigaciones</small><i aria-hidden="true">→</i></a>{% endfor %}{% if saber_cats %}<a href="#guias"><b>{{ inv_grupos|length + 1 }}. Guías fáciles</b><small>Lo que hay que saber, explicado sencillo</small><i aria-hidden="true">→</i></a>{% endif %}<a href="/presidentes/"><b>Los presidentes, uno por uno</b><small>Tienen su propia sección</small><i aria-hidden="true">→</i></a></nav>
   {% for g in inv_grupos %}
   <section class="inv-g" id="{{ g.id }}" aria-labelledby="t-{{ g.id }}">
-    <h2 id="t-{{ g.id }}">{{ g.name }}</h2>
+    <h2 id="t-{{ g.id }}">{{ loop.index }}. {{ g.name }}</h2>
     <p>{{ g.desc }}</p>
     <ol class="imp-list">
       {% for a in g.arts %}
-      <li><a class="imp-item" href="{{ a.url }}"><span class="imp-n t-{{ a.cover.tone if a.cover and a.cover.tone else 'red' }}">{{ a.cover.number if a.cover else '' }}</span><span class="imp-tx"><b>{{ a.imperdible_t or a.title }}</b><span class="imp-meta">{{ a.date|fecha_corta }}{% if a.updated > a.date %} · Actualizado {{ a.updated|fecha_corta }}{% endif %}</span></span></a></li>
+      <li><a class="imp-item" href="{{ a.url }}"><span class="imp-n t-{{ a.cover.tone if a.cover and a.cover.tone else 'red' }}">{{ a.cover.number if a.cover else '' }}</span><span class="imp-tx"><b>{{ a.imperdible_t or a.title }}</b><span class="imp-meta">{{ a.date|fecha_corta }}{% if a.updated > a.date %} · Actualizado {{ a.updated|fecha_corta }}{% endif %}</span><span class="imp-ir">Leer la investigación →</span></span></a></li>
       {% endfor %}
     </ol>
   </section>
