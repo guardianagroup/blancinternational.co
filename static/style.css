@@ -1266,3 +1266,10 @@ html[data-theme="dark"] .guia-h{color:#9db8ff}
 .ficha-pie button{-webkit-appearance:none;appearance:none;background:none;border:0;padding:8px 0;font-family:var(--sans);font-size:16px;font-weight:700;color:var(--red);cursor:pointer;text-align:left}
 .ficha-pie button.sig{margin-left:auto;text-align:right}
 .ficha-pie .arriba{color:var(--muted);font-weight:600}
+
+/* App del iPhone: la hora seguía quedando encima del texto al bajar (capturas del dueño, 11 dic. 2026, 07:50 y 08:05).
+   La tapa fija de arriba no se pinta en algunos iPhone. Se añade otra, pegada (sticky), que va con el contenido. */
+.sb-tapa{display:none}
+@media (display-mode: standalone){
+  .sb-tapa{display:block;position:-webkit-sticky;position:sticky;top:0;z-index:1000;height:env(safe-area-inset-top,0px);margin-top:calc(-1 * env(safe-area-inset-top,0px));background:var(--paper);pointer-events:none}
+}

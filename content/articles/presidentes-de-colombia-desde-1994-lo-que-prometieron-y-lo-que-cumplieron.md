@@ -10,6 +10,7 @@ temas:
 - presidentes
 - justicia
 featured: true
+sin_mas: true
 imperdible: true
 imperdible_t: Los presidentes desde 1994, uno por uno
 date: '2026-12-11T07:57:00-05:00'
@@ -305,7 +306,5 @@ Cuando las tengamos, las añadimos aquí.
 > [!arreglo] **¿Cómo se arregla?** En esos años Colombia tuvo su peor cifra de secuestros. Hoy el miedo se llama extorsión y homicidio. Hay ciudades y países que bajaron la violencia yendo primero por los pocos grupos que más matan, con castigo seguro y rápido. Lo que hicieron, con sus resultados y sus límites, está en [esta ficha](/colombia/como-se-arregla/#ir-por-los-que-mas-matan).
 
 <div class="ficha-fin"></div>
-
-Lee también: [cuánto ganan hoy el presidente y los ministros](/colombia/cuanto-gana-el-presidente-de-colombia-y-los-ministros/) y [¿se puede sacar a un presidente en Colombia?](/politica/se-puede-sacar-a-un-presidente-en-colombia/).
 
 > [!pregunta] ¿Qué presidente quieres leer primero de los que faltan? ¿Qué dato te sorprendió? Cuéntanos en los comentarios.
