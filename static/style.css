@@ -1220,3 +1220,26 @@ html[data-theme="dark"] .saber-tema:nth-of-type(3n+2) .h-sec::before{background:
 /* Gráficas con nombres largos de una sola palabra (Bucaramanga, Barranquilla): más ancho para el nombre, para que no se parta. */
 .body .barras.v-nombre li{grid-template-columns:minmax(7.4em,8.6em) minmax(0,1fr) 2.6em}
 @media (max-width:380px){.body .barras.v-nombre li{grid-template-columns:7.4em minmax(0,1fr) 2.3em}}
+
+/* Letra más grande (pedido del dueño, 11 dic. 2026: «pon una opción para letra más grande»). El botón «A+» de la barra de arriba tiene tres pasos: normal, grande y muy grande. En el teléfono crece solo el texto; en el computador crece toda la página. */
+.tb-btns{display:flex;align-items:center;gap:6px}
+.letra-btn{display:inline-flex;align-items:center;gap:6px;font:600 12.5px/1 var(--sans);color:var(--ink);background:var(--soft);border:1px solid var(--rule);border-radius:999px;padding:6px 10px;min-height:32px;cursor:pointer}
+.letra-btn:hover{border-color:var(--ink)}
+.letra-btn .l-a{font-family:var(--serif);font-size:16px;font-weight:700;line-height:1}
+.letra-btn .l-a sup{font-size:.62em;margin-left:1px}
+.letra-btn[aria-pressed="true"]{border-color:#8a6500;color:#8a6500}
+html[data-theme="dark"] .letra-btn[aria-pressed="true"]{border-color:#f2c230;color:#f2c230}
+@media (max-width:640px){.letra-btn .l-label{display:none}.letra-btn{width:36px;height:36px;padding:0;justify-content:center}.topbar .tb-btns{justify-self:end}}
+@media (max-width:899px){html[data-letra="g"]{-webkit-text-size-adjust:113%;text-size-adjust:113%}html[data-letra="xg"]{-webkit-text-size-adjust:126%;text-size-adjust:126%}}
+@media (min-width:900px){html[data-letra="g"] body{zoom:1.1}html[data-letra="xg"] body{zoom:1.2}}
+/* Resúmenes un poco más grandes (11 dic. 2026: «hay personas que les costará leer esa letra pequeña») */
+.imp-dek{font-size:18px}.imp-meta{font-size:13.5px}.card p{font-size:16px}
+@media (max-width:640px){.imp-dek{font-size:17.5px;line-height:1.5}}
+/* La barra de arriba no crece con «A+»: sus botones tienen que caber en una fila también a 320 px. */
+.topbar{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+/* Revisión de tamaños (pedido del dueño, 11 dic. 2026: «organizar bien tamaños»): ningún texto que se lee baja de 13 px. Quedan más pequeños solo los rótulos de la barra de arriba, el logo y la franja de precios. */
+.live-list .h,.live-list .s,.headlines .s,.crumbs,.c-item .when,.c-item .acts button,.case .srcs,.sab .src,.legal,.temas span,.body th,.signal,.simple-h small,.fix-cambio span,.fix-live .when,.fix-camino .srcs,.share-lead{font-size:13px}
+.kicker,.headlines .hl .kicker,.art-photo .credit,.share-how,.of-card dt,.saber-cat,.of-tipo,.saber-pin-h,.case .yr,.sab .q{font-size:12.5px}
+.tag{font-size:12px}
+/* Modo lector (Safari y otros): el texto de la noticia nunca está transparente. Sigue subiendo un poco al aparecer, pero siempre se puede leer. */
+html.fx .body .rv{opacity:1}

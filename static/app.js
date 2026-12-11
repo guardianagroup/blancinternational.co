@@ -873,3 +873,27 @@ document.addEventListener("keydown", function (e) {
   window.addEventListener("pageshow", function () { if (d.open) { d.removeAttribute("open"); } sync(); });
 })();
 
+
+/* Letra más grande (11 dic. 2026): el botón «A+» pasa por normal, grande y muy grande, y el teléfono lo recuerda. */
+(function(){
+  var orden=["","g","xg"], nombres={"":"normal","g":"grande","xg":"muy grande"};
+  var v=document.documentElement.getAttribute("data-letra")||"";
+  function pinta(){
+    var b=document.querySelectorAll("[data-letra-toggle]");
+    for(var i=0;i<b.length;i++){
+      b[i].setAttribute("aria-label","Tamaño de la letra: "+nombres[v]+". Toca para cambiarlo");
+      b[i].setAttribute("aria-pressed",v?"true":"false");
+      var s=b[i].querySelector("[data-letra-label]");
+      if(s){s.textContent=v==="xg"?"Letra muy grande":v==="g"?"Letra grande":"Letra";}
+    }
+  }
+  pinta();
+  document.addEventListener("click",function(e){
+    var btn=e.target.closest&&e.target.closest("[data-letra-toggle]");
+    if(!btn){return;}
+    v=orden[(orden.indexOf(v)+1)%3];
+    if(v){document.documentElement.setAttribute("data-letra",v);}else{document.documentElement.removeAttribute("data-letra");}
+    try{localStorage.setItem("blanc-letra",v);}catch(err){}
+    pinta();
+  });
+})();
