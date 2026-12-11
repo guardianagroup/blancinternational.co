@@ -52,7 +52,7 @@ Casi nada de esto es un invento nuestro: ya funcionó en algún país. En cada p
 
 Hoy un congresista gana $55,1 millones al mes. Son 31 salarios mínimos.
 
-- **Quien gobierna gana dos salarios mínimos.** En 2026 son $3.501.810 al mes. Vale para la Presidencia, los ministros, los congresistas y los altos cargos.
+- **Todo el Gobierno y toda la política, por ley: máximo dos salarios mínimos.** En 2026 son $3.501.810 al mes. Vale para la Presidencia, la vicepresidencia, los ministros, los viceministros, los congresistas, los gobernadores, los alcaldes, los diputados, los concejales y los altos cargos. Hoy un ministro [gana $30.770.246 al mes](/colombia/cuanto-gana-el-presidente-de-colombia-y-los-ministros/).
 - **Los jueces y los magistrados, también.** De todos los niveles: máximo dos salarios mínimos. Hoy ganan [entre $16 y $55 millones al mes](/colombia/cuanto-gana-un-juez-en-colombia/).
 - **Y un sistema para que un juez no pueda venderse.** Sus bienes y sus cuentas, a la vista y revisados cada año. Los casos se reparten por sorteo. Las audiencias se graban.
 - **Nos lo aplicamos primero.** Si algún día uno de nosotros ocupa un cargo público, ganará dos salarios mínimos. Si la ley no deja cobrar menos, donará la diferencia y publicará el recibo. Queda escrito aquí.
@@ -62,9 +62,9 @@ Hoy un congresista gana $55,1 millones al mes. Son 31 salarios mínimos.
 **Ojo.** Los dos salarios mínimos para los políticos y los jueces no los copiamos de ningún país. Es una decisión nuestra, para dar ejemplo. Lo más parecido lo hizo José Mujica cuando fue presidente de Uruguay: [donaba cerca del 90 % de su sueldo](https://cooperativa.cl/noticias/mundo/uruguay/jose-mujica-no-soy-un-presidente-po/2012-09-07/235809.html). Tiene tres límites:
 
 - **Con los jueces el riesgo es mayor.** Un juez mal pagado es más fácil de presionar o de comprar. En España, un juez que empieza [gana el doble del salario medio del país](https://www.vozpopuli.com/espana/cobran-jueces-fiscales-espana.html), y su ley de sueldos dice que busca garantizar su independencia económica. Bajarle el sueldo a quien ya está en el cargo exige cambiar leyes: hay que revisarlo con un abogado. Y ningún sistema hace imposible la corrupción: la baja, no la borra.
-- **Ahorra poco.** Si los 286 congresistas ganaran dos salarios mínimos, serían unos $177.000 millones al año. Son 3 de cada 10.000 pesos del presupuesto (cálculo de Blanc International).
+- **Ahorra poco.** Si los 286 congresistas ganaran dos salarios mínimos, serían unos $177.000 millones al año. Son 3 de cada 10.000 pesos del presupuesto. Por cada ministro, unos $327 millones al año. La cuenta de todos los cargos del país no está hecha (cálculos de Blanc International).
 - **Pagar poco puede alejar a gente capaz que no tiene plata propia.** Un [estudio hecho en Brasil](https://www.nber.org/papers/w14906) encontró que mejores sueldos atrajeron a concejales más preparados.
-- **No se hace de un día para otro.** Una [ley de 1992](https://apps.procuraduria.gov.co/guia/gd_734/docs/l0004_92.html) prohíbe desmejorar el sueldo de los servidores públicos. Y la regla del sueldo de los congresistas está en [la Constitución](https://colombia.justia.com/nacionales/constitucion-politica-de-colombia/titulo-vi/capitulo-6). Habría que cambiar las dos.
+- **No se hace de un día para otro.** Una [ley de 1992](https://apps.procuraduria.gov.co/guia/gd_734/docs/l0004_92.html) prohíbe desmejorar el sueldo de los servidores públicos. Y la regla del sueldo de los congresistas está en [la Constitución](https://colombia.justia.com/nacionales/constitucion-politica-de-colombia/titulo-vi/capitulo-6). Habría que cambiar las dos. Los sueldos de los alcaldes, los gobernadores, los diputados y los concejales [también los fijan leyes](/colombia/cuanto-gana-un-concejal-y-un-alcalde-en-colombia-extras-por-ciudad/).
 
 ## 2. Primero, los más frágiles {#fragiles}
 
