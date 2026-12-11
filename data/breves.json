@@ -2,6 +2,94 @@
   "_nota": "«Al minuto»: noticias cortas propias de la redacción Blanc (pedido del dueño, 11 dic. 2026: «noticias minuto a minuto, propias nuestras»). Reglas en CLAUDE.md, sección «Al minuto». Cada breve: id (único, sin espacios), hora (de publicación, hora de Bogotá), ed (co o int), titular, texto (de 2 a 4 frases propias, máximo unas 80 palabras), fuentes (mínimo dos medios serios o una fuente oficial) y nota (opcional: [título, enlace] a una noticia del diario). La más nueva va primero, pero el orden lo pone build.py.",
   "items": [
     {
+      "id": "el-paujil-moto-bomba",
+      "hora": "2026-12-11T13:13:00-05:00",
+      "ed": "co",
+      "titular": "Moto bomba en El Paujil, Caquetá: al menos 12 heridos junto a la estación de Policía",
+      "texto": "Una moto cargada con explosivos estalló a media mañana de este viernes en El Paujil (Caquetá), junto a la estación de Policía y la sede del Concejo. Hay al menos 12 heridos, entre ellos un policía; dos están graves, según el presidente De la Espriella. El gobernador del Caquetá atribuye el ataque a las disidencias de las FARC. Es la segunda moto bomba en el Caquetá en menos de diez días: la anterior, el 3 de diciembre en San Vicente del Caguán, también dejó heridos.",
+      "fuentes": [
+        [
+          "EFE, vía Infobae",
+          "https://www.infobae.com/america/agencias/2026/12/11/una-motocicleta-bomba-deja-12-heridos-en-una-estacion-de-policia-en-el-sur-de-colombia/"
+        ],
+        [
+          "Cambio",
+          "https://cambiocolombia.com/conflicto-armado-en-colombia/articulo/2026/12/atentado-con-motobomba-cerca-a-la-alcaldia-de-el-paujil-caqueta-deja-mas-de-12-heridos"
+        ],
+        [
+          "Infobae",
+          "https://www.infobae.com/colombia/2026/12/11/unos-14-heridos-dejo-explosion-de-una-moto-bomba-cerca-a-la-estacion-de-policia-en-el-paujil-caqueta/"
+        ]
+      ]
+    },
+    {
+      "id": "lafaurie-deja-fedegan",
+      "hora": "2026-12-11T13:13:00-05:00",
+      "ed": "co",
+      "titular": "José Félix Lafaurie deja Fedegán después de 22 años y tras chocar con el Gobierno",
+      "texto": "José Félix Lafaurie renunció este viernes a la presidencia de Fedegán, el gremio de los ganaderos, que dirigía desde hace 22 años: en ese tiempo Colombia tuvo cinco presidentes. Antes, 9 de los 13 miembros de la junta le habían pedido la renuncia. También chocó con el Gobierno De la Espriella, entre otras cosas por recibir al senador Iván Cepeda en el congreso ganadero. Lafaurie se despidió así: «Mañana volveré a levantarme siendo solamente… ganadero».",
+      "fuentes": [
+        [
+          "El Tiempo",
+          "https://www.eltiempo.com/economia/sectores/jose-felix-lafaurie-deja-la-presidencia-de-fedegan-tras-tensiones-con-el-gobierno-y-presion-de-miembros-de-la-junta-directiva-3608631"
+        ],
+        [
+          "Infobae",
+          "https://www.infobae.com/colombia/2026/12/11/jose-felix-lafaurie-renuncio-a-la-presidencia-de-fedegan-tras-su-fuerte-cruce-con-abelardo-de-la-espriella-manana-volvere-a-levantarme-siendo-solamente-ganadero/"
+        ],
+        [
+          "Publimetro",
+          "https://www.publimetro.co/bogota/2026/12/11/jose-felix-lafaurie-renuncia-a-la-presidencia-de-fedegan-despues-de-22-anos-tensiones-con-el-gobierno-marcaron-su-salida/"
+        ]
+      ]
+    },
+    {
+      "id": "ucrania-treguas-fin-de-ano",
+      "hora": "2026-12-11T13:13:00-05:00",
+      "ed": "int",
+      "titular": "Rusia propone dos treguas en Ucrania por las fiestas y Trump anuncia un canje de 3.404 prisioneros",
+      "texto": "Según el Kremlin, Putin propuso este viernes dos altos el fuego en Ucrania: del 31 de diciembre al 2 de enero y del 6 al 8 de enero. Trump, que habló con él, añadió un canje de 3.404 prisioneros, 1.702 por cada lado. Serían 4 días de calma en una guerra de más de 1.750 días; hasta la tarde, Ucrania no había dicho si acepta. El mismo viernes, un ataque ruso a un minibús mató a 20 personas en Zaporiyia, según el gobernador.",
+      "fuentes": [
+        [
+          "EFE, vía El Heraldo",
+          "https://www.elheraldo.co/mundo/2026/12/11/putin-accede-a-una-tregua-navidena-y-a-un-canje-de-prisioneros-con-ucrania-segun-trump/"
+        ],
+        [
+          "AFP, vía Unitel",
+          "https://unitel.bo/noticias/agencias/putin-propuso-treguas-en-ucrania-por-las-fiestas-en-respuesta-al-llamado-de-trump-afirma-consejero-del-kremlin-PG25457787"
+        ],
+        [
+          "Infobae",
+          "https://www.infobae.com/america/mundo/2026/12/11/trump-anuncio-un-acuerdo-con-putin-para-dos-treguas-navidenas-y-otro-intercambio-de-prisioneros-con-ucrania/"
+        ],
+        [
+          "EFE, vía Infobae: el ataque en Zaporiyia",
+          "https://www.infobae.com/america/agencias/2026/12/11/suben-a-20-los-muertos-en-ataque-ruso-contra-un-minibus-de-transporte-publico-en-zaporiyia/"
+        ]
+      ]
+    },
+    {
+      "id": "petroleo-brent-minimo-agosto",
+      "hora": "2026-12-11T13:13:00-05:00",
+      "ed": "int",
+      "titular": "El petróleo cae más de 5 % y vuelve a 85 dólares, su nivel más bajo desde agosto",
+      "texto": "El barril de Brent, la referencia del petróleo que vende Colombia, caía este viernes más de 5 % y bajaba a unos 85 dólares, lo más bajo desde agosto. El jueves había cerrado cerca de 90. El mercado apuesta a que se calme la guerra con Irán: la Cámara de Representantes de Estados Unidos votó para frenarla y Gadi Eisenkot reemplazó a Netanyahu en Israel. Para Colombia, un barril más barato es menos plata para Ecopetrol y para el Estado.",
+      "fuentes": [
+        [
+          "EFE, vía Yahoo Noticias",
+          "https://es-us.noticias.yahoo.com/crudo-brent-cae-5-85-170908459.html"
+        ],
+        [
+          "Portafolio",
+          "https://portafolio.co/internacional/el-brent-cae-a-us-85-por-barril-y-toca-su-nivel-mas-bajo-desde-agosto-en-medio-de-expectativas-de-paz-en-iran-508111"
+        ],
+        [
+          "La República",
+          "https://www.larepublica.co/globoeconomia/el-brent-cae-tras-votacion-en-ee-uu-para-frenar-guerra-contra-iran-y-salida-de-netanyahu-4544678"
+        ]
+      ]
+    },
+    {
       "id": "pasto-cuatro-capturados",
       "hora": "2026-12-11T12:20:00-05:00",
       "ed": "co",
