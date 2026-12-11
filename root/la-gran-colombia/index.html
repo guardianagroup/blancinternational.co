@@ -795,11 +795,11 @@ body{padding-bottom:calc(70px + var(--sab))}
 <div class="progress" aria-hidden="true"><i id="prog"></i></div>
 
 <nav class="blanc-back" aria-label="Volver al diario"><a href="/">← Blanc International</a></nav>
-<header class="top" id="top">
+<div class="lgc-pin-t"><header class="top" id="top">
   <a class="team-btn" href="#equipo" aria-label="Ver al equipo"><span class="faces"><img src="img-44c7b3a89a.jpg" alt="" width="240" height="240"><img src="img-7679220383.jpg" alt="" width="240" height="240"></span><span>Equipo</span></a>
   <a class="brand" href="#inicio" aria-label="La Gran Colombia, inicio"><svg viewBox="0 0 100 100" aria-hidden="true"><path d="M32 57 A18 18 0 0 1 68 57 Z" fill="#F2C230"/><g fill="#F2C230"><circle cx="27.1" cy="45.8" r="2.3"/><circle cx="35.7" cy="35.9" r="2.3"/><circle cx="50.0" cy="31.5" r="2.3"/><circle cx="64.3" cy="35.9" r="2.3"/><circle cx="72.9" cy="45.8" r="2.3"/></g><line x1="22" y1="62" x2="78" y2="62" stroke="#2B57C8" stroke-width="3" stroke-linecap="round"/><line x1="22" y1="69" x2="78" y2="69" stroke="#E2313F" stroke-width="3" stroke-linecap="round"/></svg><span>La Gran Colombia</span></a>
   <a class="cta" href="#firma">Firmar</a>
-</header>
+</header></div>
 
 <main id="inicio">
 
@@ -1938,32 +1938,15 @@ details.lgc-fold[open]>summary .lgc-fold-s{background:var(--card-strong)}
 })();
 </script>
 <script>
-/* 9n) iPhone: que las barras fijas no se queden flotando en mitad de la pantalla */
+/* 9n y 9t) iPhone: la barra de abajo ya no es fija sino pegada (ver 9t). Aquí solo se marca el iPhone, para que los
+   saltos dentro de la página sean directos. Los arreglos de 9n que movían la página un píxel se quitaron el
+   11 dic. 2026 (18:10): no servían y podían hacerla saltar. */
 (function(){
   var ua = navigator.userAgent || "";
   var ios = /iP(hone|ad|od)/.test(ua) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
   window.__lgcIOS = ios;
-  function repinta(){
-    var els = document.querySelectorAll(".tabs,.dock,.top"), i;
-    for (i = 0; i < els.length; i++) els[i].style.marginBottom = "0.5px";
-    void document.body.offsetHeight;
-    requestAnimationFrame(function(){ for (var k = 0; k < els.length; k++) els[k].style.marginBottom = ""; });
-  }
-  function escribiendo(){ var a = document.activeElement; return !!(a && /^(INPUT|TEXTAREA)$/.test(a.tagName) && !/^(radio|checkbox|button|submit)$/.test(a.type || "")); }
-  function corrida(){ var vv = window.visualViewport; return !!vv && (Math.abs(vv.offsetTop) > 1 || vv.height < window.innerHeight - 80); }
-  function fija(){
-    repinta();
-    if (ios && !escribiendo() && corrida()) {
-      var y = window.scrollY;
-      try { window.scrollTo({ left: 0, top: y + 1, behavior: "instant" }); requestAnimationFrame(function(){ window.scrollTo({ left: 0, top: y, behavior: "instant" }); }); } catch (e) {}
-    }
-  }
-  window.__lgcFija = function(){ setTimeout(fija, 60); setTimeout(fija, 450); setTimeout(fija, 1100); };
-  var t; window.addEventListener("scroll", function(){ clearTimeout(t); t = setTimeout(repinta, 180); }, { passive: true });
-  window.addEventListener("pageshow", window.__lgcFija);
-  window.addEventListener("orientationchange", window.__lgcFija);
-  document.addEventListener("visibilitychange", function(){ if (!document.hidden) window.__lgcFija(); });
-  if (window.visualViewport) window.visualViewport.addEventListener("resize", function(){ setTimeout(fija, 80); });
+  if (ios) document.documentElement.classList.add("ios");
+  window.__lgcFija = function(){};
 })();
 </script>
 <style>
@@ -1990,6 +1973,17 @@ details.lgc-fold[open]>summary .lgc-fold-s{background:var(--card-strong)}
 #openPriv{display:inline-flex;align-items:center;min-height:44px}
 @media (min-width:1200px){main,body>footer{zoom:1.14}}
 @media (min-width:1600px){main,body>footer{zoom:1.24}}
+</style>
+<style>
+@media (max-width:1023px){
+  .tabs{position:sticky;left:auto;right:auto;bottom:0;width:100%;box-sizing:border-box;background:#0a0f1e}
+  footer{padding-bottom:28px}
+  body{padding-bottom:0}
+  .lgc-pin-t{position:sticky;top:0;height:0;z-index:50}
+  .lgc-pin-t>.top{position:absolute;top:0;left:0;right:0;background:var(--bg);-webkit-backdrop-filter:none;backdrop-filter:none}
+}
+@media (min-width:1024px){.lgc-pin-t{display:contents}}
+html.ios{scroll-behavior:auto}
 </style>
 </body>
 </html>
