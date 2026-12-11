@@ -83,6 +83,7 @@
           <a class="np-search" href="/buscar/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.6-3.6"/></svg>Buscar una noticia</a>
           <p class="np-h g1">Lo importante</p>
           <a href="/investigaciones/" class="g1 np-imp {{ 'on' if path == '/investigaciones/' else '' }}">Investigaciones</a>
+          <a href="/politica/presidentes-de-colombia-desde-1994-lo-que-prometieron-y-lo-que-cumplieron/" class="g1 {{ 'on' if path == '/politica/presidentes-de-colombia-desde-1994-lo-que-prometieron-y-lo-que-cumplieron/' else '' }}">Presidentes</a>
           <a href="/colombia/como-se-arregla/" class="g1 {{ 'on' if path == '/colombia/como-se-arregla/' else '' }}">¿Cómo se arregla?</a>
           <a href="/colombia/memoria/" class="g1 {{ 'on' if path == '/colombia/memoria/' else '' }}">Memoria del saqueo</a>
           <p class="np-h g2">Noticias</p>
@@ -134,7 +135,7 @@
     </div>
     <div class="foot-cols">
       <div><h2 class="foot-h">Secciones</h2><a href="/">Edición Colombia</a><a href="/internacional/">Edición Internacional</a>{% for s in nav_co %}<a href="{{ s.url }}">{{ s.name }}</a>{% endfor %}</div>
-      <div><h2 class="foot-h">Colombia</h2><a href="/investigaciones/">Investigaciones</a><a href="/colombia/como-se-arregla/">¿Cómo se arregla?</a><a href="/ayudas-y-convocatorias/">Ayudas y convocatorias</a><a href="/la-gran-colombia/">La Gran Colombia</a><a href="/colombia/memoria/">Memoria del saqueo</a><a href="/colombia/donde-esta-la-plata-del-terremoto/">La plata del terremoto</a><a href="/colombia/donde-deberia-estar/">Dónde debería estar Colombia</a><a href="/colombia/sabias-que/">¿Sabías que…?</a><a href="/ultima-hora/">Minuto a minuto</a></div>
+      <div><h2 class="foot-h">Colombia</h2><a href="/investigaciones/">Investigaciones</a><a href="/politica/presidentes-de-colombia-desde-1994-lo-que-prometieron-y-lo-que-cumplieron/">Presidentes</a><a href="/colombia/como-se-arregla/">¿Cómo se arregla?</a><a href="/ayudas-y-convocatorias/">Ayudas y convocatorias</a><a href="/la-gran-colombia/">La Gran Colombia</a><a href="/colombia/memoria/">Memoria del saqueo</a><a href="/colombia/donde-esta-la-plata-del-terremoto/">La plata del terremoto</a><a href="/colombia/donde-deberia-estar/">Dónde debería estar Colombia</a><a href="/colombia/sabias-que/">¿Sabías que…?</a><a href="/ultima-hora/">Minuto a minuto</a></div>
       <div><h2 class="foot-h">El diario</h2><a href="/quienes-somos/">Quiénes somos</a><a href="/nuestra-propuesta/">Nuestra propuesta (opinión)</a><a href="/diario-y-movimiento/">Diario y movimiento: dos en uno</a><a href="/principios-editoriales/">Principios editoriales</a><a href="/normas-de-participacion/">Normas de participación</a><a href="/contacto/">Contacto y rectificaciones</a><a href="/terminos/">Términos y condiciones</a><a href="/privacidad/">Privacidad</a><a href="/feed.xml">RSS</a></div>
     </div>
   </div>

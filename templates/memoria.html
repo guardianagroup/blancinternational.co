@@ -7,6 +7,8 @@
   <div class="sim-grid">
     <div><label for="calc-case">Caso</label>
       <select id="calc-case" data-calc-case>
+        {% set con_monto = casos.casos | selectattr('monto') | list %}{% set total_casos = con_monto | sum(attribute='monto') %}
+        <option value="{{ total_casos }}">Todos los casos juntos · ${{ ('%.1f' % (total_casos / 1000000000000)) | replace('.', ',') }} billones</option>
         {% for c in casos.casos if c.monto %}<option value="{{ c.monto }}">{{ c.nombre }} · {{ c.monto_txt }}</option>{% endfor %}
         <option value="50000000000000">Corrupción estimada de un año · $50 billones</option>
         <option value="54589523791">Recaudo de la fundación de la primera dama · $54.589 millones</option>
@@ -15,6 +17,7 @@
     <div><label for="calc-amt">O escribe un monto en pesos</label><input id="calc-amt" data-calc-amt inputmode="numeric" placeholder="Ej: 70000000000" style="font:inherit;padding:9px 10px;border:1px solid var(--rule);border-radius:6px;width:100%"></div>
   </div>
   <div class="calc-out" data-calc-out></div>
+  <p class="help" style="margin-top:12px"><b>«Todos los casos juntos»</b> suma las cifras de los {{ con_monto | length }} casos de esta página que tienen monto. Ojo: no toda es plata perdida ni está probada ante un juez. Cada caso lleva su estado más abajo.</p>
   <p class="help" style="margin-top:12px">Referencias: vivienda de interés prioritario a precio tope 2026 ($157.581.450, Blu Radio); damnificados del terremoto (776.119, RUD); población aproximada de 53 millones; reconstrucción pendiente de unos $50 billones (Defensoría).</p>
 </div>
 <ol class="timeline">

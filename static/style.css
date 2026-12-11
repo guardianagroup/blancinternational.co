@@ -1253,3 +1253,16 @@ html[data-theme="dark"] .guia-h{color:#9db8ff}
 .guia-l a{display:block;font-family:var(--serif);font-size:19px;line-height:1.3;font-weight:700;color:var(--ink);text-decoration:none}
 .guia-l a:hover{text-decoration:underline}
 @media (max-width:640px){.guia-l a{font-size:18px}}
+
+/* Fichas que se pasan (pedido del dueño, 11 dic. 2026: «todos los presidentes juntos en una noticia y que vayan pasando los lectores a su gusto») */
+.ficha-corte,.ficha-fin{display:none}
+.ficha-nav{display:flex;gap:26px;overflow-x:auto;-webkit-overflow-scrolling:touch;margin:28px 0 6px;border-bottom:1px solid var(--rule);scrollbar-width:none}
+.ficha-nav::-webkit-scrollbar{display:none}
+.ficha-nav button{flex:0 0 auto;-webkit-appearance:none;appearance:none;background:none;border:0;border-bottom:3px solid transparent;border-radius:0;margin:0 0 -1px;padding:10px 0 9px;font-family:var(--serif);font-size:21px;line-height:1.15;color:var(--muted);text-align:left;cursor:pointer}
+.ficha-nav button small{display:block;font-family:var(--sans);font-size:13px;font-weight:400;color:var(--muted);margin-top:4px}
+.ficha-nav button[aria-current="true"]{color:var(--ink);font-weight:700;border-bottom-color:var(--red)}
+.ficha-nav button[aria-current="true"] small{color:var(--red)}
+.ficha-pie{display:flex;justify-content:space-between;gap:16px;margin:32px 0 8px;padding-top:16px;border-top:1px solid var(--rule)}
+.ficha-pie button{-webkit-appearance:none;appearance:none;background:none;border:0;padding:8px 0;font-family:var(--sans);font-size:16px;font-weight:700;color:var(--red);cursor:pointer;text-align:left}
+.ficha-pie button.sig{margin-left:auto;text-align:right}
+.ficha-pie .arriba{color:var(--muted);font-weight:600}

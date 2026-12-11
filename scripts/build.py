@@ -572,6 +572,10 @@ def main():
     redirige("/lo-que-hay-que-saber/", "/investigaciones/#guias")
     # «Imperdibles y guías» pasó a llamarse «Investigaciones» (pedido del dueño, 11 dic. 2026).
     redirige("/imperdibles/", "/investigaciones/")
+    redirige("/presidentes/", "/politica/presidentes-de-colombia-desde-1994-lo-que-prometieron-y-lo-que-cumplieron/")  # dirección corta de la sección «Presidentes» del menú (dueño, 11 dic. 2026)
+    # Los presidentes, todos juntos en una sola noticia (pedido del dueño, 11 dic. 2026): las dos primeras entregas llevan a su ficha
+    redirige("/politica/gobierno-de-ernesto-samper-1994-1998-lo-que-prometio-y-lo-que-cumplio/", "/politica/presidentes-de-colombia-desde-1994-lo-que-prometieron-y-lo-que-cumplieron/#samper")
+    redirige("/politica/gobierno-de-andres-pastrana-1998-2002-lo-que-prometio-y-lo-que-cumplio/", "/politica/presidentes-de-colombia-desde-1994-lo-que-prometieron-y-lo-que-cumplieron/#pastrana")
 
     write("/investigaciones/", "imperdibles.html", nav_on="imperdibles",
           title="Investigaciones de Blanc: sueldos del poder, plata pública y guías fáciles · Blanc International",
