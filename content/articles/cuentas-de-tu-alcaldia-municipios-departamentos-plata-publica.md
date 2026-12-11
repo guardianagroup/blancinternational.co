@@ -8,9 +8,9 @@ section: colombia
 also: [economia, politica]
 kicker: "La plata de todos"
 temas: [presupuesto, corrupcion]
-saber: plata-publica
+saber: tu-ciudad
 saber_t: "La plata de tu alcaldía y de tu gobernación"
-saber_orden: 3
+saber_orden: 1
 date: 2026-12-10T20:58:00-05:00
 dek: "Los municipios manejaron $146,5 billones en 2024 y los departamentos $60,5 billones en 2025. La mitad les llega girada desde la Nación. Unos $13 billones eran plata de años anteriores que no se había gastado. Y la Contraloría encontró posibles pérdidas por $4,5 billones en proyectos de regalías."
 description: "Cuánta plata manejan las alcaldías y gobernaciones de Colombia, de dónde sale, cuánta se queda sin gastar y cuánta se pierde. Con gráficas, fuentes y tres pasos para mirar las cuentas de tu municipio."

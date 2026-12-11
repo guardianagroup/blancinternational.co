@@ -33,6 +33,11 @@
       "desc": "El presupuesto, la corrupción y las obras: adónde va lo que pagas en impuestos."
     },
     {
+      "id": "tu-ciudad",
+      "name": "Tu ciudad",
+      "desc": "La plata de tu alcaldía y lo que cuestan quienes la manejan: alcaldes y concejales."
+    },
+    {
       "id": "seguridad",
       "name": "Seguridad y justicia",
       "desc": "La extorsión, las cárceles y lo que prometen los gobiernos."

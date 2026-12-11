@@ -6,9 +6,9 @@ section: colombia
 also: [economia, politica]
 kicker: "La plata de todos"
 temas: [presupuesto]
-saber: plata-publica
+saber: tu-ciudad
 saber_t: "Las cuentas de tu ciudad: Bogotá, Medellín, Cali, Barranquilla y Cartagena"
-saber_orden: 4
+saber_orden: 2
 date: 2026-12-10T21:23:00-05:00
 dek: "Las cinco ciudades más grandes manejarán $77,3 billones en 2027. Barranquilla es la que más plata tiene por habitante y también la que más paga de deuda: 10 de cada 100 pesos. Bogotá recorta a la mitad la plata para mejorar colegios. En Cartagena, el pago de la deuda casi se duplica."
 description: "Presupuesto 2027 de Bogotá, Medellín, Cali, Barranquilla y Cartagena, con la misma vara: plata por habitante, cuánto se va en deuda, qué sube y qué baja. Con gráficas y fuentes."

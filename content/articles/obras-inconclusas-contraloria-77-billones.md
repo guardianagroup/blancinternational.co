@@ -10,7 +10,7 @@ temas: [corrupcion, presupuesto]
 seo_title: "Obras inconclusas: Contraloría alerta riesgos por $77,8 billones"
 saber: plata-publica
 saber_t: "Las obras que se quedaron a medias"
-saber_orden: 6
+saber_orden: 4
 date: 2026-12-01T07:00:00-05:00
 updated: 2026-12-02T07:25:00-05:00
 dek: "Son unas 3.015 alertas en vías, hospitales, acueductos y puentes entre 2022 y 2026. Un acueducto en Cundinamarca que costaba $24.700 millones ya vale $131.200 millones y lleva ocho años sin terminar."
