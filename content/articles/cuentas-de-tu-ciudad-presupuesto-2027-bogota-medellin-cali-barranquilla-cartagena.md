@@ -10,6 +10,7 @@ saber: tu-ciudad
 saber_t: "Las cuentas de tu ciudad: Bogotá, Medellín, Cali, Barranquilla y Cartagena"
 saber_orden: 2
 date: 2026-12-10T21:23:00-05:00
+updated: 2026-12-10T21:56:00-05:00
 dek: "Las cinco ciudades más grandes manejarán $77,3 billones en 2027. Barranquilla es la que más plata tiene por habitante y también la que más paga de deuda: 10 de cada 100 pesos. Bogotá recorta a la mitad la plata para mejorar colegios. En Cartagena, el pago de la deuda casi se duplica."
 description: "Presupuesto 2027 de Bogotá, Medellín, Cali, Barranquilla y Cartagena, con la misma vara: plata por habitante, cuánto se va en deuda, qué sube y qué baja. Con gráficas y fuentes."
 cover: {number: "$7,3 millones", unit: "por habitante en Barranquilla; $3,7 millones en Cali", tone: blue}
@@ -44,6 +45,8 @@ sources:
   - {name: "El Universal — Columna de La Contratopedia Caribe: una responsabilidad billonaria", url: "https://www.eluniversal.com.co/opinion/columna/2026/07/27/una-responsabilidad-billonaria/"}
   - {name: "El Universal — Hacienda de Cartagena explica el presupuesto", url: "https://www.eluniversal.com.co/cartagena/2026/10/25/secretaria-de-hacienda-es-un-presupuesto-muy-ajustado-pero-tambien-ambicioso/"}
   - {name: "El Universal — Fitch calificó las finanzas de Cartagena", url: "https://www.eluniversal.com.co/cartagena/2026/05/18/fitch-ratings-califico-la-situacion-financiera-de-cartagena-asi-le-fue/"}
+  - {name: "El Tiempo — Bogotá: así se reparte el presupuesto de 2027 por sectores", url: "https://www.eltiempo.com/bogota/metro-educacion-y-salud-las-grandes-apuestas-del-presupuesto-de-bogota-2027-por-42-65-billones-aprobado-en-el-concejo-3608080"}
+  - {name: "El Heraldo — Barranquilla: de dónde sale la plata del presupuesto de 2027", url: "https://www.elheraldo.co/atlantico/barranquilla/2026/10/29/concejo-aprueba-presupuesto-del-2027-por-92-billones/"}
   - {name: "Telencuestas — Proyecciones de población del DANE para 2027, ciudad por ciudad", url: "https://telencuestas.com/censos-de-poblacion/colombia/2027"}
   - {name: "El Universal — Las proyecciones del DANE para Cartagena", url: "https://www.eluniversal.com.co/cartagena/2025/08/13/poblacion-de-cartagena-se-reducira-estas-son-las-proyecciones-del-dane/"}
   - {name: "Gonçalves — El presupuesto participativo en Brasil (World Development, 2014)", url: "https://econpapers.repec.org/RePEc:eee:wdevel:v:53:y:2014:i:c:p:94-110"}
@@ -124,7 +127,8 @@ Y esto es lo que debe cada ciudad, repartido entre sus habitantes. Solo tres pub
 
 - **Presupuesto:** $42,65 billones. El Concejo lo aprobó el 7 de diciembre. Falta la firma del alcalde.
 - **De cada 100 pesos:** 78 van a inversión, 13 a funcionamiento y 9 a pagar deudas.
-- **Lo más grande:** movilidad y educación se llevan cerca de 4 de cada 10 pesos. Salud recibe más de $5 billones.
+- **Cómo se reparte:** movilidad y educación se llevan más de $8 billones cada una: cerca de 4 de cada 10 pesos entre las dos. Dentro de movilidad hay $3,6 billones para TransMilenio. Salud recibe $5,2 billones e Integración Social, $2,4 billones.
+- **De dónde sale:** ni los comunicados ni la prensa lo desglosan. Lo buscaremos en el acuerdo cuando se publique.
 - **Lo que baja:** la plata para mejorar colegios cae a la mitad, de $286.817 millones a $142.850 millones. Las transferencias a hogares pobres bajan un tercio, de $578.457 millones a $388.855 millones.
 - **Lo que sube:** la plata para reforzar la Policía y la convivencia sube 65 %, de $78.041 millones a $128.996 millones.
 - **La deuda:** $15,68 billones en marzo de 2026. Creció $5,05 billones en un año.
@@ -134,7 +138,8 @@ Y esto es lo que debe cada ciudad, repartido entre sus habitantes. Solo tres pub
 
 - **Presupuesto:** $12,14 billones. El Concejo lo aprobó el 26 de noviembre, con 16 votos a favor y 5 en contra.
 - **De cada 100 pesos:** 77 van a inversión, 11 a funcionamiento y 8 a pagar deudas. El resto es de entidades con cuentas aparte.
-- **Lo más grande:** educación, $2,09 billones. Salud, $1,8 billones.
+- **Cómo se reparte:** educación, $2,09 billones. Salud, $1,8 billones. Seguridad, $623.914 millones. Inclusión social y familia, $586.287 millones. Obras, $567.453 millones. Deporte, $504.089 millones. Buen Comienzo, el programa para la primera infancia, $397.389 millones.
+- **De dónde sale:** de cada 100 pesos, unos 12 los gira EPM y otros 12 son créditos. La Alcaldía no desglosa el resto en su comunicado.
 - **Lo que casi nadie cuenta:** EPM, la empresa de servicios de la ciudad, iba a girarle cerca de $2,7 billones. Le girará unos $1,5 billones, por el fenómeno de El Niño y la crisis de Afinia, su empresa de energía en la Costa. Para tapar ese hueco, la Alcaldía pedirá $1,5 billones en créditos.
 - **La deuda:** $3,02 billones en marzo de 2026. Un concejal de la Alianza Verde advirtió que pasará de $5 billones en 2027. Otro, del Centro Democrático, pidió un plan de austeridad.
 - **Lo que dice la Alcaldía:** que los créditos solo pagan obras y programas, y que Fitch le mantuvo en noviembre la calificación más alta, AAA.
@@ -144,6 +149,7 @@ Y esto es lo que debe cada ciudad, repartido entre sus habitantes. Solo tres pub
 - **Presupuesto:** $8,42 billones. De ellos, $8,12 billones son de la administración central. El Concejo lo aprobó el 30 de noviembre, con 14 votos a favor.
 - **De cada 100 pesos de la administración central:** 78 van a inversión, 17 a funcionamiento y 5 a pagar deudas.
 - **Lo más grande:** salud, $2,33 billones. Educación, $1,60 billones. Movilidad, $814.994 millones, casi todo para el sistema MÍO.
+- **De dónde sale:** el comunicado de la Alcaldía no lo desglosa. Incluye $74.953 millones de crédito para vivienda, tras el terremoto.
 - **Lo que baja:** Seguridad y Justicia pasa de $185.000 millones a $131.000 millones, según un concejal crítico.
 - **Lo que sube:** la gestión del riesgo, de $51.674 millones a $63.711 millones, tras el terremoto del 10 de agosto.
 - **La deuda:** el Concejo le dio permiso para endeudarse hasta $3,5 billones. La Alcaldía ha firmado créditos por $1,47 billones y dice que cerrará en $2 billones. En sus comunicados no aparece el saldo total de la deuda.
@@ -155,7 +161,7 @@ Y esto es lo que debe cada ciudad, repartido entre sus habitantes. Solo tres pub
 - **Presupuesto:** $9,25 billones. Es 19,7 % más que en 2026. El Concejo lo aprobó el 29 de octubre.
 - **De cada 100 pesos:** 80 van a inversión, 6 a funcionamiento, 10 a pagar deudas y 4 a entidades con cuentas aparte.
 - **Lo más grande:** educación, $1,74 billones. Salud, $1,73 billones.
-- **De dónde sale:** $3,75 billones de impuestos de la ciudad y $3,2 billones girados por la Nación.
+- **De dónde sale:** $3,75 billones de impuestos de la ciudad: 41 de cada 100 pesos. Otros $3,2 billones son giros de la Nación y recursos de capital. El resto no está detallado.
 - **La deuda:** $4,15 billones en junio de 2026. Es la más alta por habitante: $3,3 millones. Casi la mitad está en dólares y euros.
 - **El dato:** en 2027 pagará $949.679 millones de deuda. Hacer funcionar la alcaldía cuesta $593.843 millones.
 - **Las críticas:** una representante a la Cámara del Pacto Histórico cuestionó que el endeudamiento se aprobó casi sin debate. Y Fitch dejó en observación la caja: en 2025, a la ciudad le faltaron $69.500 millones en efectivo.
@@ -168,7 +174,7 @@ Y esto es lo que debe cada ciudad, repartido entre sus habitantes. Solo tres pub
 - **De cada 100 pesos:** 74 van a inversión, 20 a funcionamiento y 6 a pagar deudas.
 - **Lo más grande:** salud, $1,5 billones. Educación, $1,2 billones. Juntas son 76 de cada 100 pesos de la inversión.
 - **Lo más pequeño:** seguridad, $85.845 millones. Vías y movilidad, $81.477 millones.
-- **De dónde sale:** espera recoger $812.854 millones de industria y comercio y $620.622 millones de predial.
+- **De dónde sale:** espera recoger $812.854 millones de industria y comercio y $620.622 millones de predial, 19 % más que este año. La sobretasa a la gasolina deja $67.969 millones. Los giros de la Nación no están detallados.
 - **La deuda:** el pago pasa de $166.673 millones en 2026 a $312.981 millones en 2027. La Alcaldía contrató créditos por $1,39 billones, de un permiso de $1,5 billones. Al terminar 2025 solo había recibido $102.462 millones: el peso empieza ahora.
 - **Las críticas:** los créditos son a 10 años. Buena parte la pagarán los próximos alcaldes, advierte La Contratopedia Caribe.
 - **Lo que dice la Alcaldía:** que Fitch le mantuvo en mayo la calificación AA. Su Secretaría de Hacienda dice que el presupuesto es «muy ajustado, pero también ambicioso».
@@ -182,7 +188,7 @@ Y esto es lo que debe cada ciudad, repartido entre sus habitantes. Solo tres pub
 
 ¿Quieres mirar tú mismo las cuentas de tu ciudad? En [«La plata de tu alcaldía»](/colombia/cuentas-de-tu-alcaldia-municipios-departamentos-plata-publica/) están las tres páginas oficiales para hacerlo.
 
-Pronto: las cuentas de Bucaramanga, Cúcuta, Pereira y las demás capitales.
+**Sigue aquí:** [la plata que entra y cómo se reparte en Bucaramanga, Cúcuta, Pereira, Ibagué, Santa Marta, Manizales, Montería, Valledupar y Pasto](/colombia/presupuesto-2027-bucaramanga-cucuta-pereira-ibague-santa-marta-manizales-monteria-valledupar-pasto/).
 
 > [!respuesta] **Lo que dicen las alcaldías.** Las cinco defienden sus cuentas. Bogotá dice que su deuda es moderada frente al tamaño de su economía. Medellín, Cali y Barranquilla recuerdan que Fitch les da la calificación más alta. Cartagena tiene la segunda más alta. Una buena calificación dice que la ciudad puede pagar. No dice si la plata se gastó bien.
 

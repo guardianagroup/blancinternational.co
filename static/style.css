@@ -1216,3 +1216,7 @@ html[data-theme="dark"]{--ink:#f3f6fa;--ink2:#b9c4d1}
 .saber-tema:nth-of-type(3n) .h-sec::before{background:var(--red)}
 html[data-theme="dark"] .saber-tema:nth-of-type(3n+2) .h-sec::before{background:#6f93f5}
 .saber-tema .saber-desc{color:var(--muted)}
+
+/* Gráficas con nombres largos de una sola palabra (Bucaramanga, Barranquilla): más ancho para el nombre, para que no se parta. */
+.body .barras.v-nombre li{grid-template-columns:minmax(7.4em,8.6em) minmax(0,1fr) 2.6em}
+@media (max-width:380px){.body .barras.v-nombre li{grid-template-columns:7.4em minmax(0,1fr) 2.3em}}

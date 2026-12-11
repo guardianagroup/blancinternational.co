@@ -10,7 +10,7 @@ kicker: "El poder, por dentro"
 temas: [presupuesto]
 saber: tu-ciudad
 saber_t: "Cuánto ganan y qué extras tienen alcaldes y concejales"
-saber_orden: 3
+saber_orden: 4
 date: 2026-12-10T21:36:00-05:00
 dek: "Un concejal de Bogotá puede cobrar más del doble que uno de Medellín, Cali o Barranquilla. Tiene hasta 12 asesores, pagados con 52 salarios mínimos al mes: más que un congresista. Y de los 57 concejales con carro blindado que había en el país en 2022, 40 eran de Bogotá."
 description: "Cuánto gana un concejal y un alcalde en Colombia, y qué extras tienen: honorarios por sesión, asesores, camionetas blindadas, escoltas y seguros. Comparado por ciudades, con fuentes."
