@@ -15,11 +15,12 @@ seccion: true
 seccion_t: "Presidentes"
 seccion_d: "Los siete desde 1994, uno por uno y con la misma vara. Toca un nombre para leer su ficha."
 date: '2026-12-11T07:57:00-05:00'
-dek: 'Todos juntos en una sola página y con la misma ficha: las cifras al llegar y al irse, cuatro promesas con punto verde, amarillo o rojo, y sus casos ante la justicia. Toca un nombre y lee el que quieras. Ya están Samper y Pastrana.'
-description: 'Los presidentes de Colombia desde 1994, uno por uno y con la misma ficha: cifras al llegar y al irse, qué prometieron, qué cumplieron y sus casos ante la justicia. Ya están Samper (1994-1998) y Pastrana (1998-2002). Con fuentes.'
+updated: '2026-12-11T10:00:00-05:00'
+dek: 'Todos juntos en una sola página y con la misma ficha: las cifras al llegar y al irse, cuatro promesas con punto verde, amarillo o rojo, y sus casos ante la justicia. Toca un nombre y lee el que quieras. Ya están Samper, Pastrana y Uribe.'
+description: 'Los presidentes de Colombia desde 1994, uno por uno y con la misma ficha: cifras al llegar y al irse, qué prometieron, qué cumplieron y sus casos ante la justicia. Ya están Samper (1994-1998), Pastrana (1998-2002) y Uribe (2002-2010). Con fuentes.'
 cover:
   number: '7'
-  unit: presidentes desde 1994, medidos con la misma ficha. Ya están Samper y Pastrana
+  unit: presidentes desde 1994, medidos con la misma ficha. Ya están Samper, Pastrana y Uribe
   tone: blue
 facts:
 - n: De 7,6 % a 15,8 %
@@ -28,9 +29,12 @@ facts:
 - n: Cayó 4,2 %
   u: ''
   l: la economía en 1999, con Pastrana (Planeación Nacional)
-- n: 2 de 7
+- n: De 69,8 a 34
   u: ''
-  l: fichas publicadas. Siguen Uribe, Santos, Duque, Petro y De la Espriella
+  l: homicidios por cada 100.000 habitantes con Uribe, de 2002 a 2010 (Policía)
+- n: 3 de 7
+  u: ''
+  l: fichas publicadas. Siguen Santos, Duque, Petro y De la Espriella
 sources:
 - name: 'DNP — Documento CONPES 3020: desempleo en las siete ciudades en 1998 (cifras del DANE)'
   url: https://colaboracion.dnp.gov.co/CDT/Conpes/Econ%C3%B3micos/3020.pdf
@@ -106,11 +110,69 @@ sources:
   url: https://www.elheraldo.co/colombia/2026/06/23/juzgado-ordena-desarchivar-investigacion-contra-andres-pastrana-tras-denuncia-de-gustavo-petro-por-injuria-y-calumnia/
 - name: La FM — La Fiscalía había archivado el caso en agosto de 2025
   url: https://www.lafm.com.co/politica/caso-de-injuria-de-pastrana-contra-petro-suspendio-audiencia-para-desarchivar-proceso-383169
-reply: 'Ernesto Samper ha dicho siempre que no supo de la plata del narcotráfico en su campaña y que, si entró, «fue a mis espaldas». Andrés Pastrana dijo en 2002 que recibió el desempleo ya duplicado y que rompió los diálogos del Caguán por los ataques de las FARC. Si alguno de los expresidentes quiere precisar un dato, lo publicamos: redaccion@blancinternational.co.'
+- name: 'DANE — Boletín del PIB, cuarto trimestre de 2013: crecimiento año por año, 2001-2012'
+  url: https://www.dane.gov.co/files/investigaciones/boletines/pib/bol_PIB_IVtrim13.pdf
+- name: 'Ley 812 de 2003 — Plan Nacional de Desarrollo 2003-2006: lo que esperaba crecer y la inflación prevista'
+  url: https://www1.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=8795
+- name: 'DANE — Inflación de cada año, 1999-2009 (comunicado de diciembre de 2009)'
+  url: https://www.dane.gov.co/files/investigaciones/boletines/ipc/cp_ipc_dic09.pdf
+- name: 'Banco de la República — Informe sobre inflación de diciembre de 2010 (3,17 %)'
+  url: https://www.banrep.gov.co/en/print/pdf/node/34511
+- name: 'El País (Cali) — Desempleo, el gran lunar en la política social de Uribe (2010)'
+  url: https://www.elpais.com.co/economia/desempleo-el-gran-lunar-en-la-politica-social-de-uribe.html
+- name: 'El Tiempo — La promesa del desempleo de un dígito (archivo, 2008)'
+  url: https://www.eltiempo.com/archivo/documento/mam-2803266
+- name: 'DANE — Declaración del comité de expertos: pobreza de 37,2 % en 2010'
+  url: https://www.dane.gov.co/files/investigaciones/condiciones_vida/pobreza/declaracion_expertos_pobreza_2012.pdf
+- name: 'DANE y MESEP — Pobreza 2002-2010 con la nueva metodología (seminario técnico)'
+  url: https://www.dane.gov.co/files/pobreza/SeminarioTecnico_DianaNova_mar14_2012.pdf
+- name: 'Presidencia de la República — 2010, la cifra más baja de homicidios en 24 años (21 ene. 2011)'
+  url: https://www.ambitojuridico.com/sites/default/files/BancoMedios/Archivos/comunicado%202010%2C%20el%20a%C3%B1o%20de%20menos%20homicidios%20-%2011.doc
+- name: 'Escuela Superior de Guerra — El secuestro entre 2002 y 2010, con cifras de Fondelibertad'
+  url: https://esdegrevistas.edu.co/index.php/refa/article/download/945/1206/3162
+- name: 'InsightCrime — La drástica reducción del secuestro en Colombia y las dudas sobre las cifras'
+  url: https://insightcrime.org/es/noticias/analisis/drastica-reduccion-secuestro-colombia/
+- name: 'InsightCrime — Tres cuentas distintas del secuestro en 2010'
+  url: https://insightcrime.org/?p=2671
+- name: 'Indepaz — Manifiesto Democrático: los 100 puntos de Álvaro Uribe (2002)'
+  url: https://indepaz.org.co/wp-content/uploads/2013/04/articles-85269_archivo_pdf.pdf
+- name: 'CIDOB — Biografía política de Álvaro Uribe'
+  url: https://www.cidob.org/biografias_lideres_politicos/america_del_sur/colombia/alvaro_uribe_velez
+- name: 'Universidad Pedagógica y Tecnológica de Colombia — Balance económico del primer gobierno de Uribe'
+  url: https://revistas.uptc.edu.co/index.php/cenes/article/download/3081/2779/5266
+- name: 'Semana — La JEP: 6.402 «falsos positivos» entre 2002 y 2008 (18 feb. 2021)'
+  url: https://www.semana.com/nacion/articulo/atencion-la-jep-dice-que-fueron-6402-mil-falsos-positivos-en-colombia-y-no-2248-como-se-reporto/202106/
+- name: 'La Silla Vacía — Así llegó la JEP a la cifra de 6.402 víctimas'
+  url: https://www.lasillavacia.com/historias/silla-nacional/asi-llego-la-jep-a-la-cifra-de-6402-victimas-de-falsos-positivos
+- name: 'El Colombiano — La JEP y los 6.402 casos: la respuesta de Uribe'
+  url: https://www.elcolombiano.com/colombia/jep-dice-que-entre-2002-y-2008-se-cometieron-6402-falsos-positivos-en-colombia-AF14666666
+- name: 'Infobae — Juicio a Álvaro Uribe: condena, absolución y claves del proceso (28 dic. 2025)'
+  url: https://www.infobae.com/colombia/2025/12/28/fue-noticia-en-2025-juicio-a-alvaro-uribe-condena-absolucion-y-claves-de-un-proceso-que-impacto-la-politica-colombiana/
+- name: 'Infobae — Los recursos de casación ante la Corte Suprema (15 ene. 2026)'
+  url: https://www.infobae.com/colombia/2026/01/15/los-recursos-de-casacion-con-los-que-se-inicia-la-batalla-final-por-el-caso-uribe-en-la-corte-suprema-de-justicia/
+- name: 'Infobae — Qué es la casación y el fallo dividido del Tribunal (22 oct. 2025)'
+  url: https://www.infobae.com/colombia/2025/10/22/que-es-casacion-el-paso-que-seguiria-ante-la-corte-suprema-en-el-caso-de-alvaro-uribe/
+- name: 'La Silla Vacía — Guía para entender el juicio a Álvaro Uribe'
+  url: https://www.lasillavacia.com/silla-nacional/guia-para-entender-el-juicio-a-alvaro-uribe/
+- name: 'La Silla Vacía — Las víctimas notifican la casación: la Corte tiene hasta cinco años'
+  url: https://www.lasillavacia.com/en-vivo/victimas-notifican-de-recurso-de-casacion-por-absolucion-a-uribe/
+- name: 'Minuto60 — La Fiscalía archiva otra investigación contra Uribe (noviembre de 2026)'
+  url: https://www.minuto60.com/judicial/alvaro-uribe-fiscalia-archivo-investigacion-soborno-testigos/18957
+- name: 'El País (Cali) — La Corte Suprema deja en firme la condena de Diego Cadena'
+  url: https://www.elpais.com.co/judicial/corte-suprema-deja-en-firme-condena-contra-diego-cadena-por-soborno-en-la-actuacion-penal-2927.html
+- name: 'El Espectador — La Corte Suprema confirma las condenas por la «Yidispolítica»'
+  url: https://www.elespectador.com/judicial/corte-suprema-confirma-condena-contra-tres-alfiles-de-uribe-por-yidispolitica-sabas-pretelt-diego-palacio-y-alberto-velasquez/
+- name: 'El Tiempo — Los condenados que podían pedir revisión de sus sentencias (Hurtado, Moreno, Arias)'
+  url: https://www.eltiempo.com/justicia/investigacion/los-aforados-que-podrian-buscar-que-la-corte-suprema-revise-sus-sentencias-498664
+- name: 'El Colombiano — Otros exfuncionarios del gobierno Uribe ante la justicia (2015)'
+  url: https://www.elcolombiano.com/colombia/otros-exfuncionarios-del-gobierno-uribe-salpicados-por-escandalos-YL1386247
+- name: 'Pulzo — Las víctimas buscan tumbar la absolución; Uribe habló de persecución política'
+  url: https://www.pulzo.com/nacion/victimas-caso-alvaro-uribe-buscan-tumbar-fallo--PP4992306A
+reply: 'Ernesto Samper ha dicho siempre que no supo de la plata del narcotráfico en su campaña y que, si entró, «fue a mis espaldas». Andrés Pastrana dijo en 2002 que recibió el desempleo ya duplicado y que rompió los diálogos del Caguán por los ataques de las FARC. Álvaro Uribe dijo que su condena de 2025 fue una persecución política y cuestionó la cifra de la JEP sobre los «falsos positivos». Si alguno de los expresidentes quiere precisar un dato, lo publicamos: redaccion@blancinternational.co.'
 simple:
 - 'Una sola ficha para los siete presidentes desde 1994: cifras al llegar y al irse, cuatro promesas y casos ante la justicia.'
-- 'Samper (1994-1998): el desempleo en las ciudades se duplicó y la Cámara archivó su caso por 111 votos a 43. No tiene condena.'
-- 'Pastrana (1998-2002): la paz del Caguán terminó sin acuerdo y la economía cayó 4,2 % en 1999. No tiene condena.'
+- 'Samper: el desempleo en las ciudades se duplicó. Pastrana: la economía cayó 4,2 % en 1999. Ninguno de los dos tiene condena.'
+- 'Uribe (2002-2010): los homicidios bajaron a la mitad. Fue condenado en 2025 y absuelto después. Decide la Corte Suprema.'
 adivina:
   pregunta: ¿En qué gobierno nació el 4×1000?
   opciones:
@@ -145,11 +207,27 @@ glosario:
   d: 'Dos delitos: ofender el honor de alguien o acusarlo en falso de un delito.'
 - t: Indagación
   d: La primera etapa de una investigación penal. Todavía no hay acusación ni juicio.
+- t: Seguridad democrática
+  d: El nombre que Uribe le dio a su plan de seguridad. Más soldados y más policías para recuperar el control del país.
+- t: Paramilitares
+  d: Grupos armados ilegales que decían combatir a las guerrillas. Los más grandes se llamaban Autodefensas Unidas de Colombia.
+- t: Falsos positivos
+  d: Personas que no estaban en la guerra, asesinadas por agentes del Estado y presentadas como guerrilleros muertos en combate.
+- t: JEP
+  d: La Jurisdicción Especial para la Paz. Son los jueces creados con el acuerdo de paz de 2016 para juzgar lo que pasó en la guerra.
+- t: Primera y segunda instancia
+  d: Los dos primeros pasos de un juicio. Primero decide un juez. Si alguien no está de acuerdo, un tribunal revisa esa decisión.
+- t: Casación
+  d: Un recurso especial para que la Corte Suprema revise una sentencia. No es un tercer juicio y puede tardar años.
+- t: Condena en firme
+  d: Una condena que ya no se puede cambiar con más recursos.
+- t: DAS
+  d: La agencia de inteligencia del Estado en esos años. Se cerró en 2011.
 ---
 
 ## Elige un presidente
 
-Ya están Samper y Pastrana. Los demás llegan pronto.
+Ya están Samper, Pastrana y Uribe. Los demás llegan pronto.
 
 <div class="ficha-corte" id="samper" data-nombre="Samper" data-largo="Ernesto Samper" data-sub="1994-1998"></div>
 
@@ -296,7 +374,90 @@ Cuando las tengamos, las añadimos aquí.
 
 > [!arreglo] **¿Cómo se arregla?** En esos años Colombia tuvo su peor cifra de secuestros. Hoy el miedo se llama extorsión y homicidio. Hay ciudades y países que bajaron la violencia yendo primero por los pocos grupos que más matan, con castigo seguro y rápido. Lo que hicieron, con sus resultados y sus límites, está en [esta ficha](/colombia/como-se-arregla/#ir-por-los-que-mas-matan).
 
-<div class="ficha-pronto" data-largo="Álvaro Uribe" data-sub="2002-2010"></div>
+<div class="ficha-corte" id="uribe" data-nombre="Uribe" data-largo="Álvaro Uribe" data-sub="2002-2010"></div>
+
+## Álvaro Uribe (2002-2010)
+
+### Quién fue y cuándo gobernó
+
+Álvaro Uribe Vélez. Venía del Partido Liberal, pero se lanzó con un movimiento propio, Primero Colombia. Ganó el 26 de mayo de 2002 en la primera vuelta, con 53,1 % de los votos. Gobernó del 7 de agosto de 2002 al 7 de agosto de 2010: dos periodos seguidos. Antes estuvo Andrés Pastrana. Después llegó Juan Manuel Santos.
+
+### 1. Las cifras: al llegar y al irse
+
+<figure class="barras v-ancha">
+<figcaption>Los homicidios bajaron a la mitad</figcaption>
+<p class="b-sub">Homicidios por cada 100.000 habitantes, según la Policía</p>
+<ol>
+<li class="yo"><span class="b-n">Al llegar (2002)</span><span class="b-t" aria-hidden="true"><span class="b-b" style="--v:100%"></span></span><span class="b-v">69,8</span></li>
+<li><span class="b-n">Al irse (2010)</span><span class="b-t" aria-hidden="true"><span class="b-b" style="--v:49%"></span></span><span class="b-v">34</span></li>
+</ol>
+<p class="b-f">Fuente: Policía Nacional, en un informe del Ministerio de Defensa del 21 de enero de 2011. Otra cuenta, publicada por El Tiempo, da 57 y 33.</p>
+</figure>
+
+- **Homicidios: bajaron a la mitad.** De 69,8 por cada 100.000 habitantes en 2002 a 34 en 2010. Ese año hubo 15.459, la cifra más baja en 24 años, según el Ministerio de Defensa.
+- **Secuestros: bajaron mucho.** De 2.882 en 2002 a 282 en 2010, según las cifras oficiales. Ojo: otras cuentas dan más. El Centro Nacional de Memoria Histórica contó 1.252 en 2010.
+- **Crecimiento: subió fuerte y después se frenó.** La economía creció 2,5 % en 2002, 6,7 % en 2006 y 6,9 % en 2007. En 2009, con la crisis mundial, creció 1,7 %. En 2010, 4 %.
+- **Inflación: bajó a menos de la mitad.** De 6,99 % en 2002 a 3,17 % en 2010. En el camino, en 2008, subió a 7,67 %.
+- **Desempleo: bajó, pero poco.** Lo recibió cerca de 14 %. En diciembre de 2002 estaba en 15,2 %. Terminó en 12,1 %, según El País de Cali.
+- **Pobreza: bajó.** Entre 2002 y 2010 cayó 12,2 puntos, hasta 37,2 % de la población, según el DANE.
+- **Salud: más gente cubierta.** Las personas con salud subsidiada pasaron de 10 millones a 22,4 millones.
+
+> [!dato] **Para dimensionarlo.** Con las cifras oficiales, son 2.600 secuestros menos al año. Siete personas menos secuestradas cada día.
+
+### 2. Cuatro promesas
+
+**🟡 Su bandera: la seguridad democrática.** En su programa de 100 puntos prometió una «Colombia sin guerrilla y sin paramilitares». Los homicidios y los secuestros bajaron mucho. Los paramilitares entregaron las armas: en agosto de 2006 el Gobierno hablaba de 30.000 desmovilizados. Pero las guerrillas no se acabaron: su sucesor negoció después con las FARC. Y la justicia de paz, la JEP, encontró que entre 2002 y 2008 agentes del Estado mataron al menos a 6.402 personas y las presentaron como muertos en combate. Son los «falsos positivos».
+
+**🟡 El empleo.** Prometió bajar el desempleo a un solo dígito, es decir, a menos de 10 %. Bajó de 15,2 % a 12,1 %. Durante su gobierno llegó por primera vez a un dígito, pero no se quedó ahí.
+
+**🟢 El crecimiento.** Su plan esperaba crecer 3,9 % en 2006. La economía creció 6,7 %. En los cuatro años de su primer gobierno creció más de lo previsto. Después vino el frenazo de 2009.
+
+**🟡 La inflación.** Su plan esperaba 3 % para 2006. Fue de 4,48 %. En 2008 subió a 7,67 %. Al final sí bajó: 3,17 % en 2010.
+
+**Ojo.** No todo dependió de él. De la inflación se encarga el Banco de la República, que no depende del presidente. Un estudio de la Universidad Pedagógica y Tecnológica de Colombia dice que buena parte del crecimiento vino de las buenas condiciones de afuera. Y la crisis mundial de 2008 y 2009 golpeó a casi todos los países.
+
+### 3. Lo que casi nadie recuerda
+
+- **Se cambió la Constitución para que pudiera reelegirse.** La reforma entró a regir en diciembre de 2004 y la Corte Constitucional la avaló en octubre de 2005. Ganó de nuevo el 28 de mayo de 2006, con 62,3 % de los votos.
+- **Dos ministros suyos fueron condenados por esa reforma.** Sabas Pretelt y Diego Palacio recibieron más de seis años de cárcel por ofrecer favores a cambio de votos en el Congreso. A ese caso se le llamó la «Yidispolítica».
+- **Su referendo de 2003 se cayó.** Votó cerca de una de cada cuatro personas. Solo una pregunta alcanzó los votos mínimos.
+- **En 2010 buscó un tercer periodo.** La Corte Constitucional lo frenó.
+
+### 4. Ante la justicia
+
+**Su estado real hoy: no tiene ninguna condena en firme.** Una jueza lo condenó y después un tribunal lo absolvió. La última palabra la tiene la Corte Suprema.
+
+El caso de los testigos, paso a paso:
+
+- **2012.** Uribe denuncia al senador Iván Cepeda. Lo acusa de manipular testigos en su contra.
+- **Febrero de 2018.** La Corte Suprema archiva el caso contra Cepeda y abre uno contra Uribe.
+- **28 de julio de 2025.** Una jueza de Bogotá lo declara culpable de soborno en actuación penal y fraude procesal. El 1 de agosto le impone 12 años.
+- **21 de octubre de 2025.** El Tribunal Superior de Bogotá lo absuelve, por dos votos contra uno.
+- **13 de enero de 2026.** Las víctimas y la Fiscalía le piden a la Corte Suprema que revise esa absolución. Ese recurso se llama casación.
+- **Hoy.** La Corte debe decidir si lo estudia. Puede tardar años.
+
+Otros casos que lo rodean:
+
+- **Otra investigación, archivada.** El 12 de noviembre de 2026 la Fiscalía archivó una investigación contra él por presuntos pagos a dos exparamilitares. Dijo que no pudo comprobar los hechos. Puede reabrirse.
+- **Su exabogado sí tiene una condena en firme.** Diego Cadena fue condenado por soborno en actuación penal. En 2026 la Corte Suprema no aceptó revisar su caso.
+- **Los «falsos positivos».** La JEP investiga al menos 6.402 casos de 2002 a 2008. La cifra es provisional. Uribe no tiene condena por esos hechos.
+- **Funcionarios de su gobierno, condenados.** Además de los dos ministros, la Corte Suprema condenó a la directora del DAS, María del Pilar Hurtado, a 14 años, y al secretario de la Presidencia, Bernardo Moreno. Fue por espiar de forma ilegal a opositores, defensores de derechos humanos y periodistas. También fue condenado el ministro de Agricultura, Andrés Felipe Arias, por el programa Agro Ingreso Seguro. **Ninguna de esas condenas es contra Uribe.**
+- **La «parapolítica».** A mediados de 2008 había 34 congresistas detenidos o con orden de captura, investigados por presuntos nexos con paramilitares.
+
+> [!respuesta] **Lo que dice Uribe.** Dijo que la condena de 2025 fue una persecución política. Su abogado, Jaime Granados, habla de un «complot» en su contra. Sobre los «falsos positivos», Uribe cuestionó la cifra de la JEP.
+
+### Lo que no pudimos comprobar todavía
+
+- **Si la Corte Suprema ya decidió** estudiar la casación.
+- **El estado real de la investigación** por las masacres de El Aro y La Granja.
+- **En qué quedaron los recursos** de Hurtado, Moreno y Arias contra sus condenas.
+- **La deuda del país y el salario mínimo** de 2002 y de 2010.
+- **El desempleo mes por mes,** con las cifras del DANE.
+- **Cuántos paramilitares se desmovilizaron en total,** con una fuente oficial.
+
+Cuando las tengamos, las añadimos aquí.
+
+> [!arreglo] **¿Cómo se arregla?** El caso de los testigos empezó en 2012 y en 2026 sigue sin punto final: catorce años. Le pasa a un expresidente y le pasa a cualquiera. Hay países donde la justicia investiga y decide mucho más rápido. Lo que hicieron, con sus resultados y sus límites, está en [esta ficha](/colombia/como-se-arregla/#justicia-que-investigue).
 
 <div class="ficha-pronto" data-largo="Juan Manuel Santos" data-sub="2010-2018"></div>
 
