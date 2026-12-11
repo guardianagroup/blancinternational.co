@@ -11,6 +11,7 @@ saber: congreso
 saber_t: "Cuánto gana un congresista"
 saber_orden: 1
 date: 2026-11-30 07:40:00-05:00
+updated: 2026-12-10 20:20:00-05:00
 dek: Comparado con el salario mínimo, es el sueldo de Congreso más alto de América Latina. Además, cada congresista puede gastar hasta $87 millones al mes en su equipo y tiene camionetas blindadas. Aquí está la cuenta completa.
 description: 'Cuánto gana un congresista en Colombia en 2026: unos $55,1 millones al mes, 31 salarios mínimos. Más UTL de hasta 50 salarios mínimos, camionetas blindadas y escoltas. Comparación con otros países y cómo se podría arreglar.'
 cover:
@@ -50,10 +51,12 @@ sources:
   url: https://www.lasillavacia.com/?p=314363
 - name: El País (Cali) — UNP revela costo del esquema de Juliana Guerrero
   url: https://www.elpais.com.co/colombia/unp-revela-el-costo-del-esquema-de-seguridad-que-tuvo-juliana-guerrero-condenada-por-titulos-falsos-2905.html
-- name: El Colombiano — Brecha salarial de congresistas en Suramérica
-  url: https://www.elcolombiano.com/colombia/politica/asi-ha-cambiado-la-brecha-entre-el-salario-de-los-congresistas-y-el-salario-minimo-en-los-ultimos-anos-GD21559528
-- name: Las2orillas — Comparación con países de la OCDE
-  url: https://www.las2orillas.co/?p=700521
+- name: Decreto 671 de 2026 — Sube 7 % la asignación de los congresistas
+  url: https://jurinfo.jep.gov.co/Normograma/Compilacion/docs/decreto_0671_2026.htm
+- name: Vanguardia — Sueldo básico y gastos de representación (enero de 2026)
+  url: https://www.vanguardia.com/colombia/2026/01/20/gobierno-elimina-prima-especial-de-casi-17-millones-para-congresistas-y-les-baja-el-sueldo/
+- name: Blanc — Sueldos de congresistas en el mundo, con las fuentes de cada país (dic. 2026)
+  url: https://blancinternational.co/politica/sueldo-congresistas-mundo-colombia-alemania-estados-unidos/
 - name: La República — Desde 1991 el sueldo de los congresistas subió más de 6.000 %
   url: https://www.larepublica.co/economia/con-aumento-salarial-congresistas-ganan-mas-que-el-promedio-de-gerentes-de-empresas-3853716
 simple:
@@ -83,11 +86,13 @@ Así se suma, cada mes:
 
 | Parte del pago | Cuánto es al mes |
 |---|---|
-| Sueldo básico | $12,45 millones |
-| Gastos de representación | $22,14 millones |
-| Prima especial | entre $16,9 y $18 millones |
-| **Total** | **unos $55,1 millones** |
+| Sueldo básico | $13,3 millones |
+| Gastos de representación | $23,7 millones |
+| Prima especial | $18,1 millones |
+| **Total** | **$55,1 millones** |
 | Lo que le queda después de salud, pensión e impuestos | unos $32 millones |
+
+Son las cifras de 2025 con la subida del 7 % que fijó el Decreto 671 de 2026 (cuenta de Blanc).
 
 **El salario mínimo de 2026 es $1.750.905.** Un congresista gana **31 salarios mínimos al mes**. Quien gana el mínimo tendría que trabajar **2 años y 7 meses** para reunir lo que un congresista recibe en 30 días.
 
@@ -121,21 +126,22 @@ Hay congresistas que de verdad están amenazados. Lo justo sería dar protecció
 
 ## 5. ¿Es mucho? Comparado con otros países, sí
 
-La forma justa de comparar es contar **cuántos salarios mínimos de su propio país** gana cada congresista:
+La forma justa de comparar es contar **cuántos salarios mínimos de su propio país** gana cada parlamentario. Estas son las cifras oficiales de 2026:
 
-| País | Salarios mínimos que gana un congresista |
+| País | Salarios mínimos que gana al mes |
 |---|---|
-| **Colombia (2026)** | **unos 31** |
-| Brasil | unos 28 |
-| Chile | unos 20 |
-| Perú | unos 15 |
-| Uruguay | unos 15 |
-| Reino Unido | unos 6 |
-| Países Bajos | unos 5 |
-| Francia | unos 4 |
-| España | unos 4 |
+| **Colombia** | **31,5** |
+| Brasil | 28,6 |
+| Estados Unidos | 11,5 |
+| Alemania | 4,9 |
+| Portugal | 4,6 |
+| Francia | 4,1 |
+| Reino Unido | 3,7 |
+| España | 2,8 |
 
-Los datos de otros países vienen de comparaciones de El Colombiano y Las2orillas, con cifras de años anteriores. Sirven para ver la diferencia, no el detalle exacto. En julio de 2026, la revista Cambio hizo la cuenta otra vez: **Colombia quedó primera en América Latina**.
+Y en pesos, al cambio de hoy, un congresista colombiano gana más que un diputado de Alemania, el Reino Unido, Francia o España. La cuenta completa, con gráficas y las fuentes de cada país, está en [esta comparación](/politica/sueldo-congresistas-mundo-colombia-alemania-estados-unidos/).
+
+En julio de 2026, la revista Cambio hizo la cuenta para América Latina: **Colombia quedó primera**.
 
 ## Cómo se podría arreglar
 

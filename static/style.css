@@ -1058,3 +1058,23 @@ html[data-theme="dark"] .saber-card:hover{box-shadow:0 8px 22px rgba(0,0,0,.35)}
 .live-aviso{margin-top:10px;font-size:14px;line-height:1.5;color:var(--muted)}
 .live-aviso a{color:var(--blue);font-weight:600}
 
+
+/* Gráficas de barras dentro de las notas (10 dic. 2026). Sin librerías: una lista con barras.
+   Sin JavaScript o con menos movimiento, las barras se ven completas desde el principio. */
+.body .barras{margin:1.7em 0;padding:16px 16px 13px;border:1px solid var(--rule);border-radius:14px;background:var(--card)}
+.barras figcaption{font-family:var(--sans);font-weight:800;font-size:1.02rem;line-height:1.3;color:var(--ink);margin:0 0 3px}
+.barras .b-sub{font-family:var(--sans);font-size:.82rem;line-height:1.4;color:var(--muted);margin:0 0 13px}
+.body .barras ol{list-style:none;margin:0;padding:0;display:grid;gap:9px}
+.body .barras li{display:grid;grid-template-columns:minmax(6.4em,8.2em) minmax(0,1fr) 2.6em;align-items:center;gap:9px;margin:0;font-family:var(--sans);font-size:.9rem;line-height:1.2;color:var(--ink)}
+.barras .b-n{font-weight:600;overflow-wrap:anywhere}
+.barras .b-t{display:block;height:14px;border-radius:7px;background:var(--soft);overflow:hidden}
+.barras .b-b{display:block;height:100%;width:var(--v);min-width:4px;border-radius:7px;background:#8f9aac;transform-origin:left center}
+.barras li.yo .b-b{background:linear-gradient(90deg,var(--red2),var(--red))}
+.barras li.yo .b-n,.barras li.yo .b-v{color:var(--red);font-weight:800}
+.barras .b-v{text-align:right;font-weight:700;font-variant-numeric:tabular-nums}
+.barras .b-f{font-family:var(--sans);font-size:.76rem;line-height:1.45;color:var(--muted);margin:13px 0 0}
+html[data-theme="dark"] .barras .b-b{background:#5f6d80}
+html[data-theme="dark"] .barras li.yo .b-b{background:linear-gradient(90deg,#c8202f,#ff6b74)}
+html.fx .barras.rv .b-b{transform:scaleX(0)}
+html.fx .barras.rv.in .b-b{transform:none;transition:transform 1.1s var(--ease) .15s}
+@media (max-width:380px){.body .barras{padding:14px 12px 11px}.body .barras li{grid-template-columns:5.9em minmax(0,1fr) 2.4em;gap:7px;font-size:.84rem}}
