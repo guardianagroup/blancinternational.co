@@ -44,6 +44,13 @@
   {% endif %}
 </article>
 <div class="art art-end"><a class="back-btn big" href="/" data-back><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg><span>Volver</span></a><a class="home-link" href="/">Ir a la portada</a></div>
+{% if ed != 'int' %}{% set imp = [] %}{% for r in imperdibles %}{% if r.slug != a.slug %}{% set _ = imp.append(r) %}{% endif %}{% endfor %}
+{% if imp %}<aside class="imp-box" aria-label="Imperdibles">
+  <h2>Imperdibles</h2>
+  <p>Cifras verificadas sobre el poder y la plata pública.</p>
+  <ul>{% for r in imp[:3] %}<li><a href="{{ r.url }}"><span class="imp-n">{{ r.cover.number if r.cover else '' }}</span><b>{{ r.imperdible_t or r.title }}</b></a></li>{% endfor %}</ul>
+  <a class="imp-all" href="/imperdibles/">Ver todos los imperdibles</a>
+</aside>{% endif %}{% endif %}
 {{ comments_block(a.slug, a.title, comments) }}
 {% if related %}
 <section class="related">

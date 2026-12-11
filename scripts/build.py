@@ -406,6 +406,12 @@ def main():
                 a["saber_info"] = {"id": c["id"], "name": c["name"]}
     saber_all = [a for c in saber_cats for a in c["arts"]]
 
+    # «Imperdibles» (pedido del dueño, 10 dic. 2026: «las noticias escandalosas… que la gente pueda ver enseguida
+    # y que queden para siempre en una sección después de ser noticia en portada»). Una noticia entra con
+    # `imperdible: true` y `imperdible_t` (título corto). La más nueva sale primero; `imperdible_orden` la sube.
+    imperdibles = sorted([a for a in articles if a.get("imperdible")],
+                         key=lambda x: (x.get("imperdible_orden", 99), -x["date"].timestamp()))
+
     def live_es_co(i):
         return i.get("country") == "co" or i["section"] == "colombia"
 
@@ -475,7 +481,8 @@ def main():
                   arreglos=arreglos, arreglos_top=arreglos_top[:3], fix_recent=fix_recent[:6],
                   indicadores=load_json("indicadores.json", {}).get("items", []), bolsas=bolsas_franja(markets, now),
                   mercados_src=load_json("indicadores.json", {}).get("mercados", {}),
-                  ed="co", nav_co=nav_co, nav_on="", breaking=breaking, saber_cats=saber_cats)
+                  ed="co", nav_co=nav_co, nav_on="", breaking=breaking, saber_cats=saber_cats,
+                  imperdibles=imperdibles)
 
     def by_section(slug):
         return [a for a in articles if slug in a["sections_all"]]
@@ -557,6 +564,12 @@ def main():
           description="Guías fijas, en lenguaje sencillo y con fuentes: qué pagas en el recibo de luz, cuánto cuestan los "
                       "peajes y los créditos, cuánto gana un congresista, adónde va el presupuesto y qué ayudas hay.")
     extra_urls.append("/lo-que-hay-que-saber/")
+
+    write("/imperdibles/", "imperdibles.html", nav_on="imperdibles",
+          title="Imperdibles: sueldos, privilegios y plata pública, con cifras · Blanc International",
+          description="Las noticias que no se pueden quedar en un día: cuánto ganan los congresistas, cuánto se pierde "
+                      "en obras y corrupción y cómo se compara Colombia con otros países. Con cifras verificadas y sus fuentes.")
+    extra_urls.append("/imperdibles/")
 
     secciones_co = []
     for s in cfg["sections"]:

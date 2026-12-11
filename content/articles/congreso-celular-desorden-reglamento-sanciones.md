@@ -1,6 +1,8 @@
 ---
 title: "Celulares y charlas en plena sesión: en el Congreso el desorden no cuesta un peso; en Francia, un cuarto del sueldo"
 slug: congreso-celular-desorden-reglamento-sanciones
+imperdible: true
+imperdible_t: "Celulares y charlas en plena sesión: el desorden no cuesta un peso"
 section: politica
 also: [colombia]
 kicker: "El Congreso por dentro"

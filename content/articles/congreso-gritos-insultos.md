@@ -1,6 +1,8 @@
 ---
 title: 'Gritos, insultos y sesiones perdidas: el Congreso que pagamos a $55 millones por silla'
 slug: congreso-gritos-insultos
+imperdible: true
+imperdible_t: "Gritos, insultos y sesiones perdidas en el Congreso que pagamos"
 section: politica
 also:
 - colombia

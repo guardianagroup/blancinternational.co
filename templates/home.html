@@ -63,6 +63,16 @@
 {% endif %}
 {% if ed != 'int' %}
 {# Lo más importante primero: las demás noticias de Colombia van justo debajo de la principal #}
+{% set imp = [] %}{% for a in imperdibles %}{% if not (hero and a.slug == hero.slug) and not (segunda and a.slug == segunda.slug) %}{% set _ = imp.append(a) %}{% endif %}{% endfor %}
+{% if imp %}
+<section class="imp-band" aria-label="Imperdibles">
+  <div class="wrap">
+    <div class="sec-head"><h2 class="h-sec">Imperdibles</h2><a class="more" href="/imperdibles/">Ver todos →</a></div>
+    <p class="imp-sub">Cifras verificadas sobre el poder y la plata pública. Aquí permanecen.</p>
+    <div class="imp-row">{% for a in imp[:4] %}<a class="imp-card" href="{{ a.url }}"><span class="imp-n">{{ a.cover.number if a.cover else '' }}</span><b>{{ a.imperdible_t or a.title }}</b></a>{% endfor %}</div>
+  </div>
+</section>
+{% endif %}
 <section class="co-band co-first">
   <div class="wrap">
     <div class="sec-head"><h2 class="h-sec">Más de Colombia</h2><a class="more" href="/colombia/">Todas →</a></div>

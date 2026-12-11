@@ -1078,3 +1078,50 @@ html[data-theme="dark"] .barras li.yo .b-b{background:linear-gradient(90deg,#c82
 html.fx .barras.rv .b-b{transform:scaleX(0)}
 html.fx .barras.rv.in .b-b{transform:none;transition:transform 1.1s var(--ease) .15s}
 @media (max-width:380px){.body .barras{padding:14px 12px 11px}.body .barras li{grid-template-columns:5.9em minmax(0,1fr) 2.4em;gap:7px;font-size:.84rem}}
+
+/* «Imperdibles» (10 dic. 2026): las noticias fuertes, con su cifra, que se quedan para siempre.
+   Franja en la portada, recuadro al final de cada noticia y página /imperdibles/.
+   Diseño pedido por el dueño: «minimalismo y máxima calidad de texto solemne». Sin cajas ni colores:
+   tinta, letra con serifa y rayas finas. */
+.imp-band{padding:0 0 6px}
+.imp-band .sec-head{margin-top:36px;margin-bottom:4px}
+.imp-sub{margin:0 0 4px;font-family:var(--serif);font-style:italic;font-size:17.5px;line-height:1.4;color:var(--ink2)}
+.imp-row{display:grid;grid-template-columns:repeat(4,1fr)}
+.imp-card{display:flex;flex-direction:column;gap:10px;padding:18px 24px 8px 0;margin-right:24px;border-right:1px solid var(--rule);color:var(--ink)}
+.imp-card:last-child{border-right:0;margin-right:0;padding-right:0}
+.imp-n{font-family:var(--serif);font-weight:600;font-size:34px;line-height:1.04;letter-spacing:-.6px;color:var(--ink);overflow-wrap:anywhere}
+.imp-card b{font-family:var(--serif);font-size:18px;line-height:1.3;font-weight:500;color:var(--ink)}
+.imp-card:hover{color:var(--ink)}
+.imp-card:hover b{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px}
+@media (max-width:999px){
+  .imp-row{grid-template-columns:1fr}
+  .imp-card{display:grid;grid-template-columns:minmax(5.6em,7.6em) 1fr;gap:16px;align-items:baseline;padding:15px 0;margin:0;border-right:0;border-top:1px solid var(--rule)}
+  .imp-card:first-child{border-top:0}
+  .imp-card:last-child{padding-right:0}
+  .imp-card:nth-child(n+4){display:none}
+  .imp-n{font-size:25px;letter-spacing:-.3px}
+  .imp-card b{font-size:17.5px}
+}
+.imp-box{width:min(720px,calc(100% - 40px));margin:36px auto 0;padding:14px 0 8px;border-top:2px solid var(--ink);border-bottom:1px solid var(--rule);color:var(--ink)}
+.imp-box h2{font-family:var(--serif);font-size:23px;font-weight:700;letter-spacing:-.2px;margin:0}
+.imp-box p{margin:2px 0 8px;font-family:var(--serif);font-style:italic;font-size:16px;color:var(--ink2)}
+.imp-box ul{list-style:none;margin:0;padding:0}
+.imp-box li a{display:grid;grid-template-columns:minmax(5.4em,7.4em) 1fr;gap:16px;align-items:baseline;padding:13px 0;border-top:1px solid var(--rule);color:var(--ink)}
+.imp-box .imp-n{font-size:22px;letter-spacing:-.2px}
+.imp-box b{font-family:var(--serif);font-size:17px;line-height:1.3;font-weight:500}
+.imp-box li a:hover b{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px}
+.imp-all{display:inline-block;margin:12px 0 4px;font-family:var(--sans);font-size:14px;font-weight:600;color:var(--ink);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px}
+@media (max-width:640px){.imp-box{width:calc(100% - 32px)}}
+.imp-hub .sec-hero p{font-family:var(--serif);font-size:20px;line-height:1.5;max-width:40em}
+.imp-list{list-style:none;margin:26px 0 0;padding:0}
+.imp-item{display:grid;grid-template-columns:minmax(7em,12em) 1fr;gap:26px;align-items:baseline;padding:24px 0;border-top:1px solid var(--rule);color:var(--ink)}
+.imp-list li:first-child .imp-item{border-top:2px solid var(--ink)}
+.imp-item:hover{color:var(--ink)}
+.imp-item:hover .imp-tx b{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px}
+.imp-item .imp-n{font-size:36px}
+.imp-tx{display:flex;flex-direction:column;gap:7px;min-width:0}
+.imp-tx b{font-family:var(--serif);font-size:24px;line-height:1.2;font-weight:600;letter-spacing:-.2px}
+.imp-dek{font-family:var(--serif);font-size:17px;line-height:1.5;color:var(--ink2)}
+.imp-meta{font-family:var(--sans);font-size:12.5px;color:var(--muted)}
+@media (max-width:640px){.imp-item{grid-template-columns:1fr;gap:8px;padding:20px 0}.imp-item .imp-n{font-size:29px}.imp-tx b{font-size:21px}.imp-dek{font-size:16px}.imp-hub .sec-hero p{font-size:18px}}
+.navpanel a.np-imp{font-weight:800}

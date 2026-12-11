@@ -2,6 +2,8 @@
 title: ¿Dónde está la plata del terremoto? Lo que se sabe y lo que nadie ha explicado
 seo_title: ¿Dónde está la plata del terremoto? Fundación de la primera dama, Fondo Milagro y damnificados
 slug: donde-esta-la-plata-del-terremoto
+imperdible: true
+imperdible_t: "¿Dónde está la plata del terremoto?"
 section: colombia
 also:
 - politica

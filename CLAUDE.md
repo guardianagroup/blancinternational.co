@@ -150,6 +150,18 @@ Hacer una por edición, con datos verificados y su ficha de «¿Cómo se arregla
 
 Datos ya comprobados para la 10 (10 dic. 2026): la línea Colectora mide 475 km, estaba hecha en un 90 % en julio de 2026 y se aplazó a abril de 2027 porque faltan por consultar 18 comunidades; ninguno de los siete parques eólicos que debe conectar (unos 1.050 megavatios, cerca del 10 % de la demanda máxima) está construido; producir la energía es cerca de un tercio de la factura.
 
+## Imperdibles (`/imperdibles/`)
+
+Pedido del dueño (10 dic. 2026, al ver la comparación de sueldos de congresistas): «las noticias escandalosas son las que quiero que la gente pueda ver enseguida y que no se las pierda… que quede para verla junto con otras en una sección para siempre después de ser noticia en portada».
+
+- **Qué entra:** noticias de Colombia con una cifra fuerte y verificada sobre sueldos del poder, privilegios y plata pública (no denuncias sin probar ni noticias del día). Se marcan con `imperdible: true` y `imperdible_t: "título corto"`; `imperdible_orden` (opcional) la sube. La cifra que se muestra es `cover.number`.
+- **Dónde sale:** primera del menú («Lo importante»), una franja en la portada justo debajo de la noticia principal (4 en el computador, 3 en el teléfono; no repite la principal ni la segunda), un recuadro al final de cada noticia de la edición Colombia (3) y su página `/imperdibles/`, con todas, de la más nueva a la más antigua.
+- **Cuando una noticia fuerte sale de la portada, se queda aquí.** Si la cifra cambia, se pone al día la noticia con `updated:`.
+- **Nombre:** «Imperdibles», no «escándalos»: el diario no califica, muestra la cifra y su fuente. La misma vara para todos los gobiernos y partidos.
+- **Diseño (pedido del dueño, 10 dic. 2026: «minimalismo y máxima calidad de texto solemne»):** sin cajas, sin colores y sin botones: tinta, letra con serifa, la cifra grande y rayas finas. Textos sobrios y cortos. Vale para lo nuevo que se diseñe en el diario y en la página del movimiento.
+
+**El menú «Secciones», en tres grupos** (pedido del dueño, 10 dic. 2026: «veo muchas secciones y hay mucho lío, la gente se puede perder»): «Lo importante» (Imperdibles, Lo que hay que saber, ¿Cómo se arregla?, Memoria del saqueo), «Noticias» (las secciones y el minuto a minuto) y «Para ti» (Ayudas y convocatorias, La Gran Colombia, Quiénes somos). No añadir grupos ni entradas sin quitar otra.
+
 ## Lo que hay que saber (`/lo-que-hay-que-saber/`)
 
 Pedido del dueño (10 dic. 2026): «hay noticias que van cambiando cada día, pero hay otras de interés general que quiero que estén siempre, por secciones… para que la gente coja conciencia y sepa». Son **guías fijas**: no se pierden entre las noticias del día.

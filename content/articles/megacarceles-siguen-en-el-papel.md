@@ -1,6 +1,8 @@
 ---
 title: "Las 10 megacárceles prometidas siguen en el papel: no hay terrenos, diseños ni plata definida"
 slug: megacarceles-siguen-en-el-papel
+imperdible: true
+imperdible_t: "Las megacárceles prometidas siguen en el papel"
 section: colombia
 also: [politica]
 kicker: "Promesas contra realidad"

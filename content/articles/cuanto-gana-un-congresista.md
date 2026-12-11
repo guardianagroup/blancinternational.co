@@ -2,6 +2,8 @@
 title: 'Un congresista gana $55 millones al mes: 31 veces el salario mínimo'
 seo_title: 'Cuánto gana un congresista en Colombia en 2026: sueldo, prima, UTL, escoltas y camionetas'
 slug: cuanto-gana-un-congresista
+imperdible: true
+imperdible_t: "Cuánto gana un congresista: $55 millones al mes, más asesores y escoltas"
 section: politica
 also:
 - colombia

@@ -1,0 +1,23 @@
+{% extends "base.html" %}
+{% from "_macros.html" import card, share %}
+{% block head %}
+<script type="application/ld+json">{{ {"@context":"https://schema.org","@type":"CollectionPage","name":"Imperdibles","url":base ~ "/imperdibles/","inLanguage":"es-CO","description":description,"isPartOf":{"@type":"WebSite","@id":base ~ "/#website"}}|tojson_safe|safe }}</script>
+{% endblock %}
+{% block main %}
+<div class="flag-line"></div>
+<div class="wrap imp-hub">
+  <header class="sec-hero">
+    <span class="kicker">Para siempre</span>
+    <h1>Imperdibles</h1>
+    <p>Hay noticias que no deben durar un día. Aquí permanecen las cifras verificadas sobre los sueldos del poder, los privilegios y el uso de la plata pública. A todos los gobiernos y a todos los partidos los medimos con la misma vara.</p>
+    {{ share(canonical, 'Imperdibles de Blanc: sueldos, privilegios y plata pública de Colombia, con cifras', top=True) }}
+  </header>
+  <ol class="imp-list">
+    {% for a in imperdibles %}
+    <li><a class="imp-item" href="{{ a.url }}"><span class="imp-n">{{ a.cover.number if a.cover else '' }}</span><span class="imp-tx"><b>{{ a.title }}</b><span class="imp-dek">{{ a.dek }}</span><span class="imp-meta">{{ a.date|fecha_corta }}{% if a.updated > a.date %} · Actualizado {{ a.updated|fecha_corta }}{% endif %}</span></span></a></li>
+    {% endfor %}
+  </ol>
+  <p class="saber-nota">Cada cifra lleva su fuente. Si una cambia, la ponemos al día y lo decimos arriba de la noticia. ¿Falta alguna? Escríbenos a <a href="mailto:redaccion@blancinternational.co">redaccion@blancinternational.co</a>.</p>
+  {{ share(canonical, 'Imperdibles de Blanc: sueldos, privilegios y plata pública de Colombia, con cifras') }}
+</div>
+{% endblock %}
