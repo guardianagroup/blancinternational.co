@@ -559,14 +559,11 @@ def main():
           title="Colombia · Política, corrupción, economía y deporte · Blanc International",
           description=SECTIONS["colombia"]["desc"], section=SECTIONS["colombia"])
 
-    write("/lo-que-hay-que-saber/", "saber.html", saber_intro=SABER.get("intro", ""), nav_on="saber",
-          title="Lo que hay que saber: luz, peajes, créditos, Congreso y presupuesto · Blanc International",
-          description="Guías fijas, en lenguaje sencillo y con fuentes: qué pagas en el recibo de luz, cuánto cuestan los "
-                      "peajes y los créditos, cuánto gana un congresista, adónde va el presupuesto y qué ayudas hay.")
-    extra_urls.append("/lo-que-hay-que-saber/")
+    # «Lo que hay que saber» se unió a «Imperdibles» (pedido del dueño, 11 dic. 2026: «para hacer la web más corta»).
+    redirige("/lo-que-hay-que-saber/", "/imperdibles/#guias")
 
     write("/imperdibles/", "imperdibles.html", nav_on="imperdibles",
-          title="Imperdibles: sueldos, privilegios y plata pública, con cifras · Blanc International",
+          title="Imperdibles y lo que hay que saber: sueldos, plata pública y guías fáciles · Blanc International",
           description="Las noticias que no se pueden quedar en un día: cuánto ganan los congresistas, cuánto se pierde "
                       "en obras y corrupción y cómo se compara Colombia con otros países. Con cifras verificadas y sus fuentes.")
     extra_urls.append("/imperdibles/")

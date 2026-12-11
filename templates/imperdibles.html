@@ -18,6 +18,19 @@
     {% endfor %}
   </ol>
   <p class="saber-nota">Cada cifra lleva su fuente. Si una cambia, la ponemos al día y lo decimos arriba de la noticia. ¿Falta alguna? Escríbenos a <a href="mailto:redaccion@blancinternational.co">redaccion@blancinternational.co</a>.</p>
+  {% if saber_cats %}
+  <section class="imp-guias" id="guias" aria-labelledby="t-guias">
+    <div class="sec-head"><h2 class="h-sec" id="t-guias">Lo que hay que saber</h2></div>
+    <p class="saber-desc">Las noticias cambian cada día. Estas guías no: explican fácil lo que pagas, lo que cuesta y lo que dice la regla. Cuando sale un dato nuevo, las ponemos al día.</p>
+    {% for c in saber_cats %}
+    <div class="guia-tema" id="{{ c.id }}">
+      <h3 class="guia-h">{{ c.name }}</h3>
+      <ul class="guia-l">{% for a in c.arts %}<li><a href="{{ a.url }}">{{ a.saber_t or a.title }}</a></li>{% endfor %}</ul>
+      {% if c.id == 'derechos' %}<p class="saber-mas"><a href="/ayudas-y-convocatorias/">Todas las ayudas, becas y convocatorias abiertas hoy →</a></p>{% endif %}
+    </div>
+    {% endfor %}
+  </section>
+  {% endif %}
   {{ share(canonical, 'Imperdibles de Blanc: sueldos, privilegios y plata pública de Colombia, con cifras') }}
 </div>
 {% endblock %}

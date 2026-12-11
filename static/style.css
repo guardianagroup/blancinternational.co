@@ -1243,3 +1243,13 @@ html[data-theme="dark"] .letra-btn[aria-pressed="true"]{border-color:#f2c230;col
 .tag{font-size:12px}
 /* Modo lector (Safari y otros): el texto de la noticia nunca está transparente. Sigue subiendo un poco al aparecer, pero siempre se puede leer. */
 html.fx .body .rv{opacity:1}
+
+/* Imperdibles y guías, en una sola página (pedido del dueño, 11 dic. 2026: «fusiónalo con imperdibles para hacer la web más corta»). Las guías van en lista, sin fotos: color para el tema, tinta para el título. */
+.imp-guias{margin-top:46px}
+.guia-tema{padding:18px 0;border-top:1px solid var(--rule)}
+.guia-h{margin:0 0 10px;font:800 12.5px/1.2 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--blue)}
+html[data-theme="dark"] .guia-h{color:#9db8ff}
+.guia-l{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.guia-l a{display:block;font-family:var(--serif);font-size:19px;line-height:1.3;font-weight:700;color:var(--ink);text-decoration:none}
+.guia-l a:hover{text-decoration:underline}
+@media (max-width:640px){.guia-l a{font-size:18px}}
