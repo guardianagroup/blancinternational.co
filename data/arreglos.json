@@ -239,6 +239,64 @@
       ]
     },
     {
+      "id": "reconstruir-por-zonas",
+      "cat": "plata",
+      "titulo": "Reconstruir por zonas, con la gente y con la plata a la vista, como en 1999",
+      "cifra": {
+        "n": "52.000",
+        "l": "casas destruidas por el terremoto del 10 de agosto de 2026 (ministro de Vivienda)"
+      },
+      "problema": "El terremoto del 10 de agosto de 2026 destruyó unas 52.000 casas. Al 20 de noviembre, el Fondo Milagro había pagado $141 millones de los $624.656 millones que tenía del préstamo del Banco Mundial, según el Ministerio de Hacienda.",
+      "modelos": [
+        {
+          "lugar": "Eje Cafetero (1999-2002)",
+          "que": "El Forec partió la zona en 32 pedazos. En cada uno, una universidad, una cooperativa o un grupo cívico elegía las obras y las familias y contrataba la construcción. El Estado ponía la plata y vigilaba.",
+          "resultado": "En tres años y medio, unas 130.000 familias tuvieron su casa reparada o reconstruida. Además se hicieron 16.700 casas nuevas, 649 colegios y 52 centros de salud (BID)."
+        }
+      ],
+      "colombia": "El Fondo Milagro existe por decreto desde el 9 de septiembre de 2026 y tiene gerente nuevo desde noviembre. El Congreso le aprobó $2,7 billones el 25 de noviembre, con informes de gasto cada mes.",
+      "ojo": "Las cifras del Forec son del BID, que le prestó plata. En 2001 la Fiscalía ordenó detener a tres miembros de su junta por presuntas irregularidades, y no encontramos cómo terminaron esos procesos. Y el terremoto de 2026 destruyó más casas que el de 1999: unas 52.000 frente a 35.972.",
+      "cambio": "Gerentes por zona elegidos con la comunidad, la plata a la vista cada mes y los políticos en la vigilancia, no en la ejecución.",
+      "fuentes": [
+        [
+          "BID — Así se reconstruyó el Eje Cafetero después de 1999",
+          "https://www.iadb.org/es/noticias/reconstruccion-de-la-region-cafetalera-de-colombia"
+        ],
+        [
+          "Vanguardia — Lo que recomienda Luis Carlos Villegas, que dirigió el Forec (18 ago. 2026)",
+          "https://www.vanguardia.com/colombia/2026/08/18/plan-de-reconstruccion-del-terremoto-tres-definiciones-aun-pendientes/"
+        ],
+        [
+          "La Silla Vacía — Ministerio de Hacienda: ejecución del Fondo Milagro al 20 de noviembre",
+          "https://www.lasillavacia.com/?p=470138"
+        ],
+        [
+          "El País (Cali) — 52.000 casas destruidas y cerca de 500.000 afectadas",
+          "https://www.elpais.com.co/colombia/se-mantiene-aun-en-96-la-cifra-de-desaparecidos-tras-tres-meses-del-terremoto-0855.html"
+        ],
+        [
+          "Servicio Geológico Colombiano — El terremoto de 1999: 35.972 casas destruidas o inhabitables",
+          "https://srvags.sgc.gov.co/PortalWeb/Infografias-sismos-historicos/15-Infografia-sismo-1999-01-25-Eje-Cafetero.pdf"
+        ],
+        [
+          "Minuto60 — El Decreto 1379 del 9 de septiembre formalizó el Fondo Milagro",
+          "https://minuto60.com/colombia/terremoto-reconstruccion-asi-va-inversion-recursos/15428"
+        ],
+        [
+          "Portafolio — El Congreso aprueba $2,7 billones para el Fondo Milagro",
+          "https://www.portafolio.co/economia/congreso-aprueba-adicion-presupuestal-de-3-8-billones-para-reconstruccion-por-el-sismo-y-colombia-mayor-507110"
+        ],
+        [
+          "El Tiempo (archivo) — Órdenes de detención contra tres miembros de la junta del Forec (26 ene. 2001)",
+          "https://www.eltiempo.com/archivo/documento/mam-625107"
+        ]
+      ],
+      "nota_blanc": [
+        "Cuatro meses del terremoto: 52.000 casas destruidas, 2.700 prometidas y 13 entregadas el día 10",
+        "/colombia/terremoto-cuatro-meses-despues-casas-plata-fondo-milagro/"
+      ]
+    },
+    {
       "id": "sueldo-del-congreso",
       "cat": "politica",
       "titulo": "Que el Congreso no decida su propio sueldo",

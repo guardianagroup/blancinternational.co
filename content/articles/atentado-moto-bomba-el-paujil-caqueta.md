@@ -7,7 +7,6 @@ kicker: "Orden público"
 temas: [seguridad]
 seo_title: "Moto bomba en El Paujil, Caquetá: heridos y lo que se sabe"
 date: 2026-12-11T14:23:00-05:00
-segunda: true
 dek: "Una moto con explosivos estalló este viernes junto a la estación de Policía y el Concejo. Hay 14 heridos: dos graves y un menor de edad. Entre agosto y noviembre hubo 339 actos de terrorismo; en las mismas fechas de 2022, 84."
 description: "Qué se sabe del atentado con moto bomba en El Paujil (Caquetá): 14 heridos, dos graves y un menor. Y cómo va la seguridad: 339 actos de terrorismo entre agosto y noviembre de 2026, frente a 84 en las mismas fechas de 2022."
 cover: {number: "4 veces", unit: "más actos de terrorismo que en las mismas fechas de 2022: 339 frente a 84 (Ministerio de Defensa)", tone: red}
