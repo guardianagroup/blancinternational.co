@@ -1,5 +1,5 @@
 ---
-title: "Drones con explosivos en Pasto y El Tarra: 3 civiles muertos en un día, entre ellos un niño de 14 años"
+title: "Drones con explosivos en Pasto y El Tarra: 4 civiles muertos, entre ellos un niño de 14 años"
 slug: drones-explosivos-pasto-el-tarra-tres-muertos
 section: colombia
 also: [politica]
@@ -7,19 +7,22 @@ kicker: "Orden público"
 temas: [seguridad]
 seo_title: "Atentado con dron en Pasto y El Tarra: qué se sabe y qué no"
 date: 2026-12-10T10:08:00-05:00
-updated: 2026-12-11T12:25:00-05:00
-dek: "El miércoles 9 de diciembre un explosivo mató a una modista en Pasto, cerca de donde aterrizaba el presidente. Horas después, siete explosiones mataron a un niño de 14 años y a un hombre en El Tarra. En 2026 hubo un ataque con dron cada 20 horas."
-description: "Qué se sabe del atentado con explosivos en Pasto durante la visita del presidente De la Espriella y del ataque con drones en El Tarra: 3 civiles muertos, entre 16 y 20 heridos, quiénes son los presuntos responsables y por qué Colombia no tiene escudo antidrones."
+updated: 2026-12-11T15:19:00-05:00
+dek: "El miércoles 9 de diciembre un explosivo mató a una modista en Pasto, cerca de donde aterrizaba el presidente; su padre murió el viernes 11. Horas después, siete explosiones mataron a un niño de 14 años y a un hombre en El Tarra. En 2026 hubo un ataque con dron cada 20 horas."
+description: "Qué se sabe del atentado con explosivos en Pasto durante la visita del presidente De la Espriella y del ataque con drones en El Tarra: 4 civiles muertos, entre 16 y 20 heridos, quiénes son los presuntos responsables y por qué Colombia no tiene escudo antidrones."
 cover: {number: "1 cada 20 horas", unit: "un ataque con dron en Colombia en 2026 (Fundación Ideas para la Paz)", tone: red}
 facts:
-  - {n: "3", u: "civiles muertos", l: "el 9 de diciembre: una mujer en Pasto, y un niño de 14 años y un hombre en El Tarra (Alcaldía de Pasto y Ministerio de Defensa)"}
+  - {n: "4", u: "civiles muertos", l: "por los ataques del 9 de diciembre: en Pasto, una mujer y su padre, que murió el 11 en el hospital; en El Tarra, un niño de 14 años y un hombre (Alcaldía de Pasto, Ministerio de Defensa y La FM)"}
   - {n: "318", u: "ataques con dron", l: "entre el 1 de enero y el 1 de octubre de 2026; en todo 2024 fueron 119 (Fundación Ideas para la Paz)"}
   - {n: "$6,2 billones", u: "", l: "valía el «escudo antidrones» que anunció el gobierno Petro; nunca se contrató (El Heraldo y La FM)"}
   - {n: "$30 millones", u: "", l: "cuesta el equipo antidrones que tramita la Alcaldía de Pasto (El Heraldo y La FM)"}
 sources:
   - {name: "El Tiempo — Hugo Riascos está vivo: este es su estado de salud tras el atentado en Pasto", url: "https://www.eltiempo.com/colombia/cali/hugo-riascos-esta-vivo-este-es-su-estado-de-salud-tras-el-atentado-con-explosivo-sobre-su-casa-en-pasto-durante-visita-presidencial-3608326"}
   - {name: "El Tiempo — Esta es la identidad de la mujer que murió en el atentado con dron", url: "https://www.eltiempo.com/colombia/otras-ciudades/esta-es-la-identidad-de-mujer-que-murio-en-atentado-con-dron-que-iba-dirigido-al-presidente-abelardo-de-la-espriella-hay-un-hombre-en-estado-critico-3608265"}
-  - {name: "El Tiempo — El Hospital San Pedro confirma que Hugo Riascos sigue en UCI (11 dic.)", url: "https://www.eltiempo.com/colombia/cali/hospital-san-pedro-confirma-que-hugo-riascos-sigue-en-uci-en-condicion-critica-tras-ataque-con-dron-en-su-casa-de-pasto-este-es-el-parte-medico-3608451"}
+  - {name: "El Tiempo — El Hospital San Pedro confirma que Hugo Riascos sigue en UCI (parte del 10 dic.)", url: "https://www.eltiempo.com/colombia/cali/hospital-san-pedro-confirma-que-hugo-riascos-sigue-en-uci-en-condicion-critica-tras-ataque-con-dron-en-su-casa-de-pasto-este-es-el-parte-medico-3608451"}
+  - {name: "La FM — Falleció Hugo Riascos, padre de la mujer víctima del atentado (11 dic.)", url: "https://www.lafm.com.co/orden-publico/atentado-contra-de-la-espriella-fallecio-hugo-riascos-419914"}
+  - {name: "Semana — Confirman la muerte de Hugo Francisco Riascos, segunda víctima en Pasto (11 dic.)", url: "https://www.semana.com/nacion/articulo/confirman-muerte-de-hugo-francisco-riascos-segunda-victima-del-atentado-durante-visita-de-abelardo-de-la-espriella-en-pasto/202600/"}
+  - {name: "El Heraldo — Muere Hugo Francisco Riascos, segunda víctima del atentado en Pasto (11 dic.)", url: "https://www.elheraldo.co/colombia/2026/12/11/muere-hugo-francisco-riascos-segunda-victima-del-atentado-contra-el-presidente-de-la-espriella-en-pasto/"}
   - {name: "Diario del Sur — Capturan a cuatro presuntos implicados en el atentado (11 dic.)", url: "https://diariodelsur.com.co/noticias/capturan-a-cuatro-presuntos-implicados-en-atentado-contra-de-la-espriella-en-pasto"}
   - {name: "El Tiempo — Presidente De la Espriella rechaza atentado en Pasto: «No vamos a retroceder»", url: "https://www.eltiempo.com/politica/gobierno/presidente-de-la-espriella-rechaza-atentado-en-pasto-envia-mensaje-a-familia-de-padre-e-hija-asesinados-y-hace-advertencia-no-vamos-a-retroceder-3608293"}
   - {name: "El Colombiano — MinDefensa señala a las disidencias por el atentado en Pasto", url: "https://www.elcolombiano.com/colombia/mindefensa-disidencias-farc-atentado-de-la-espriella-pasto-DD44654610"}
@@ -56,7 +59,7 @@ sources:
   - {name: "Semana — Explosivos en El Tarra cayeron en una finca del exsenador Alberto Castilla", url: "https://www.semana.com/nacion/cucuta/articulo/denuncian-que-explosivos-lanzados-en-el-tarra-cayeron-en-una-finca-del-exsenador-del-pacto-historico-alberto-castilla/202658/"}
 reply: "El presidente Abelardo de la Espriella dijo que no va a retroceder. Ordenó militarizar Pasto y ayudar a los heridos de El Tarra. El Ministerio de Defensa atribuye el ataque de Pasto, como hipótesis, a las disidencias de alias «Iván Mordisco». La Defensoría del Pueblo dijo que falta establecer si el ataque iba contra el presidente. Ningún grupo ha reconocido los ataques. Si alguna autoridad, las familias o las comunidades quieren precisar algo, escríbanos a redaccion@blancinternational.co."
 simple:
-  - "El 9 de diciembre, explosivos mataron a una mujer en Pasto y a un niño de 14 años y a un hombre en El Tarra."
+  - "El 9 de diciembre, explosivos mataron a una mujer en Pasto y a un niño de 14 años y a un hombre en El Tarra. El padre de la mujer murió dos días después."
   - "El Gobierno dice que el ataque de Pasto iba contra el presidente, pero la justicia todavía no lo ha confirmado."
   - "En 2026 hubo un ataque con dron cada 20 horas, y el país sigue sin el escudo antidrones que le prometieron."
 adivina:
@@ -75,16 +78,16 @@ glosario:
   - {t: "Masacre", d: "El asesinato de varias personas en un mismo hecho."}
 ---
 
-El miércoles 9 de diciembre hubo dos ataques con explosivos en dos puntas del país. Murieron **tres civiles**. Ninguno tenía que ver con la guerra.
+El miércoles 9 de diciembre hubo dos ataques con explosivos en dos puntas del país. Murieron **tres civiles**, y el viernes 11 murió un cuarto, herido en Pasto. Ninguno tenía que ver con la guerra.
 
 ## Pasto: un explosivo sobre un taller de costura
 
 - Hacia el mediodía, un explosivo cayó sobre una casa del barrio El Bosque, en Pasto (Nariño). Allí funcionaba un taller de costura, según El Tiempo.
 - Murió **Miriam Riascos**, modista.
-- Su padre, **Hugo Riascos, de 87 años**, quedó herido de gravedad.
+- Su padre, **Hugo Riascos**, de más de 80 años, quedó herido de gravedad. **Murió el viernes 11 de diciembre**, hacia las 9:30 de la mañana, en cuidados intensivos del Hospital San Pedro (La FM, con fuentes del hospital; también Semana y El Heraldo).
 - A esa hora, el presidente Abelardo de la Espriella llegaba en helicóptero a la ciudad. Era su primera visita oficial a Nariño.
 
-**Una corrección importante.** El presidente, varios medios y la oficina de Derechos Humanos de la ONU dieron por muerto al padre. No era cierto. El hospital y la Alcaldía de Pasto aclararon este jueves que sigue vivo, en cuidados intensivos (El Tiempo, 9:08 de la mañana). **El viernes 11, el Hospital San Pedro confirmó que sigue en la unidad de cuidados intensivos, en estado crítico** (El Tiempo). Algunos medios siguen diciendo que murió: según el parte médico, no es así. El balance oficial en Pasto es de **una persona muerta**.
+**Lo que pasó con el padre, y una corrección nuestra.** El miércoles 9, el presidente, varios medios y la oficina de Derechos Humanos de la ONU lo dieron por muerto. No era cierto: el hospital y la Alcaldía de Pasto aclararon el jueves 10 que seguía vivo, en cuidados intensivos y en estado crítico (El Tiempo). Murió el viernes 11 por la mañana (La FM). **Corrección:** en la actualización del viernes a las 12:25 escribimos que el hospital había confirmado ese día que seguía en cuidados intensivos. El parte médico que citamos era del jueves 10. El balance en Pasto es de **dos personas muertas**.
 
 ## ¿El explosivo iba contra el presidente?
 

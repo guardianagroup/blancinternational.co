@@ -103,7 +103,7 @@ La subida no empezó en agosto. La Fundación Ideas para la Paz cuenta los ataqu
 
 Ojo con las comparaciones: tres meses dicen mucho, pero no todo. Los grupos armados ya venían creciendo antes de este Gobierno, y una sola cifra no explica por qué.
 
-Lee también: [Drones con explosivos en Pasto y El Tarra: 3 civiles muertos en un día](/colombia/drones-explosivos-pasto-el-tarra-tres-muertos/).
+Lee también: [Drones con explosivos en Pasto y El Tarra: 4 civiles muertos](/colombia/drones-explosivos-pasto-el-tarra-tres-muertos/).
 
 > [!arreglo] **¿Cómo se arregla?** Donde más bajaron los muertos, se fue primero por los pocos grupos que causan la mayoría de las muertes. A quien sigue se le castiga seguro; a quien quiere dejarlo se le da una salida real. En Boston (Estados Unidos), así bajaron un 63 % los homicidios de jóvenes. Una revisión de 24 evaluaciones de este método encontró bajas claras en 19 ([revisión Campbell](https://pmc.ncbi.nlm.nih.gov/articles/PMC8356499)). Ojo: casi toda esa evidencia viene de ciudades, no de zonas con grupos armados como las del Caquetá. Mira la ficha completa en [¿Cómo se arregla?](/colombia/como-se-arregla/#ir-por-los-que-mas-matan).
 

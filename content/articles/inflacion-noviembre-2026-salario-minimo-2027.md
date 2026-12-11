@@ -7,13 +7,14 @@ kicker: "Tu bolsillo"
 temas: [bolsillo]
 seo_title: "Inflación de noviembre 2026: 6,62 % y salario mínimo 2027"
 date: 2026-12-10T10:03:00-05:00
-dek: "Los precios subieron 6,62 % en un año, el dato más alto desde julio de 2024. La papa subió 102 %. Los sindicatos piden un aumento de 10 % o más y los comerciantes, máximo 9 %. La diferencia es de unos $56.000 al mes."
-description: "La inflación de Colombia llegó a 6,62 % anual en noviembre de 2026 (DANE), la más alta desde julio de 2024. Qué subió más, en qué ciudades y cuánto quedaría el salario mínimo de 2027 según cada propuesta: de $1.869.441 a $1.925.996."
+updated: 2026-12-11T15:19:00-05:00
+dek: "Los precios subieron 6,62 % en un año, el dato más alto desde julio de 2024. La papa subió 102 %. Las centrales obreras piden un aumento de 16 % y los empresarios ofrecen 6,77 %. La diferencia es de $161.609 al mes."
+description: "La inflación de Colombia llegó a 6,62 % anual en noviembre de 2026 (DANE), la más alta desde julio de 2024. Qué subió más, en qué ciudades y cuánto quedaría el salario mínimo de 2027 según cada propuesta: de $1.869.441 (empresarios, 6,77 %) a $2.031.050 (centrales obreras, 16 %)."
 cover: {number: "6,62 %", unit: "subieron los precios en un año (DANE, noviembre de 2026)", tone: gold}
 facts:
   - {n: "6,62 %", u: "", l: "inflación anual de noviembre, la más alta desde julio de 2024 (DANE, citado por La República y La FM)"}
   - {n: "102 %", u: "", l: "subió la papa en un año: cuesta más del doble (DANE, citado por Valora Analitik)"}
-  - {n: "$56.555", u: "al mes", l: "separan la propuesta más baja (6,77 %) de la más alta sobre la mesa (10 %). Cálculo de Blanc International"}
+  - {n: "$161.609", u: "al mes", l: "separan la propuesta de los empresarios (6,77 %) de la de las centrales obreras (16 %), presentadas el 10 de diciembre (El Tiempo)"}
   - {n: "30 dic.", u: "", l: "fecha límite para fijar por decreto el salario mínimo de 2027 (La FM)"}
 sources:
   - {name: "La República — La inflación anual llegó a 6,62 % en noviembre jalonada por restaurantes y alimentos", url: "https://www.larepublica.co/economia/la-inflacion-anual-llego-a-6-62-en-noviembre-jalonada-por-restaurantes-y-alimentos-4542663"}
@@ -37,11 +38,14 @@ sources:
   - {name: "Banco de la República — Informe de Política Monetaria de octubre de 2026", url: "https://banrep.gov.co/es/publicaciones-investigaciones/informe-politica-monetaria/octubre-2026"}
   - {name: "La Opinión — Prevén repunte de precios en diciembre por El Niño", url: "https://laopinion.co/economia/cucuta-modera-la-inflacion-pero-preven-repunte-de-precios-en-diciembre-por-el-nino"}
   - {name: "Portafolio — La Ley de Rescate podría subir la inflación de 2027", url: "https://www.portafolio.co/economia/ley-de-rescate-podria-llevar-la-inflacion-de-2027-hasta-6-505636"}
+  - {name: "El Tiempo — Salario mínimo 2027: centrales piden 16 % y gremios ofrecen 6,77 % (10 dic.)", url: "https://www.eltiempo.com/economia/salario-minimo-2027-centrales-piden-16-y-gremios-ofrecen-6-77-asi-cambiaria-el-sueldo-con-cada-propuesta-3608468"}
+  - {name: "El Colombiano — Gremios y empresarios proponen un aumento de 6,77 % (10 dic.)", url: "https://www.elcolombiano.com/negocios/salario-minimo-2027-aumento-6-77-por-ciento-gremios-empresarios-IO44681238"}
+  - {name: "Radio Santa Fe — Reuniones por separado con empresarios y trabajadores (11 dic.)", url: "https://www.radiosantafe.com/2026/12/11/gobierno-adelantara-reuniones-bilaterales-con-empresarios-y-trabajadores-para-acercar-posiciones-sobre-el-salario-minimo-de-2027/"}
 reply: "La ministra de Trabajo, Natalia López Fuentes, hace de mediadora y no ha propuesto una cifra. Ha dicho que quiere que este año el salario mínimo salga de un acuerdo y no de un decreto. El Ministerio de Hacienda calcula que cada punto de aumento por encima de la inflación le cuesta al Estado $1,1 billones en 2027. No encontramos una declaración del Gobierno sobre el dato de inflación de noviembre. Si el Gobierno, los sindicatos o los gremios quieren precisar algo, escríbanos a redaccion@blancinternational.co."
 simple:
   - "En noviembre, las cosas costaban 6,62 % más que un año antes. Es el dato más alto desde julio de 2024."
   - "Lo que más subió fue la papa, que cuesta el doble, y también subieron la luz, los arriendos y comer fuera de casa."
-  - "Ahora se discute el salario mínimo de 2027: los sindicatos piden 10 % o más y los comerciantes, máximo 9 %."
+  - "Ahora se discute el salario mínimo de 2027: las centrales obreras piden 16 % y los empresarios ofrecen 6,77 %."
 adivina:
   pregunta: "¿Cuánto subió el precio de la papa en Colombia en un año?"
   opciones: ["12 %", "35 %", "60 %", "Más de 100 %"]
@@ -116,17 +120,18 @@ El Gobierno, los sindicatos y los empresarios están sentados en la mesa de conc
 
 Desde 2022 no hay acuerdo y el aumento ha salido por decreto (IFM Noticias).
 
+**Actualización, 11 de diciembre.** El jueves 10, cada parte llevó su propuesta oficial a la mesa (El Tiempo y El Colombiano). Las centrales obreras (CUT, CGT, CTC y dos confederaciones de pensionados) piden **16 %**. Los gremios (Andi, Asobancaria, SAC, Fenalco y Acopi) ofrecen **6,77 %**: la inflación (6,62 %) más 0,15 puntos de productividad. El viernes 11, el Ministerio del Trabajo citó a cada parte por separado en la Universidad del Rosario (Radio Santa Fe). La ministra Natalia López Fuentes dijo que busca un acuerdo antes del 15 de diciembre.
+
 ## Cuánto quedaría, según cada propuesta
 
 | Quién | Aumento | Nuevo salario | Pesos de más al mes |
 |---|---|---|---|
-| Cuenta técnica: inflación más productividad | 6,77 % | $1.869.441 | $118.536 |
-| Fenalco (comerciantes): tope | 9 % | $1.908.486 | $157.581 |
-| CUT (sindicatos): mínimo | 10 % | $1.925.996 | $175.091 |
+| Empresarios: propuesta oficial | 6,77 % | $1.869.441 | $118.536 |
+| Centrales obreras: propuesta oficial | 16 % | $2.031.050 | $280.145 |
 
-Son cálculos nuestros sobre el salario de hoy. La cuenta técnica suma la inflación (6,62 %) y la productividad (0,15 puntos). La FM aclara que es solo un ejercicio, no una fórmula oficial.
+Son cálculos sobre el salario de hoy, sin el auxilio de transporte (El Tiempo). Antes de las propuestas oficiales, Fenalco hablaba de un tope de 9 % y la CUT de un mínimo de 10 %.
 
-Entre la cifra más baja y la más alta hay **$56.555 al mes**.
+Entre las dos propuestas hay **$161.609 al mes** (9,23 puntos). Para dimensionarlo: son casi dos terceras partes del auxilio de transporte de 2026, que es de $249.095 (El Tiempo).
 
 ## Por qué no es tan fácil como «subirlo más»
 

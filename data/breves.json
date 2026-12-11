@@ -2,6 +2,119 @@
   "_nota": "«Al minuto»: noticias cortas propias de la redacción Blanc (pedido del dueño, 11 dic. 2026: «noticias minuto a minuto, propias nuestras»). Reglas en CLAUDE.md, sección «Al minuto». Cada breve: id (único, sin espacios), hora (de publicación, hora de Bogotá), ed (co o int), titular, texto (de 2 a 4 frases propias, máximo unas 80 palabras), fuentes (mínimo dos medios serios o una fuente oficial) y nota (opcional: [título, enlace] a una noticia del diario). La más nueva va primero, pero el orden lo pone build.py.",
   "items": [
     {
+      "id": "pasto-muere-segunda-victima",
+      "hora": "2026-12-11T15:19:00-05:00",
+      "ed": "co",
+      "titular": "Muere el padre de la mujer que perdió la vida en el ataque con dron en Pasto: ya son dos los muertos",
+      "texto": "Murió este viernes, hacia las 9:30 de la mañana, el hombre de más de 80 años herido en el ataque con explosivo del miércoles en Pasto. Estaba en cuidados intensivos del Hospital San Pedro, según fuentes del hospital citadas por La FM. Era el padre de la modista que murió en el lugar. Corrección: a las 12:20 escribimos que, según el hospital, seguía vivo; ese parte médico era del jueves.",
+      "fuentes": [
+        [
+          "La FM, con fuentes del Hospital San Pedro",
+          "https://www.lafm.com.co/orden-publico/atentado-contra-de-la-espriella-fallecio-hugo-riascos-419914"
+        ],
+        [
+          "Semana",
+          "https://www.semana.com/nacion/articulo/confirman-muerte-de-hugo-francisco-riascos-segunda-victima-del-atentado-durante-visita-de-abelardo-de-la-espriella-en-pasto/202600/"
+        ],
+        [
+          "El Heraldo",
+          "https://www.elheraldo.co/colombia/2026/12/11/muere-hugo-francisco-riascos-segunda-victima-del-atentado-contra-el-presidente-de-la-espriella-en-pasto/"
+        ]
+      ],
+      "nota": [
+        "Lo que se sabe del ataque en Pasto y de los drones en El Tarra",
+        "/colombia/drones-explosivos-pasto-el-tarra-tres-muertos/"
+      ]
+    },
+    {
+      "id": "salario-minimo-2027-16-y-6-77",
+      "hora": "2026-12-11T15:19:00-05:00",
+      "ed": "co",
+      "titular": "Salario mínimo de 2027: las centrales obreras piden 16 % y los empresarios ofrecen 6,77 %",
+      "texto": "Son las propuestas oficiales que llevaron el jueves a la mesa de concertación. Con 16 %, el mínimo pasaría de $1.750.905 a $2.031.050; con 6,77 %, a $1.869.441: hay $161.609 al mes de diferencia. Los empresarios suman la inflación de noviembre (6,62 %) y la productividad. Para este viernes, el Ministerio del Trabajo citó a cada parte por separado; el plazo para un acuerdo es el 15 de diciembre.",
+      "fuentes": [
+        [
+          "El Tiempo",
+          "https://www.eltiempo.com/economia/salario-minimo-2027-centrales-piden-16-y-gremios-ofrecen-6-77-asi-cambiaria-el-sueldo-con-cada-propuesta-3608468"
+        ],
+        [
+          "Radio Santa Fe",
+          "https://www.radiosantafe.com/2026/12/11/gobierno-adelantara-reuniones-bilaterales-con-empresarios-y-trabajadores-para-acercar-posiciones-sobre-el-salario-minimo-de-2027/"
+        ],
+        [
+          "El Colombiano",
+          "https://www.elcolombiano.com/negocios/salario-minimo-2027-aumento-6-77-por-ciento-gremios-empresarios-IO44681238"
+        ]
+      ],
+      "nota": [
+        "La inflación sube a 6,62 % y así arranca la pelea por el salario mínimo de 2027",
+        "/economia/inflacion-noviembre-2026-salario-minimo-2027/"
+      ]
+    },
+    {
+      "id": "fitch-colombia-bb-deuda",
+      "hora": "2026-12-11T15:19:00-05:00",
+      "ed": "co",
+      "titular": "Fitch deja a Colombia en BB y prevé que la deuda llegue a 64,9 % del PIB en 2028",
+      "texto": "La calificadora Fitch, que mide el riesgo de prestarle plata a un país, dejó el jueves a Colombia en BB: dos escalones debajo del grado de inversión, que el país perdió en 2021. Prevé que la deuda del Estado llegue en 2028 a 64,9 % de todo lo que produce el país en un año; en los países con su misma nota, lo típico es 53 %. Hacienda pidió aprobar la Ley de Rescate, que se vota la próxima semana.",
+      "fuentes": [
+        [
+          "El Espectador",
+          "https://www.elespectador.com/economia/macroeconomia/fitch-mantiene-la-nota-de-colombia-en-bb-y-alerta-por-el-deficit-fiscal/"
+        ],
+        [
+          "Infobae",
+          "https://www.infobae.com/colombia/2026/12/11/fitch-ratings-mantuvo-la-calificacion-de-colombia-en-bb-pero-advirtio-riesgos-para-recuperar-el-grado-de-inversion/"
+        ],
+        [
+          "El Tiempo",
+          "https://www.eltiempo.com/economia/sectores/fitch-mantiene-nota-de-colombia-en-bb-pero-advierte-limites-por-deficit-fiscal-alta-inflacion-y-gobernanza-debil-3608436"
+        ]
+      ]
+    },
+    {
+      "id": "eeuu-senado-cierre-gobierno",
+      "hora": "2026-12-11T15:19:00-05:00",
+      "ed": "int",
+      "titular": "Estados Unidos, a horas de un cierre del Gobierno: el Senado da el primer paso para evitarlo",
+      "texto": "El Senado votó 85 a 14 para empezar a debatir la ley que da plata al Gobierno federal hasta el 19 de marzo de 2027. La Cámara de Representantes ya la había aprobado, 344 a 74. La votación final del Senado se esperaba para la noche; después, la ley pasa a la firma de Trump. Si no se aprueba antes de la medianoche, muchas oficinas federales cierran.",
+      "fuentes": [
+        [
+          "Government Executive (en inglés)",
+          "https://www.govexec.com/management/2026/12/stopgap-funding-bill-avert-government-shutdown-clears-early-senate-vote/417736/"
+        ],
+        [
+          "US News America (en inglés): la votación 85 a 14",
+          "https://usnewsamerica.com/senate-votes-85-14-to-advance-house-stopgap-funding-bill-through-march-19-ahead-of-midnight-deadline/"
+        ],
+        [
+          "EFE, vía Infobae",
+          "https://www.infobae.com/america/agencias/2026/12/11/el-senado-vota-in-extremis-un-proyecto-de-financiacion-para-evitar-el-cierre-de-gobierno-en-eeuu/"
+        ]
+      ]
+    },
+    {
+      "id": "brasil-inflacion-noviembre-4-82",
+      "hora": "2026-12-11T15:19:00-05:00",
+      "ed": "int",
+      "titular": "La inflación de Brasil sube a 4,82 %: menos que en Colombia, pero por encima de su tope",
+      "texto": "Los precios en Brasil subieron 4,82 % en los doce meses hasta noviembre, según el IBGE, su entidad oficial de estadística. Es el dato más alto desde septiembre de 2025 y supera por tercer mes el tope de 4,5 % de su meta. La comida subió 1,70 % solo en noviembre. En Colombia, la inflación anual de noviembre fue de 6,62 % (DANE).",
+      "fuentes": [
+        [
+          "Economic News Brasil (en portugués)",
+          "https://economicnewsbrasil.com.br/2026/12/11/ipca-de-novembro-inflacao-2026/"
+        ],
+        [
+          "América Económica",
+          "https://americaeconomica.com/noticia/economia/brasil-inflacion-noviembre-2026.html"
+        ],
+        [
+          "The Rio Times (en inglés)",
+          "https://www.riotimesonline.com/brazil-ipca-inflation-november-2026-food-prices/"
+        ]
+      ]
+    },
+    {
       "id": "uribe-indagatoria-el-aro-la-granja",
       "hora": "2026-12-11T14:16:00-05:00",
       "ed": "co",
@@ -203,28 +316,53 @@
       ]
     },
     {
-      "id": "pasto-cuatro-capturados",
-      "hora": "2026-12-11T12:20:00-05:00",
+      "id": "salario-minimo-2027-cuatro-dias",
+      "hora": "2026-12-11T12:22:00-05:00",
       "ed": "co",
-      "titular": "Cuatro capturados por el ataque con dron en Pasto; el señalado de ordenarlo sigue libre",
-      "texto": "La Policía capturó el jueves a cuatro personas señaladas de participar en el ataque con dron del miércoles en Pasto, cuando llegaba el presidente De la Espriella. Según la Policía, serían de la estructura Franco Benavides, de las disidencias de alias Iván Mordisco. Alias Caregato, a quien el Gobierno señala de ordenar el ataque, no está entre ellos. El explosivo mató a una mujer; su padre sigue en cuidados intensivos, según el hospital. Los capturados son señalados: ningún juez los ha condenado.",
+      "titular": "Salario mínimo de 2027: quedan cuatro días para un acuerdo",
+      "texto": "La mesa de concertación tiene hasta el 15 de diciembre para pactar el salario mínimo de 2027. Si no hay acuerdo, el Gobierno lo fija por decreto antes del 30 de diciembre. Hoy el mínimo es de $1.750.905. Corrección: aquí decíamos que las propuestas iban del 8 % al 38,5 %; eran cifras previas. Las oficiales, del jueves, son 16 % de las centrales obreras y 6,77 % de los empresarios.",
       "fuentes": [
         [
-          "El Tiempo",
-          "https://www.eltiempo.com/politica/abelardo-de-la-espriella/atentado-contra-el-presidente-abelardo-de-la-espriella-en-pasto-ultimas-noticias-reacciones-y-novedades-sobre-el-caso-3608304"
+          "Telemedellín",
+          "https://telemedellin.tv/?p=205480"
         ],
         [
-          "Diario del Sur",
-          "https://diariodelsur.com.co/noticias/capturan-a-cuatro-presuntos-implicados-en-atentado-contra-de-la-espriella-en-pasto"
+          "Noticias RCN",
+          "https://www.noticiasrcn.com/economia/cut-no-aceptara-propuesta-menor-a-10-para-salario-minimo-2027-1090098"
         ],
         [
-          "El Tiempo, parte médico del 11 de diciembre",
-          "https://www.eltiempo.com/colombia/cali/hospital-san-pedro-confirma-que-hugo-riascos-sigue-en-uci-en-condicion-critica-tras-ataque-con-dron-en-su-casa-de-pasto-este-es-el-parte-medico-3608451"
+          "Publimetro",
+          "https://www.publimetro.co/bogota/2026/12/09/salario-minimo-en-colombia-la-cifra-que-sindicatos-y-centrales-obreras-no-estan-dispuestas-a-negociar/"
+        ],
+        [
+          "El Tiempo: las propuestas oficiales",
+          "https://www.eltiempo.com/economia/salario-minimo-2027-centrales-piden-16-y-gremios-ofrecen-6-77-asi-cambiaria-el-sueldo-con-cada-propuesta-3608468"
         ]
       ],
       "nota": [
-        "Lo que se sabe del ataque en Pasto y de los drones en El Tarra",
-        "/colombia/drones-explosivos-pasto-el-tarra-tres-muertos/"
+        "Inflación de noviembre y lo que significa para el salario mínimo",
+        "/economia/inflacion-noviembre-2026-salario-minimo-2027/"
+      ]
+    },
+    {
+      "id": "ue-impuestos-tabaco-vapeadores",
+      "hora": "2026-12-11T12:22:00-05:00",
+      "ed": "int",
+      "titular": "La Unión Europea sube los impuestos al tabaco y grava los cigarrillos electrónicos",
+      "texto": "Los ministros de Economía de los 27 países de la Unión Europea acordaron este viernes subir los impuestos especiales al tabaco y poner un impuesto común a los cigarrillos electrónicos, el tabaco calentado y otros productos con nicotina. La reforma salió después de que Malta levantara su veto. Los nuevos mínimos empiezan a regir en 2028.",
+      "fuentes": [
+        [
+          "EFE (vía Infobae)",
+          "https://www.infobae.com/america/agencias/2026/12/11/temas-del-dia-de-efe-internacional-del-viernes-11-de-diciembre-de-2026-1200-gmt/"
+        ],
+        [
+          "Demócrata",
+          "https://www.democrata.es/europa/ue-aprobara-viernes-nuevos-impuestos-tabaco/"
+        ],
+        [
+          "ItaliaOggi",
+          "https://www.italiaoggi.it/diritto-e-fisco/sigarette-ed-e-cig-intesa-ue-sulle-nuove-accise-tassa-minima-piu-che-raddoppiata-dal-2028-bo0gvton"
+        ]
       ]
     },
     {
@@ -245,52 +383,6 @@
         [
           "Infobae",
           "https://www.infobae.com/america/agencias/2026/12/11/de-la-espriella-asegura-que-podria-haber-muchos-mas-de-20-muertos-en-bombardeo-contra-disidentes-de-las-farc/"
-        ]
-      ]
-    },
-    {
-      "id": "salario-minimo-2027-cuatro-dias",
-      "hora": "2026-12-11T12:22:00-05:00",
-      "ed": "co",
-      "titular": "Salario mínimo de 2027: quedan cuatro días para un acuerdo y las propuestas van del 8 % al 38,5 %",
-      "texto": "La mesa de concertación tiene hasta el 15 de diciembre para pactar el salario mínimo de 2027. Los empresarios proponen subirlo entre 8 % y 9 %; las centrales obreras llegaron con 38,5 %, y la CUT dice que no aceptará menos de 10 %. Si no hay acuerdo, el Gobierno lo fija por decreto antes del 30 de diciembre. Hoy el mínimo es de $1.750.905.",
-      "fuentes": [
-        [
-          "Telemedellín",
-          "https://telemedellin.tv/?p=205480"
-        ],
-        [
-          "Noticias RCN",
-          "https://www.noticiasrcn.com/economia/cut-no-aceptara-propuesta-menor-a-10-para-salario-minimo-2027-1090098"
-        ],
-        [
-          "Publimetro",
-          "https://www.publimetro.co/bogota/2026/12/09/salario-minimo-en-colombia-la-cifra-que-sindicatos-y-centrales-obreras-no-estan-dispuestas-a-negociar/"
-        ]
-      ],
-      "nota": [
-        "Inflación de noviembre y lo que significa para el salario mínimo",
-        "/economia/inflacion-noviembre-2026-salario-minimo-2027/"
-      ]
-    },
-    {
-      "id": "israel-eisenkot-primer-ministro",
-      "hora": "2026-12-11T12:20:00-05:00",
-      "ed": "int",
-      "titular": "Gadi Eisenkot es el nuevo primer ministro de Israel y termina la era de Netanyahu",
-      "texto": "El Parlamento de Israel aprobó el Gobierno de Gadi Eisenkot, exjefe del Ejército y dirigente de centro, con 58 votos a favor y 50 en contra. Es la segunda vez desde 2009 que Israel tiene un Gobierno que no encabeza Benjamín Netanyahu. Eisenkot empezó con llamados a la unidad nacional.",
-      "fuentes": [
-        [
-          "Euronews",
-          "https://es.euronews.com/2026/12/11/euronews-hoy-las-noticias-del-viernes-11-de-diciembre-de-2026-eisenkot-acaba-con-la-era-ne"
-        ],
-        [
-          "EFE (vía Infobae)",
-          "https://www.infobae.com/america/agencias/2026/12/11/temas-del-dia-de-efe-internacional-del-viernes-11-de-diciembre-de-2026-1200-gmt/"
-        ],
-        [
-          "El País",
-          "https://elpais.com/internacional/2026-12-11/europa-celebra-la-salida-de-netanyahu-y-aspira-a-relanzar-sus-relaciones-con-israel.html"
         ]
       ]
     },
@@ -316,23 +408,52 @@
       ]
     },
     {
-      "id": "ue-impuestos-tabaco-vapeadores",
-      "hora": "2026-12-11T12:22:00-05:00",
-      "ed": "int",
-      "titular": "La Unión Europea sube los impuestos al tabaco y grava los cigarrillos electrónicos",
-      "texto": "Los ministros de Economía de los 27 países de la Unión Europea acordaron este viernes subir los impuestos especiales al tabaco y poner un impuesto común a los cigarrillos electrónicos, el tabaco calentado y otros productos con nicotina. La reforma salió después de que Malta levantara su veto. Los nuevos mínimos empiezan a regir en 2028.",
+      "id": "pasto-cuatro-capturados",
+      "hora": "2026-12-11T12:20:00-05:00",
+      "ed": "co",
+      "titular": "Cuatro capturados por el ataque con dron en Pasto; el señalado de ordenarlo sigue libre",
+      "texto": "La Policía capturó el jueves a cuatro personas señaladas de participar en el ataque con dron del miércoles en Pasto, cuando llegaba el presidente De la Espriella. Según la Policía, serían de la estructura Franco Benavides, de las disidencias de alias Iván Mordisco. Alias Caregato, a quien el Gobierno señala de ordenar el ataque, no está entre ellos. El explosivo mató a una mujer; su padre murió el viernes en el hospital. Corrección: aquí decíamos que seguía en cuidados intensivos; ese parte médico era del jueves. Los capturados son señalados: ningún juez los ha condenado.",
       "fuentes": [
+        [
+          "El Tiempo",
+          "https://www.eltiempo.com/politica/abelardo-de-la-espriella/atentado-contra-el-presidente-abelardo-de-la-espriella-en-pasto-ultimas-noticias-reacciones-y-novedades-sobre-el-caso-3608304"
+        ],
+        [
+          "Diario del Sur",
+          "https://diariodelsur.com.co/noticias/capturan-a-cuatro-presuntos-implicados-en-atentado-contra-de-la-espriella-en-pasto"
+        ],
+        [
+          "El Tiempo, parte médico del 10 de diciembre",
+          "https://www.eltiempo.com/colombia/cali/hospital-san-pedro-confirma-que-hugo-riascos-sigue-en-uci-en-condicion-critica-tras-ataque-con-dron-en-su-casa-de-pasto-este-es-el-parte-medico-3608451"
+        ],
+        [
+          "La FM: murió el viernes 11",
+          "https://www.lafm.com.co/orden-publico/atentado-contra-de-la-espriella-fallecio-hugo-riascos-419914"
+        ]
+      ],
+      "nota": [
+        "Lo que se sabe del ataque en Pasto y de los drones en El Tarra",
+        "/colombia/drones-explosivos-pasto-el-tarra-tres-muertos/"
+      ]
+    },
+    {
+      "id": "israel-eisenkot-primer-ministro",
+      "hora": "2026-12-11T12:20:00-05:00",
+      "ed": "int",
+      "titular": "Gadi Eisenkot es el nuevo primer ministro de Israel y termina la era de Netanyahu",
+      "texto": "El Parlamento de Israel aprobó el Gobierno de Gadi Eisenkot, exjefe del Ejército y dirigente de centro, con 58 votos a favor y 50 en contra. Es la segunda vez desde 2009 que Israel tiene un Gobierno que no encabeza Benjamín Netanyahu. Eisenkot empezó con llamados a la unidad nacional.",
+      "fuentes": [
+        [
+          "Euronews",
+          "https://es.euronews.com/2026/12/11/euronews-hoy-las-noticias-del-viernes-11-de-diciembre-de-2026-eisenkot-acaba-con-la-era-ne"
+        ],
         [
           "EFE (vía Infobae)",
           "https://www.infobae.com/america/agencias/2026/12/11/temas-del-dia-de-efe-internacional-del-viernes-11-de-diciembre-de-2026-1200-gmt/"
         ],
         [
-          "Demócrata",
-          "https://www.democrata.es/europa/ue-aprobara-viernes-nuevos-impuestos-tabaco/"
-        ],
-        [
-          "ItaliaOggi",
-          "https://www.italiaoggi.it/diritto-e-fisco/sigarette-ed-e-cig-intesa-ue-sulle-nuove-accise-tassa-minima-piu-che-raddoppiata-dal-2028-bo0gvton"
+          "El País",
+          "https://elpais.com/internacional/2026-12-11/europa-celebra-la-salida-de-netanyahu-y-aspira-a-relanzar-sus-relaciones-con-israel.html"
         ]
       ]
     }
