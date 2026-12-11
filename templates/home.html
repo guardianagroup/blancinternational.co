@@ -82,14 +82,15 @@
       <p class="quiz-exp" data-exp hidden>{{ q.explica }}</p>
       <a class="inv-quiz-ir" href="{{ inv_q.url }}">Leer la investigación <span aria-hidden="true">→</span></a>
     </div>{% endif %}
-    <div class="imp-row">{% for a in imp[:4] %}<a class="imp-card" href="{{ a.url }}"><span class="imp-n t-{{ a.cover.tone if a.cover and a.cover.tone else 'red' }}">{{ a.cover.number if a.cover else '' }}</span><b>{{ a.imperdible_t or a.title }}</b></a>{% endfor %}</div>
+    <div class="imp-row">{% for a in imp[:4] %}{% set _ = ns.shown.append(a.slug) %}<a class="imp-card" href="{{ a.url }}"><span class="imp-n t-{{ a.cover.tone if a.cover and a.cover.tone else 'red' }}">{{ a.cover.number if a.cover else '' }}</span><b>{{ a.imperdible_t or a.title }}</b></a>{% endfor %}</div>
   </div>
 </section>
 {% endif %}
 <section class="co-band co-first">
   <div class="wrap">
     <div class="sec-head"><h2 class="h-sec">Más de Colombia</h2><a class="more" href="/colombia/">Todas →</a></div>
-    {% set col = colombia|reject('sameas', hero)|reject('sameas', segunda)|list %}
+    {# Sin repetir lo que ya sale arriba en la franja de Investigaciones (revisión del 11 dic. 2026: tres noticias salían dos veces seguidas) #}
+    {% set col = colombia|reject('sameas', hero)|reject('sameas', segunda)|rejectattr('slug', 'in', ns.shown)|list %}
     {# Primer nivel: con foto. Segundo nivel: solo titulares. #}
     <div class="grid g3 top3">
       {% for a in col[:3] %}{{ card(a, big=loop.first) }}{% set _ = ns.shown.append(a.slug) %}{% endfor %}
