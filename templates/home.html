@@ -48,6 +48,7 @@
 {% if ed == 'int' %}
 {# Edición Internacional: sin secciones. Todas las noticias van mezcladas, de la más nueva a la más antigua. #}
 {% set resto = otras|reject('sameas', segunda)|list %}
+{% if archivo_int and not resto %}<div class="wrap"><p class="todas"><a class="btn ghost" href="/internacional/todas/">Noticias internacionales anteriores →</a></p></div>{% endif %}
 {% if resto %}
 <section class="co-band co-first">
   <div class="wrap">
@@ -56,7 +57,7 @@
       {% for a in resto[:6] %}{{ card(a) }}{% endfor %}
     </div>
     {% if resto[6:24] %}<ul class="headlines cols2">{% for a in resto[6:24] %}{{ headline(a) }}{% endfor %}</ul>{% endif %}
-    {% if archivo_int %}<p class="todas"><a class="btn ghost" href="/internacional/todas/">Ver todas las noticias internacionales →</a></p>{% endif %}
+    {% if archivo_int %}<p class="todas"><a class="btn ghost" href="/internacional/todas/">Noticias internacionales anteriores →</a></p>{% endif %}
   </div>
 </section>
 {% endif %}

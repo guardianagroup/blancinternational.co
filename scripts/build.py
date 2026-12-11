@@ -522,13 +522,18 @@ def main():
 
     # Portada de la edición Internacional: solo lo que pasa fuera de Colombia.
     # No tiene menú ni secciones: todas las noticias van mezcladas, de la más nueva a la más antigua.
-    featured_i = [a for a in arts_int if a.get("featured") and not a["ed_co"]] or arts_int[:1]
+    # Máximo 2 días (pedido del dueño, 11 dic. 2026: «máximo noticias de 2 días atrás»): en la portada
+    # Internacional solo salen las noticias propias de las últimas 48 horas. Las anteriores quedan en
+    # /internacional/todas/. Debajo van los titulares del mundo, que llegan solos cada pocos minutos.
+    from datetime import timedelta as _td
+    _lim_int = now - _td(hours=48)
+    arts_int_rec = [a for a in arts_int if a["date"] >= _lim_int]
+    featured_i = [a for a in arts_int_rec if a.get("featured") and not a["ed_co"]] or arts_int_rec[:1]
     hero_i = featured_i[0] if featured_i else None
-    segunda_i = next((a for a in arts_int if a is not hero_i), None)
-    PORTADA_INT = 26  # principal + segunda + 6 con foto + 18 titulares; si hay más, van al archivo
-    archivo_int = len(arts_int) > PORTADA_INT
+    segunda_i = next((a for a in arts_int_rec if a is not hero_i), None)
+    archivo_int = len(arts_int) > len(arts_int_rec)
     write("/internacional/", "home.html", ed="int", hero=hero_i, segunda=segunda_i,
-          otras=[a for a in arts_int if a is not hero_i], colombia=[], live=live_int[:24], live_key="int",
+          otras=[a for a in arts_int_rec if a is not hero_i], colombia=[], live=live_int[:40], live_key="int",
           live_by={}, by_section=by_sec_int, home_sections=[], archivo_int=archivo_int, casos=casos, sabias=sabias,
           title="Internacional: noticias del mundo hoy · Blanc International",
           description="Edición internacional de Blanc International: política, economía, ciencia, tecnología y cultura del mundo, "
