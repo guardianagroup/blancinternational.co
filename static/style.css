@@ -1424,9 +1424,13 @@ html[data-theme="dark"] .tp-franja .h{color:#9db8ff}
 .tk-sep.tk-sep-t{background:#2b57c8;color:#fff}
 html[data-theme="dark"] .tk-sep.tk-sep-t{background:#9db8ff;color:#0a0f1e}
 .tkw .tkw-m{color:var(--muted);font-weight:500}
-/* Botón de Investigaciones: solo la palabra, grande */
-.inv-top-t b{font-size:25px}
-@media (max-width:360px){.inv-top-t b{font-size:22px}}
+/* Botón de Investigaciones: más delgado y discreto (dueño, 11 dic. 2026, 18:45: «Investigaciones es demasiado grande»).
+   Sigue arriba del todo, en la primera pantalla, y toda la franja se toca. Antes: 66 px de alto y letra de 25 px. */
+.inv-top{min-height:48px;margin-top:10px;padding:5px 6px 5px 14px;border-radius:8px}
+.inv-top-t b{font-size:18px;letter-spacing:0}
+.inv-top-b{min-height:36px;padding:0 13px;font-size:15px}
+.inv-top + .home-top{margin-top:12px}
+@media (max-width:360px){.inv-top-t b{font-size:17px}.inv-top-b{padding:0 11px;font-size:14.5px}}
 
 /* «Al minuto»: noticias cortas propias (dueño, 11 dic. 2026). Minimalista: rayas finas; el rojo solo en el punto que late. */
 .almin{margin:26px 0 8px}
