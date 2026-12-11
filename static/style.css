@@ -1419,3 +1419,11 @@ html[data-theme="dark"] .fix-actions .btn.done,html[data-theme="dark"] .fix-acti
 html[data-theme="dark"] .tp-franja .h{color:#9db8ff}
 /* La lista de ciudades se desliza: el borde derecho se desvanece para que no parezca un texto cortado */
 .tp-franja .cs{-webkit-mask-image:linear-gradient(90deg,#000 86%,transparent);mask-image:linear-gradient(90deg,#000 86%,transparent)}
+
+/* El tiempo en la franja que gira (dueño, 11 dic. 2026, 11:35) */
+.tk-sep.tk-sep-t{background:#2b57c8;color:#fff}
+html[data-theme="dark"] .tk-sep.tk-sep-t{background:#9db8ff;color:#0a0f1e}
+.tkw .tkw-m{color:var(--muted);font-weight:500}
+/* Botón de Investigaciones: solo la palabra, grande */
+.inv-top-t b{font-size:25px}
+@media (max-width:360px){.inv-top-t b{font-size:22px}}

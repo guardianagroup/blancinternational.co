@@ -409,60 +409,87 @@ document.addEventListener("click", function (e) {
   try { ta.setSelectionRange(ta.value.length, ta.value.length); } catch (err) {}
 });
 
-/* Versión nueva del diario (cambiado el 10 dic. 2026). Antes la portada se recargaba sola al ver una versión
-   nueva; con el diario publicando cada 2 minutos, en la app instalada eso podía repetirse sin parar (la página
-   «temblaba» y no dejaba leer). Ahora nunca se recarga sola: si hay una edición más nueva, sale arriba un aviso
-   pequeño, «Hay noticias nuevas · Actualizar», y solo se recarga si el lector lo toca. El minuto a minuto se
-   actualiza solo, sin recargar. */
+/* Versión nueva del diario.
+   10 dic. 2026: la portada se recargaba sola en bucle en el iPhone («temblaba»): se quitó la recarga sola.
+   11 dic. 2026 (dueño: «todo automáticamente se tiene que actualizar en cuanto haces un cambio»):
+   - Una edición se reconoce por su huella de contenido (meta blanc-ed y version.json → ed). El dólar, las bolsas o el
+     tiempo no cuentan: solo noticias, páginas, diseño y datos propios. Así el vigía (cada 15 minutos) no la mueve.
+   - Con la app abierta se mira cada 90 segundos. Si hay edición nueva y el lector está arriba, sin tocar nada desde
+     hace 20 segundos y sin menús abiertos, la página se pone al día sola. Si está leyendo más abajo, sale el aviso
+     «Hay noticias nuevas · Actualizar».
+   - Al volver a la app tras más de 45 segundos fuera, se pone al día sola si está arriba; tras más de 3 minutos, siempre.
+   - Frenos contra el bucle: como mucho una recarga sola cada 3 minutos, y nunca dos veces hacia la misma edición.
+   - En una noticia nunca se recarga sola (se lee): no se mira nada. */
 (function () {
   var meta = document.querySelector('meta[name="blanc-build"]');
   if (!meta) return;
-  var mine = meta.content, hiddenAt = 0, busy = false, shown = false, lastCheck = 0;
-  /* Al volver a la app tras unos minutos fuera, la portada se pone al día sola (pedido del dueño, 10 dic. 2026:
-     «que se actualice solo, automático»). Con freno: como mucho una recarga sola cada 10 minutos, así una copia
-     vieja del servidor nunca puede volver a crear el bucle que hacía temblar la página. Leyendo, nunca. */
-  var FUERA = 3 * 60 * 1000, FRENO = 10 * 60 * 1000;
-  function puedeSola() {
-    try { return Date.now() - (+sessionStorage.getItem("blanc_auto") || 0) > FRENO; } catch (e) { return false; }
+  var edm = document.querySelector('meta[name="blanc-ed"]');
+  var mine = meta.content, myEd = edm ? edm.content : "";
+  var hiddenAt = 0, busy = false, shown = false, lastCheck = 0, lastTouch = Date.now();
+  var FUERA = 3 * 60 * 1000, FRENO = 3 * 60 * 1000, CADA = 90 * 1000;
+  var seg = location.pathname.split("/").filter(Boolean);
+  if (!(seg.length <= 1 || seg[0] === "tema")) return;       /* noticias: nunca */
+  ["touchstart", "keydown", "mousedown", "wheel", "scroll"].forEach(function (ev) {
+    window.addEventListener(ev, function () { lastTouch = Date.now(); }, { passive: true });
+  });
+  function ss(k, v) { try { if (v === undefined) return sessionStorage.getItem(k); sessionStorage.setItem(k, v); } catch (e) { return null; } }
+  function puedeSola(ed) {
+    if (ed && ss("blanc_destino") === ed) return false;      /* ya se intentó llegar a esa edición: solo el aviso */
+    return Date.now() - (+ss("blanc_auto") || 0) > FRENO;
   }
-  function ponerAlDia(sola) {
-    try { sessionStorage.setItem("blanc_fresh", "nueva"); if (sola) sessionStorage.setItem("blanc_auto", String(Date.now())); } catch (e) {}
+  function tranquilo() {
+    var a = document.activeElement;
+    if (a && /^(INPUT|TEXTAREA|SELECT)$/.test(a.tagName)) return false;
+    if (document.querySelector(".navmore[open],details.share-box[open],.share-menu.open,.newer-keep")) return false;
+    return Date.now() - lastTouch > 20000;
+  }
+  function arriba() { return (window.pageYOffset || document.documentElement.scrollTop || 0) < 400; }
+  function ponerAlDia(sola, ed) {
+    ss("blanc_fresh", "nueva");
+    if (sola) { ss("blanc_auto", String(Date.now())); if (ed) ss("blanc_destino", ed); }
     location.replace(location.pathname + "?r=" + Date.now() + location.hash);
   }
   if (/[?&]r=\d+/.test(location.search)) {
     try { history.replaceState(null, "", location.pathname + location.hash); } catch (e) {}
   }
-  function offer() {
+  function offer(ed) {
     if (shown) return;
     shown = true;
     var b = document.createElement("button");
     b.type = "button"; b.className = "newer";
     b.innerHTML = '<i aria-hidden="true"></i>Hay noticias nuevas · <b>Actualizar</b>';
-    b.onclick = function () { ponerAlDia(false); };
+    b.onclick = function () { ponerAlDia(false, ed); };
     document.body.appendChild(b);
     requestAnimationFrame(function () { b.classList.add("show"); });
   }
-  function check(sola) {
-    if (shown && sola && puedeSola()) { ponerAlDia(true); return; }
-    if (busy || shown || (navigator.onLine === false) || Date.now() - lastCheck < 60000) return;
+  function nueva(v) {
+    if (!v) return false;
+    if (v.ed && myEd) return v.ed !== myEd && String(v.build || "") >= mine;   /* nunca hacia una copia vieja */
+    return false;
+  }
+  /* modo: "visible" (mirada cada 90 s), "vuelta" (volvió a la app tras 45 s), "larga" (volvió tras más de 3 min) */
+  function check(modo) {
+    if (busy || (navigator.onLine === false)) return;
+    if (modo === "visible" && Date.now() - lastCheck < CADA - 2000) return;
     busy = true; lastCheck = Date.now();
     fetch("/version.json?t=" + Date.now(), { cache: "no-store" })
       .then(function (r) { return r.ok ? r.json() : null; })
       .then(function (v) {
         busy = false;
-        if (!v || !v.build || v.build <= mine) return;     /* solo si es más nueva, nunca por una copia vieja */
-        var p = location.pathname.split("/").filter(Boolean);
-        if (!(p.length <= 1 || p[0] === "tema")) return;
-        if (sola && puedeSola()) ponerAlDia(true); else offer();
+        if (!nueva(v)) return;
+        var sola = puedeSola(v.ed) && ((modo === "larga") || (arriba() && (modo === "vuelta" || tranquilo())));
+        if (sola) ponerAlDia(true, v.ed); else offer(v.ed);
       })
       .catch(function () { busy = false; });
   }
+  setInterval(function () { if (!document.hidden) check("visible"); }, CADA);
+  setTimeout(function () { if (!document.hidden) check("visible"); }, 15000);
   document.addEventListener("visibilitychange", function () {
     if (document.hidden) { hiddenAt = Date.now(); return; }
     var fuera = hiddenAt ? Date.now() - hiddenAt : 0;
-    if (fuera > 45000) check(fuera > FUERA);
+    if (fuera > FUERA) check("larga"); else if (fuera > 45000) check("vuelta");
   });
-  window.addEventListener("pageshow", function (e) { if (e.persisted) check(); });
+  window.addEventListener("pageshow", function (e) { if (e.persisted) check("vuelta"); });
 })();
 
 /* Menús desplegables («Secciones» en el móvil y «Compartir»): se cierran al tocar fuera o con Escape */

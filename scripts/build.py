@@ -537,10 +537,22 @@ def main():
             breaking = {"title": _a.get("ultima_hora_texto") or _a["title"], "url": _a["url"], "until": _a["uh_until"],
                         "co": bool(_a.get("ed_co")), "int": bool(_a.get("ed_int"))}
         break
+    # Huella de la edición: cambia solo si cambia el contenido (noticias, páginas, plantillas, estilos, datos propios),
+    # no con el dólar, las bolsas o el tiempo. La app la compara para ponerse al día sola (dueño, 11 dic. 2026, 11:27).
+    import hashlib as _hl2
+    _h = _hl2.sha1()
+    _vol = {"live.json", "markets.json", "clima_live.json", "oficial.json", "feeds.json"}
+    for _base in ("content", "templates", "data", "root", "static"):
+        for _dp, _dn, _fn in sorted(os.walk(os.path.join(ROOT, _base))):
+            _dn.sort()
+            for _f in sorted(_fn):
+                if _f in _vol or _f.endswith((".mp4", ".jpg", ".jpeg", ".png", ".webp", ".woff2")): continue
+                _p = os.path.join(_dp, _f); _h.update(os.path.relpath(_p, ROOT).encode()); _h.update(open(_p, "rb").read())
+    ed_id = _h.hexdigest()[:12]
     common = dict(cfg=cfg, sections=cfg["sections"], base=BASE, now=now, today=fecha_larga(now),
                   today_dow=fecha_movil(now)[0], today_short=fecha_movil(now)[1],
                   markets=markets, clima=clima, public_cfg=public_cfg, live_updated=live.get("updated"),
-                  build_id=now.strftime("%Y%m%d%H%M"), inline_css=css, fonts_css=fonts_css,
+                  build_id=now.strftime("%Y%m%d%H%M"), ed_id=ed_id, inline_css=css, fonts_css=fonts_css,
                   fonts_preload=fonts_preload, fonts_url=cfg.get("fonts_url", ""),
                   robots="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
                   arreglos=arreglos, arreglos_top=arreglos_top[:3], fix_recent=fix_recent[:6],
@@ -774,7 +786,7 @@ def main():
     open(os.path.join(OUT, "feed.xml"), "w", encoding="utf-8").write("\n".join(rss))
 
     # Versión de la edición: el modo aplicación la consulta para recargarse solo cuando hay algo nuevo
-    json.dump({"build": now.strftime("%Y%m%d%H%M")}, open(os.path.join(OUT, "version.json"), "w"))
+    json.dump({"build": now.strftime("%Y%m%d%H%M"), "ed": ed_id}, open(os.path.join(OUT, "version.json"), "w"))
     open(os.path.join(OUT, "robots.txt"), "w").write(
         f"User-agent: *\nAllow: /\n\nSitemap: {BASE}/sitemap.xml\nSitemap: {BASE}/news-sitemap.xml\n")
     open(os.path.join(OUT, "CNAME"), "w").write(BASE.replace("https://", "") + "\n")

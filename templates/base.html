@@ -33,6 +33,7 @@
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
 <meta name="application-name" content="Blanc">
 <meta name="blanc-build" content="{{ build_id }}">
+<meta name="blanc-ed" content="{{ ed_id }}">
 <link rel="manifest" href="/static/manifest.webmanifest">
 <link rel="alternate" type="application/rss+xml" title="Blanc International" href="{{ base }}/feed.xml">
 {% if fonts_css %}{% for f in fonts_preload %}<link rel="preload" href="{{ f }}" as="font" type="font/woff2" crossorigin>
@@ -114,12 +115,14 @@
       {% if markets.trm %}{{ tkitem('Dólar (TRM)', '$' ~ markets.trm.value|miles(2), ms.trm, dup) }}{% endif %}
       {% if markets.trm and markets.ecb and markets.ecb.rates.USD %}{{ tkitem('Euro', '$' ~ (markets.trm.value * markets.ecb.rates.USD)|miles(0), ms.euro, dup) }}{% endif %}
       {% for i in indicadores %}{{ tkitem(i.k, i.v, i, dup) }}{% endfor %}
+      {% if edi != 'int' and clima and clima.portada %}<span class="tk-sep tk-sep-t">El tiempo hoy</span>{% for c in clima.portada %}<a class="tk tkw" href="/el-tiempo/#{{ c.slug }}" title="Hoy en {{ c.nombre }}: máxima {{ c.hoy.max }}°, mínima {{ c.hoy.min }}°. Toca para ver los próximos días."{% if dup %} tabindex="-1"{% endif %}><b>{{ c.nombre }}</b> <span aria-hidden="true">{{ c.hoy.ico }}</span> {{ c.hoy.max }}°<span class="tkw-m">/{{ c.hoy.min }}°</span></a>{% endfor %}{% endif %}
       {% if markets.ecb and markets.ecb.rates.USD %}{{ tkitem('Euro/dólar', markets.ecb.rates.USD|miles(4), ms.eurusd, dup) }}{% endif %}
       {% if bolsas %}<span class="tk-sep">Bolsas del mundo</span>{% for b in bolsas %}{{ tkbolsa(b, dup) }}{% endfor %}{% endif %}
       <span class="tk-note">Toca un dato para comprobarlo{% if bolsas %} · bolsas con 15 minutos de retraso{% endif %}{% if edi != 'int' %} · <a href="/economia/"{% if dup %} tabindex="-1"{% endif %}>Economía →</a>{% endif %}</span>
       {%- endmacro -%}
-      <div class="tk-track" style="--tk-dur:{{ 38 + (bolsas|length) * 5 }}s">{{ tktrack(false, mercados_src or {}, ed) }}</div>
-      <div class="tk-track dup" aria-hidden="true" style="--tk-dur:{{ 38 + (bolsas|length) * 5 }}s">{{ tktrack(true, mercados_src or {}, ed) }}</div>
+      {% set tk_extra = 25 if (ed != 'int' and clima and clima.portada) else 0 %}
+      <div class="tk-track" style="--tk-dur:{{ 38 + (bolsas|length) * 5 + tk_extra }}s">{{ tktrack(false, mercados_src or {}, ed) }}</div>
+      <div class="tk-track dup" aria-hidden="true" style="--tk-dur:{{ 38 + (bolsas|length) * 5 + tk_extra }}s">{{ tktrack(true, mercados_src or {}, ed) }}</div>
     </div>
   </div>
 </header>
