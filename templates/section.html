@@ -1,5 +1,5 @@
 {% extends "base.html" %}
-{% from "_macros.html" import card, live_list, headline, share %}
+{% from "_macros.html" import card, headline, share %}
 {% block head %}
 <script type="application/ld+json">{{ {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Portada","item":base ~ "/"},{"@type":"ListItem","position":2,"name":section.name,"item":base ~ (section.url or ("/" ~ section.slug ~ "/"))}]}|tojson_safe|safe }}</script>
 {% endblock %}
@@ -13,19 +13,10 @@
     <ul>{% for a in fijas %}<li><a href="{{ a.url }}"><span class="saber-cat">{{ a.saber_info.name }}</span><b>{{ a.saber_t or a.title }}</b></a></li>{% endfor %}</ul>
     <a class="saber-pin-all" href="/investigaciones/#guias">Todo lo que hay que saber →</a>
   </section>{% endif %}
-  <div class="cols">
-    <div>
+  <div class="sec-main">
       {% if articles %}<div class="grid {{ 'solo' if articles|length == 1 else 'g2' }} top3" style="margin-bottom:30px">{% for a in articles[:4] %}{{ card(a, big=loop.first) }}{% endfor %}</div>
-      {% if articles[4:] %}<ul class="headlines cols2" style="margin-bottom:30px">{% for a in articles[4:] %}{{ headline(a) }}{% endfor %}</ul>{% endif %}{% endif %}
-      {% if not section.label %}<div class="sec-head" style="margin-top:0"><h2 class="h-sec" style="font-size:22px">{{ section.feed_title or ('Lo último en ' ~ section.name) }}</h2></div>
-      {{ live_list(live, section.live_key or section.slug, 40) }}{% endif %}
-    </div>
-    <aside class="minuto">
-      <h2>Minuto a minuto <span class="live-dot"></span></h2>
-      <div class="signal">{{ 'Todas las secciones' if section.label else ('El mundo, al minuto' if ed == 'int' else 'Colombia, al minuto') }}</div>
-      <ul class="live-list" data-live="{{ 'all' if section.label else ('int' if ed == 'int' else 'co') }}" data-n="12"><li class="empty-live">Cargando…</li></ul>
-      <a class="live-more" href="/ultima-hora/">Cronología completa →</a>
-    </aside>
+      {% if articles[4:] %}<ul class="headlines cols2" style="margin-bottom:30px">{% for a in articles[4:] %}{{ headline(a) }}{% endfor %}</ul>{% endif %}
+      {% else %}<p class="sec-vacia">Todavía no hay noticias nuestras en esta sección. <a href="/">Ir a la portada →</a></p>{% endif %}
   </div>
 </div>
 {% endblock %}

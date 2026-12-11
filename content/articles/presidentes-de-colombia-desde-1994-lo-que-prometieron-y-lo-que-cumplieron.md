@@ -15,7 +15,7 @@ seccion: true
 seccion_t: "Presidentes"
 seccion_d: "Los siete desde 1994, uno por uno y con la misma vara. Toca un nombre para leer su ficha."
 date: '2026-12-11T07:57:00-05:00'
-updated: '2026-12-11T11:45:00-05:00'
+updated: '2026-12-11T10:35:00-05:00'
 dek: 'Todos juntos en una sola página y con la misma ficha: las cifras al llegar y al irse, cuatro promesas con punto verde, amarillo o rojo, y sus casos ante la justicia. Toca un nombre y lee el que quieras. Ya están Samper, Pastrana, Uribe, Santos, Duque y Petro.'
 description: 'Los presidentes de Colombia desde 1994, uno por uno y con la misma ficha: cifras al llegar y al irse, qué prometieron, qué cumplieron y sus casos ante la justicia. Ya están Samper (1994-1998), Pastrana (1998-2002), Uribe, Santos, Duque (2018-2022) y Petro (2022-2026). Con fuentes.'
 cover:

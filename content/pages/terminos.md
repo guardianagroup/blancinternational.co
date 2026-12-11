@@ -21,7 +21,7 @@ Los textos, los datos ordenados, los gráficos y el diseño son de GUARDIANA GRO
 
 ## 3. Lo que es de otros
 
-- El «Minuto a minuto» y «Lo último de las entidades públicas» muestran solo el titular, el medio o la entidad, la fecha y un enlace. Ese contenido es de sus autores y no respondemos por él.
+- «Lo último de las entidades públicas» muestra solo el titular, la entidad, la fecha y un enlace a su página oficial. Ese contenido es de sus autores y no respondemos por él.
 - Las fotos llevan en el pie su autor y su licencia.
 
 ## 4. Noticias, opinión y movimiento ciudadano

@@ -560,7 +560,10 @@ def fetch_oficial(cfg):
 
 if __name__ == "__main__":
     cfg = json.load(open(os.path.join(ROOT, "config.json"), encoding="utf-8"))
-    fetch_feeds(cfg)
+    # Sin noticias de otros medios (dueño, 11 dic. 2026): ya no se leen titulares de agencias ni de diarios.
+    # Se deja un live.json vacío para que nada viejo vuelva a salir.
+    json.dump({"updated": datetime.now(timezone.utc).isoformat(), "items": []},
+              open(os.path.join(DATA, "live.json"), "w", encoding="utf-8"))
     try:  # los avisos oficiales nunca deben frenar la publicación del diario
         fetch_oficial(cfg)
     except Exception as e:

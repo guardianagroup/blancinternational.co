@@ -1,5 +1,5 @@
 {% extends "base.html" %}
-{% from "_macros.html" import card, live_list, sabia, cover, headline %}
+{% from "_macros.html" import card, sabia, cover, headline %}
 {# Portada de cada edición. ed == 'co': solo Colombia. ed == 'int': solo lo que pasa fuera de Colombia. #}
 {% block head %}
 {% if ed != 'int' %}<script type="application/ld+json">{{ {"@context":"https://schema.org","@type":"WebSite","@id":base ~ "/#website","name":cfg.site_name,"alternateName":["Blanc","Blanc International Colombia","blancinternational.co"],"url":base ~ "/","inLanguage":"es-CO","publisher":{"@id":base ~ "/#org"}}|tojson_safe|safe }}</script>
@@ -33,14 +33,6 @@
       <div class="grid solo">{{ card(segunda) }}</div>
     </section>
     {% endif %}
-    <aside class="minuto">
-      <h2>Minuto a minuto <span class="live-dot"></span></h2>
-      <div class="signal"><span data-live-status>Señal activa · se actualiza sola</span></div>
-      {# Lo nuevo entra arriba y lo anterior queda debajo, en fila (pedido del dueño, 10 dic. 2026): 40 titulares que se recorren dentro del recuadro #}
-      {{ live_list(live, live_key, 40) }}
-      <p class="live-hint">Lo nuevo entra arriba. Desliza dentro del recuadro para ver lo anterior, en orden.</p>
-      <a class="live-more" href="/ultima-hora/">Ver cronología completa →</a>
-    </aside>
   </div>
 </div>
 
@@ -130,13 +122,9 @@
 </div>
 {% endif %}
 
-{# La memoria del saqueo se entra desde la franja del contador; la última hora ya está arriba, en el minuto a minuto #}
+{# La memoria del saqueo se entra desde la franja del contador. Sin titulares de otros medios (dueño, 11 dic. 2026). #}
 
 <div class="wrap">
-  {% if ed == 'int' %}
-  <div class="sec-head"><h2 class="h-sec">Titulares del mundo, al minuto</h2><a class="more" href="/ultima-hora/">Ver todos →</a></div>
-  <div class="live-two">{{ live_list(live, 'int', 14, 6) }}</div>
-  {% endif %}
   {# Secciones: como mucho dos noticias propias por sección, para que la portada no sea interminable (dueño y las tres IA, 10 dic. 2026) #}
   {% for s in home_sections %}
   {% set own = by_section(s.slug)|rejectattr('slug', 'in', ns.shown)|list %}

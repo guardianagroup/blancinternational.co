@@ -296,6 +296,11 @@ SEO_TITLES = {
 }
 
 
+# Descripción del diario para Google y el RSS. Va aquí porque config.json no se toca y la suya aún dice «minuto a minuto».
+DESC_SITIO = ("Diario hecho en Colombia: investigaciones, las cuentas de la plata pública, memoria de la corrupción "
+              "y cómo se arregla. Noticias propias, con datos verificados y en lenguaje sencillo.")
+
+
 def main():
     now = datetime.now(BOG)
     if os.path.exists(OUT):
@@ -341,7 +346,10 @@ def main():
     for a in articles:
         a["temas_info"] = [{"slug": t, "name": TEMAS[t]["name"]} for t in (a.get("temas") or []) if t in by_tema]
     pages = load_pages()
-    live = load_json("live.json", {"items": [], "updated": None})
+    # Sin noticias de otros medios (dueño, 11 dic. 2026, 10:21: «Lo de las noticias esas minuto a minuto, quítalo.
+    # No quiero que tengamos noticias de otros diarios»). El diario solo publica noticias propias: aunque exista
+    # un data/live.json viejo, no se usa.
+    live = {"items": [], "updated": None}
     markets = load_json("markets.json", {})
     comments = load_json("comments.json", {"by_slug": {}}).get("by_slug", {})
     casos = load_json("casos.json", {"casos": []})
@@ -423,8 +431,7 @@ def main():
     live_by_co, live_by_int = {}, {}
     for it in items:
         (live_by_co if live_es_co(it) else live_by_int).setdefault(it["section"], []).append(it)
-    co_feed_secs = {f.get("section") for f in load_json("feeds.json", {}).get("feeds", [])
-                    if f.get("country") == "co" or f.get("section") == "colombia"}
+    co_feed_secs = set()   # ya no hay titulares de otros medios: una sección sale en el menú solo si tiene noticias propias
 
     def has_co(slug):
         """¿La sección tiene contenido de Colombia (noticias propias o titulares de medios colombianos)?"""
@@ -522,16 +529,18 @@ def main():
           live_by=live_by_co, by_section=by_sec_co, home_sections=[x for x in nav_co if x["slug"] != "colombia"],
           casos=casos, sabias=sabias,
           title=f"{cfg['site_name']} · Noticias de Colombia y del mundo",
-          description=cfg["description"])
+          description=DESC_SITIO)
 
     # Portada de la edición Internacional: solo lo que pasa fuera de Colombia.
     # No tiene menú ni secciones: todas las noticias van mezcladas, de la más nueva a la más antigua.
     # Máximo 2 días (pedido del dueño, 11 dic. 2026: «máximo noticias de 2 días atrás»): en la portada
     # Internacional solo salen las noticias propias de las últimas 48 horas. Las anteriores quedan en
-    # /internacional/todas/. Debajo van los titulares del mundo, que llegan solos cada pocos minutos.
+    # /internacional/todas/. Ya no hay titulares de otros medios debajo (dueño, 11 dic. 2026).
     from datetime import timedelta as _td
     _lim_int = now - _td(hours=48)
     arts_int_rec = [a for a in arts_int if a["date"] >= _lim_int]
+    if not arts_int_rec:   # sin titulares de otros medios, la edición no puede quedar vacía: si en 48 horas no hay nada, salen las 3 más nuevas
+        arts_int_rec = arts_int[:3]
     featured_i = [a for a in arts_int_rec if a.get("featured") and not a["ed_co"]] or arts_int_rec[:1]
     hero_i = featured_i[0] if featured_i else None
     segunda_i = next((a for a in arts_int_rec if a is not hero_i), None)
@@ -547,7 +556,7 @@ def main():
         write("/internacional/todas/", "section.html", ed="int",
               section={"slug": "internacional/todas", "url": "/internacional/todas/", "name": "Todas las noticias internacionales",
                        "desc": "Todo lo publicado en la edición Internacional, de lo más nuevo a lo más antiguo.",
-                       "kicker": "Edición Internacional", "live_key": "int", "feed_title": "Titulares del mundo, al minuto",
+                       "kicker": "Edición Internacional",
                        "volver": "/internacional/"},
               articles=arts_int, live=live_int[:40],
               title="Todas las noticias internacionales · Blanc International",
@@ -634,8 +643,7 @@ def main():
     write("/ayudas-y-convocatorias/", "oficial.html", ayudas=ayudas, oficial=oficial, oficial_regiones=oficial_regiones,
           oficial_upd=oficial_upd, title="Ayudas, convocatorias y leyes nuevas en Colombia · Blanc International",
           description="Ayudas del Estado que existen hoy (Renta Ciudadana, Colombia Mayor, subsidios del terremoto, vivienda) y los avisos más nuevos de las entidades públicas: convocatorias, becas, empleo público, leyes y decretos, por región.")
-    write("/ultima-hora/", "live.html", live=items, title="Minuto a minuto · Última hora · Blanc International",
-          description="Cronología de titulares de Colombia y el mundo, actualizada automáticamente cada pocos minutos.")
+    redirige("/ultima-hora/", "/")  # El minuto a minuto se quitó a pedido del dueño (11 dic. 2026): sin noticias de otros medios
 
     for a in articles:
         misma = arts_co if a["ed"] == "co" else arts_int
@@ -659,7 +667,7 @@ def main():
 
     # Datos para el navegador
     os.makedirs(os.path.join(OUT, "data"), exist_ok=True)
-    json.dump(live, open(os.path.join(OUT, "data", "live.json"), "w", encoding="utf-8"), ensure_ascii=False)
+    json.dump({"items": [], "updated": now.isoformat()}, open(os.path.join(OUT, "data", "live.json"), "w", encoding="utf-8"), ensure_ascii=False)  # vacío: las páginas viejas guardadas en un teléfono no dan error
     json.dump(markets, open(os.path.join(OUT, "data", "markets.json"), "w", encoding="utf-8"), ensure_ascii=False)
     json.dump(oficial, open(os.path.join(OUT, "data", "oficial.json"), "w", encoding="utf-8"), ensure_ascii=False)
     idx = [{"t": a["title"], "d": a.get("dek", ""), "u": a["url"], "s": SECTIONS.get(a["section"], {}).get("name", ""), "f": fecha_corta(a["date"])} for a in articles]
@@ -672,7 +680,7 @@ def main():
     make_og({"title": cfg["tagline"]}, fonts_dir, os.path.join(OUT, "og", f"blanc-v{OG_V}.png"), generic=True)
 
     # Sitemaps
-    urls = [("/", now), ("/colombia/", now), ("/ultima-hora/", now), ("/la-gran-colombia/", now), ("/la-gran-colombia/proyecto/", now), ("/ayudas-y-convocatorias/", now)] + [(f"/{slug}/", now) for slug in secciones_co]
+    urls = [("/", now), ("/colombia/", now), ("/la-gran-colombia/", now), ("/la-gran-colombia/proyecto/", now), ("/ayudas-y-convocatorias/", now)] + [(f"/{slug}/", now) for slug in secciones_co]
     urls += [(u, now) for u in extra_urls]
     urls += [(f"/tema/{t}/", max(a["updated"] for a in arts)) for t, arts in by_tema.items()]
     urls += [(a["url"], a["updated"]) for a in articles] + [(p["url"], None) for p in pages]
@@ -695,7 +703,7 @@ def main():
     open(os.path.join(OUT, "news-sitemap.xml"), "w", encoding="utf-8").write("\n".join(news))
 
     rss = ['<?xml version="1.0" encoding="UTF-8"?>', '<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel>',
-           f"<title>{xesc(cfg['site_name'])}</title><link>{BASE}/</link><description>{xesc(cfg['description'])}</description><language>es-co</language>",
+           f"<title>{xesc(cfg['site_name'])}</title><link>{BASE}/</link><description>{xesc(DESC_SITIO)}</description><language>es-co</language>",
            f'<atom:link href="{BASE}/feed.xml" rel="self" type="application/rss+xml"/>']
     for a in articles[:50]:
         rss.append(f"<item><title>{xesc(a['title'])}</title><link>{xesc(a['abs_url'])}</link><guid>{xesc(a['abs_url'])}</guid>"
@@ -721,7 +729,7 @@ def main():
             rep = " · AVISO, FOTOS REPETIDAS: " + "; ".join(f"{c} ({', '.join(ss)})" for c, ss in _dup.items())
     except Exception as e:
         rep = f" · AVISO: no se pudo revisar si hay fotos repetidas ({e})"
-    print(f"Listo: {len(articles)} artículos, {len(pages)} páginas, {len(items)} titulares en vivo.{rep}")
+    print(f"Listo: {len(articles)} artículos, {len(pages)} páginas.{rep}")
 
 
 if __name__ == "__main__":

@@ -1335,3 +1335,9 @@ h1.h1-sec+.dek{margin-bottom:6px}
 [hidden]{display:none !important}
 .body .ficha-lista{list-style:none;margin:18px 0 8px;padding:0}
 .body .ficha-lista li{margin:0;padding:0}
+
+/* Sin minuto a minuto (dueño, 11 dic. 2026): la noticia principal y las secciones ocupan todo el ancho */
+.home-top{grid-template-columns:minmax(0,1fr)}
+.sec-main{margin-top:26px}
+.sec-vacia{font-family:var(--serif);font-size:19px;line-height:1.5;color:var(--muted);margin:10px 0 40px}
+.sec-vacia a{color:var(--ink);font-weight:700}

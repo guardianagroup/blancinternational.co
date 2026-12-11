@@ -31,9 +31,9 @@ Cualquier persona o entidad mencionada puede enviarnos su versión a [redaccion@
 
 Si cometemos un error, lo corregimos en el mismo artículo, indicando qué cambió y cuándo. No borramos errores en silencio.
 
-## 7. Titulares de otros medios
+## 7. Solo noticias nuestras
 
-Nuestro «Minuto a minuto» muestra solo el titular, el medio y la hora de noticias publicadas por otros, siempre con enlace a la fuente original. No copiamos su contenido.
+No publicamos noticias ni titulares de otros medios. Cada noticia la escribimos nosotros, con palabras propias, y enlazamos las fuentes donde se comprueba cada dato.
 
 ## 8. Inteligencia artificial
 

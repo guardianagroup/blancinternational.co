@@ -21,16 +21,6 @@
 <li class="hl"><span class="kicker plain">{{ a.kicker or 'Blanc' }}</span><a href="{{ a.url }}">{{ a.title }}</a><span class="s">{{ a.date|fecha_corta }} · {{ a.read_min }} min</span></li>
 {%- endmacro %}
 
-{# «skip» salta los primeros titulares: sirve para una segunda lista que continúa a otra de la misma página #}
-{% macro live_list(items, key='all', n=10, skip=0) -%}
-<ul class="live-list" data-live="{{ key }}" data-n="{{ n }}"{% if skip %} data-skip="{{ skip }}"{% endif %}>
-  {% for it in items[skip:skip + n] %}
-  <li data-id="{{ it.id }}"><span class="h">{{ it.hora }}</span><span class="s">{{ it.source }}</span><a class="t" href="{{ it.link }}" target="_blank" rel="noopener nofollow">{{ it.title }}</a></li>
-  {% else %}
-  <li class="empty-live">Cargando los últimos titulares…</li>
-  {% endfor %}
-</ul>
-{%- endmacro %}
 
 {# Compartir: un solo botón. En el teléfono abre la hoja de compartir del propio teléfono (WhatsApp, Telegram, correo…);
    en el computador, o si el teléfono no puede, abre este menú. Sin JavaScript también funciona (es un <details>). #}

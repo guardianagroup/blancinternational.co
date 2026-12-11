@@ -16,7 +16,7 @@ No somos de derechas ni de izquierdas. Somos de **las cosas bien hechas**, de la
 - **Datos antes que opiniones.** Cada cifra lleva su fuente, enlazada, para que la compruebes tú mismo.
 - **Memoria.** Los escándalos no se olvidan a la semana: los seguimos hasta el final, sean del gobierno que sean.
 - **Colombia primero, el mundo siempre.** Cubrimos la actualidad de todos los países, con una mirada especial a Colombia.
-- **Minuto a minuto.** Leemos automáticamente las agencias y los grandes medios para que sepas lo que pasa en cuanto pasa, con enlace a la fuente original.
+- **Solo noticias nuestras.** No copiamos ni mostramos titulares de otros medios. Cada noticia la escribimos y la comprobamos nosotros.
 - **La voz del lector.** Todas nuestras publicaciones tienen comentarios abiertos, sin registro.
 
 ## Quién paga este diario {#quien-paga}
