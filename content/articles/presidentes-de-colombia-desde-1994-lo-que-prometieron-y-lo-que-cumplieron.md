@@ -15,7 +15,7 @@ seccion: true
 seccion_t: "Presidentes"
 seccion_d: "Los siete desde 1994, uno por uno y con la misma vara. Toca un nombre para leer su ficha."
 date: '2026-12-11T07:57:00-05:00'
-updated: '2026-12-11T10:35:00-05:00'
+updated: '2026-12-11T14:15:00-05:00'
 dek: 'Todos juntos en una sola página y con la misma ficha: las cifras al llegar y al irse, cuatro promesas con punto verde, amarillo o rojo, y sus casos ante la justicia. Toca un nombre y lee el que quieras. Ya están Samper, Pastrana, Uribe, Santos, Duque y Petro.'
 description: 'Los presidentes de Colombia desde 1994, uno por uno y con la misma ficha: cifras al llegar y al irse, qué prometieron, qué cumplieron y sus casos ante la justicia. Ya están Samper (1994-1998), Pastrana (1998-2002), Uribe, Santos, Duque (2018-2022) y Petro (2022-2026). Con fuentes.'
 cover:
@@ -158,6 +158,10 @@ sources:
   url: https://www.lasillavacia.com/en-vivo/victimas-notifican-de-recurso-de-casacion-por-absolucion-a-uribe/
 - name: 'Minuto60 — La Fiscalía archiva otra investigación contra Uribe (noviembre de 2026)'
   url: https://www.minuto60.com/judicial/alvaro-uribe-fiscalia-archivo-investigacion-soborno-testigos/18957
+- name: 'El Heraldo — Uribe vuelve a indagatoria por El Aro y La Granja (11 dic. 2026)'
+  url: https://www.elheraldo.co/colombia/2026/12/11/expresidente-alvaro-uribe-cumple-este-viernes-con-la-indagatoria-ante-la-fiscalia-por-las-masacres-de-el-aro-y-la-granja/
+- name: 'Vanguardia — Uribe llegó a la Fiscalía a indagatoria (11 dic. 2026)'
+  url: https://www.vanguardia.com/politica/2026/12/11/alvaro-uribe-velez-llego-a-la-fiscalia-a-indagatoria-por-las-masacres-de-el-aro-y-la-granja/
 - name: 'El País (Cali) — La Corte Suprema deja en firme la condena de Diego Cadena'
   url: https://www.elpais.com.co/judicial/corte-suprema-deja-en-firme-condena-contra-diego-cadena-por-soborno-en-la-actuacion-penal-2927.html
 - name: 'El Espectador — La Corte Suprema confirma las condenas por la «Yidispolítica»'
@@ -601,17 +605,18 @@ El caso de los testigos, paso a paso:
 Otros casos que lo rodean:
 
 - **Otra investigación, archivada.** El 12 de noviembre de 2026 la Fiscalía archivó una investigación contra él por presuntos pagos a dos exparamilitares. Dijo que no pudo comprobar los hechos. Puede reabrirse.
+- **Las masacres de La Granja y El Aro.** La Fiscalía lo investiga por las masacres de La Granja (1996) y El Aro (1997), en Ituango, cuando era gobernador de Antioquia, y por el asesinato del defensor de derechos humanos Jesús María Valle (1998). Lo llamó a indagatoria: la primera sesión fue el 4 de septiembre de 2026 y la segunda, el 11 de diciembre. Es una investigación: no hay acusación ni condena. Uribe niega cualquier vínculo.
 - **Su exabogado sí tiene una condena en firme.** Diego Cadena fue condenado por soborno en actuación penal. En 2026 la Corte Suprema no aceptó revisar su caso.
 - **Los «falsos positivos».** La JEP investiga al menos 6.402 casos de 2002 a 2008. La cifra es provisional. Uribe no tiene condena por esos hechos.
 - **Funcionarios de su gobierno, condenados.** Además de los dos ministros, la Corte Suprema condenó a la directora del DAS, María del Pilar Hurtado, a 14 años, y al secretario de la Presidencia, Bernardo Moreno. Fue por espiar de forma ilegal a opositores, defensores de derechos humanos y periodistas. También fue condenado el ministro de Agricultura, Andrés Felipe Arias, por el programa Agro Ingreso Seguro. **Ninguna de esas condenas es contra Uribe.**
 - **La «parapolítica».** A mediados de 2008 había 34 congresistas detenidos o con orden de captura, investigados por presuntos nexos con paramilitares.
 
-> [!respuesta] **Lo que dice Uribe.** Dijo que la condena de 2025 fue una persecución política. Su abogado, Jaime Granados, habla de un «complot» en su contra. Sobre los «falsos positivos», Uribe cuestionó la cifra de la JEP.
+> [!respuesta] **Lo que dice Uribe.** Dijo que la condena de 2025 fue una persecución política. Su abogado, Jaime Granados, habla de un «complot» en su contra. Sobre los «falsos positivos», Uribe cuestionó la cifra de la JEP. Sobre El Aro y La Granja, dice que 21 testigos han declarado a su favor.
 
 ### Lo que no pudimos comprobar todavía
 
 - **Si la Corte Suprema ya decidió** estudiar la casación.
-- **El estado real de la investigación** por las masacres de El Aro y La Granja.
+- **Cuándo decidirá la Fiscalía** si lo acusa o archiva el caso de El Aro y La Granja.
 - **En qué quedaron los recursos** de Hurtado, Moreno y Arias contra sus condenas.
 - **La deuda del país y el salario mínimo** de 2002 y de 2010.
 - **El desempleo mes por mes,** con las cifras del DANE.

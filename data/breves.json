@@ -2,6 +2,115 @@
   "_nota": "«Al minuto»: noticias cortas propias de la redacción Blanc (pedido del dueño, 11 dic. 2026: «noticias minuto a minuto, propias nuestras»). Reglas en CLAUDE.md, sección «Al minuto». Cada breve: id (único, sin espacios), hora (de publicación, hora de Bogotá), ed (co o int), titular, texto (de 2 a 4 frases propias, máximo unas 80 palabras), fuentes (mínimo dos medios serios o una fuente oficial) y nota (opcional: [título, enlace] a una noticia del diario). La más nueva va primero, pero el orden lo pone build.py.",
   "items": [
     {
+      "id": "uribe-indagatoria-el-aro-la-granja",
+      "hora": "2026-12-11T14:16:00-05:00",
+      "ed": "co",
+      "titular": "Uribe vuelve a la Fiscalía por las masacres de El Aro y La Granja, de hace casi 30 años",
+      "texto": "El expresidente Álvaro Uribe volvió este viernes a la Fiscalía para seguir su indagatoria: la diligencia en la que un investigado da su versión. Lo investigan por las masacres de La Granja (1996) y El Aro (1997), en Ituango, cuando era gobernador de Antioquia, y por el asesinato del defensor de derechos humanos Jesús María Valle (1998). La primera sesión fue el 4 de septiembre. Uribe niega cualquier vínculo y no tiene condena por estos hechos.",
+      "fuentes": [
+        [
+          "El Heraldo",
+          "https://www.elheraldo.co/colombia/2026/12/11/expresidente-alvaro-uribe-cumple-este-viernes-con-la-indagatoria-ante-la-fiscalia-por-las-masacres-de-el-aro-y-la-granja/"
+        ],
+        [
+          "Vanguardia",
+          "https://www.vanguardia.com/politica/2026/12/11/alvaro-uribe-velez-llego-a-la-fiscalia-a-indagatoria-por-las-masacres-de-el-aro-y-la-granja/"
+        ],
+        [
+          "El País (Cali)",
+          "https://www.elpais.com.co/judicial/alvaro-uribe-asiste-a-nueva-indagatoria-por-crimenes-paramilitares-en-antioquia-y-el-caso-de-jesus-maria-valle-1154.html"
+        ]
+      ],
+      "nota": [
+        "Los presidentes desde 1994: la ficha de Álvaro Uribe",
+        "/politica/presidentes-de-colombia-desde-1994-lo-que-prometieron-y-lo-que-cumplieron/#uribe"
+      ]
+    },
+    {
+      "id": "gonzalez-cesar-patrullero-asesinado",
+      "hora": "2026-12-11T14:16:00-05:00",
+      "ed": "co",
+      "titular": "Asesinan a un patrullero de la Policía en González, Cesar; las primeras versiones hablan de un francotirador",
+      "texto": "Un patrullero de 37 años, con más de 13 en la Policía, fue asesinado la mañana de este viernes mientras prestaba servicio en la estación de González, en el sur del Cesar. Según las primeras versiones, le disparó un francotirador, y después hubo hostigamientos. Todavía no se sabe quién lo hizo; el presidente De la Espriella condenó el crimen. Tres días antes, drones con explosivos hirieron a cuatro soldados en Pelaya, en la misma zona del Cesar.",
+      "fuentes": [
+        [
+          "El Espectador",
+          "https://www.elespectador.com/judicial/abelardo-de-la-espriella-confirma-la-muerte-de-patrullero-de-la-policia-en-gonzalez-cesar/"
+        ],
+        [
+          "El Tiempo",
+          "https://www.eltiempo.com/colombia/otras-ciudades/francotirador-asesina-a-patrullero-de-la-policia-en-gonzalez-cesar-autoridades-refuerzan-la-seguridad-ante-los-ataques-contra-la-fuerza-publica-3608611"
+        ],
+        [
+          "El Heraldo",
+          "https://www.elheraldo.co/colombia/2026/12/11/de-la-espriella-condena-el-asesinato-de-un-patrullero-en-gonzalez-cesar-voy-a-buscar-a-los-responsables/"
+        ]
+      ]
+    },
+    {
+      "id": "contraloria-375-cargos-regalias",
+      "hora": "2026-12-11T14:16:00-05:00",
+      "ed": "co",
+      "titular": "El Congreso aprueba mantener hasta 2028 los 375 cargos temporales de la Contraloría que vigilan las regalías",
+      "texto": "El Senado aprobó el jueves, con 57 votos contra 14, mantener dos años más los 375 cargos temporales de la Contraloría que vigilan la plata de las regalías. La Cámara ya lo había aprobado: falta la firma del presidente. Según la senadora Andrea Padilla, cuestan unos $90.000 millones al año, lo que suman 4.300 salarios mínimos durante un año. La Contraloría responde que ese equipo encontró posibles daños por $4,5 billones entre 2022 y 2026.",
+      "fuentes": [
+        [
+          "Infobae",
+          "https://www.infobae.com/colombia/2026/12/11/aprobacion-en-el-senado-de-la-prorroga-de-375-cargos-en-la-contraloria-desato-la-furia-del-centro-democratico-los-organos-de-control-son-el-botin/"
+        ],
+        [
+          "El Heraldo",
+          "https://www.elheraldo.co/politica/2026/12/11/congreso-aprueba-prorroga-de-la-planta-de-375-funcionarios-de-la-contraloria-para-vigilar-las-regalias-a-que-se-debe/"
+        ],
+        [
+          "Portafolio",
+          "https://portafolio.co/economia/gobierno/uribe-rechaza-prorroga-de-375-cargos-en-la-contraloria-costaran-90-000-millones-al-ano-en-plena-crisis-fiscal-508105"
+        ]
+      ]
+    },
+    {
+      "id": "ue-sanciones-rusia-paquete-22",
+      "hora": "2026-12-11T14:16:00-05:00",
+      "ed": "int",
+      "titular": "La Unión Europea pacta su paquete de sanciones número 22 contra Rusia: veta a sus soldados y a su bandera en el deporte",
+      "texto": "Los 27 países de la Unión Europea acordaron este viernes su paquete de sanciones número 22 contra Rusia por la guerra en Ucrania. Niega la visa a los soldados rusos que combatieron allí, prohíbe a los deportistas rusos competir con su bandera en torneos de la Unión y añade bancos, criptomonedas y barcos a la lista negra. Las sanciones económicas se renovarán cada tres años, no cada seis meses como hasta ahora. Bulgaria levantó su veto.",
+      "fuentes": [
+        [
+          "Euronews",
+          "https://es.euronews.com/2026/12/11/la-ue-aprueba-nuevas-sanciones-a-rusia-con-vetos-a-bancos-soldados-y-deportistas"
+        ],
+        [
+          "DW, vía Yahoo Noticias",
+          "https://es-us.noticias.yahoo.com/ue-aprueba-paquete-sanciones-rusia-183800975.html"
+        ],
+        [
+          "Euronews (en inglés): el veto de Bulgaria",
+          "https://www.euronews.com/2026/12/11/eu-sanctions-russias-banks-soldiers-and-athletes-as-bulgaria-lifts-veto"
+        ]
+      ]
+    },
+    {
+      "id": "kiev-coche-bomba-general",
+      "hora": "2026-12-11T14:16:00-05:00",
+      "ed": "int",
+      "titular": "Un coche bomba mata a cuatro personas en el centro de Kiev, entre ellas un general ucraniano",
+      "texto": "Una explosión incendió dos carros este viernes en el centro de Kiev y mató a cuatro personas, entre ellas un general de brigada, un teniente coronel y un mayor, según fuentes policiales. La Fiscalía de Ucrania lo investiga como un ataque terrorista y el servicio de seguridad culpa a Rusia, que no ha respondido. En Zaporiyia, otro ataque ruso contra el transporte público mató a cinco personas más: ya son 25 muertos en buses ese día, según el gobernador.",
+      "fuentes": [
+        [
+          "ABC News (Australia)",
+          "https://www.abc.net.au/news/2026-12-12/russian-bus-strikes-kill-25-in-kyiv/107491690"
+        ],
+        [
+          "Meduza",
+          "https://meduza.io/en/feature/2026/12/11/car-explosion-in-kyiv-kills-four-ukrainian-servicemen-including-a-general"
+        ],
+        [
+          "The Moscow Times",
+          "https://www.themoscowtimes.com/2026/12/11/car-blast-in-kyiv-kills-ukrainian-general-a812502"
+        ]
+      ]
+    },
+    {
       "id": "el-paujil-moto-bomba",
       "hora": "2026-12-11T13:13:00-05:00",
       "ed": "co",
