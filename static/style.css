@@ -1312,3 +1312,26 @@ html[data-theme="dark"] .guia-h{color:#9db8ff}
 /* Página de sección hecha con una noticia (Presidentes): cabecera corta para que la lista se vea enseguida */
 h1.h1-sec{font-size:clamp(38px,10vw,56px);line-height:1.02;margin-top:6px}
 h1.h1-sec+.dek{margin-bottom:6px}
+
+/* Tamaños para leer sin esfuerzo (11 dic. 2026; consejo coincidente de ChatGPT y Grok): botones de 56 px o más y letra de 16 o más */
+.ficha-lista button{min-height:68px;font-size:23px;padding-right:150px}
+.ficha-lista button small{font-size:16px}
+.ficha-lista button i{font-size:16.5px}
+@media (max-width:400px){.ficha-lista button{padding-right:16px;padding-bottom:40px}.ficha-lista button i{top:auto;bottom:12px;right:auto;left:16px;transform:none}}
+.ficha-volver{min-height:52px;padding:13px 20px;font-size:17px}
+.ficha-pie{flex-wrap:wrap;gap:10px}
+.ficha-pie button{min-height:56px;padding:13px 18px;border:1.5px solid var(--ink);border-radius:12px;background:var(--card);color:var(--ink);font-size:17.5px;flex:1 1 100%;text-align:left}
+.ficha-pie button.sig{margin-left:0;text-align:left;border-color:var(--red);color:var(--red)}
+.ficha-pie button.volver{border-radius:999px;flex:0 0 auto}
+.inv-nav a{min-height:64px}
+.inv-nav a b{font-size:22px}
+.inv-nav a small{font-size:16px}
+.imp-ir{display:inline-block;align-self:flex-start;margin-top:8px;padding:10px 18px;border:1.5px solid var(--red);border-radius:999px;font-size:17px;color:var(--red)}
+.imp-meta{font-size:14.5px}
+.inv-volver{margin:0 0 18px}
+.inv-g .inv-volver:last-child,.imp-guias .inv-volver:last-child{margin:26px 0 0}
+.inv-g[hidden],.imp-guias[hidden]{display:none}
+/* Lo que lleva el atributo «hidden» no se ve, aunque su clase le ponga otra forma (las listas de botones usan rejilla) */
+[hidden]{display:none !important}
+.body .ficha-lista{list-style:none;margin:18px 0 8px;padding:0}
+.body .ficha-lista li{margin:0;padding:0}

@@ -924,29 +924,31 @@ document.addEventListener("keydown", function (e) {
     b.appendChild(document.createTextNode(f.largo));
     var sm=document.createElement("small");sm.textContent=f.sub;b.appendChild(sm);
     var ir=document.createElement("i");ir.setAttribute("aria-hidden","true");b.appendChild(ir);
-    if(f.sec){ir.textContent="Leer →";var k=secs.indexOf(f.sec);b.addEventListener("click",function(){ver(k,true);});bots[k]=b;}
-    else{ir.textContent="Pronto";b.disabled=true;}
+    if(f.sec){ir.textContent="Leer su ficha →";var k=secs.indexOf(f.sec);b.addEventListener("click",function(){ver(k,true);});bots[k]=b;}
+    else{ir.textContent="Próximamente";b.disabled=true;}
     li.appendChild(b);lista.appendChild(li);
   });
   cuerpo.insertBefore(lista,secs[0]);
+  var fuera=[].slice.call(cuerpo.children).filter(function(el){return secs.indexOf(el)<0;});
   secs.forEach(function(s,i){
-    var v=document.createElement("button");v.type="button";v.className="ficha-volver";v.textContent="← Ver todos";v.addEventListener("click",function(){ver(-1,true);});
+    var v=document.createElement("button");v.type="button";v.className="ficha-volver";v.textContent="← Volver a la lista";v.addEventListener("click",function(){ver(-1,true);});
     s.insertBefore(v,s.firstChild);
     var pie=document.createElement("div");pie.className="ficha-pie";
     function boton(j,txt,cls){var b=document.createElement("button");b.type="button";b.className=cls;b.textContent=txt;b.addEventListener("click",function(){ver(j,true);});pie.appendChild(b);}
-    if(i>0)boton(i-1,"← "+secs[i-1].getAttribute("data-nombre"),"ant");
-    if(i<secs.length-1)boton(i+1,secs[i+1].getAttribute("data-nombre")+" →","sig");
-    else boton(-1,"Ver todos ↑","sig arriba");
+    if(i>0)boton(i-1,"← Anterior: "+secs[i-1].getAttribute("data-nombre"),"ant");
+    if(i<secs.length-1)boton(i+1,"Siguiente: "+secs[i+1].getAttribute("data-nombre")+" →","sig");
+    boton(-1,"← Volver a la lista","volver");
     s.appendChild(pie);
   });
   function ir(el,margen){var y=el.getBoundingClientRect().top+(window.pageYOffset||0)-(margen||14);try{window.scrollTo({top:y,behavior:"auto"});}catch(e){window.scrollTo(0,y);}}
   function ver(i,mover){
     secs.forEach(function(s,k){if(k===i){s.removeAttribute("hidden");}else{s.setAttribute("hidden","");}});
+    fuera.forEach(function(el){if(i>=0){el.setAttribute("hidden","");}else{el.removeAttribute("hidden");}});
     bots.forEach(function(b,k){if(k===i){b.setAttribute("aria-current","true");}else{b.removeAttribute("aria-current");}});
     if(mover){
       try{history.replaceState(null,"",i<0?location.pathname+location.search:"#"+secs[i].id);}catch(e){}
       if(i<0){var h=lista.previousElementSibling;while(h&&!/^H[23]$/.test(h.tagName))h=h.previousElementSibling;ir(h||lista);}
-      else ir(secs[i]);
+      else{var art=document.querySelector("h1")||secs[i];ir(art,10);}
     }
   }
   function deHash(){
@@ -956,6 +958,44 @@ document.addEventListener("keydown", function (e) {
     return -1;
   }
   var ini=deHash();ver(ini,false);
-  if(ini>=0)setTimeout(function(){ir(secs[ini]);},120);
+  if(ini>=0)setTimeout(function(){ir(document.querySelector("h1")||secs[ini],10);},120);
   window.addEventListener("hashchange",function(){var i=deHash();if(i>=0)ver(i,true);});
+})();
+
+/* Investigaciones por pasos (11 dic. 2026; idea de Grok aceptada: «al elegir un tema, mostrar solo sus investigaciones»):
+   primero se ven solo los botones de los temas; al tocar uno se ve solo ese tema, con «← Volver a los temas» arriba y abajo.
+   Sin JavaScript se ve todo seguido. Un enlace con # a un tema o a una guía lo abre solo. */
+(function(){
+  var hub=document.querySelector(".imp-hub"),nav=hub&&hub.querySelector(".inv-nav");
+  if(!nav)return;
+  var grupos=[].slice.call(hub.querySelectorAll(".inv-g, .imp-guias"));
+  if(!grupos.length)return;
+  var fuera=[].slice.call(hub.children).filter(function(el){return grupos.indexOf(el)<0&&!el.classList.contains("sec-hero");});
+  grupos.forEach(function(g){
+    ["afterbegin","beforeend"].forEach(function(pos){
+      var b=document.createElement("button");b.type="button";b.className="ficha-volver inv-volver";b.textContent="← Volver a los temas";
+      b.addEventListener("click",function(){ver(null,true);});g.insertAdjacentElement(pos,b);
+    });
+  });
+  function ir(el){var y=el.getBoundingClientRect().top+(window.pageYOffset||0)-14;try{window.scrollTo({top:y,behavior:"auto"});}catch(e){window.scrollTo(0,y);}}
+  function ver(g,mover,dentro){
+    grupos.forEach(function(x){if(x===g){x.removeAttribute("hidden");}else{x.setAttribute("hidden","");}});
+    fuera.forEach(function(el){if(g){el.setAttribute("hidden","");}else{el.removeAttribute("hidden");}});
+    if(mover){try{history.replaceState(null,"",g?"#"+(dentro&&dentro.id?dentro.id:g.id):location.pathname+location.search);}catch(e){}
+      ir(dentro||hub.querySelector("h1")||hub);}
+  }
+  function deHash(){
+    var id="";try{id=decodeURIComponent(location.hash.slice(1));}catch(e){}
+    if(!id)return null;var el=document.getElementById(id);if(!el)return null;
+    for(var i=0;i<grupos.length;i++){if(grupos[i]===el)return [grupos[i],null];if(grupos[i].contains(el))return [grupos[i],el];}
+    return null;
+  }
+  nav.addEventListener("click",function(e){
+    var a=e.target.closest&&e.target.closest("a[href^='#']");if(!a)return;
+    var g=document.getElementById(a.getAttribute("href").slice(1));if(!g||grupos.indexOf(g)<0)return;
+    e.preventDefault();ver(g,true);
+  });
+  var h=deHash();ver(h?h[0]:null,false);
+  if(h)setTimeout(function(){ir(h[1]||hub.querySelector("h1")||hub);},120);
+  window.addEventListener("hashchange",function(){var x=deHash();if(x)ver(x[0],true,x[1]);});
 })();
