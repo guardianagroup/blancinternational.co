@@ -324,8 +324,12 @@ def main():
         ph = photos.get(a["slug"])
         if ph and os.path.exists(os.path.join(ROOT, "static", "img", f"{a['slug']}-1600.webp")):
             base = f"/static/img/{a['slug']}"
-            a["photo"] = dict(ph, src=f"{base}-1024.webp", big=f"{base}-1600.webp", small=f"{base}-640.webp",
-                              srcset=f"{base}-640.webp 640w, {base}-1024.webp 1024w, {base}-1600.webp 1600w")
+            # La dirección lleva una marca de la foto (queja del dueño, 11 dic. 2026: «sigue duplicado»): al cambiar
+            # la foto de una noticia, el teléfono seguía mostrando la anterior porque la dirección era la misma.
+            import hashlib as _hl
+            _v = "?v=" + _hl.md5((ph.get("commons") or "").encode("utf-8")).hexdigest()[:6]
+            a["photo"] = dict(ph, src=f"{base}-1024.webp{_v}", big=f"{base}-1600.webp{_v}", small=f"{base}-640.webp{_v}",
+                              srcset=f"{base}-640.webp{_v} 640w, {base}-1024.webp{_v} 1024w, {base}-1600.webp{_v} 1600w")
     # Temas: páginas que reúnen todo lo publicado sobre un mismo asunto (ayudan a posicionar en Google)
     TEMAS = load_json("temas.json", {}).get("temas", {})
     by_tema = {}
