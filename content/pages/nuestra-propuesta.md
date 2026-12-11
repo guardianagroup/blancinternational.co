@@ -105,11 +105,12 @@ El problema más grande es la calidad. En las pruebas PISA de 2025, 7 de cada 10
 
 En la Costa, el kilovatio de la empresa Air-e pasa de $1.000 en las facturas de diciembre de 2026. En La Guajira, 63 de cada 100 hogares no tienen energía suficiente o de calidad. Y Colombia, con toda la brisa que tiene, no tenía ni un megavatio de energía eólica funcionando en julio de 2026. La energía eólica es la que se saca de la brisa.
 
+- **La luz, pública y sin ganancias para nadie.** Que la energía sea un servicio de todos y no un negocio. Que la gente pague solo lo que cuesta mantener las plantas y las redes, con un cobro a la vista. Nuestra meta es llegar a una luz gratis para todos. Si la cuenta no da, a media factura. Hoy el negocio es mixto: [seis empresas tienen el 72 % de las plantas](/economia/de-quien-es-el-negocio-de-la-luz-en-colombia-publico-o-privado/).
 - **Usar el sol y la brisa de La Guajira y de toda la Costa.** La línea que debe sacar esa energía se llama Colectora. Mide 475 kilómetros y [lleva más de ocho años en trámites](https://www.valoraanalitik.com/colectora-tendra-nuevo-retraso-este-ano/). En julio de 2026 [estaba hecha en un 90 %](https://www.minambiente.gov.co/colectora-500-kv-llega-al-90-de-avance-y-permitira-llevar-energia-limpia-de-la-guajira-a-todo-el-pais/). Debe conectar siete parques eólicos. A plena marcha, darían cerca de la décima parte de la luz que el país usa en su hora de más consumo.
 - **Acordar primero con las comunidades.** La línea se aplazó a abril de 2027 porque [faltan por consultar 18 comunidades más](https://energiaestrategica.com/energiaestrategica/es/notes/colombia-vuelve-a-postergar-colectora-la-linea-clave-para-1000-mw-eolicos-se-retrasa-hasta-2027). Por ley, hay que preguntarles a las comunidades indígenas antes de hacer una obra en su territorio. Y ninguno de los siete parques está construido. [Lee la investigación completa](/economia/energia-eolica-la-guajira-colectora-parques-factura-luz/).
 - **Paneles solares en los techos de las familias pobres de tierra caliente,** con crédito barato. Y descuento en la factura según lo que gana el hogar. [Dónde funcionó](/colombia/como-se-arregla/#luz-mas-barata).
 
-**Ojo.** Nos gustaría prometer media factura para todos. Hoy nadie puede demostrarlo, y no lo prometemos. Producir la energía es [cerca de un tercio de la factura](https://www.valoraanalitik.com/como-se-calcula-el-valor-de-la-factura-de-energia-en-colombia/). El resto son redes, cables y pérdidas. En Uruguay, que saca casi toda su luz del agua, el viento y el sol, la cuenta de los hogares bajó 14 %, según un estudio pagado por empresas del sector. Donde sí se midió media factura fue en un barrio de Barranquilla con paneles en el techo: bajó 56 % en las primeras facturas, según el propio ministerio.
+**Ojo.** La luz gratis y la media factura para todos son nuestra meta, no una promesa: hoy nadie puede demostrarlo y la cuenta no está hecha. Falta saber cuánto ganan hoy las empresas con la luz y cuánto costaría mantenerlo todo. Pasar la luz a manos públicas cuesta: [la Constitución](https://colombia.justia.com/nacionales/constitucion-politica-de-colombia/titulo-xii/capitulo-5) deja hacerlo con una ley, pero obliga a pagarles antes, y completo, a las empresas que pierdan su negocio. Y pública no quiere decir barata: la empresa que más energía produce, EPM, ya es pública, y el recibo sube igual. Producir la energía es [cerca de un tercio de la factura](https://www.valoraanalitik.com/como-se-calcula-el-valor-de-la-factura-de-energia-en-colombia/). El resto son redes, cables y pérdidas. En Uruguay, que saca casi toda su luz del agua, el viento y el sol, la cuenta de los hogares bajó 14 %, según un estudio pagado por empresas del sector. Donde sí se midió media factura fue en un barrio de Barranquilla con paneles en el techo: bajó 56 % en las primeras facturas, según el propio ministerio.
 
 ### Crédito
 
@@ -158,8 +159,8 @@ Sobre estos temas todavía no tenemos datos suficientes para proponer nada. Los 
 
 - Las carreteras, los huecos y las muertes en las vías.
 - **Quitar los peajes por ley.** Ya contamos [cuántos hay y quién los cobra](/colombia/peajes-en-colombia-cuanto-pagamos-frente-a-otros-paises/). Falta la cuenta más difícil: cuánto habría que pagarles a las empresas que tienen contrato, algunas hasta 2054.
-- **Un gran proyecto de viento y de sol en La Guajira para bajar la luz.** Dónde, cuánto cuesta y cuánto bajaría el recibo. Producir la energía es cerca de 30 de cada 100 pesos de la factura: por eso no prometemos la mitad hasta tener la cuenta hecha.
-- **Combustible más barato, también comprándole a Venezuela.** Cuánto costaría de verdad puesto en Colombia y qué dice la ley.
+- **Un gran proyecto público de viento y de sol, en La Guajira y donde más convenga, para una luz sin ganancias.** Dónde, cuánto cuesta, cuánto ganan hoy las empresas con la luz y cuánto bajaría el recibo. Producir la energía es cerca de un tercio de la factura: por eso la luz gratis y la media factura son una meta hasta tener la cuenta hecha.
+- **Combustible más barato, también comprándole a Venezuela.** Quisiéramos un galón cerca de $5.000. La cuenta de hoy: de los $15.886 del galón, [cerca de $10.800 son la gasolina misma](https://gestornormativo.creg.gov.co/gestor/entorno/docs/originales/Circular_CREG_339_2026/). Los otros $5.000 son impuestos, transporte y lo que ganan quienes la reparten y la venden. Para llegar a $5.000, la gasolina tendría que llegar casi regalada, o habría que quitar impuestos, o pagar la diferencia con plata pública. Falta saber cuánto costaría de verdad puesta en Colombia.
 - **Bajar por ley el tope de usura a niveles de España.** Qué pasó en los países que lo bajaron mucho: si el crédito se abarató o si la gente terminó en el «gota a gota».
 - El orden y la atención en las sesiones del Congreso.
 - Los casos de corrupción, municipio por municipio, con su estado real ante los jueces.
@@ -171,7 +172,7 @@ Sobre estos temas todavía no tenemos datos suficientes para proponer nada. Los 
 ## Lo que no prometemos
 
 - No prometemos milagros.
-- No prometemos media factura de luz para todo el mundo. Nadie lo ha demostrado.
+- La luz gratis y la media factura son nuestra meta, no una promesa. Nadie lo ha demostrado todavía.
 - No prometemos porcentajes sin tener hecha la cuenta.
 - No prometemos que algo funcionará aquí solo porque funcionó en otro país. Por eso contamos también lo que salió mal.
 - No vamos a pedirte que odies a nadie. Aquí no hay izquierdas ni derechas: hay personas.
