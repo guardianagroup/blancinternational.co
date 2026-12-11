@@ -15,12 +15,12 @@ seccion: true
 seccion_t: "Presidentes"
 seccion_d: "Los siete desde 1994, uno por uno y con la misma vara. Toca un nombre para leer su ficha."
 date: '2026-12-11T07:57:00-05:00'
-updated: '2026-12-11T14:15:00-05:00'
-dek: 'Todos juntos en una sola página y con la misma ficha: las cifras al llegar y al irse, cuatro promesas con punto verde, amarillo o rojo, y sus casos ante la justicia. Toca un nombre y lee el que quieras. Ya están Samper, Pastrana, Uribe, Santos, Duque y Petro.'
-description: 'Los presidentes de Colombia desde 1994, uno por uno y con la misma ficha: cifras al llegar y al irse, qué prometieron, qué cumplieron y sus casos ante la justicia. Ya están Samper (1994-1998), Pastrana (1998-2002), Uribe, Santos, Duque (2018-2022) y Petro (2022-2026). Con fuentes.'
+updated: '2026-12-11T14:33:00-05:00'
+dek: 'Todos juntos en una sola página y con la misma ficha: las cifras al llegar y al irse, cuatro promesas con punto verde, amarillo o rojo, y sus casos ante la justicia. Toca un nombre y lee el que quieras. Ya están los siete, de Samper a De la Espriella.'
+description: 'Los presidentes de Colombia desde 1994, uno por uno y con la misma ficha: cifras al llegar y al irse, qué prometieron, qué cumplieron y sus casos ante la justicia. Los siete: Samper, Pastrana, Uribe, Santos, Duque, Petro y De la Espriella (desde 2026). Con fuentes.'
 cover:
   number: '7'
-  unit: presidentes desde 1994, medidos con la misma ficha. Ya están Samper, Pastrana, Uribe, Santos, Duque y Petro
+  unit: presidentes desde 1994, medidos con la misma ficha. Ya están los siete
   tone: blue
 facts:
 - n: De 7,6 % a 15,8 %
@@ -32,9 +32,9 @@ facts:
 - n: De 69,8 a 34
   u: ''
   l: homicidios por cada 100.000 habitantes con Uribe, de 2002 a 2010 (Policía)
-- n: 6 de 7
+- n: 3 de 10
   u: ''
-  l: fichas publicadas. Falta De la Espriella
+  l: cabecillas que De la Espriella prometió capturar o dar de baja en 90 días; el plazo venció el 5 de noviembre de 2026 (Cambio)
 sources:
 - name: 'DNP — Documento CONPES 3020: desempleo en las siete ciudades en 1998 (cifras del DANE)'
   url: https://colaboracion.dnp.gov.co/CDT/Conpes/Econ%C3%B3micos/3020.pdf
@@ -312,11 +312,57 @@ sources:
   url: https://www.eltiempo.com/justicia/conflicto-y-narcotrafico/en-2025-se-perdio-la-lucha-contra-el-homicidio-en-colombia-en-promedio-hubo-un-caso-cada-38-minutos-3525299
 - name: 'ACNUR — El desplazamiento del Catatumbo, el mayor por un solo hecho (18 feb. 2025)'
   url: https://www.acnur.org/node/30878
-reply: 'Ernesto Samper ha dicho siempre que no supo de la plata del narcotráfico en su campaña y que, si entró, «fue a mis espaldas». Andrés Pastrana dijo en 2002 que recibió el desempleo ya duplicado y que rompió los diálogos del Caguán por los ataques de las FARC. Álvaro Uribe dijo que su condena de 2025 fue una persecución política y cuestionó la cifra de la JEP sobre los «falsos positivos». Juan Manuel Santos ofreció en 2017 renunciar al vencimiento del plazo para que se investigara a fondo la plata de Odebrecht en su campaña. Iván Duque niega que desde la Presidencia se haya ordenado comprar el programa espía Pegasus. Gustavo Petro dice que su campaña no violó los topes y niega cualquier vínculo con el narcotráfico. Si alguno de los expresidentes quiere precisar un dato, lo publicamos: redaccion@blancinternational.co.'
+- name: 'Diario Libre — De la Espriella ganó con 12.959.542 votos, 49,66 % (22 jun. 2026)'
+  url: https://diariolibre.com/mundo/america-latina/2026/06/22/ivan-cepeda-y-abelardo-de-la-espriella-en-elecciones-presidenciales/3576015
+- name: 'El Tiempo — La segunda vuelta más apretada desde 1994'
+  url: https://www.eltiempo.com/politica/elecciones-colombia-2026/abelardo-de-la-espriella-presidente-electo-de-colombia-tras-el-preconteo-se-impone-por-247-000-votos-3566015
+- name: 'Blu Radio — José Manuel Restrepo juró como vicepresidente (7 ago. 2026)'
+  url: https://www.bluradio.com/nacion/jose-manuel-restrepo-juro-como-nuevo-vicepresidente-de-colombia-so35
+- name: 'Teleamazonas (AP) — La posesión, por primera vez en un siglo fuera de Bogotá'
+  url: https://www.teleamazonas.com/actualidad/noticias/internacional/posesion-abelardo-espriella-colombia-124812/
+- name: 'Semana — Un gabinete de nueve ministras y nueve ministros'
+  url: https://www.semana.com/politica/articulo/abelardo-de-la-espriella-completo-su-gabinete-asi-quedo-conformado-su-equipo-de-trabajo/202610/
+- name: 'Cambio — MinDefensa compara los tres primeros meses de De la Espriella con los de 2022 (11 nov. 2026)'
+  url: https://cambiocolombia.com/conflicto-armado-en-colombia/articulo/2026/11/mas-militares-heridos-ninos-reclutados-extorsion-y-secuestros-mindefensa-revela-como-va-la-seguridad-en-el-gobierno-de-la-espriella
+- name: 'La FM — Desempleo de octubre de 2026: 8,4 % y 325.000 ocupados menos (DANE)'
+  url: https://www.lafm.com.co/economia/desempleo-colombia-octubre-2026-cifras-dane-418757
+- name: 'Vanguardia — La economía creció 0,5 % en el tercer trimestre de 2026 (DANE)'
+  url: https://www.vanguardia.com/economia/2026/11/17/economia-crecio-05-en-el-tercer-trimestre-segun-el-dane/
+- name: 'Forbes Colombia — El menor crecimiento desde comienzos de 2024'
+  url: https://forbes.co/economia-y-finanzas/la-economia-se-desacelero-con-fuerza-crecio-apenas-05-en-el-tercer-trimestre
+- name: 'DANE — Inflación de noviembre de 2026: 6,62 %'
+  url: https://www.dane.gov.co/files/operaciones/IPC/nov2026/bol-IPC-nov2026.pdf
+- name: 'Diario del Sur — Las bases del Plan Nacional de Desarrollo apuntan a crecer 6 % al año'
+  url: https://www.diariodelsur.com.co/noticias/bases-del-plan-nacional-de-desarrollo-2026-2030-llegan-al-congreso
+- name: 'La República — Las metas del Plan Nacional de Desarrollo 2026-2030: pobreza, deuda e inflación'
+  url: https://www.larepublica.co/economia/las-siete-propuestas-del-nuevo-plan-nacional-de-desarrollo-2026-2030-4540423
+- name: 'La Silla Vacía — Milagrómetro: ninguna promesa de 90 días se cumplió'
+  url: https://www.lasillavacia.com/?p=466400
+- name: 'Cambio — Los primeros 100 días de De la Espriella, promesa por promesa'
+  url: https://cambiocolombia.com/especiales/articulo/2026/11/el-periodo-de-prueba-de-de-la-espriella-asi-le-fue-en-el-examen-de-sus-primeros-100-dias
+- name: 'Cambio — Promesómetro: 61 promesas (corte del 17 nov. 2026)'
+  url: https://cambiocolombia.com/poder/promesometro-tablero-de-seguimiento-de-las-propuestas-de-abelardo-de-la-espriella
+- name: 'El País (Cali) — Los 10 cabecillas en 90 días y la meta del déficit'
+  url: https://www.elpais.com.co/contenido-exclusivo/cien-dias-de-abelardo-de-la-espriella-se-empieza-a-ver-el-milagro-1531.html
+- name: 'elDiario.es — El terremoto alteró los planes del Gobierno'
+  url: https://www.eldiario.es/1_d079e0
+- name: 'Publimetro — 47 quejas y denuncias en la Comisión de Acusación (6 nov. 2026)'
+  url: https://www.publimetro.co/noticias/2026/11/06/abelardo-de-la-espriella-ya-acumula-47-quejas-y-denuncias-ante-la-comision-de-acusacion/
+- name: 'El Universal — Los cuatro hechos del pedido de Iván Cepeda (3 dic. 2026)'
+  url: https://www.eluniversal.com.co/colombia/2026/12/03/el-motivo-por-el-que-ivan-cepeda-busca-llevar-a-juicio-a-abelardo-de-la-espriella/
+- name: 'La Silla Vacía — Qué es el juicio de indignidad por mala conducta'
+  url: https://www.lasillavacia.com/?p=473337
+- name: 'Publimetro — El vicepresidente Restrepo responde a Cepeda (3 dic. 2026)'
+  url: https://www.publimetro.co/noticias/2026/12/03/mire-primero-hacia-su-propia-orilla-restrepo-arremetio-contra-cepeda-por-pedir-investigar-a-de-la-espriella/
+- name: 'La Silla Vacía — El gabinete cierra filas con el presidente'
+  url: https://www.lasillavacia.com/en-vivo/gabinete-cierra-filas-con-el-presidente-y-pide-juicio-a-petro-por-indigno/
+- name: 'El País (Cali) — En campaña, De la Espriella llamó cortina de humo una denuncia de Cepeda'
+  url: https://www.elpais.com.co/elecciones/abelardo-de-la-espriella-responde-a-denuncia-de-ivan-cepeda-y-la-califica-como-una-cortina-de-humo-1132.html
+reply: 'Ernesto Samper ha dicho siempre que no supo de la plata del narcotráfico en su campaña y que, si entró, «fue a mis espaldas». Andrés Pastrana dijo en 2002 que recibió el desempleo ya duplicado y que rompió los diálogos del Caguán por los ataques de las FARC. Álvaro Uribe dijo que su condena de 2025 fue una persecución política y cuestionó la cifra de la JEP sobre los «falsos positivos». Juan Manuel Santos ofreció en 2017 renunciar al vencimiento del plazo para que se investigara a fondo la plata de Odebrecht en su campaña. Iván Duque niega que desde la Presidencia se haya ordenado comprar el programa espía Pegasus. Gustavo Petro dice que su campaña no violó los topes y niega cualquier vínculo con el narcotráfico. Por el pedido de juicio de Iván Cepeda contra Abelardo de la Espriella, el vicepresidente José Manuel Restrepo lo rechazó y le pidió al senador mirar primero los escándalos de su propio sector. Si alguno de los presidentes quiere precisar un dato, lo publicamos: redaccion@blancinternational.co.'
 simple:
 - 'Una sola ficha para los siete presidentes desde 1994: cifras al llegar y al irse, cuatro promesas y casos ante la justicia.'
 - 'Con Uribe los homicidios bajaron a la mitad. Con Santos se firmó la paz con las FARC y bajó la pobreza.'
-- 'Con Duque el desempleo subió hasta 19,8 %. Con Petro bajó la pobreza y subieron los secuestros. Ninguno tiene hoy una condena en firme.'
+- 'Con Duque el desempleo subió hasta 19,8 %. Con Petro bajó la pobreza y subieron los secuestros. De la Espriella, en el poder desde agosto de 2026, no cumplió las promesas que se puso para 90 días. Ninguno tiene hoy una condena en firme.'
 adivina:
   pregunta: ¿En qué gobierno nació el 4×1000?
   opciones:
@@ -389,11 +435,17 @@ glosario:
   d: Una lista del Gobierno de Estados Unidos. A quien está en ella le cierran los bancos y los negocios con ese país.
 - t: UNGRD
   d: La entidad del Gobierno que atiende los desastres, como inundaciones y terremotos.
+- t: Juicio por mala conducta (indignidad)
+  d: Un juicio político al presidente. Lo acusa la Cámara y decide el Senado. No hace falta que haya un delito.
+- t: Plan Nacional de Desarrollo
+  d: El plan de cada gobierno para sus cuatro años, con sus metas. Lo aprueba el Congreso.
+- t: Plan de choque
+  d: Un paquete de medidas rápidas con un plazo corto, por ejemplo 90 días.
 ---
 
 ## Elige un presidente
 
-Ya están Samper, Pastrana, Uribe, Santos, Duque y Petro. Falta el presidente actual.
+Ya están los siete. El actual, Abelardo de la Espriella, lleva cuatro meses: su ficha dice cómo va, no es un balance final.
 
 <div class="ficha-corte" id="samper" data-nombre="Samper" data-largo="Ernesto Samper" data-sub="1994-1998"></div>
 
@@ -862,7 +914,86 @@ Cuando las tengamos, las añadimos aquí.
 
 > [!arreglo] **¿Cómo se arregla?** Negociar con todos a la vez no bajó las muertes. En Boston, los homicidios de jóvenes bajaron 63 % con otra idea: ir por los pocos grupos que más matan, con castigo seguro y una salida para quien pare. Lo que hicieron, con sus resultados y sus límites, está en [esta ficha](/colombia/como-se-arregla/#ir-por-los-que-mas-matan).
 
-<div class="ficha-pronto" data-largo="Abelardo de la Espriella" data-sub="Desde 2026"></div>
+<div class="ficha-corte" id="de-la-espriella" data-nombre="De la Espriella" data-largo="Abelardo de la Espriella" data-sub="Desde 2026"></div>
+
+## Abelardo de la Espriella (desde 2026)
+
+### Quién es y desde cuándo gobierna
+
+Abelardo de la Espriella, abogado, del movimiento Defensores de la Patria. Ganó la segunda vuelta el 21 de junio de 2026 con 12.959.542 votos: 49,66 %. Le sacó unos 250.000 votos a Iván Cepeda. Fue la segunda vuelta más apretada desde que existe, en 1994. Gobierna desde el 7 de agosto de 2026, con José Manuel Restrepo de vicepresidente. Antes estuvo Gustavo Petro.
+
+**Ojo: lleva cuatro meses de 48.** Esta ficha no es un balance final. Dice cómo recibió el país, cómo va hoy y qué pasó con las promesas que tenían plazo.
+
+### 1. Las cifras: al llegar y hoy
+
+<figure class="barras">
+<figcaption>Actos de terrorismo en los tres primeros meses de cada gobierno</figcaption>
+<p class="b-sub">Del 7 de agosto al 5 de noviembre: con Petro (2022) y con De la Espriella (2026)</p>
+<ol>
+<li class="tinta"><span class="b-n">2022</span><span class="b-t" aria-hidden="true"><span class="b-b" style="--v:25%"></span></span><span class="b-v">84</span></li>
+<li class="yo"><span class="b-n">2026</span><span class="b-t" aria-hidden="true"><span class="b-b" style="--v:100%"></span></span><span class="b-v">339</span></li>
+</ol>
+<p class="b-f">Fuente: Ministerio de Defensa, publicado por Cambio (11 de noviembre de 2026).</p>
+</figure>
+
+- **Ataques de los grupos armados: subieron mucho.** Hubo 339 actos de terrorismo en sus tres primeros meses, frente a 84 en los de Petro. Murieron 35 policías y militares, frente a 24.
+- **Homicidios: bajaron un poco.** Fueron 3.151 en esos tres meses, un 5 % menos que en las mismas fechas de 2022. También bajaron las masacres y el desplazamiento.
+- **Secuestros: subieron.** 84 frente a 54, con corte al 21 de octubre.
+- **Desempleo: subió un poco.** Lo recibió en 8,1 % (julio). En octubre estaba en 8,4 %. Había 325.000 personas trabajando menos que un año antes.
+- **Crecimiento: se frenó.** Entre julio y septiembre la economía creció 0,5 %, el menor ritmo desde comienzos de 2024. Ese trimestre empezó con el gobierno anterior.
+- **Inflación: subió.** La recibió en 6,03 % (julio). En noviembre estaba en 6,62 %.
+- **Pobreza: todavía no hay dato.** El DANE la mide una vez al año.
+
+> [!dato] **Para dimensionarlo.** Las bases de su plan apuntan a que la economía crezca 6 % al año. En su primer trimestre creció 0,5 %: doce veces menos.
+
+### 2. Cuatro promesas
+
+**🔴 Su bandera: la seguridad en 90 días.** Prometió un plan de choque para recuperar el control del territorio. También, capturar o dar de baja a 10 cabecillas en sus primeros 90 días. El plazo venció el 5 de noviembre: cayeron 3 de los 10. La Silla Vacía revisó las cinco promesas que tenían ese plazo, de salud y de seguridad: no se cumplió ninguna. Le quedan más de tres años para el resto.
+
+**⏳ El empleo.** Lo recibió en 8,1 % y en octubre estaba en 8,4 %. Es pronto para medirlo.
+
+**⏳ El crecimiento.** Las bases de su plan hablan de crecer 6 % al año. Entre julio y septiembre fue 0,5 %. Es pronto, pero la meta está lejos.
+
+**⏳ La inflación.** Su plan apunta a 3 %. La recibió en 6,03 % y en noviembre estaba en 6,62 %. De la inflación se encarga el Banco de la República.
+
+**Ojo.** Cuatro meses son poco para juzgar un gobierno. Tres días después de posesionarse llegó el terremoto del 10 de agosto, que cambió sus planes. Y parte de las cifras de hoy viene del gobierno anterior.
+
+### 3. Lo que casi nadie recuerda
+
+- **Su gobierno empezó con un terremoto.** Tres días después de posesionarse, un sismo de magnitud 7,4 dejó 331 muertos y 776.119 afectados. Lo contamos en [¿Dónde está la plata del terremoto?](/colombia/donde-esta-la-plata-del-terremoto/).
+- **Se posesionó en Cali.** Fue la primera vez en un siglo que un presidente no juró en Bogotá.
+- **Un gabinete mitad y mitad.** Empezó con nueve ministras y nueve ministros.
+- **Lo que cumplió rápido** fueron decisiones que podía firmar sin el Congreso. Entre ellas, el acercamiento a Estados Unidos e Israel, con el traslado de la embajada a Jerusalén; el fin de las mesas de la «paz total» y el cambio en la dirección de Ecopetrol.
+- **La salud sigue esperando.** Prometió $10 billones en 90 días para que nadie se quedara sin medicamentos. El Ministerio de Salud reconoce que no tiene esa plata a la mano. Faltan unos 13 millones de medicamentos por entregar.
+- **Sus promesas, una por una.** De las 61 que sigue la revista Cambio, a los 103 días había 7 cumplidas y 18 en marcha. Otras 14 estaban frenadas o incumplidas.
+
+### 4. Ante la justicia
+
+**Su estado real hoy: no tiene condenas. No ha sido acusado. No conocemos ninguna investigación formal abierta contra él como presidente.**
+
+- **47 quejas y denuncias.** A comienzos de noviembre, la Comisión de Acusación tenía 47 contra él. Estaban «en reparto»: apenas se estaban asignando para ver qué trámite siguen. La Comisión aclaró que no son 47 investigaciones.
+- **El pedido de Iván Cepeda.** El 3 de diciembre, el senador de oposición pidió a la Comisión un juicio por mala conducta. Es un juicio político: lo acusa la Cámara y decide el Senado. Cepeda lo basa en cuatro hechos:
+
+    - un predio en Becerril (Cesar) comprado a un narcotraficante condenado;
+    - cinco fincas en Unguía (Chocó) que su suegro compró en el año 2000, cuando la zona estaba en manos de los paramilitares, según Cepeda;
+    - un apartamento en Montería;
+    - y más de 374.000 dólares de empresas ligadas a Álex Saab.
+
+    Son señalamientos de un opositor. Ninguna autoridad los ha probado.
+
+> [!respuesta] **Lo que dicen De la Espriella y su Gobierno.** El vicepresidente José Manuel Restrepo rechazó el pedido y le dijo a Cepeda que mirara primero los escándalos de su propio sector. Varios ministros cerraron filas con el presidente. En campaña, cuando Cepeda lo denunció por otros hechos, De la Espriella los negó y los llamó una cortina de humo.
+
+### Lo que no pudimos comprobar todavía
+
+- **La meta de desempleo de su plan,** con cifra.
+- **Su propio balance de los 100 días,** punto por punto y con fuentes.
+- **La respuesta del presidente en persona** a los cuatro hechos del pedido de Cepeda.
+- **La coca.** Prometió acabar con 330.000 hectáreas en todo su gobierno. No encontramos todavía la cifra de hoy.
+- **El hueco de las cuentas del Gobierno.** Prometió dejarlo en 4,8 % del PIB en sus primeros 360 días. El plazo vence en agosto de 2027.
+
+Cuando las tengamos, las añadimos aquí.
+
+> [!arreglo] **¿Cómo se arregla?** Ni la «paz total» de Petro ni la ofensiva de De la Espriella han frenado los ataques de los grupos armados. Donde más bajaron los muertos, se fue primero por los pocos grupos que más matan, con castigo seguro y una salida para quien pare. Lo que hicieron, con sus resultados y sus límites, está en [esta ficha](/colombia/como-se-arregla/#ir-por-los-que-mas-matan).
 
 <div class="ficha-fin"></div>
 
@@ -871,7 +1002,7 @@ Cuando las tengamos, las añadimos aquí.
 - **La misma ficha para los siete.** Las mismas preguntas y la misma vara, sea del partido que sea.
 - **Tres partes:** las cifras al llegar y al irse, cuatro promesas y los casos ante la justicia.
 - **Las mismas cuatro promesas para todos:** su bandera principal, el empleo, el crecimiento y la inflación.
-- **Tres colores.** 🟢 Cumplió. 🟡 Cumplió a medias. 🔴 No cumplió.
+- **Tres colores y un reloj.** 🟢 Cumplió. 🟡 Cumplió a medias. 🔴 No cumplió. ⏳ Todavía no se puede medir: solo para el presidente actual.
 - **Cada dato lleva su fuente.** Lo que no pudimos comprobar, lo decimos al final de cada ficha.
 
-> [!pregunta] ¿Qué presidente quieres leer primero de los que faltan? ¿Qué dato te sorprendió? Cuéntanos en los comentarios.
+> [!pregunta] ¿Qué dato de los siete te sorprendió más? ¿Qué cifra quieres que sigamos mes a mes con el presidente actual? Cuéntanos en los comentarios.
