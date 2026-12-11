@@ -14,7 +14,7 @@ seccion: true
 seccion_t: "Presidentes"
 seccion_d: "Los siete desde 1994, uno por uno y con la misma vara. Toca un nombre para leer su ficha."
 date: '2026-12-11T07:57:00-05:00'
-updated: '2026-12-11T14:33:00-05:00'
+updated: '2026-12-11T18:17:00-05:00'
 dek: 'Todos juntos en una sola página y con la misma ficha: las cifras al llegar y al irse, cuatro promesas con punto verde, amarillo o rojo, y sus casos ante la justicia. Toca un nombre y lee el que quieras. Ya están los siete, de Samper a De la Espriella.'
 description: 'Los presidentes de Colombia desde 1994, uno por uno y con la misma ficha: cifras al llegar y al irse, qué prometieron, qué cumplieron y sus casos ante la justicia. Los siete: Samper, Pastrana, Uribe, Santos, Duque, Petro y De la Espriella (desde 2026). Con fuentes.'
 cover:
@@ -161,6 +161,8 @@ sources:
   url: https://www.elheraldo.co/colombia/2026/12/11/expresidente-alvaro-uribe-cumple-este-viernes-con-la-indagatoria-ante-la-fiscalia-por-las-masacres-de-el-aro-y-la-granja/
 - name: 'Vanguardia — Uribe llegó a la Fiscalía a indagatoria (11 dic. 2026)'
   url: https://www.vanguardia.com/politica/2026/12/11/alvaro-uribe-velez-llego-a-la-fiscalia-a-indagatoria-por-las-masacres-de-el-aro-y-la-granja/
+- name: 'El Tiempo — Uribe rindió indagatoria durante siete horas (11 dic. 2026)'
+  url: https://www.eltiempo.com/justicia/delitos/alvaro-uribe-rindio-indagatoria-durante-siete-horas-en-la-fiscalia-por-las-masacres-de-el-aro-y-la-granja-3608781
 - name: 'El País (Cali) — La Corte Suprema deja en firme la condena de Diego Cadena'
   url: https://www.elpais.com.co/judicial/corte-suprema-deja-en-firme-condena-contra-diego-cadena-por-soborno-en-la-actuacion-penal-2927.html
 - name: 'El Espectador — La Corte Suprema confirma las condenas por la «Yidispolítica»'
@@ -656,7 +658,7 @@ El caso de los testigos, paso a paso:
 Otros casos que lo rodean:
 
 - **Otra investigación, archivada.** El 12 de noviembre de 2026 la Fiscalía archivó una investigación contra él por presuntos pagos a dos exparamilitares. Dijo que no pudo comprobar los hechos. Puede reabrirse.
-- **Las masacres de La Granja y El Aro.** La Fiscalía lo investiga por las masacres de La Granja (1996) y El Aro (1997), en Ituango, cuando era gobernador de Antioquia, y por el asesinato del defensor de derechos humanos Jesús María Valle (1998). Lo llamó a indagatoria: la primera sesión fue el 4 de septiembre de 2026 y la segunda, el 11 de diciembre. Es una investigación: no hay acusación ni condena. Uribe niega cualquier vínculo.
+- **Las masacres de La Granja y El Aro.** La Fiscalía lo investiga por las masacres de La Granja (1996) y El Aro (1997), en Ituango, cuando era gobernador de Antioquia, y por el asesinato del defensor de derechos humanos Jesús María Valle (1998). Lo llamó a indagatoria: la primera sesión fue el 4 de septiembre de 2026 y la segunda, el 11 de diciembre, duró unas siete horas (El Tiempo). Su abogado dijo que respondió todas las preguntas y que entregó pruebas. La fiscal del caso citará a otras personas en 2027 y después definirá su situación jurídica, un paso antes de decidir si lo acusa o no. Es una investigación: no hay acusación ni condena. Uribe niega cualquier vínculo.
 - **Su exabogado sí tiene una condena en firme.** Diego Cadena fue condenado por soborno en actuación penal. En 2026 la Corte Suprema no aceptó revisar su caso.
 - **Los «falsos positivos».** La JEP investiga al menos 6.402 casos de 2002 a 2008. La cifra es provisional. Uribe no tiene condena por esos hechos.
 - **Funcionarios de su gobierno, condenados.** Además de los dos ministros, la Corte Suprema condenó a la directora del DAS, María del Pilar Hurtado, a 14 años, y al secretario de la Presidencia, Bernardo Moreno. Fue por espiar de forma ilegal a opositores, defensores de derechos humanos y periodistas. También fue condenado el ministro de Agricultura, Andrés Felipe Arias, por el programa Agro Ingreso Seguro. **Ninguna de esas condenas es contra Uribe.**

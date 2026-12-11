@@ -2,6 +2,102 @@
   "_nota": "«Al minuto»: noticias cortas propias de la redacción Blanc (pedido del dueño, 11 dic. 2026: «noticias minuto a minuto, propias nuestras»). Reglas en CLAUDE.md, sección «Al minuto». Cada breve: id (único, sin espacios), hora (de publicación, hora de Bogotá), ed (co o int), titular, texto (de 2 a 4 frases propias, máximo unas 80 palabras), fuentes (mínimo dos medios serios o una fuente oficial) y nota (opcional: [título, enlace] a una noticia del diario). La más nueva va primero, pero el orden lo pone build.py.",
   "items": [
     {
+      "id": "uribe-indagatoria-siete-horas",
+      "hora": "2026-12-11T18:17:00-05:00",
+      "ed": "co",
+      "titular": "Uribe responde siete horas a la Fiscalía por las masacres de El Aro y La Granja; el caso sigue en investigación",
+      "texto": "El expresidente Álvaro Uribe terminó hacia las 4 de la tarde la segunda sesión de su indagatoria, que duró unas siete horas. Su abogado dijo que respondió todas las preguntas y entregó pruebas. La fiscal del caso citará a otras personas el próximo año y después definirá su situación jurídica, un paso antes de decidir si lo acusa o no. La primera sesión fue el 4 de septiembre. Uribe niega cualquier vínculo y no tiene condena por estos hechos.",
+      "fuentes": [
+        [
+          "El Tiempo",
+          "https://www.eltiempo.com/justicia/delitos/alvaro-uribe-rindio-indagatoria-durante-siete-horas-en-la-fiscalia-por-las-masacres-de-el-aro-y-la-granja-3608781"
+        ],
+        [
+          "Semana",
+          "https://www.semana.com/nacion/articulo/expresidente-alvaro-uribe-velez-rindio-indagatoria-ante-la-fiscalia-por-las-masacres-de-el-aro-y-la-granja/202650/"
+        ],
+        [
+          "KienyKe",
+          "https://www.kienyke.com/colombia/alvaro-uribe-nego-cargos-por-masacres-de-el-aro-y-la-granja"
+        ]
+      ],
+      "nota": [
+        "Los presidentes desde 1994: la ficha de Álvaro Uribe",
+        "/politica/presidentes-de-colombia-desde-1994-lo-que-prometieron-y-lo-que-cumplieron/#uribe"
+      ]
+    },
+    {
+      "id": "mundial-femenino-2027-grupo-b-colombia",
+      "hora": "2026-12-11T18:17:00-05:00",
+      "ed": "co",
+      "titular": "Mundial Femenino 2027: Colombia jugará contra Dinamarca, Inglaterra y Marruecos en el grupo B",
+      "texto": "Así quedó tras el sorteo de este viernes en Río de Janeiro. Colombia debuta el 25 de junio contra Dinamarca en São Paulo; el 30 juega con Inglaterra en Belo Horizonte y el 5 de julio con Marruecos, en el Maracaná. Son 32 selecciones, del 24 de junio al 25 de julio. Dos rivales ya se conocen: en 2023, su mejor Mundial, Colombia perdió 1-0 con Marruecos en la primera fase y 2-1 con Inglaterra en cuartos de final.",
+      "fuentes": [
+        [
+          "Radio Nacional de Colombia",
+          "https://www.radionacional.co/noticias/deportes/colombia-mundial-femenino"
+        ],
+        [
+          "El Colombiano",
+          "https://www.elcolombiano.com/deportes/futbol/seleccion-colombia-femenina-buscara-revancha-ante-inglaterra-y-marruecos-en-mundial-de-brasil-2027-KE44732796"
+        ],
+        [
+          "Deportes RCN: fechas y estadios",
+          "https://www.deportesrcn.com/futbol/seleccion-colombia/seleccion-colombia-femenina-fixture-definido-en-el-mundial-de-brasil-2027-160606"
+        ]
+      ]
+    },
+    {
+      "id": "milwaukee-ataque-centro-islamico",
+      "hora": "2026-12-11T18:17:00-05:00",
+      "ed": "int",
+      "titular": "Ataque armado en un centro islámico de Milwaukee, Estados Unidos: mueren una persona y el atacante",
+      "texto": "Un hombre armado atacó este viernes el Centro Islámico Dawa, en Milwaukee, poco después de la oración del mediodía. Murió una persona y otra quedó herida. Un guardia le disparó al atacante, que murió en el hospital. Según el jefe de la Policía, lo primero que se sabe indica que el ataque iba contra la comunidad musulmana; el FBI ayuda a investigar. Para comparar: en 2012, cerca de allí, un hombre mató a seis personas en un templo sij de Oak Creek.",
+      "fuentes": [
+        [
+          "Infobae",
+          "https://www.infobae.com/estados-unidos/2026/12/11/tiroteo-en-milwaukee-dos-muertos-y-un-herido-en-el-centro-islamico-dawa-uno-de-ellos-el-atacante/"
+        ],
+        [
+          "Quartz en español, con datos de AP",
+          "https://es.qz.com/milwaukee-islamic-center-shooting-two-dead-121126"
+        ],
+        [
+          "PBS (en inglés)",
+          "https://www.pbs.org/newshour/nation/police-respond-to-shooting-at-milwaukee-islamic-center-with-possibly-multiple-victims"
+        ],
+        [
+          "NBC News (en inglés): el ataque de Oak Creek, 2012",
+          "https://www.nbcnews.com/news/us-news/gunman-opens-fire-sikh-temple-wisconsin-7-dead-flna924697"
+        ]
+      ]
+    },
+    {
+      "id": "venezuela-bid-pago-2870-millones",
+      "hora": "2026-12-11T18:17:00-05:00",
+      "ed": "int",
+      "titular": "Venezuela dice que se puso al día con el BID y podrá volver a pedirle préstamos, algo que no hacía desde 2018",
+      "texto": "El Gobierno de Delcy Rodríguez anunció que pagó 2.870 millones de dólares al Banco Interamericano de Desarrollo (BID): unos $10 billones de pesos al cambio de hoy. Según Bloomberg, con fuentes sin nombre, la plata salió de un préstamo corto del Tesoro de Estados Unidos; ni el BID ni el Tesoro lo han confirmado. Venezuela no recibía créditos del BID desde mayo de 2018. El Gobierno dice que los usará en luz, agua y la reconstrucción tras los sismos de junio.",
+      "fuentes": [
+        [
+          "AFP, vía Unitel",
+          "https://unitel.bo/noticias/agencias/venezuela-recupera-acceso-a-financiamiento-del-bid-tras-pagar-usd-2870-millones-PF25467383"
+        ],
+        [
+          "El Diario (Venezuela)",
+          "https://eldiario.com/2026/12/11/venezuela-salda-deuda-bid/"
+        ],
+        [
+          "Finanzas Digital, con el dato de Bloomberg",
+          "https://finanzasdigital.com/venezuela-anuncia-que-esta-al-dia-con-el-bid/"
+        ],
+        [
+          "Infobae: el dólar cerró a $3.483 el 11 de diciembre",
+          "https://www.infobae.com/colombia/2026/12/11/dolar-hoy-en-colombia-cotizacion-de-cierre-del-11-de-diciembre/"
+        ]
+      ]
+    },
+    {
       "id": "salario-minimo-2027-hay-acuerdo",
       "hora": "2026-12-11T17:16:00-05:00",
       "ed": "co",
