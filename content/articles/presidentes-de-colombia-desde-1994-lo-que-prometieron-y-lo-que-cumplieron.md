@@ -15,12 +15,12 @@ seccion: true
 seccion_t: "Presidentes"
 seccion_d: "Los siete desde 1994, uno por uno y con la misma vara. Toca un nombre para leer su ficha."
 date: '2026-12-11T07:57:00-05:00'
-updated: '2026-12-11T10:00:00-05:00'
-dek: 'Todos juntos en una sola página y con la misma ficha: las cifras al llegar y al irse, cuatro promesas con punto verde, amarillo o rojo, y sus casos ante la justicia. Toca un nombre y lee el que quieras. Ya están Samper, Pastrana y Uribe.'
-description: 'Los presidentes de Colombia desde 1994, uno por uno y con la misma ficha: cifras al llegar y al irse, qué prometieron, qué cumplieron y sus casos ante la justicia. Ya están Samper (1994-1998), Pastrana (1998-2002) y Uribe (2002-2010). Con fuentes.'
+updated: '2026-12-11T10:40:00-05:00'
+dek: 'Todos juntos en una sola página y con la misma ficha: las cifras al llegar y al irse, cuatro promesas con punto verde, amarillo o rojo, y sus casos ante la justicia. Toca un nombre y lee el que quieras. Ya están Samper, Pastrana, Uribe y Santos.'
+description: 'Los presidentes de Colombia desde 1994, uno por uno y con la misma ficha: cifras al llegar y al irse, qué prometieron, qué cumplieron y sus casos ante la justicia. Ya están Samper (1994-1998), Pastrana (1998-2002), Uribe (2002-2010) y Santos (2010-2018). Con fuentes.'
 cover:
   number: '7'
-  unit: presidentes desde 1994, medidos con la misma ficha. Ya están Samper, Pastrana y Uribe
+  unit: presidentes desde 1994, medidos con la misma ficha. Ya están Samper, Pastrana, Uribe y Santos
   tone: blue
 facts:
 - n: De 7,6 % a 15,8 %
@@ -32,9 +32,9 @@ facts:
 - n: De 69,8 a 34
   u: ''
   l: homicidios por cada 100.000 habitantes con Uribe, de 2002 a 2010 (Policía)
-- n: 3 de 7
+- n: 4 de 7
   u: ''
-  l: fichas publicadas. Siguen Santos, Duque, Petro y De la Espriella
+  l: fichas publicadas. Siguen Duque, Petro y De la Espriella
 sources:
 - name: 'DNP — Documento CONPES 3020: desempleo en las siete ciudades en 1998 (cifras del DANE)'
   url: https://colaboracion.dnp.gov.co/CDT/Conpes/Econ%C3%B3micos/3020.pdf
@@ -168,11 +168,53 @@ sources:
   url: https://www.elcolombiano.com/colombia/otros-exfuncionarios-del-gobierno-uribe-salpicados-por-escandalos-YL1386247
 - name: 'Pulzo — Las víctimas buscan tumbar la absolución; Uribe habló de persecución política'
   url: https://www.pulzo.com/nacion/victimas-caso-alvaro-uribe-buscan-tumbar-fallo--PP4992306A
-reply: 'Ernesto Samper ha dicho siempre que no supo de la plata del narcotráfico en su campaña y que, si entró, «fue a mis espaldas». Andrés Pastrana dijo en 2002 que recibió el desempleo ya duplicado y que rompió los diálogos del Caguán por los ataques de las FARC. Álvaro Uribe dijo que su condena de 2025 fue una persecución política y cuestionó la cifra de la JEP sobre los «falsos positivos». Si alguno de los expresidentes quiere precisar un dato, lo publicamos: redaccion@blancinternational.co.'
+- name: 'La República — La economía que le entrega Santos al nuevo Gobierno (6 ago. 2018)'
+  url: https://www.larepublica.co/economia/la-economia-que-le-entrega-el-presidente-juan-manuel-santos-al-nuevo-gobierno-2756726
+- name: 'La República — El sucesor de Santos recibirá una economía en recuperación (28 may. 2018)'
+  url: https://www.larepublica.co/especiales/primera-vuelta-2018/el-sucesor-de-juan-manuel-santos-recibira-una-economia-en-recuperacion-2732351
+- name: 'La FM — Santos deja una economía en crecimiento y un elevado gasto público'
+  url: https://www.lafm.com.co/economia/santos-deja-una-economia-en-crecimiento-y-un-elevado-gasto-publico
+- name: 'Blu Radio — Aumento del IVA, tratados y deuda externa: la economía del gobierno Santos'
+  url: https://www.bluradio.com/economia/aumento-de-iva-tlcs-y-deuda-externa-lo-mas-destacado-de-gobierno-santos-en-economia
+- name: 'Presidencia de la República — Informe al Congreso de 2015: desempleo y empleos de 2010 a 2014'
+  url: https://www.icbf.gov.co/sites/default/files/informepresidente2015.pdf
+- name: 'Colombia.com — ¿Qué le deja Santos al nuevo presidente? (balance oficial: armas y homicidios)'
+  url: https://www.colombia.com/elecciones/2018/que-le-deja-juan-manuel-santos-al-nuevo-presidente-de-colombia-194634
+- name: 'Semana — Los compromisos de Santos (2010)'
+  url: https://www.semana.com/politica/articulo/los-compromisos-santos/120176-3
+- name: 'La República, vía Accounter — El plan de la prosperidad: la meta de crecer 6 % al año'
+  url: https://accounter.co/noticias/actualidad/titulares/el-plan-de-la-prosperidad
+- name: 'El Colombiano, vía Accounter — A Santos le faltaron 150.000 empleos para cumplir la meta'
+  url: https://accounter.co/noticias/actualidad/a-santos-le-faltaron-150-mil-empleos-para-cumplir-metaa-santos-le-faltaron-150-mil-empleos-para-cumplir-meta
+- name: 'La Silla Vacía — La promesa de desmontar el 4×1000'
+  url: https://www.lasillavacia.com/?p=38042
+- name: 'El Colombiano — Santos ganó con más de 9 millones de votos (2010)'
+  url: https://www.elcolombiano.com/historico/santos_se_le_metio_a_la_gente-LDEC_114942
+- name: 'BBVA — Los colombianos rechazan el acuerdo de paz: los votos del plebiscito'
+  url: https://www.bbva.com/es/los-colombianos-rechazan-acuerdo-paz-firmado-las-farc/
+- name: 'Vanguardia — Diez años del No en el plebiscito por la paz (2 oct. 2026)'
+  url: https://www.vanguardia.com/colombia/2026/10/02/10-anos-del-no-al-plebiscito-por-la-paz-que-paso-despues-con-el-acuerdo-firmado-con-las-farc/
+- name: 'Museo Nacional de Colombia — La firma del 24 de noviembre de 2016 y el Nobel de Paz'
+  url: https://museonacional.gov.co/elementosDifusion/itinerantes/2018/Paz/AFICHES.FINAL.AJUSTE2.pdf
+- name: 'Noticias Caracol — El plebiscito por la paz y el nuevo acuerdo'
+  url: https://www.noticiascaracol.com/colombia/plebiscito-por-la-paz-un-conflicto-en-colombia
+- name: 'El Orden Mundial — 2 de octubre de 2016: el No en el plebiscito'
+  url: https://elordenmundial.com/hoy-en-la-historia/2-octubre/colombia-rechaza-los-acuerdos-de-paz-con-las-farc-en-un-plebiscito/
+- name: 'LLYC — Por qué Colombia dijo No (informe, octubre de 2016)'
+  url: https://llyc.global/wp-content/uploads/2023/10/161003_DI_plebiscito_Colombia_FARC_ESP.pdf
+- name: 'El Tiempo — Odebrecht: los pagos a las campañas, según la Fiscalía'
+  url: https://www.eltiempo.com/justicia/investigacion/odebrecht-asi-se-hicieron-los-pagos-a-campanas-de-santos-y-zuluaga-segun-fiscalia-797700
+- name: 'Semana — El CNE archiva la investigación a la campaña Santos 2010 (2017)'
+  url: https://www.semana.com/nacion/articulo/cne-no-abrira-investigacion-contra-la-campana-santos-2010/534757
+- name: 'Vanguardia — El CNE pide al Congreso investigar a Santos por Odebrecht (2018)'
+  url: https://www.vanguardia.com/colombia/441613-consejo-nacional-electoral-pidio-al-congreso-investigar-a-santos-por-odebrecht
+- name: 'El Colombiano — Se cierran las investigaciones contra Santos por Odebrecht (4 ago. 2021)'
+  url: https://www.elcolombiano.com/colombia/expresidente-santos-libre-por-odebrecht-ante-el-congreso-y-el-cne-AE15330660
+reply: 'Ernesto Samper ha dicho siempre que no supo de la plata del narcotráfico en su campaña y que, si entró, «fue a mis espaldas». Andrés Pastrana dijo en 2002 que recibió el desempleo ya duplicado y que rompió los diálogos del Caguán por los ataques de las FARC. Álvaro Uribe dijo que su condena de 2025 fue una persecución política y cuestionó la cifra de la JEP sobre los «falsos positivos». Juan Manuel Santos ofreció en 2017 renunciar al vencimiento del plazo para que se investigara a fondo la plata de Odebrecht en su campaña. Si alguno de los expresidentes quiere precisar un dato, lo publicamos: redaccion@blancinternational.co.'
 simple:
 - 'Una sola ficha para los siete presidentes desde 1994: cifras al llegar y al irse, cuatro promesas y casos ante la justicia.'
 - 'Samper: el desempleo en las ciudades se duplicó. Pastrana: la economía cayó 4,2 % en 1999. Ninguno de los dos tiene condena.'
-- 'Uribe (2002-2010): los homicidios bajaron a la mitad. Fue condenado en 2025 y absuelto después. Decide la Corte Suprema.'
+- 'Uribe: los homicidios bajaron a la mitad; fue condenado y después absuelto. Santos: firmó la paz con las FARC y la pobreza bajó.'
 adivina:
   pregunta: ¿En qué gobierno nació el 4×1000?
   opciones:
@@ -223,11 +265,17 @@ glosario:
   d: Una condena que ya no se puede cambiar con más recursos.
 - t: DAS
   d: La agencia de inteligencia del Estado en esos años. Se cerró en 2011.
+- t: Plebiscito
+  d: Una votación en la que el Gobierno le pregunta a la gente si aprueba o no una decisión.
+- t: Caducidad
+  d: Cuando se vence el plazo que la ley da para investigar o sancionar. El caso se cierra sin decidir quién tenía la razón.
+- t: Odebrecht
+  d: Una constructora de Brasil que pagó sobornos en varios países para quedarse con contratos de obras.
 ---
 
 ## Elige un presidente
 
-Ya están Samper, Pastrana y Uribe. Los demás llegan pronto.
+Ya están Samper, Pastrana, Uribe y Santos. Los demás llegan pronto.
 
 <div class="ficha-corte" id="samper" data-nombre="Samper" data-largo="Ernesto Samper" data-sub="1994-1998"></div>
 
@@ -459,7 +507,80 @@ Cuando las tengamos, las añadimos aquí.
 
 > [!arreglo] **¿Cómo se arregla?** El caso de los testigos empezó en 2012 y en 2026 sigue sin punto final: catorce años. Le pasa a un expresidente y le pasa a cualquiera. Hay países donde la justicia investiga y decide mucho más rápido. Lo que hicieron, con sus resultados y sus límites, está en [esta ficha](/colombia/como-se-arregla/#justicia-que-investigue).
 
-<div class="ficha-pronto" data-largo="Juan Manuel Santos" data-sub="2010-2018"></div>
+<div class="ficha-corte" id="santos" data-nombre="Santos" data-largo="Juan Manuel Santos" data-sub="2010-2018"></div>
+
+## Juan Manuel Santos (2010-2018)
+
+### Quién fue y cuándo gobernó
+
+Juan Manuel Santos Calderón, del Partido de la U. Había sido ministro de Defensa de Álvaro Uribe. En 2010 ganó en segunda vuelta, con más de 9 millones de votos. Gobernó del 7 de agosto de 2010 al 7 de agosto de 2018: dos periodos. En 2014 lo reeligieron con algo más de la mitad de los votos. En 2016 recibió el Premio Nobel de Paz. Antes estuvo Álvaro Uribe. Después llegó Iván Duque.
+
+### 1. Las cifras: al llegar y al irse
+
+<figure class="barras v-ancha">
+<figcaption>La pobreza bajó diez puntos</figcaption>
+<p class="b-sub">De cada 100 personas, cuántas eran pobres por sus ingresos</p>
+<ol>
+<li class="yo"><span class="b-n">Al llegar (2010)</span><span class="b-t" aria-hidden="true"><span class="b-b" style="--v:100%"></span></span><span class="b-v">37,2</span></li>
+<li><span class="b-n">Cerca del final (2017)</span><span class="b-t" aria-hidden="true"><span class="b-b" style="--v:72%"></span></span><span class="b-v">26,9</span></li>
+</ol>
+<p class="b-f">Fuente: DANE, en La República (6 de agosto de 2018).</p>
+</figure>
+
+- **Pobreza: bajó.** De 37,2 % en 2010 a 26,9 % en 2017, según el DANE.
+- **Homicidios: bajaron.** De 34 por cada 100.000 habitantes en 2010 a 24 en 2017, según el balance del Gobierno. Era la cifra más baja en tres décadas.
+- **Desempleo: bajó.** El promedio del año pasó de 11,8 % en 2010 a 9,1 % en 2014. En junio de 2018 seguía en 9,1 %.
+- **Crecimiento: empezó fuerte y se apagó.** La economía creció 4 % en 2010 y 6,6 % en 2011. Después cayó el precio del petróleo: 3 % en 2015, 2 % en 2016 y 1,8 % en 2017.
+- **Inflación: un susto en la mitad.** La recibió en 2,31 %. En julio de 2016 llegó a casi 9 %. En mayo de 2018 estaba en 3,13 %.
+- **Deuda con el exterior: casi se duplicó.** Pasó de 22,6 % del PIB en 2010 a 40,2 % en 2017.
+
+> [!dato] **Para dimensionarlo.** Según el Gobierno, 4,3 millones de personas dejaron de ser pobres por ingresos en esos ocho años. Son más personas que las que viven hoy en Medellín y Barranquilla juntas.
+
+### 2. Cuatro promesas
+
+**🟢 Su bandera: la paz con las FARC.** En 2014 se hizo reelegir con esa bandera. Negoció casi cuatro años. El 2 de octubre de 2016 le preguntó al país si aprobaba el acuerdo, y ganó el No: 50,21 % contra 49,78 %. La diferencia fue de 53.894 votos. Cincuenta y tres días después, el 24 de noviembre, firmó un acuerdo nuevo, con cambios. Las FARC entregaron más de 9.000 armas.
+
+**🟡 El empleo.** Prometió crear cerca de 2,5 millones de empleos y bajar el desempleo a menos de 9 % en 2014. El Gobierno dijo que creó 2,5 millones; El Colombiano calculó que faltaron 150.000. El desempleo de 2014 fue de 9,1 %. Se quedó a un paso.
+
+**🔴 El crecimiento.** Su plan apuntaba a crecer 6 % cada año. Solo lo logró en 2011. En 2017 la economía creció 1,8 %.
+
+**🟡 La inflación.** La recibió baja y la dejó baja. Pero en 2016 los precios subieron casi 9 % en un año.
+
+**Ojo.** No todo dependió de él. En 2014 el precio del petróleo se desplomó, y Colombia vive en buena parte de venderlo. De la inflación se encarga el Banco de la República. Y sobre la paz: el país votó No, y el acuerdo que se firmó después no volvió a las urnas.
+
+### 3. Lo que casi nadie recuerda
+
+- **Prometió no subir los impuestos.** En su gobierno el IVA pasó de 16 % a 19 %.
+- **Prometió ir quitando el 4×1000.** Sigue ahí.
+- **Pasó de ministro de Uribe a su mayor rival.** Uribe encabezó la campaña del No en el plebiscito.
+
+### 4. Ante la justicia
+
+**Su estado real hoy: no tiene condenas.** No encontramos ninguna investigación abierta contra él.
+
+El caso que lo tocó fue el de Odebrecht:
+
+- **2017.** Su gerente de campaña, Roberto Prieto, admite que Odebrecht pagó unos afiches de la campaña de 2010. Valían unos 400.000 dólares.
+- **2017 y 2018.** El Consejo Nacional Electoral archiva las investigaciones a sus campañas de 2010 y de 2014. La razón: se venció el plazo.
+- **Agosto de 2021.** La Comisión de Acusación de la Cámara archiva el último proceso contra él. Antes había dicho que no había indicios directos en su contra.
+- **Roberto Prieto sí fue condenado.**
+
+**Ojo.** Cerrar un caso porque se venció el plazo no es lo mismo que declarar inocente a alguien. Nadie decidió de fondo si esa plata influyó en algo.
+
+> [!respuesta] **Lo que dice Santos.** Cuando se supo lo de los afiches, en 2017, ofreció renunciar al vencimiento del plazo para que el Consejo Nacional Electoral investigara a fondo.
+
+### Lo que no pudimos comprobar todavía
+
+- **La pobreza y el desempleo de 2018,** con el dato final del DANE.
+- **Los homicidios año por año.**
+- **Los cultivos de coca** al llegar y al irse.
+- **Cómo va hoy el acuerdo de paz:** qué se cumplió y qué no.
+- **Por qué delito exacto y a cuántos años** fue condenado Roberto Prieto.
+- **El salario mínimo** de 2010 y de 2018.
+
+Cuando las tengamos, las añadimos aquí.
+
+> [!arreglo] **¿Cómo se arregla?** La deuda con el exterior casi se duplicó en esos años, y hoy los intereses se llevan una parte grande de la plata de todos. Hay países que lograron bajar su deuda sin dejar de crecer. Lo que hicieron, con sus resultados y sus límites, está en [esta ficha](/colombia/como-se-arregla/#deuda-que-baja).
 
 <div class="ficha-pronto" data-largo="Iván Duque" data-sub="2018-2022"></div>
 
