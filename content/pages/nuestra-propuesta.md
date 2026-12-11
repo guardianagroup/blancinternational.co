@@ -58,6 +58,7 @@ Hoy un congresista gana $55,1 millones al mes. Son 31 salarios mínimos.
 - **Nos lo aplicamos primero.** Si algún día uno de nosotros ocupa un cargo público, ganará dos salarios mínimos. Si la ley no deja cobrar menos, donará la diferencia y publicará el recibo. Queda escrito aquí.
 - **Nadie decide su propio sueldo.** Lo fija un órgano independiente y cada gasto se publica. [Dónde funcionó](/colombia/como-se-arregla/#sueldo-del-congreso).
 - **El que no va a trabajar, no cobra.** También en el Congreso. [Dónde funcionó](/colombia/como-se-arregla/#no-trabaja-no-cobra).
+- **El que llega tarde o no se comporta, paga de su sueldo.** En el Congreso, las asambleas y los concejos: llegar más de 20 minutos tarde a una sesión, o faltar al orden, se descuenta del sueldo. Así lo hace Francia: [un llamado al orden con anotación cuesta un cuarto del sueldo de un mes](/politica/congreso-celular-desorden-reglamento-sanciones/). Los 20 minutos son una regla nuestra; Francia castiga el desorden, no los minutos de retraso.
 
 **Ojo.** Los dos salarios mínimos para los políticos y los jueces no los copiamos de ningún país. Es una decisión nuestra, para dar ejemplo. Lo más parecido lo hizo José Mujica cuando fue presidente de Uruguay: [donaba cerca del 90 % de su sueldo](https://cooperativa.cl/noticias/mundo/uruguay/jose-mujica-no-soy-un-presidente-po/2012-09-07/235809.html). Tiene tres límites:
 
