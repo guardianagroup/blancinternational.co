@@ -7,7 +7,7 @@ import shutil
 import sys
 import glob
 import html
-from datetime import datetime, timezone, timedelta
+from datetime import datetime, timezone, timedelta, date
 from xml.sax.saxutils import escape as xesc
 
 import yaml
@@ -296,6 +296,50 @@ SEO_TITLES = {
 }
 
 
+# ---------- El tiempo (pedido del dueño, 11 dic. 2026: «un diario siempre da el pronóstico del tiempo»)
+# Códigos del tiempo de la Organización Meteorológica Mundial, como los entrega Open-Meteo: dibujo y palabra.
+CLIMA_COD = {0: ("☀️", "Despejado"), 1: ("🌤️", "Casi despejado"), 2: ("⛅", "Algo nublado"), 3: ("☁️", "Nublado"),
+             45: ("🌫️", "Niebla"), 48: ("🌫️", "Niebla"),
+             51: ("🌦️", "Llovizna"), 53: ("🌦️", "Llovizna"), 55: ("🌦️", "Llovizna fuerte"), 56: ("🌦️", "Llovizna"), 57: ("🌦️", "Llovizna fuerte"),
+             61: ("🌧️", "Lluvia ligera"), 63: ("🌧️", "Lluvia"), 65: ("🌧️", "Lluvia fuerte"), 66: ("🌧️", "Lluvia"), 67: ("🌧️", "Lluvia fuerte"),
+             71: ("❄️", "Nieve"), 73: ("❄️", "Nieve"), 75: ("❄️", "Nieve"), 77: ("❄️", "Nieve"), 85: ("❄️", "Nieve"), 86: ("❄️", "Nieve"),
+             80: ("🌦️", "Chubascos"), 81: ("🌧️", "Aguaceros"), 82: ("⛈️", "Aguaceros fuertes"),
+             95: ("⛈️", "Tormenta"), 96: ("⛈️", "Tormenta con granizo"), 99: ("⛈️", "Tormenta con granizo")}
+
+
+def prepara_clima(raw, now):
+    """El pronóstico listo para las plantillas. Devuelve None si no hay datos o si tienen más de 36 horas:
+    mejor no mostrar nada que mostrar un pronóstico viejo."""
+    try:
+        upd = datetime.fromisoformat(raw["updated"])
+    except Exception:
+        return None
+    if now - upd > timedelta(hours=36):
+        return None
+    hoy = now.date()
+    out = []
+    for c in raw.get("ciudades", []):
+        dias = []
+        for d in c.get("dias", []):
+            try:
+                f = date.fromisoformat(d["fecha"])
+            except Exception:
+                continue
+            if f < hoy:
+                continue
+            n = (f - hoy).days
+            ico, txt = CLIMA_COD.get(d.get("codigo"), ("🌡️", ""))
+            ll = d.get("lluvia")
+            dias.append({"cuando": "Hoy" if n == 0 else ("Mañana" if n == 1 else DIAS[f.weekday()].capitalize()),
+                         "fecha": f"{f.day} de {MESES[f.month-1]}", "max": d.get("max"), "min": d.get("min"),
+                         "lluvia": int(round(ll)) if isinstance(ll, (int, float)) else None, "ico": ico, "txt": txt})
+        if dias and dias[0]["cuando"] == "Hoy":
+            out.append({"slug": c["slug"], "nombre": c["nombre"], "portada": bool(c.get("portada")), "hoy": dias[0], "sig": dias[1:4]})
+    if not out:
+        return None
+    return {"ciudades": out, "portada": [c for c in out if c["portada"]][:5], "actualizado": fecha_corta(upd.isoformat())}
+
+
 # Descripción del diario para Google y el RSS. Va aquí porque config.json no se toca y la suya aún dice «minuto a minuto».
 DESC_SITIO = ("Diario hecho en Colombia: investigaciones, las cuentas de la plata pública, memoria de la corrupción "
               "y cómo se arregla. Noticias propias, con datos verificados y en lenguaje sencillo.")
@@ -351,6 +395,8 @@ def main():
     # un data/live.json viejo, no se usa.
     live = {"items": [], "updated": None}
     markets = load_json("markets.json", {})
+    clima_raw = load_json("clima_live.json", {})
+    clima = prepara_clima(clima_raw, now) if clima_raw else None
     comments = load_json("comments.json", {"by_slug": {}}).get("by_slug", {})
     casos = load_json("casos.json", {"casos": []})
     latam = load_json("latam_gdp.json", {})
@@ -485,7 +531,7 @@ def main():
         break
     common = dict(cfg=cfg, sections=cfg["sections"], base=BASE, now=now, today=fecha_larga(now),
                   today_dow=fecha_movil(now)[0], today_short=fecha_movil(now)[1],
-                  markets=markets, public_cfg=public_cfg, live_updated=live.get("updated"),
+                  markets=markets, clima=clima, public_cfg=public_cfg, live_updated=live.get("updated"),
                   build_id=now.strftime("%Y%m%d%H%M"), inline_css=css, fonts_css=fonts_css,
                   fonts_preload=fonts_preload, fonts_url=cfg.get("fonts_url", ""),
                   robots="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
@@ -643,6 +689,12 @@ def main():
     write("/ayudas-y-convocatorias/", "oficial.html", ayudas=ayudas, oficial=oficial, oficial_regiones=oficial_regiones,
           oficial_upd=oficial_upd, title="Ayudas, convocatorias y leyes nuevas en Colombia · Blanc International",
           description="Ayudas del Estado que existen hoy (Renta Ciudadana, Colombia Mayor, subsidios del terremoto, vivienda) y los avisos más nuevos de las entidades públicas: convocatorias, becas, empleo público, leyes y decretos, por región.")
+    # El tiempo (pedido del dueño, 11 dic. 2026). Si no hay datos frescos, la página lo dice y manda al IDEAM.
+    write("/el-tiempo/", "clima.html", title="El tiempo en Colombia hoy: pronóstico por ciudad · Blanc International",
+          description="El pronóstico del tiempo de hoy y de los próximos días en 20 ciudades de Colombia: Bogotá, Medellín, Cali, "
+                      "Barranquilla, Cartagena y más. Temperatura máxima y mínima y probabilidad de lluvia.")
+    redirige("/clima/", "/el-tiempo/")
+    redirige("/tiempo/", "/el-tiempo/")
     redirige("/ultima-hora/", "/")  # El minuto a minuto se quitó a pedido del dueño (11 dic. 2026): sin noticias de otros medios
 
     for a in articles:
@@ -669,6 +721,8 @@ def main():
     os.makedirs(os.path.join(OUT, "data"), exist_ok=True)
     json.dump({"items": [], "updated": now.isoformat()}, open(os.path.join(OUT, "data", "live.json"), "w", encoding="utf-8"), ensure_ascii=False)  # vacío: las páginas viejas guardadas en un teléfono no dan error
     json.dump(markets, open(os.path.join(OUT, "data", "markets.json"), "w", encoding="utf-8"), ensure_ascii=False)
+    if clima_raw:   # lo lee fetch_live.py en la siguiente publicación, para no pedir el pronóstico más de una vez por hora
+        json.dump(clima_raw, open(os.path.join(OUT, "data", "clima.json"), "w", encoding="utf-8"), ensure_ascii=False)
     json.dump(oficial, open(os.path.join(OUT, "data", "oficial.json"), "w", encoding="utf-8"), ensure_ascii=False)
     idx = [{"t": a["title"], "d": a.get("dek", ""), "u": a["url"], "s": SECTIONS.get(a["section"], {}).get("name", ""), "f": fecha_corta(a["date"])} for a in articles]
     json.dump(idx, open(os.path.join(OUT, "data", "search.json"), "w", encoding="utf-8"), ensure_ascii=False)
@@ -680,7 +734,7 @@ def main():
     make_og({"title": cfg["tagline"]}, fonts_dir, os.path.join(OUT, "og", f"blanc-v{OG_V}.png"), generic=True)
 
     # Sitemaps
-    urls = [("/", now), ("/colombia/", now), ("/la-gran-colombia/", now), ("/la-gran-colombia/proyecto/", now), ("/ayudas-y-convocatorias/", now)] + [(f"/{slug}/", now) for slug in secciones_co]
+    urls = [("/", now), ("/colombia/", now), ("/la-gran-colombia/", now), ("/la-gran-colombia/proyecto/", now), ("/ayudas-y-convocatorias/", now), ("/el-tiempo/", now)] + [(f"/{slug}/", now) for slug in secciones_co]
     urls += [(u, now) for u in extra_urls]
     urls += [(f"/tema/{t}/", max(a["updated"] for a in arts)) for t, arts in by_tema.items()]
     urls += [(a["url"], a["updated"]) for a in articles] + [(p["url"], None) for p in pages]

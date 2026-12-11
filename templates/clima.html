@@ -1,0 +1,52 @@
+{% extends "base.html" %}
+{% from "_macros.html" import share, share_item %}
+{% block main %}
+<div class="wrap" style="max-width:920px">
+  <header class="sec-hero"><span class="kicker">Edición Colombia</span><h1>El tiempo en Colombia</h1>
+  <p>El pronóstico de hoy y de los próximos días, ciudad por ciudad.</p>
+  {{ share(canonical, 'El tiempo en Colombia hoy, ciudad por ciudad', top=True) }}</header>
+
+  {% if clima %}
+  <section class="tp-leer" aria-label="Cómo leer este pronóstico">
+    <h2>Antes de empezar: cómo leer este pronóstico</h2>
+    <ul>
+      <li><b>Máxima:</b> lo más caliente del día. <b>Mínima:</b> lo más frío, casi siempre de madrugada.</li>
+      <li><b>Lluvia:</b> qué tan probable es que llueva. «70 de cada 100» quiere decir que, de 100 días como ese, llueve en 70.</li>
+      <li>Es un pronóstico: puede fallar. Para alertas por lluvias fuertes, crecientes o deslizamientos, manda el <a href="https://www.ideam.gov.co/" target="_blank" rel="noopener">IDEAM</a>.</li>
+    </ul>
+  </section>
+
+  <nav class="tp-elige" aria-label="Elige tu ciudad">
+    <h2 id="lista">Elige tu ciudad</h2>
+    <ol>
+      {% for c in clima.ciudades %}<li><a href="#{{ c.slug }}"><span class="n">{{ c.nombre }}</span><span class="t">{{ c.hoy.ico }} {{ c.hoy.max }}° / {{ c.hoy.min }}°</span></a></li>
+      {% endfor %}
+    </ol>
+  </nav>
+
+  {% for c in clima.ciudades %}
+  <article class="tp-c" id="{{ c.slug }}">
+    <h2>{{ c.nombre }}</h2>
+    <div class="tp-hoy">
+      <span class="ico" aria-hidden="true">{{ c.hoy.ico }}</span>
+      <div class="d">
+        <span class="q">Hoy, {{ c.hoy.fecha }}</span>
+        <b class="x">{{ c.hoy.txt }}</b>
+        <span class="g">Máxima <b>{{ c.hoy.max }}°</b> · Mínima <b>{{ c.hoy.min }}°</b></span>
+        {% if c.hoy.lluvia is not none %}<span class="g">Lluvia: <b>{{ c.hoy.lluvia }} de cada 100</b></span>{% endif %}
+      </div>
+    </div>
+    {% if c.sig %}<ul class="tp-sig">
+      {% for d in c.sig %}<li><span class="q">{{ d.cuando }}</span><span class="ico" aria-hidden="true">{{ d.ico }}</span><span class="x">{{ d.txt }}</span><span class="g">{{ d.max }}° / {{ d.min }}°</span>{% if d.lluvia is not none %}<span class="l">Lluvia {{ d.lluvia }} de 100</span>{% endif %}</li>
+      {% endfor %}
+    </ul>{% endif %}
+    <div class="tp-pie">{{ share_item(base ~ '/el-tiempo/#' ~ c.slug, 'El tiempo en ' ~ c.nombre ~ ' hoy: ' ~ c.hoy.txt|lower ~ ', máxima de ' ~ c.hoy.max ~ '° y mínima de ' ~ c.hoy.min ~ '°') }}<a class="tp-volver" href="#lista">↑ Volver a la lista</a></div>
+  </article>
+  {% endfor %}
+
+  <p class="tp-fuente">Pronóstico automático, puesto al día el {{ clima.actualizado }} (hora de Colombia). Datos del tiempo de <a href="https://open-meteo.com/" target="_blank" rel="noopener">Open-Meteo.com</a> (licencia CC BY 4.0). Las temperaturas van en grados centígrados. No es el pronóstico oficial: el oficial es el del <a href="https://www.ideam.gov.co/" target="_blank" rel="noopener">IDEAM</a>.</p>
+  {% else %}
+  <p class="sec-vacia">Ahora mismo no tenemos el pronóstico al día. Vuelve en un rato. Mientras tanto, el pronóstico oficial está en el <a href="https://www.ideam.gov.co/" target="_blank" rel="noopener">IDEAM →</a></p>
+  {% endif %}
+</div>
+{% endblock %}

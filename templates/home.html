@@ -33,6 +33,14 @@
       <div class="grid solo">{{ card(segunda) }}</div>
     </section>
     {% endif %}
+    {% if clima and clima.portada and ed != 'int' %}
+    {# El tiempo, en una sola franja (pedido del dueño, 11 dic. 2026). La portada sigue corta: una línea que se desliza. #}
+    <a class="tp-franja" href="/el-tiempo/" aria-label="El tiempo hoy en las ciudades principales. Ver el pronóstico completo">
+      <b class="h">El tiempo hoy</b>
+      <span class="cs">{% for c in clima.portada %}<span class="c"><span class="n">{{ c.nombre }}</span> <span aria-hidden="true">{{ c.hoy.ico }}</span> <b>{{ c.hoy.max }}°</b><i>/{{ c.hoy.min }}°</i></span>{% endfor %}</span>
+      <span class="m">20 ciudades →</span>
+    </a>
+    {% endif %}
   </div>
 </div>
 

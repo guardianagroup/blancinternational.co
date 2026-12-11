@@ -2,3 +2,4 @@ _site/
 __pycache__/
 *.pyc
 static/img/
+data/clima_live.json

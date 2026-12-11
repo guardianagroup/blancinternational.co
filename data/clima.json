@@ -1,0 +1,25 @@
+{
+ "nota": "Ciudades del pronóstico del tiempo (pedido del dueño, 11 dic. 2026). Los datos llegan solos de Open-Meteo (licencia CC BY 4.0, uso gratuito no comercial) con scripts/fetch_live.py, como mucho una vez por hora. 'portada': true = sale en la franja de la portada.",
+ "ciudades": [
+  {"slug": "bogota", "nombre": "Bogotá", "lat": 4.711, "lon": -74.072, "portada": true},
+  {"slug": "medellin", "nombre": "Medellín", "lat": 6.244, "lon": -75.581, "portada": true},
+  {"slug": "cali", "nombre": "Cali", "lat": 3.452, "lon": -76.532, "portada": true},
+  {"slug": "barranquilla", "nombre": "Barranquilla", "lat": 10.964, "lon": -74.796, "portada": true},
+  {"slug": "cartagena", "nombre": "Cartagena", "lat": 10.391, "lon": -75.479, "portada": true},
+  {"slug": "bucaramanga", "nombre": "Bucaramanga", "lat": 7.119, "lon": -73.123},
+  {"slug": "cucuta", "nombre": "Cúcuta", "lat": 7.894, "lon": -72.508},
+  {"slug": "pereira", "nombre": "Pereira", "lat": 4.813, "lon": -75.696},
+  {"slug": "santa-marta", "nombre": "Santa Marta", "lat": 11.241, "lon": -74.199},
+  {"slug": "manizales", "nombre": "Manizales", "lat": 5.07, "lon": -75.513},
+  {"slug": "ibague", "nombre": "Ibagué", "lat": 4.439, "lon": -75.232},
+  {"slug": "pasto", "nombre": "Pasto", "lat": 1.214, "lon": -77.281},
+  {"slug": "villavicencio", "nombre": "Villavicencio", "lat": 4.142, "lon": -73.627},
+  {"slug": "monteria", "nombre": "Montería", "lat": 8.748, "lon": -75.881},
+  {"slug": "neiva", "nombre": "Neiva", "lat": 2.936, "lon": -75.281},
+  {"slug": "popayan", "nombre": "Popayán", "lat": 2.444, "lon": -76.615},
+  {"slug": "riohacha", "nombre": "Riohacha", "lat": 11.544, "lon": -72.907},
+  {"slug": "quibdo", "nombre": "Quibdó", "lat": 5.692, "lon": -76.658},
+  {"slug": "san-andres", "nombre": "San Andrés", "lat": 12.584, "lon": -81.701},
+  {"slug": "leticia", "nombre": "Leticia", "lat": -4.215, "lon": -69.941}
+ ]
+}

@@ -558,6 +558,61 @@ def fetch_oficial(cfg):
     log(f"Avisos oficiales guardados: {len(allitems)} ({ok}/{len(feeds)} fuentes)")
 
 
+def fetch_clima(base_url=""):
+    """El tiempo en las ciudades de data/clima.json (pedido del dueño, 11 dic. 2026: «un diario siempre da el
+    pronóstico del tiempo»). Datos de Open-Meteo (CC BY 4.0), una sola petición para todas las ciudades y como
+    mucho una vez por hora: si lo publicado es más nuevo, se reutiliza. Nunca frena la publicación."""
+    now = datetime.now(timezone.utc)
+    conf = json.load(open(os.path.join(DATA, "clima.json"), encoding="utf-8")).get("ciudades", [])
+    out_path = os.path.join(DATA, "clima_live.json")
+    old = None
+    if base_url:
+        try:
+            old = json.loads(get(base_url.rstrip("/") + "/data/clima.json", 15))
+        except Exception:
+            old = None
+    if old and old.get("updated") and old.get("ciudades"):
+        try:
+            mismas = [c.get("slug") for c in old["ciudades"]] == [c["slug"] for c in conf]
+            if mismas and now - datetime.fromisoformat(old["updated"]) < timedelta(minutes=60):
+                json.dump(old, open(out_path, "w", encoding="utf-8"), ensure_ascii=False)
+                log("El tiempo: se reutiliza lo publicado (menos de una hora)")
+                return
+        except Exception:
+            pass
+    try:
+        url = ("https://api.open-meteo.com/v1/forecast?latitude=" + ",".join(str(c["lat"]) for c in conf)
+               + "&longitude=" + ",".join(str(c["lon"]) for c in conf)
+               + "&daily=weather_code,temperature_2m_max,temperature_2m_min,precipitation_probability_max"
+               + "&timezone=America%2FBogota&forecast_days=5")
+        raw = json.loads(get(url, 25))
+        if isinstance(raw, dict):      # con una sola ciudad la respuesta no es una lista
+            raw = [raw]
+        ciudades = []
+        for c, r in zip(conf, raw):
+            d = r.get("daily") or {}
+            dias = []
+            for i, f in enumerate(d.get("time") or []):
+                def v(k):
+                    a = d.get(k) or []
+                    return a[i] if i < len(a) else None
+                if v("temperature_2m_max") is None or v("temperature_2m_min") is None:
+                    continue
+                dias.append({"fecha": f, "max": round(v("temperature_2m_max")), "min": round(v("temperature_2m_min")),
+                             "lluvia": v("precipitation_probability_max"), "codigo": v("weather_code")})
+            if dias:
+                ciudades.append({"slug": c["slug"], "nombre": c["nombre"], "portada": bool(c.get("portada")), "dias": dias})
+        if len(ciudades) < max(1, len(conf) // 2):
+            raise ValueError(f"solo {len(ciudades)} ciudades con datos")
+        json.dump({"updated": now.isoformat(), "fuente": "Open-Meteo", "ciudades": ciudades},
+                  open(out_path, "w", encoding="utf-8"), ensure_ascii=False)
+        log(f"El tiempo guardado: {len(ciudades)} ciudades")
+    except Exception as e:
+        log("ERR el tiempo:", e)
+        if old and old.get("ciudades"):   # mejor el pronóstico de hace unas horas que nada (build.py lo esconde si pasa de 36 horas)
+            json.dump(old, open(out_path, "w", encoding="utf-8"), ensure_ascii=False)
+
+
 if __name__ == "__main__":
     cfg = json.load(open(os.path.join(ROOT, "config.json"), encoding="utf-8"))
     # Sin noticias de otros medios (dueño, 11 dic. 2026): ya no se leen titulares de agencias ni de diarios.
@@ -569,4 +624,8 @@ if __name__ == "__main__":
     except Exception as e:
         log("ERR avisos oficiales:", e)
     fetch_markets(cfg.get("base_url", ""))
+    try:  # el tiempo nunca debe frenar la publicación del diario
+        fetch_clima(cfg.get("base_url", ""))
+    except Exception as e:
+        log("ERR el tiempo:", e)
     fetch_comments(cfg)

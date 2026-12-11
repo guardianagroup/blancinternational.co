@@ -233,6 +233,16 @@ Pedido del dueño (10 dic. 2026), «importantísima»: como el BOE de España, p
 - **Siempre visible:** los trámites del Estado son gratis; nunca pagar a intermediarios ni dar claves. Nada de enlaces a páginas que no sean oficiales, salvo las fuentes de la guía.
 - **Nunca subir a git un `data/oficial.json` de prueba.**
 
+## El tiempo (`/el-tiempo/`)
+
+Pedido del dueño (11 dic. 2026, 10:32: «El pronóstico del tiempo en Colombia tendría que estar. Un diario siempre da el pronóstico del tiempo»).
+
+- **Qué es:** el pronóstico de hoy y de los tres días siguientes en 20 ciudades (`data/clima.json`: nombre, coordenadas y `portada: true` para las cinco de la franja). Máxima, mínima, cómo estará el cielo y la lluvia dicha como «70 de cada 100».
+- **De dónde sale:** Open-Meteo (datos con licencia CC BY 4.0; el uso gratis es para sitios sin publicidad ni suscripciones, como este). `scripts/fetch_live.py` (`fetch_clima`) lo pide en una sola llamada y como mucho una vez por hora; lo guarda en `data/clima_live.json` (no se sube a git). `build.py` (`prepara_clima`) lo pasa a las plantillas. **La página lleva siempre el crédito y el enlace a Open-Meteo** (lo exige la licencia) y dice que el pronóstico oficial es el del IDEAM. Si algún día el diario lleva publicidad, hay que cambiar de fuente o pagar la licencia.
+- **Dónde sale:** su página (`templates/clima.html`: «Antes de empezar: cómo leer este pronóstico», «Elige tu ciudad» con botones grandes y cada ciudad con su «Compartir»), una franja de una línea en la portada debajo de la segunda noticia (`.tp-franja`; en el teléfono se desliza) y la entrada «El tiempo» del menú («Noticias», en el sitio que dejó el minuto a minuto) y del pie. `/clima/` y `/tiempo/` llevan solas a `/el-tiempo/`.
+- **Si falla:** con datos de más de 36 horas no se muestra nada: la franja desaparece y la página manda al IDEAM. En el registro de «Publicar diario» sale «El tiempo guardado: 20 ciudades» o «ERR el tiempo».
+- No es una noticia ni una alerta: para lluvias fuertes, crecientes o deslizamientos manda el IDEAM. No escribir titulares de alarma a partir de este pronóstico.
+
 ## Google y buscadores (crecimiento orgánico)
 
 Cada nota debe poder encontrarse buscando en Google lo que la gente escribe de verdad.
