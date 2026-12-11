@@ -201,6 +201,40 @@
       ]
     },
     {
+      "id": "auditorias-por-sorteo",
+      "cat": "plata",
+      "titulo": "Auditorías por sorteo a alcaldías y gobernaciones",
+      "cifra": {
+        "n": "$4,5 billones",
+        "l": "en posibles pérdidas encontró la Contraloría en 2.028 proyectos de regalías (2022 a 2026)"
+      },
+      "problema": "Los municipios y los departamentos manejaron $197,5 billones en 2024. Solo en regalías, la plata que dejan el petróleo y las minas, la Contraloría revisó 2.028 proyectos entre 2022 y 2026 y encontró posibles pérdidas por $4,5 billones. Son hallazgos con presunta incidencia fiscal: todavía no son condenas. Muchas revisiones empiezan por una denuncia: quien no es denunciado puede pasar años sin que nadie lo mire.",
+      "modelos": [
+        {
+          "lugar": "Brasil",
+          "que": "Desde 2003, la Contraloría de Brasil sortea en público los municipios que va a auditar, como una lotería. Revisa cómo gastaron la plata que les giró el gobierno central y publica todo lo que encuentra.",
+          "resultado": "Los municipios que ya habían sido auditados tuvieron después 8 % menos corrupción que los demás, según un estudio sobre 1.949 municipios."
+        }
+      ],
+      "colombia": "Colombia ya tiene la Contraloría General y contralorías en los departamentos y en las ciudades grandes. No encontramos un sorteo público como el de Brasil, que ponga a todos los municipios en la misma fila.",
+      "ojo": "En Brasil, el efecto vino sobre todo del miedo al castigo de jueces y fiscales, no del voto. Sin una justicia que actúe, la auditoría sola sirve de poco. Y es un 8 %: ayuda, pero no acaba con la corrupción.",
+      "cambio": "Que cada mes se sorteen en público los municipios y departamentos que se van a auditar, y que se publique todo lo que se encuentre.",
+      "fuentes": [
+        [
+          "Avis, Ferraz y Finan, «¿Las auditorías del gobierno reducen la corrupción?» (Journal of Political Economy, 2018)",
+          "https://econpapers.repec.org/RePEc:ucp:jpolec:doi:10.1086/699209"
+        ],
+        [
+          "Portafolio, hallazgos de la Contraloría en proyectos de regalías (7 dic. 2026)",
+          "https://www.portafolio.co/economia/gobierno/contraloria-identifico-hallazgos-fiscales-por-4-5-billones-en-proyectos-financiados-con-regalias-507843"
+        ],
+        [
+          "El Nuevo Siglo, las finanzas de municipios y departamentos",
+          "https://www.elnuevosiglo.com.co/economia/todavia-el-50-de-municipios-dependen-de-ingresos-y-transferencias-de-la-nacion"
+        ]
+      ]
+    },
+    {
       "id": "sueldo-del-congreso",
       "cat": "politica",
       "titulo": "Que el Congreso no decida su propio sueldo",
