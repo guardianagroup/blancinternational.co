@@ -212,7 +212,7 @@ La cuenta no termina en Bogotá. En 2024, los municipios manejaron $146,5 billon
 
 De cada 100 pesos de un municipio, 50 llegan girados desde la Nación y solo 34 son propios. Y ahí se firman muchos contratos: en julio de 2026, 8 de cada 10 contratos hechos en tres semanas eran de alcaldías y gobernaciones, según Transparencia por Colombia. La plata también se cuida, o se pierde, en cada pueblo.
 
-Esa cuenta merece su propia guía. La publicaremos en los próximos días.
+Esa cuenta tiene su propia guía: [«La plata de tu alcaldía»](/colombia/cuentas-de-tu-alcaldia-municipios-departamentos-plata-publica/).
 
 > [!arreglo] **¿Cómo se arregla?** Jamaica debía en 2012 más que todo lo que producía en un año: 144 % de su PIB. En 2023 debía la mitad: 72 %. ¿Cómo? Gobierno, oposición, sindicatos y empresas firmaron un acuerdo. Y un comité de 11 personas, con sindicatos, empresas y bancos, revisa las cuentas y las publica. **Ojo:** Jamaica ahorró cada año más del 6 % de su PIB durante más de una década. Es un esfuerzo enorme, y es un país pequeño. Colombia ya probó algo propio que funcionó: con los pliegos tipo, unas reglas iguales para todos los concursos de obras, las licitaciones pasaron de recibir entre 1 y 3 propuestas a un promedio de 42. Mira las fichas [«Una deuda que baja»](/colombia/como-se-arregla/#deuda-que-baja) y [«Contratos a la vista»](/colombia/como-se-arregla/#contratos-a-la-vista).
 

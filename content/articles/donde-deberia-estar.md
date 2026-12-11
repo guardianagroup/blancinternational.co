@@ -11,7 +11,7 @@ kicker: Especial · La posición natural
 wide: true
 saber: plata-publica
 saber_t: "Colombia es rica, pero vive como pobre"
-saber_orden: 5
+saber_orden: 7
 date: 2026-11-30 07:20:00-05:00
 dek: 'Tenemos dos océanos, agua, petróleo, oro, esmeraldas, café y flores. Pero cada colombiano produce en promedio US$8.644 al año: el puesto 11 de América Latina. Calcula tú mismo dónde estaríamos.'
 description: 'Colombia es el país 11 de América Latina en PIB por habitante (US$8.644) pese a sus recursos. Simulador: dónde estaría Colombia si la corrupción y la mala gestión no le restaran crecimiento.'
