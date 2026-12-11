@@ -2,9 +2,12 @@
 title: "7.468 muertos en las vías hasta septiembre: 19 % más que en 2025 y, por habitante, 4,5 veces más que en España"
 slug: muertes-en-las-vias-colombia-2026-licencia-por-puntos-espana
 section: colombia
-kicker: "Seguridad vial"
+kicker: "Investigación · Seguridad vial"
 temas: [vias, seguridad]
 seo_title: "Muertes en las vías de Colombia en 2026: cifras y la licencia por puntos"
+imperdible: true
+imperdible_g: seguridad
+imperdible_t: "Las vías: 7.468 muertos hasta septiembre"
 saber: transporte
 saber_t: "Muertes en las vías: cuántas hay y qué funcionó en España"
 saber_orden: 2

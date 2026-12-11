@@ -815,6 +815,81 @@
       ]
     },
     {
+      "id": "vacuna-como-el-secuestro",
+      "cat": "seguridad",
+      "titulo": "Hacer con la «vacuna» lo que Colombia ya hizo con el secuestro",
+      "cifra": {
+        "n": "13.428",
+        "l": "denuncias por extorsión en 2025: una cada 39 minutos (Planeación Nacional)"
+      },
+      "problema": "En 2025 hubo 13.428 denuncias por extorsión: 37 % más que en 2022, según Planeación Nacional y Asocapitales. Y se calcula que se denuncia menos de 1 de cada 5 casos.",
+      "modelos": [
+        {
+          "lugar": "Colombia, contra el secuestro (2000-2019)",
+          "que": "Grupos especializados de la Policía y del Ejército en cada región (los Gaula, creados en 1996), control de las carreteras y leyes más duras.",
+          "resultado": "Los secuestros bajaron de 3.572 en 2000 a 92 en 2019: casi 40 veces menos, según la Policía y el Gaula."
+        },
+        {
+          "lugar": "México (desde julio de 2025)",
+          "que": "Una línea única para denunciar (089), más detenciones y cortes de la señal en las cárceles de donde salían más líneas de extorsión.",
+          "resultado": "El promedio diario de extorsiones bajó 6,1 % en el primer semestre de 2026 frente al de 2025, según el Gobierno. En los ocho estados donde se concentró el plan, las víctimas bajaron 13 % (México Evalúa)."
+        }
+      ],
+      "colombia": "Colombia ya tiene los Gaula de la Policía (línea 165) y del Ejército (línea 147). En octubre de 2026, Planeación Nacional propuso un plan nacional contra la extorsión, con metas y presupuesto, sobre todo contra la que sale de las cárceles.",
+      "ojo": "Las cifras son de denuncias: si la gente denuncia menos, también bajan. Cuando cayó el secuestro, subió la extorsión: de 830 casos en 2008 a más de 4.800 en 2013, según el Gaula. Y en 2025 el secuestro extorsivo volvió a su nivel más alto en diez años. En México, fuera de los ocho estados del plan, las víctimas subieron 30 %, y casi ninguna extorsión se denuncia. Cortar la señal en las cárceles de las ciudades es difícil, según expertos de la Universidad del Norte.",
+      "cambio": "Un plan con metas que se puedan medir: cortar la señal en las cárceles de donde salen las llamadas, proteger a quien denuncia y medir cada año con una encuesta a las víctimas, no solo con las denuncias.",
+      "fuentes": [
+        [
+          "Planeación Nacional — Una extorsión cada 39 minutos (20 oct. 2026)",
+          "https://dnp.gov.co/Prensa_/Noticias/Paginas/una-extorsion-se-registra-cada-39-minutos-en-Colombia-el-delito-crecio-entre-2022-y-2025-bogota-encabeza-el-mapa.aspx"
+        ],
+        [
+          "El Colombiano — 2000, el peor año: 3.572 secuestros (Policía)",
+          "https://www.elcolombiano.com/colombia/bajaron-secuestros-pero-el-flagelo-sigue-vigente-XF9227220"
+        ],
+        [
+          "El Tiempo — 92 secuestros en 2019 y 88 en 2020 (Gaula de la Policía)",
+          "https://www.eltiempo.com/justicia/delitos/secuestro-en-colombia-se-redujo-un-4-por-ciento-en-2020-558497"
+        ],
+        [
+          "InSight Crime — Por qué bajó el secuestro, y cómo subió la extorsión",
+          "https://insightcrime.org/es/noticias/analisis/drastica-reduccion-secuestro-colombia/"
+        ],
+        [
+          "Blu Radio — El secuestro extorsivo de 2025, el más alto en diez años (Ministerio de Defensa)",
+          "https://www.bluradio.com/nacion/secuestro-extorsivo-llego-al-nivel-mas-alto-en-10-anos-se-disparo-128-con-casi-500-casos-rg10"
+        ],
+        [
+          "Expansión (México) — La estrategia contra la extorsión y las cárceles (nov. 2025)",
+          "https://politica.expansion.mx/mexico/2025/11/11/extorsion-sigue-arriba-de-niveles-de-2019-12-prisiones-concentran-56-de-denuncias"
+        ],
+        [
+          "La Razón (México) — El promedio diario de extorsiones bajó 6,1 % en el primer semestre de 2026",
+          "https://www.razon.com.mx/mexico/2026/09/03/extorsion-desafio-principal-97-de-cifra-negra/"
+        ],
+        [
+          "Diario de Yucatán — México Evalúa: −13 % en los estados del plan, +30 % en el resto",
+          "https://www.yucatan.com.mx/mexico/2026/11/05/nido-de-extorsion-crece-un-65-el-delito-pese-a-la-estrategia-federal.html"
+        ],
+        [
+          "La Silla Vacía — Lo que dicen los expertos sobre los traslados y la señal en las cárceles",
+          "https://www.lasillavacia.com/silla-nacional/el-traslado-de-presos-como-estrategia-contra-la-extorsion/"
+        ],
+        [
+          "Alcaldía de Bogotá — Línea 165 del Gaula de la Policía",
+          "https://bogota.gov.co/en/node/299895"
+        ],
+        [
+          "Noticias Caracol — La línea 147 del Gaula militar",
+          "https://www.noticiascaracol.com/colombia/bogota/como-actuar-en-caso-de-ser-victima-de-una-extorsion-rg10"
+        ]
+      ],
+      "nota_blanc": [
+        "La «vacuna»: una extorsión denunciada cada 39 minutos",
+        "/colombia/vacuna-extorsion-colombia-cifras-cada-39-minutos/"
+      ]
+    },
+    {
       "id": "justicia-que-investigue",
       "cat": "justicia",
       "titulo": "Una justicia que investigue en vez de archivar",

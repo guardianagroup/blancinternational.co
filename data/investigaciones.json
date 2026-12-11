@@ -25,6 +25,11 @@
       "id": "bolsillo",
       "name": "Tu bolsillo",
       "desc": "La luz, los peajes y lo que pagas cada mes."
+    },
+    {
+      "id": "seguridad",
+      "name": "Tu seguridad",
+      "desc": "La «vacuna», las vías y la violencia, medidas con la misma vara para todos los gobiernos."
     }
   ]
 }
