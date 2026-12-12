@@ -1112,6 +1112,64 @@
         "471 heridos por pólvora en 11 días: 158 son niños y uno de cada tres solo estaba mirando",
         "/colombia/quemados-por-polvora-colombia-diciembre-2026-ninos/"
       ]
+    },
+    {
+      "id": "gas-propio",
+      "cat": "economia",
+      "titulo": "Más gas propio y más caminos para traerlo",
+      "cifra": {
+        "n": "45 %",
+        "l": "del gas que usó Colombia en noviembre de 2026 fue importado (Portafolio)"
+      },
+      "problema": "Colombia dejó de producir el gas que necesita. En noviembre de 2026 importó el 45 % de la demanda, casi todo por una sola terminal en Cartagena, que ya trabaja cerca de su límite. Y el gas importado se encareció: los contratos nuevos pasaron de US$13,96 a US$31,57 por millón de BTU entre febrero y noviembre.",
+      "modelos": [
+        {
+          "lugar": "Argentina",
+          "que": "Construyó un gasoducto nuevo, el Perito Moreno, para llevar a las ciudades el gas de Vaca Muerta, su gran yacimiento, y reemplazar gas comprado afuera.",
+          "resultado": "En 2024 vendió más energía de la que compró: un saldo a favor de US$5.668 millones, el más alto en 18 años. En 2025 llegó a US$7.815 millones, con importaciones 18 % más bajas, y sus compras de gas por tubo a Bolivia y Chile cayeron 92,4 % en un año."
+        }
+      ],
+      "colombia": "Ecopetrol firmó el 11 de diciembre de 2026 con Pdvsa un memorando para traer gas de Venezuela por el gasoducto Antonio Ricaurte desde mediados de 2027 (de 50 a 100 GBTU al día), y el Gobierno lo declaró proyecto estratégico. El gas del mar Caribe (Sirius y Sandía) se espera desde 2030.",
+      "ojo": "Argentina sigue comprando barcos de gas cada invierno (22 en 2025). Su gas sale con fracking, una técnica que divide opiniones por sus riesgos para el agua. Y depender de un solo vecino también es un riesgo: el gasoducto con Venezuela se paró en 2015, y el gas que debía llegar de allá nunca llegó.",
+      "cambio": "Que Colombia produzca más gas propio, tenga más de una puerta para importarlo y firme contratos largos, para no depender del precio del día ni de un solo vecino.",
+      "fuentes": [
+        [
+          "Portafolio: importaciones de noviembre de 2026 y capacidad de SPEC",
+          "https://www.portafolio.co/energia/sin-margen-de-maniobra-spec-llego-a-su-maxima-capacidad-para-importar-gas-y-los-precios-superan-los-us-507597"
+        ],
+        [
+          "La República: el precio del gas importado sube más de 125 % en nueve meses",
+          "https://www.larepublica.co/economia/el-precio-del-gas-importado-se-dispara-mas-de-125-en-nueve-meses-y-supera-los-us-31-mbtu-4529316"
+        ],
+        [
+          "Infobae: superávit energético de Argentina en 2024",
+          "https://www.infobae.com/economia/2025/01/22/en-2024-la-argentina-tuvo-el-superavit-energetico-mas-alto-de-los-ultimos-18-anos/"
+        ],
+        [
+          "Diario Financiero: superávit energético de Argentina en 2025",
+          "https://www.df.cl/america/vaca-muerta-impulsara-superavit-energetico-de-argentina-a-nuevo-record"
+        ],
+        [
+          "El Economista (Argentina), con datos del Instituto Mosconi",
+          "https://eleconomista.com.ar/energia/caen-minimos-historicos-importaciones-lng-gas-boliviano-mientras-crece-superavit-energetico-n90676"
+        ],
+        [
+          "Bloomberg Línea: Argentina sigue comprando gas por barco en invierno",
+          "https://www.bloomberglinea.com/latinoamerica/argentina/argentina-sostiene-importaciones-de-gnl-pese-al-crecimiento-de-vaca-muerta-y-los-gasoductos/"
+        ],
+        [
+          "El Heraldo: el memorando de Ecopetrol y Pdvsa",
+          "https://www.elheraldo.co/economia/2026/12/11/ecopetrol-firmo-memorando-con-pdvsa-para-evaluar-la-importacion-de-gas-desde-venezuela/"
+        ],
+        [
+          "Valora Analitik: gas del mar Caribe desde 2030",
+          "https://www.valoraanalitik.com/?p=623996"
+        ]
+      ],
+      "nota_blanc": [
+        "Colombia ya importa el 45 % de su gas y lo paga a US$31,57: Ecopetrol firma con Pdvsa para traerlo por tubo desde Venezuela en 2027",
+        "/economia/gas-de-venezuela-ecopetrol-pdvsa-gasoducto-antonio-ricaurte-2027/"
+      ]
     }
   ],
   "camino": {
