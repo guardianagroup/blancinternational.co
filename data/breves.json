@@ -2,6 +2,44 @@
   "_nota": "«Al minuto»: noticias cortas propias de la redacción Blanc (pedido del dueño, 11 dic. 2026: «noticias minuto a minuto, propias nuestras»). Reglas en CLAUDE.md, sección «Al minuto». Cada breve: id (único, sin espacios), hora (de publicación, hora de Bogotá), ed (co o int), titular, texto (de 2 a 4 frases propias, máximo unas 80 palabras), fuentes (mínimo dos medios serios o una fuente oficial) y nota (opcional: [título, enlace] a una noticia del diario). La más nueva va primero, pero el orden lo pone build.py.",
   "items": [
     {
+      "id": "tridente-cafetero-31-capturados-eje-cafetero",
+      "hora": "2026-12-12T10:16:00-05:00",
+      "ed": "co",
+      "titular": "Eje Cafetero: 31 capturados en la segunda fase de la operación Tridente Cafetero, según el presidente",
+      "texto": "La Fuerza Pública capturó a 31 personas en ocho municipios de Risaralda, Caldas y Quindío, según el balance del presidente Abelardo de la Espriella. Dice que así se aclararon 26 homicidios, entre ellos tres masacres: dos en el área de Pereira y una en Santa Rosa de Cabal. Señala al Clan del Golfo, a La Cordillera y a otras dos bandas; por ahora es la versión del Gobierno. En la primera fase, a finales de noviembre, contó 142 capturas.",
+      "fuentes": [
+        [
+          "El Heraldo: el balance del presidente, con 26 capturas por orden judicial y 5 en flagrancia",
+          "https://www.elheraldo.co/colombia/2026/12/12/de-la-espriella-reporta-31-capturados-en-risaralda-caldas-y-quindio-en-operacion-tridente-cafetero-20/"
+        ],
+        [
+          "Minuto30: 26 homicidios y tres masacres aclarados, según el Gobierno",
+          "https://www.minuto30.com/operacion-tridente-cafetero-2-0-31-capturados-y-26-homicidios-esclarecidos-entre-ellos-tres-masacres/1740656/"
+        ],
+        [
+          "NTN24: la primera fase, con 142 capturas (30 de noviembre)",
+          "https://www.ntn24.com/noticias-actualidad/abelardo-de-la-espriella-dejo-ver-el-impactante-operativo-contra-el-clan-del-golfo-y-la-cordillera-en-el-eje-cafetero-donde-se-escondan-los-vamos-a-encontrar-669978"
+        ]
+      ]
+    },
+    {
+      "id": "gaza-bebe-cesarea-padres-muertos-mawasi",
+      "hora": "2026-12-12T10:16:00-05:00",
+      "ed": "int",
+      "titular": "Gaza: un bombardeo israelí mata a una pareja en una carpa de desplazados y los médicos salvan a su bebé con una cesárea",
+      "texto": "Un ataque aéreo israelí mató este sábado de madrugada a una pareja en una carpa de desplazados de Mawasi, en el sur de Gaza. Ella estaba en el último mes de embarazo: en el hospital Nasser sacaron vivo al bebé, que está grave y respira con una máquina. Israel dice que atacó a un miliciano. Desde el alto el fuego de octubre de 2025 han muerto 1.763 palestinos, según el Ministerio de Salud de Gaza, que depende de Hamás, y 5 soldados israelíes.",
+      "fuentes": [
+        [
+          "AP: el bebé, en estado crítico, y la versión del Ejército israelí",
+          "https://www.local10.com/news/world/2026/12/12/baby-delivered-alive-but-in-critical-condition-after-israeli-strike-kills-his-parents-in-gaza/"
+        ],
+        [
+          "Reuters: la cesárea y los muertos desde el alto el fuego",
+          "https://www.yahoo.com/news/world/articles/gazan-infant-delivered-c-section-140825284.html"
+        ]
+      ]
+    },
+    {
       "id": "pinocho-recompensa-sube-5300-millones",
       "hora": "2026-12-12T09:23:00-05:00",
       "ed": "co",
