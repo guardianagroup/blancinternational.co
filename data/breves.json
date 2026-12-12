@@ -2,6 +2,102 @@
   "_nota": "«Al minuto»: noticias cortas propias de la redacción Blanc (pedido del dueño, 11 dic. 2026: «noticias minuto a minuto, propias nuestras»). Reglas en CLAUDE.md, sección «Al minuto». Cada breve: id (único, sin espacios), hora (de publicación, hora de Bogotá), ed (co o int), titular, texto (de 2 a 4 frases propias, máximo unas 80 palabras), fuentes (mínimo dos medios serios o una fuente oficial) y nota (opcional: [título, enlace] a una noticia del diario). La más nueva va primero, pero el orden lo pone build.py.",
   "items": [
     {
+      "id": "campoalegre-explosivo-empresa-servicios-publicos",
+      "hora": "2026-12-12T08:15:00-05:00",
+      "ed": "co",
+      "titular": "Estalla un explosivo junto a la empresa de servicios públicos de Campoalegre, Huila: daños en la fachada y sin heridos",
+      "texto": "En la madrugada de este sábado estalló un artefacto explosivo junto a la sede de la Empresa de Servicios Públicos de Campoalegre (Huila). La Policía dice que solo hubo daños materiales y que no hay heridos. Nadie ha sido señalado como responsable. Es el segundo ataque con explosivos en el sur del país en dos días: la moto bomba del viernes en El Paujil (Caquetá) dejó 30 heridos, según el gobernador.",
+      "fuentes": [
+        [
+          "El Espectador: la Policía confirma el ataque y activa el «plan candado»",
+          "https://www.elespectador.com/judicial/ataque-con-explosivo-contra-empresa-de-servicios-publicos-en-campoalegre-huila/"
+        ],
+        [
+          "La Nación (Neiva): atentado con explosivo en el centro de Campoalegre",
+          "https://www.lanacion.com.co/atentado-con-explosivo-sacudio-a-campoalegre-huila/"
+        ],
+        [
+          "El Tiempo: el gobernador del Caquetá cuenta 30 heridos en El Paujil",
+          "https://eltiempo.com/colombia/otras-ciudades/gobernador-del-caqueta-ofrece-hasta-280-millones-en-recompensas-por-responsables-del-ataque-con-motobomba-que-dejo-30-heridos-en-el-paujil-3608868"
+        ]
+      ],
+      "nota": [
+        "Moto bomba en El Paujil: lo que se sabe y cómo va la seguridad",
+        "/colombia/atentado-moto-bomba-el-paujil-caqueta/"
+      ]
+    },
+    {
+      "id": "soacha-alerta-temprana-defensoria-tres-bandas",
+      "hora": "2026-12-12T08:15:00-05:00",
+      "ed": "co",
+      "titular": "Alerta temprana para Soacha: la Defensoría dice que tres bandas se pelean el municipio y 592 desaparecidos siguen sin aparecer",
+      "texto": "La Defensoría del Pueblo emitió la Alerta Temprana 034 para las seis comunas de Soacha (Cundinamarca) y su corregimiento 1. Señala a 'Los Paisas', 'Los Satanás' y el 'Tren de Aragua' por extorsión a comerciantes y transportadores, sicariato y reclutamiento de menores. Desde 2021, Soacha suma 491 asesinatos por sicariato: 45 de cada 100 de todo el departamento sin contar Bogotá. De 937 desaparecidos, 592 siguen sin aparecer.",
+      "fuentes": [
+        [
+          "Defensoría del Pueblo: Alerta Temprana 034 de 2026 para Soacha",
+          "https://www.defensoria.gov.co/web/guest/w/defensoria-emite-alerta-temprana-por-el-alto-riesgo-que-enfrenta-la-poblacion-de-soacha-ante-la-expansion-y-disputa-de-organizaciones-criminales?redirect=%2F"
+        ],
+        [
+          "El Espectador: la expansión de las bandas y la extorsión en Soacha",
+          "https://www.elespectador.com/judicial/defensoria-alerta-por-expansion-de-grupos-criminales-y-extorsiones-en-soacha-cundinamarca/"
+        ]
+      ]
+    },
+    {
+      "id": "serbia-explosion-suben-7-muertos-1300-atendidos",
+      "hora": "2026-12-12T08:15:00-05:00",
+      "ed": "int",
+      "titular": "Explosión en Serbia: suben a 7 los muertos y a unas 1.300 las personas que pidieron atención médica",
+      "texto": "La Policía de Belgrado eleva a siete los muertos por las explosiones en la fábrica Prva Iskra, en Barič; entre ellos hay un bombero. Unas 1.300 personas buscaron atención médica y 122 quedaron en hospitales. Es casi el triple de los 471 heridos por pólvora en toda Colombia en los primeros 11 días de diciembre. El ministro de Defensa no descarta un sabotaje; la causa se investiga.",
+      "fuentes": [
+        [
+          "Tanjug (agencia pública de Serbia): siete muertos y 1.300 atendidos, según la Policía",
+          "https://www.tanjug.rs/srbija/hronika/305705/cvijovic-sedam-osoba-stradalo-u-nesreci-u-baricu-1300-povredenih-do-1130/vest"
+        ],
+        [
+          "AP, vía CP24: al menos 7 muertos y más de 1.300 heridos",
+          "https://www.cp24.com/news/world/2026/12/12/a-serbian-police-official-says-at-least-7-dead-over-1300-injured-at-explosives-factory/"
+        ],
+        [
+          "Reuters, vía Business Recorder: las explosiones matan a siete y hieren a 1.300",
+          "https://www.brecorder.com/news/40453293/blasts-at-serbian-defence-facility-kill-seven-injure-1300"
+        ],
+        [
+          "La FM: 471 heridos por pólvora en Colombia (INS)",
+          "https://www.lafm.com.co/sociedad/quemados-polvora-colombia-ins-471-lesionados-419968"
+        ]
+      ],
+      "nota": [
+        "Explosión en Barič: 7 muertos y unas 1.300 personas atendidas",
+        "/mundo/explosion-fabrica-explosivos-baric-serbia-mil-heridos/"
+      ]
+    },
+    {
+      "id": "ganges-tratado-agua-india-bangladesh-vence",
+      "hora": "2026-12-12T08:15:00-05:00",
+      "ed": "int",
+      "titular": "Vence sin renovarse el tratado que reparte el agua del río Ganges entre India y Bangladés",
+      "texto": "El tratado de 1996 que obliga a India a dejar pasar parte del agua del Ganges a Bangladés en la temporada seca, de enero a mayo, vence este sábado sin un acuerdo nuevo. Bangladés dice que pidió negociar desde junio y no tiene fecha. India quiere cambiar las reglas. En la parte bangladesí de la cuenca viven más de 50 millones de personas: casi tanta gente como toda Colombia (53,3 millones).",
+      "fuentes": [
+        [
+          "Dhaka Tribune: el tratado vence sin acuerdo nuevo",
+          "https://www.dhakatribune.com/bangladesh/foreign-affairs/427246/ganges-treaty-expires-tomorrow-no-new-deal-in"
+        ],
+        [
+          "AFP, vía Geo: un tratado vital para millones (cifras del Banco Mundial)",
+          "https://www.geo.tv/latest/694251-india-bangladesh-water-treaty-vital-to-millions-nears-expiry"
+        ],
+        [
+          "EFE, vía Swissinfo: temas del día, el tratado vence sin renovación",
+          "https://www.swissinfo.ch/spa/temas-del-d%C3%ADa-de-internacional-del-s%C3%A1bado-12-de-diciembre-de-2026-(13:00-horas)/92531932"
+        ],
+        [
+          "DANE: Encuesta de Calidad de Vida 2025 (población de Colombia)",
+          "https://www.dane.gov.co/files/operaciones/ECV/cp-ECV-2025.pdf"
+        ]
+      ]
+    },
+    {
       "id": "serbia-explosion-fabrica-baric-700-heridos",
       "hora": "2026-12-12T07:21:00-05:00",
       "ed": "int",
