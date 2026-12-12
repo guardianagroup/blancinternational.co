@@ -1,0 +1,76 @@
+{% extends "base.html" %}
+{% from "_macros.html" import share, share_item %}
+{#- Bolsa y mercados (pedido del dueño, 12 dic. 2026, 07:11-07:12: «una sección… de bolsa de trading… quizás mejor en
+    secciones»). Usa los mismos datos de la franja de arriba. Es información: no es un consejo para comprar o vender. -#}
+{% block main %}
+<div class="wrap" style="max-width:920px">
+  <header class="sec-hero"><span class="kicker">Bolsa y mercados</span><h1>La bolsa hoy</h1>
+  <p>Cómo van las bolsas del mundo, el petróleo, el café, el oro, el dólar y las grandes empresas. Cada dato lleva a su página oficial para comprobarlo.</p>
+  {{ share(canonical, 'La bolsa hoy: bolsas del mundo, petróleo, café, oro y dólar', top=True) }}</header>
+
+  <section class="tp-leer" aria-label="Cómo leer estos datos">
+    <h2>Antes de empezar: cómo leer estos datos</h2>
+    <ul>
+      <li><b>Índice:</b> un número que resume cómo les va a un grupo de empresas. Si el S&amp;P 500 sube, ese día a la mayoría de las 500 empresas más grandes de Estados Unidos les fue bien en la bolsa.</li>
+      <li><b>▲ sube y ▼ baja:</b> el porcentaje compara con el cierre anterior. Ejemplo: si algo valía 100 y sube 2 %, ahora vale 102.</li>
+      <li><b>Materias primas:</b> cosas que se compran y se venden en todo el mundo, como el petróleo, el café o el oro. Su precio va en dólares.</li>
+      <li><b>Retraso:</b> los precios llegan con al menos 15 minutos de retraso y se ponen al día cada vez que se publica el diario. Los sábados y los domingos las bolsas cierran.</li>
+    </ul>
+  </section>
+
+  {% if bolsa.grupos %}
+  <p class="bl-upd">{% if bolsa.hay_bolsas and bolsa.upd %}Precios de las bolsas: {{ bolsa.upd }} (hora de Colombia){% if bolsa.finde %}. Hoy las bolsas están cerradas: son los precios del último cierre{% endif %}.{% else %}Ahora no tenemos precios recientes de las bolsas del mundo. Abajo, el dólar y el euro de hoy.{% endif %}</p>
+
+  <nav class="tp-elige" aria-label="Elige un mercado">
+    <h2 id="lista">Elige un mercado</h2>
+    <ol>
+      {% for g in bolsa.grupos %}<li><a href="#{{ g.id }}"><span class="n">{{ g.name }}</span><span class="t">{{ g.lista|length }} {{ 'dato' if g.lista|length == 1 else 'datos' }}</span></a></li>
+      {% endfor %}
+    </ol>
+  </nav>
+
+  {% for g in bolsa.grupos %}
+  <section class="bl-g" id="{{ g.id }}">
+    <h2>{{ g.name }}</h2>
+    <ul class="bl-l">
+      {% for b in g.lista %}<li>
+        <a class="bl-r" href="{{ b.url }}" target="_blank" rel="noopener">
+          <span class="bl-n"><b>{{ b.k }}</b>{% if b.nota %}<small>{{ b.nota }}</small>{% endif %}</span>
+          <span class="bl-v"><b>{{ b.v }}</b>{% if b.pct %}<i class="{{ b.cls }}"><span aria-hidden="true">{{ b.flecha }}</span><span class="sr">{{ 'Sube' if b.cls == 'up' else ('Baja' if b.cls == 'dn' else 'Igual') }}</span> {{ b.pct }}</i>{% endif %}</span>
+          <span class="bl-f">Comprobar en {{ b.fuente }} →</span>
+        </a>
+      </li>
+      {% endfor %}
+    </ul>
+    <div class="bl-pie">{{ share_item(canonical ~ '#' ~ g.id, g.name ~ ': cómo va hoy') }}<a class="bl-back" href="#lista">← Volver a la lista</a></div>
+  </section>
+  {% endfor %}
+  {% else %}
+  <p class="bl-upd">Ahora mismo no tenemos datos recientes de las bolsas. Puedes verlos en las páginas oficiales, por ejemplo en <a href="https://www.spglobal.com/spdji/es/indices/equity/sp-500/" target="_blank" rel="noopener">S&amp;P Dow Jones Indices</a> o en la <a href="https://www.bvc.com.co/" target="_blank" rel="noopener">Bolsa de Valores de Colombia</a>.</p>
+  {% endif %}
+
+  <section class="bl-ojo" id="trading" aria-label="Si haces trading">
+    <h2>Si haces trading, ojo</h2>
+    <p class="bl-ojo-d">Trading es comprar y vender seguido para ganar con las subidas y bajadas de los precios. Estos son datos comprobados, no opiniones:</p>
+    <ul>
+      <li>En Brasil, un estudio siguió a todas las personas que empezaron a comprar y vender en el mismo día (lo que se llama day trading) en el mercado de futuros, entre 2013 y 2015. De las que siguieron más de 300 días, <b>97 de cada 100 perdieron dinero</b>, y solo 1 de cada 100 ganó más que un salario mínimo de Brasil (<a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3423101" target="_blank" rel="noopener">Chague, De-Losso y Giovannetti, Fundación Getulio Vargas y Universidad de São Paulo</a>).</li>
+      <li>En Europa, los reguladores revisaron las cuentas de personas que operan con CFD, un producto muy usado para hacer trading: entre <b>74 y 89 de cada 100</b> perdieron dinero (<a href="https://www.esma.europa.eu/node/84933" target="_blank" rel="noopener">Autoridad Europea de Valores y Mercados, ESMA</a>).</li>
+      <li>En Colombia, la Superintendencia Financiera dice que <b>ninguna plataforma de forex</b> (compra y venta de monedas) está autorizada para operar en el país (<a href="https://www.superfinanciera.gov.co/publicaciones/10107761/" target="_blank" rel="noopener">Superintendencia Financiera</a>). Las acciones de la Bolsa de Valores de Colombia solo se compran y se venden por medio de comisionistas autorizados (<a href="https://www.superfinanciera.gov.co/publicaciones/10115073/superfinanciera-advierte-que-la-plataforma-trading-safari-no-es-vigilada-por-esta-entidad/" target="_blank" rel="noopener">Superintendencia Financiera</a>).</li>
+      <li><b>Antes de entregar tu plata a cualquier plataforma</b>, mira si está en la lista de entidades vigiladas de la <a href="https://www.superfinanciera.gov.co/" target="_blank" rel="noopener">Superintendencia Financiera</a>. Si te prometen ganancias seguras o te piden traer a más gente, desconfía.</li>
+    </ul>
+    {{ share_item(canonical ~ '#trading', 'Si haces trading, ojo: datos comprobados') }}
+  </section>
+
+  {% if noticias_bolsa %}
+  <section class="bl-news" aria-label="Noticias de bolsa">
+    <h2>Noticias de bolsa y mercados</h2>
+    <ol>
+      {% for a in noticias_bolsa %}<li><a href="{{ a.url }}"><span class="k">{{ a.kicker }}</span><b>{{ a.title }}</b><span class="d">{{ a.date|fecha_corta }}</span></a></li>
+      {% endfor %}
+    </ol>
+  </section>
+  {% endif %}
+
+  <p class="bl-aviso"><b>Esto es información, no un consejo para comprar o vender.</b> Blanc International no asesora inversiones. Antes de invertir, compara opciones y pregunta en una entidad vigilada por la Superintendencia Financiera.</p>
+</div>
+{% endblock %}

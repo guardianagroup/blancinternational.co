@@ -90,12 +90,42 @@ def bolsas_franja(markets, now):
             continue
         p = d["p"] / i.get("div", 1)
         ch = d.get("ch", 0.0)
-        out.append({"k": i["k"], "v": (i.get("pre", "") + miles(p, i.get("dec", 0)) + i.get("suf", "")).strip(),
+        out.append({"k": i["k"], "g": i.get("g", ""), "v": (i.get("pre", "") + miles(p, i.get("dec", 0)) + i.get("suf", "")).strip(),
                     "pct": miles(abs(ch), 2) + " %", "cls": "up" if ch > 0.004 else ("dn" if ch < -0.004 else "eq"),
                     "flecha": "▲" if ch > 0.004 else ("▼" if ch < -0.004 else "="),
                     "nota": i.get("nota", ""), "fuente": i.get("fuente", ""), "url": i.get("url", "")})
     return out
 
+
+
+BOLSA_GRUPOS = [("colombia", "Colombia: dólar, euro y Ecopetrol"), ("eeuu", "Estados Unidos"), ("europa", "Europa"),
+                ("asia", "Asia"), ("materias", "Materias primas: petróleo, café y oro"), ("empresas", "Grandes empresas")]
+
+
+def bolsa_pagina(markets, now, ms):
+    """Página /bolsa/ (pedido del dueño, 12 dic. 2026, 07:11-07:12: «una sección… de bolsa de trading… quizás mejor en
+    secciones»). Usa los mismos datos de la franja: si tienen más de 4 días, no se muestran."""
+    franja = bolsas_franja(markets, now)
+    g = {k: [] for k, _ in BOLSA_GRUPOS}
+    m = markets or {}
+    if (m.get("trm") or {}).get("value"):
+        s = (ms or {}).get("trm") or {}
+        g["colombia"].append({"k": "Dólar (TRM)", "v": "$" + miles(m["trm"]["value"], 2), "pct": "", "nota": s.get("nota", "Precio oficial del dólar de hoy."),
+                              "fuente": s.get("fuente", "Superintendencia Financiera"), "url": s.get("url", "")})
+        usd = ((m.get("ecb") or {}).get("rates") or {}).get("USD")
+        if usd:
+            s = (ms or {}).get("euro") or {}
+            g["colombia"].append({"k": "Euro", "v": "$" + miles(m["trm"]["value"] * usd, 0), "pct": "", "nota": s.get("nota", "Cuántos pesos vale un euro, con el dólar de hoy."),
+                                  "fuente": s.get("fuente", "Banco Central Europeo"), "url": s.get("url", "")})
+    for b in franja:
+        g.setdefault(b.get("g") or "empresas", []).append(b)
+    grupos = [{"id": k, "name": n, "lista": g[k]} for k, n in BOLSA_GRUPOS if g.get(k)]
+    upd = ""
+    try:
+        upd = fecha_corta(((m.get("world") or {}).get("updated")) or "") if franja else ""
+    except Exception:
+        upd = ""
+    return {"grupos": grupos, "hay_bolsas": bool(franja), "upd": upd, "finde": now.astimezone(BOG).weekday() >= 5}
 
 
 MD = markdown.Markdown(extensions=["extra", "sane_lists", "smarty"], extension_configs={"smarty": {"substitutions": {"left-double-quote": "«", "right-double-quote": "»"}}})
@@ -737,6 +767,15 @@ def main():
     write("/el-tiempo/", "clima.html", title="El tiempo en Colombia hoy: pronóstico por ciudad · Blanc International",
           description="El pronóstico del tiempo de hoy y de los próximos días en 20 ciudades de Colombia: Bogotá, Medellín, Cali, "
                       "Barranquilla, Cartagena y más. Temperatura máxima y mínima y probabilidad de lluvia.")
+    # Bolsa y mercados (pedido del dueño, 12 dic. 2026). Información, no consejos de inversión: la página lo dice.
+    _noti_bolsa = sorted([a for a in articles if "mercados" in (a.get("temas") or [])], key=lambda a: a["date"], reverse=True)[:6]
+    write("/bolsa/", "bolsa.html", bolsa=bolsa_pagina(markets, now, load_json("indicadores.json", {}).get("mercados", {})),
+          noticias_bolsa=_noti_bolsa, nav_on="bolsa",
+          title="Bolsa y mercados hoy: Wall Street, Europa, petróleo, café, oro y dólar · Blanc International",
+          description="Cómo van hoy las bolsas del mundo (S&P 500, Nasdaq, Dow Jones, DAX, IBEX, Nikkei), el petróleo, el café, "
+                      "el oro, el dólar y las grandes empresas, explicado fácil y con la fuente oficial de cada dato.")
+    redirige("/mercados/", "/bolsa/")
+    redirige("/trading/", "/bolsa/")
     redirige("/clima/", "/el-tiempo/")
     redirige("/tiempo/", "/el-tiempo/")
     redirige("/ultima-hora/", "/")  # El minuto a minuto se quitó a pedido del dueño (11 dic. 2026): sin noticias de otros medios
@@ -778,7 +817,7 @@ def main():
     make_og({"title": cfg["tagline"]}, fonts_dir, os.path.join(OUT, "og", f"blanc-v{OG_V}.png"), generic=True)
 
     # Sitemaps
-    urls = [("/", now), ("/colombia/", now), ("/la-gran-colombia/", now), ("/la-gran-colombia/proyecto/", now), ("/ayudas-y-convocatorias/", now), ("/el-tiempo/", now)] + [(f"/{slug}/", now) for slug in secciones_co]
+    urls = [("/", now), ("/colombia/", now), ("/la-gran-colombia/", now), ("/la-gran-colombia/proyecto/", now), ("/ayudas-y-convocatorias/", now), ("/el-tiempo/", now), ("/bolsa/", now)] + [(f"/{slug}/", now) for slug in secciones_co]
     urls += [(u, now) for u in extra_urls]
     urls += [(f"/tema/{t}/", max(a["updated"] for a in arts)) for t, arts in by_tema.items()]
     urls += [(a["url"], a["updated"]) for a in articles] + [(p["url"], None) for p in pages]

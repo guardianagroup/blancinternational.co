@@ -1535,3 +1535,48 @@ body::before{content:"";position:fixed;z-index:1000;top:0;left:0;right:0;height:
 .body .barras.v-larga li{grid-template-columns:minmax(7.4em,9.6em) minmax(0,1fr) 5.6em}
 .body .barras.v-larga .b-n{overflow-wrap:normal}
 @media (max-width:380px){.body .barras.v-larga li{grid-template-columns:7.6em minmax(0,1fr) 5.2em}}
+
+/* Bolsa y mercados (/bolsa/), pedido del dueño el 12 dic. 2026: «una sección… de bolsa de trading… quizás mejor en secciones».
+   Misma mano que El tiempo: lista de botones, cada mercado con su raya y cada dato como una fila que se toca y lleva a su fuente. */
+.bl-upd{font-size:16px;color:var(--ink2);margin:14px 0 0;line-height:1.5}
+.bl-upd a{color:var(--ink);font-weight:700;text-decoration:underline;text-underline-offset:3px}
+.bl-g{margin:34px 0 0;padding-top:18px;border-top:1px solid var(--rule);scroll-margin-top:90px}
+.bl-g h2{font-family:var(--serif);font-size:26px;line-height:1.2;margin:0 0 10px}
+.bl-l{list-style:none;margin:0;padding:0}
+.bl-l li{border-top:1px solid var(--rule)}
+.bl-l li:first-child{border-top:0}
+.bl-r{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 14px;align-items:center;min-height:56px;padding:12px 2px;color:var(--ink);text-decoration:none}
+.bl-r:hover{background:var(--soft)}
+.bl-n b{display:block;font-size:17px;line-height:1.3}
+.bl-n small{display:block;font-size:14.5px;line-height:1.45;color:var(--ink2);margin-top:2px}
+.bl-v{text-align:right;white-space:nowrap}
+.bl-v b{display:block;font-size:18px;font-variant-numeric:tabular-nums}
+.bl-v i{display:block;font-style:normal;font-weight:700;font-size:15px;font-variant-numeric:tabular-nums}
+.bl-v i.up{color:#13804a}.bl-v i.dn{color:#c8202f}.bl-v i.eq{color:var(--ink2)}
+html[data-theme="dark"] .bl-v i.up{color:#4fd08a}
+html[data-theme="dark"] .bl-v i.dn{color:#ff7a7a}
+.bl-f{grid-column:1/-1;font-size:14.5px;font-weight:700;color:var(--ink2);text-decoration:underline;text-underline-offset:3px}
+.bl-pie{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px;margin-top:12px}
+.bl-back{display:inline-flex;align-items:center;min-height:56px;padding:0 18px;border:1.5px solid var(--ink);border-radius:12px;color:var(--ink);font-weight:700;font-size:17px;text-decoration:none}
+.bl-back:hover{background:var(--soft)}
+.bl-ojo{margin:40px 0 0;padding:18px 0 4px;border-top:3px solid #c8202f;scroll-margin-top:90px}
+.bl-ojo h2{font-family:var(--serif);font-size:26px;margin:0 0 6px}
+.bl-ojo-d{font-size:17px;line-height:1.55;color:var(--ink2);margin:0 0 10px}
+.bl-ojo ul{margin:0 0 12px;padding-left:20px}
+.bl-ojo li{font-size:17px;line-height:1.55;margin:0 0 10px}
+.bl-ojo a{color:var(--ink);font-weight:700;text-decoration:underline;text-underline-offset:3px}
+.bl-news{margin:36px 0 0;padding-top:18px;border-top:1px solid var(--rule)}
+.bl-news h2{font-family:var(--serif);font-size:26px;margin:0 0 8px}
+.bl-news ol{list-style:none;margin:0;padding:0}
+.bl-news li{border-top:1px solid var(--rule)}
+.bl-news li:first-child{border-top:0}
+.bl-news a{display:block;padding:12px 0;color:var(--ink);text-decoration:none}
+.bl-news a:hover b{text-decoration:underline}
+.bl-news .k{display:block;font-size:13.5px;font-weight:800;letter-spacing:.05em;text-transform:uppercase;color:#2b57c8}
+html[data-theme="dark"] .bl-news .k{color:#9db8ff}
+.bl-news b{display:block;font-family:var(--serif);font-size:19px;line-height:1.3;margin:2px 0}
+.bl-news .d{font-size:14.5px;color:var(--ink2)}
+.bl-aviso{margin:30px 0 10px;padding:14px 0;border-top:1px solid var(--rule);font-size:16px;line-height:1.55;color:var(--ink2)}
+.bl-aviso b{color:var(--ink)}
+a.tk-sep-a{text-decoration:none}
+a.tk-sep-a:hover{text-decoration:underline}
