@@ -2,6 +2,52 @@
   "_nota": "«Al minuto»: noticias cortas propias de la redacción Blanc (pedido del dueño, 11 dic. 2026: «noticias minuto a minuto, propias nuestras»). Reglas en CLAUDE.md, sección «Al minuto». Cada breve: id (único, sin espacios), hora (de publicación, hora de Bogotá), ed (co o int), titular, texto (de 2 a 4 frases propias, máximo unas 80 palabras), fuentes (mínimo dos medios serios o una fuente oficial) y nota (opcional: [título, enlace] a una noticia del diario). La más nueva va primero, pero el orden lo pone build.py.",
   "items": [
     {
+      "id": "pinocho-recompensa-sube-5300-millones",
+      "hora": "2026-12-12T09:23:00-05:00",
+      "ed": "co",
+      "titular": "Suben a $5.300 millones la recompensa por alias Pinocho, señalado jefe de las Autodefensas Conquistadoras de la Sierra Nevada",
+      "texto": "El presidente anunció este sábado hasta $5.300 millones por información para capturar a alias Pinocho, señalado jefe de las Autodefensas Conquistadoras de la Sierra Nevada. En septiembre ofrecía $3.000 millones. Tiene una orden de captura de 2021 por homicidio y Estados Unidos pide su extradición por narcotráfico. Fue detenido en España en 2022, pero en 2023 un juez de Barranquilla lo dejó libre. La recompensa equivale a unos 3.000 salarios mínimos.",
+      "fuentes": [
+        [
+          "Semana: la recompensa sube de $3.000 a $5.300 millones",
+          "https://www.semana.com/politica/articulo/de-la-espriella-ofrece-hasta-5300-millones-por-informacion-para-capturar-a-alias-pinocho-de-las-autodefensas-de-la-sierra/202611/"
+        ],
+        [
+          "La FM: la orden de captura, la extradición y la libertad de 2023",
+          "https://www.lafm.com.co/orden-publico/recompensa-alias-pinocho-cabecilla-pachencas-abelardo-de-la-espriella-colombia-419982"
+        ],
+        [
+          "El Universal: en septiembre eran $3.000 millones",
+          "https://www.eluniversal.com.co/colombia/2026/09/28/de-la-espriella-lanza-ultimatum-a-alias-pinocho-y-ofrece-millonaria-recompensa/"
+        ],
+        [
+          "Ministerio del Trabajo: salario mínimo de 2026, $1.750.905 (Decreto 159)",
+          "https://normograma.mintic.gov.co/mintic/compilacion/docs/decreto_0159_2026.htm"
+        ]
+      ]
+    },
+    {
+      "id": "serbia-explosion-suben-11-muertos-1642-atendidos",
+      "hora": "2026-12-12T09:23:00-05:00",
+      "ed": "int",
+      "titular": "Explosión en Serbia: suben a 11 los muertos y a 1.642 las personas que pidieron atención médica",
+      "texto": "El jefe de emergencias del Ministerio del Interior de Serbia, Luka Čaušić, eleva a 11 los muertos por las explosiones en la fábrica Prva Iskra, en Barič. En la mañana la Policía contaba siete. Además, 1.642 personas pidieron atención médica, unas 340 más que en el parte anterior; 41 de los heridos son niños. La Fiscalía de crimen organizado investiga, y el ministro de Defensa no descarta un sabotaje.",
+      "fuentes": [
+        [
+          "B92, con Tanjug (Serbia): 11 muertos y 1.642 atendidos, según Čaušić",
+          "https://b92.net/english/society/292961/eleven-people-killed-in-baric/vest"
+        ],
+        [
+          "AP, vía WKBW: Serbia investiga un posible sabotaje; al menos 11 muertos",
+          "https://www.wkbw.com/world/europe/serbia-investigates-possible-sabotage-after-factory-explosions-kill-at-least-11"
+        ]
+      ],
+      "nota": [
+        "Explosión en Barič: 11 muertos y más de 1.600 personas atendidas",
+        "/mundo/explosion-fabrica-explosivos-baric-serbia-mil-heridos/"
+      ]
+    },
+    {
       "id": "campoalegre-explosivo-empresa-servicios-publicos",
       "hora": "2026-12-12T08:15:00-05:00",
       "ed": "co",

@@ -1,21 +1,23 @@
 ---
-title: "Explota una fábrica de explosivos cerca de Belgrado: 7 muertos y unas 1.300 personas atendidas en un pueblo de 6.000 habitantes"
+title: "Explota una fábrica de explosivos cerca de Belgrado: 11 muertos y más de 1.600 personas atendidas en un pueblo de 6.000 habitantes"
 slug: explosion-fabrica-explosivos-baric-serbia-mil-heridos
 section: mundo
 kicker: "Serbia"
 temas: [europa]
-seo_title: "Explosión en Barič, Serbia: 7 muertos y unos 1.300 atendidos"
+seo_title: "Explosión en Barič, Serbia: 11 muertos y 1.642 atendidos"
 date: 2026-12-12T07:07:00-05:00
-updated: 2026-12-12T08:15:00-05:00
-dek: "Las explosiones empezaron pasadas las 3 de la madrugada en la planta Prva Iskra, en Barič, a unos 30 kilómetros de Belgrado. La Policía cuenta siete muertos, entre ellos un bombero, y unas 1.300 personas que pidieron atención médica. El pueblo entero fue evacuado."
-description: "Una cadena de explosiones en la fábrica de explosivos Prva Iskra, en Barič (Serbia), dejó el 12 de diciembre de 2026 siete muertos, entre ellos un bombero, y unas 1.300 personas atendidas, según la Policía de Belgrado. El pueblo, de unos 6.000 habitantes, fue evacuado. La causa se investiga."
-cover: {number: "Unas 1.300", unit: "personas pidieron atención médica y hay 7 muertos, según la Policía de Belgrado", tone: red}
+updated: 2026-12-12T09:23:00-05:00
+dek: "Las explosiones empezaron pasadas las 3 de la madrugada en la planta Prva Iskra, en Barič, a unos 30 kilómetros de Belgrado. El jefe de emergencias de Serbia cuenta 11 muertos, entre ellos un bombero, y 1.642 personas que pidieron atención médica. El pueblo entero fue evacuado."
+description: "Una cadena de explosiones en la fábrica de explosivos Prva Iskra, en Barič (Serbia), dejó el 12 de diciembre de 2026 once muertos, entre ellos un bombero, y 1.642 personas atendidas, según el jefe de emergencias del Ministerio del Interior. El pueblo, de unos 6.000 habitantes, fue evacuado. La causa se investiga."
+cover: {number: "1.642", unit: "personas pidieron atención médica y hay 11 muertos, según el jefe de emergencias de Serbia", tone: red}
 facts:
-  - {n: "7", u: "muertos", l: "entre ellos un bombero, según el subdirector de la Policía de Belgrado, Ivan Cvijović (Tanjug y AP)"}
-  - {n: "Unas 1.300", u: "personas atendidas", l: "pidieron atención médica, según la Policía (Tanjug, AP y Reuters); el Ministerio de Salud contaba antes más de 1.000"}
-  - {n: "122", u: "en hospitales", l: "41 de ellos niños; un niño está en cuidados intensivos (AP)"}
+  - {n: "11", u: "muertos", l: "entre ellos un bombero, según Luka Čaušić, jefe de emergencias del Ministerio del Interior (Tanjug, vía B92, y AP); en la mañana eran 7"}
+  - {n: "1.642", u: "personas atendidas", l: "pidieron atención médica, según Čaušić (Tanjug, vía B92, y AP); a las 11:30 la Policía contaba unas 1.300"}
+  - {n: "41", u: "niños heridos", l: "uno está en cuidados intensivos (AP, con datos del Ministerio de Salud)"}
   - {n: "6.000", u: "habitantes", l: "tiene Barič, que fue evacuado por completo (AP)"}
 sources:
+  - {name: "B92, con Tanjug — At least 11 killed in Barič explosion (Čaušić: 1.642 atendidos)", url: "https://b92.net/english/society/292961/eleven-people-killed-in-baric/vest"}
+  - {name: "AP (WKBW) — Serbia investigates possible sabotage after factory explosions kill at least 11", url: "https://www.wkbw.com/world/europe/serbia-investigates-possible-sabotage-after-factory-explosions-kill-at-least-11"}
   - {name: "Tanjug (agencia pública de Serbia) — Cvijović: siete muertos en Barič y 1.300 atendidos hasta las 11:30", url: "https://www.tanjug.rs/srbija/hronika/305705/cvijovic-sedam-osoba-stradalo-u-nesreci-u-baricu-1300-povredenih-do-1130/vest"}
   - {name: "AP (CP24) — A Serbian police official says at least 7 dead, over 1,300 injured at explosives factory", url: "https://www.cp24.com/news/world/2026/12/12/a-serbian-police-official-says-at-least-7-dead-over-1300-injured-at-explosives-factory/"}
   - {name: "Reuters (Business Recorder) — Blasts at Serbian defence facility kill seven, injure 1,300", url: "https://www.brecorder.com/news/40453293/blasts-at-serbian-defence-facility-kill-seven-injure-1300"}
@@ -31,13 +33,13 @@ sources:
 reply: "El director de la fábrica, Stanoje Biočanin, dijo a la televisión pública serbia (RTS) que la primera explosión ocurrió donde se secan los explosivos y desató una reacción en cadena. El ministro de Defensa, Bratislav Gašić, dijo que dentro había pocos trabajadores y que no se descarta un sabotaje. La causa no se conoce y nadie ha sido señalado como responsable."
 simple:
   - "En la madrugada del sábado explotó una fábrica de explosivos en Barič, un pueblo de Serbia cerca de Belgrado."
-  - "La Policía cuenta siete muertos, entre ellos un bombero; unas 1.300 personas pidieron atención médica y el pueblo entero fue evacuado."
+  - "El jefe de emergencias cuenta 11 muertos, entre ellos un bombero; 1.642 personas pidieron atención médica y el pueblo entero fue evacuado."
   - "Todavía no se sabe por qué pasó: la Fiscalía investiga y no descarta ninguna causa."
 adivina:
   pregunta: "En Barič viven unas 6.000 personas. ¿Cuántas pidieron atención médica tras la explosión?"
-  opciones: ["Unas 50", "Unas 200", "Unas 1.300", "Más de 3.000"]
+  opciones: ["Unas 50", "Unas 200", "Más de 1.600", "Más de 5.000"]
   correcta: 2
-  explica: "Unas 1.300, según la Policía de Belgrado (Tanjug y AP, 12 de diciembre de 2026). Es como si uno de cada cinco habitantes del pueblo hubiera necesitado un médico."
+  explica: "Más de 1.600: 1.642, según el jefe de emergencias del Ministerio del Interior, Luka Čaušić (Tanjug, vía B92, y AP, 12 de diciembre de 2026). Es como si más de uno de cada cuatro habitantes del pueblo hubiera necesitado un médico."
 glosario:
   - {t: "Evacuar", d: "Sacar a la gente de un lugar peligroso para protegerla."}
   - {t: "Estado de emergencia", d: "Una decisión de las autoridades que les da poderes especiales por un tiempo para atender un desastre."}
@@ -51,19 +53,20 @@ Se oyeron a varios kilómetros. Según reportes recogidos por Radio Free Europe,
 
 ## Lo que se sabe
 
-- **Muertos:** **siete**, según el subdirector de la Policía de Belgrado, Ivan Cvijović, con corte a las 11:30 de la mañana en Serbia (Tanjug, AP). Entre ellos hay un bombero de Obrenovac, el municipio al que pertenece Barič. En las primeras horas solo se confirmaba la muerte del bombero (AP, Demócrata).
-- **Heridos:** unas **1.300 personas** pidieron atención médica, según la Policía (Tanjug, Reuters). Antes, el Ministerio de Salud contaba más de 1.000. Quedaron **122** en hospitales, **41** de ellos niños; uno está en cuidados intensivos (AP). La cifra subió durante el día: en las primeras horas se hablaba de 600 (CBS).
+- **Muertos:** **11**, según Luka Čaušić, jefe de emergencias del Ministerio del Interior, ante una comisión del Parlamento (Tanjug, vía B92; AP). Entre ellos hay un bombero de Obrenovac, el municipio al que pertenece Barič. A las 11:30 de la mañana en Serbia, la Policía contaba siete (Tanjug), y en las primeras horas solo se confirmaba la muerte del bombero (AP, Demócrata). Los rescatistas siguen revisando las casas dañadas.
+- **Heridos:** **1.642 personas** pidieron atención médica, según Čaušić (Tanjug, vía B92; AP). A las 11:30 la Policía contaba unas 1.300 (Tanjug, Reuters), y en las primeras horas se hablaba de 600 (CBS). Entre los heridos hay **41** niños; uno está en cuidados intensivos (AP). Al hospital militar de Belgrado llegaron **146** heridos hasta el mediodía y **14** siguen internados (Tanjug, vía B92).
+- **Dentro de la fábrica:** había **siete** trabajadores en el momento de la explosión, según el Ministerio de Defensa (Tanjug, vía B92).
 - **Evacuación:** las autoridades sacaron a todo el pueblo, de unos **6.000 habitantes**, por miedo a nuevas explosiones (AP). Unas 340 personas fueron llevadas a tres colegios de Obrenovac, según el primer ministro, Đuro Macut (Tanjug). Declararon el **estado de emergencia** en Obrenovac (ABC).
 - **El agua:** la del grifo quedó contaminada y no se debe tomar. El aire, por ahora, se considera seguro (ABC).
 - **El peligro que sigue:** los bomberos trabajan para que el fuego no llegue al bloque B, donde hay más material explosivo (Gobierno de Serbia).
 
-> [!dato] **Para dimensionarlo.** Unas 1.300 personas atendidas en un pueblo de unos 6.000 habitantes: es como si **uno de cada cinco** vecinos hubiera necesitado un médico. *(Cuenta de Blanc; no todos los heridos viven en Barič.)* En toda Colombia, la pólvora hirió a **471** personas en los primeros 11 días de diciembre (INS, vía La FM). Aquí fueron casi el triple en una sola noche.
+> [!dato] **Para dimensionarlo.** 1.642 personas atendidas en un pueblo de unos 6.000 habitantes: es como si **más de uno de cada cuatro** vecinos hubiera necesitado un médico. *(Cuenta de Blanc; no todos los heridos viven en Barič.)* En toda Colombia, la pólvora hirió a **471** personas en los primeros 11 días de diciembre (INS, vía La FM). Aquí fueron unas 3,5 veces más en una sola noche.
 
 ## Lo que no se sabe: por qué pasó
 
 El director de la fábrica, Stanoje Biočanin, dijo a la televisión pública que la primera explosión fue en la zona donde **se secan los explosivos** y que desató una reacción en cadena (ABC). Čaušić respondió que ese secado es automático y debería ser «totalmente seguro» (ABC).
 
-El ministro de Defensa, Bratislav Gašić, dijo que dentro había pocos trabajadores y que **no se descarta un sabotaje** (Demócrata). La Fiscalía investiga con la Policía y el Ejército (AP). Por ahora, nadie ha sido señalado como responsable.
+El ministro de Defensa, Bratislav Gašić, dijo que dentro había pocos trabajadores y que **no se descarta un sabotaje** (Demócrata). La Fiscalía de crimen organizado investiga con la Policía y el Ejército (AP). Por ahora, nadie ha sido señalado como responsable.
 
 ## Una fábrica con historia
 
@@ -78,10 +81,10 @@ La industria militar de Serbia vende armas y munición a países de la Unión Eu
 <p class="b-sub">Personas heridas en cada caso, según las cifras oficiales conocidas.</p>
 <ol>
 <li><span class="b-n">Pólvora en Colombia, 1 al 11 de diciembre</span><span class="b-t" aria-hidden="true"><span class="b-b" style="--v:7%"></span></span><span class="b-v">471</span></li>
-<li class="yo"><span class="b-n">Barič (Serbia), una noche</span><span class="b-t" aria-hidden="true"><span class="b-b" style="--v:19%"></span></span><span class="b-v">unos 1.300</span></li>
+<li class="yo"><span class="b-n">Barič (Serbia), una noche</span><span class="b-t" aria-hidden="true"><span class="b-b" style="--v:23%"></span></span><span class="b-v">1.642</span></li>
 <li class="tinta"><span class="b-n">Beirut (Líbano), 2020</span><span class="b-t" aria-hidden="true"><span class="b-b" style="--v:100%"></span></span><span class="b-v">7.000</span></li>
 </ol>
-<p class="b-f">Fuentes: INS, vía La FM; Policía de Belgrado, vía Tanjug y AP (personas atendidas); Al Jazeera. La cifra de Barič puede cambiar.</p>
+<p class="b-f">Fuentes: INS, vía La FM; Ministerio del Interior de Serbia, vía Tanjug (B92) y AP (personas atendidas); Al Jazeera. La cifra de Barič puede cambiar.</p>
 </figure>
 
 En Beirut estallaron **2.750 toneladas** de nitrato de amonio guardadas en el puerto: murieron **218 personas**, hubo **7.000 heridos** y **300.000** se quedaron sin casa (Al Jazeera).
