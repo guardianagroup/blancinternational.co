@@ -5,21 +5,25 @@
       "id": "serbia-explosion-fabrica-baric-700-heridos",
       "hora": "2026-12-12T07:21:00-05:00",
       "ed": "int",
-      "titular": "Explota una fábrica de explosivos cerca de Belgrado, Serbia: un bombero muerto y unos 700 heridos",
-      "texto": "Una cadena de explosiones golpeó esta madrugada la fábrica Prva Iskra, en Barič, a unos 30 kilómetros de Belgrado. Murió al menos un bombero y hay unos 700 heridos, 60 de ellos niños, según el jefe de emergencias de Serbia. El Gobierno evacuó todo el pueblo, de unos 6.600 habitantes: los heridos equivalen a uno de cada diez vecinos. La causa no se conoce y la Fiscalía investigará cuando el lugar sea seguro.",
+      "titular": "Explota una fábrica de explosivos cerca de Belgrado, Serbia: un bombero muerto y más de 1.000 personas atendidas por heridas",
+      "texto": "Una cadena de explosiones golpeó esta madrugada la fábrica Prva Iskra, en Barič, a unos 30 kilómetros de Belgrado. Murió al menos un bombero y hay más víctimas mortales sin cifra oficial. Más de 1.000 personas fueron atendidas por heridas, en un pueblo de unos 6.000 habitantes; 122 siguen en hospitales, 41 de ellas niños. El pueblo fue evacuado y la causa se investiga.",
       "fuentes": [
         [
-          "Gobierno de Serbia: fuerte explosión en la planta Prva Iskra de Barič",
-          "https://www.srbija.gov.rs/vest/en/291720/powerful-explosion-at-defence-manufacturing-plant-prva-iskra-in-baric.php"
+          "AP, vía ABC7: la explosión en la fábrica Prva Iskra",
+          "https://abc7.com/post/serbia-explosion-today-prva-iskra-baric-factory-belgrade-causes-fatalities-injures-hundreds/20151742/"
         ],
         [
-          "ABC News (Australia): al menos un muerto y unos 700 heridos",
+          "ABC News (Australia): un bombero muerto, según el jefe de emergencias",
           "https://www.abc.net.au/news/2026-12-12/serbia-belgrade-explosives-factory-huge-blast/107493070"
         ],
         [
-          "AP, vía KSAT: la explosión en la fábrica serbia",
-          "https://www.ksat.com/news/2026/12/12/a-huge-blast-at-a-serbian-explosives-factory-injures-many-forcing-evacuations/"
+          "Gobierno de Serbia: fuerte explosión en la planta Prva Iskra de Barič",
+          "https://www.srbija.gov.rs/vest/en/291720/powerful-explosion-at-defence-manufacturing-plant-prva-iskra-in-baric.php"
         ]
+      ],
+      "nota": [
+        "Explosión en Barič: más de 1.000 heridos en un pueblo de 6.000 habitantes",
+        "/mundo/explosion-fabrica-explosivos-baric-serbia-mil-heridos/"
       ]
     },
     {
