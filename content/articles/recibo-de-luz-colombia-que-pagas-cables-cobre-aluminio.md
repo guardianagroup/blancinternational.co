@@ -10,7 +10,7 @@ saber: servicios
 saber_t: "Tu recibo de luz, peso por peso"
 saber_orden: 1
 date: 2026-12-10T18:59:00-05:00
-updated: 2026-12-10T19:25:00-05:00
+updated: '2026-12-12T07:37:00-05:00'
 dek: "De cada 100 pesos del recibo, 30 son la energía, 47 los cables, 13 medir y cobrar, 7 la luz que se pierde y 3 ajustes de la red. En la Costa se pierden casi 3 de cada 10 kilovatios: sobre todo por conexiones ilegales y por gente que no paga."
 description: "¿Qué pagas en el recibo de luz en Colombia? De cada 100 pesos, 30 son la energía y 47 los cables. Qué quiere decir que la energía «se pierde», por qué en la Costa se pierde casi el 30 % y si se usa aluminio en vez de cobre."
 cover: {number: "47 de cada 100 pesos", unit: "se van en los cables que traen la luz", tone: gold}
@@ -122,7 +122,7 @@ Lee también: [La brisa de La Guajira: una línea de 475 kilómetros al 90 % y n
 - Dentro de las casas, el RETIE de 2013 permitió el aluminio, pero con reglas duras. Tiene que ser una **aleación especial, la serie AA 8000**, más flexible. Debe pasar una prueba de 2.000 horas de calentamiento y usar **conectores certificados** para unir aluminio y cobre.
 - Los interruptores para aluminio deben llevar un **aviso amarillo**: quien los cambie debe poner otro apto para aluminio.
 - El RETIE nuevo, de 2024, y su cambio de junio de 2026 siguen tratando los cables de cobre y de aluminio como productos que deben certificarse.
-- En el catálogo de Procables, del grupo Prysmian, el aluminio aparece para las acometidas: los cables gruesos que llegan al edificio. Para los circuitos de dentro de la casa, solo hay cobre.
+- En el catálogo de Procables, del grupo Prysmian, el aluminio aparece en los cables gruesos: las acometidas, que llegan al edificio, y los alimentadores, que van hasta cada tablero. Para los circuitos que llegan a los enchufes y a las lámparas, solo hay cobre.
 
 **Por qué se cuida tanto.** El aluminio es más liviano y barato. Pero se dilata más con el calor y se oxida. Una unión mal hecha se calienta. Por eso el reglamento exige esa aleación y esos conectores.
 

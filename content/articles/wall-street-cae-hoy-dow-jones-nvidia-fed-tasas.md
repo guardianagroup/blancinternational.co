@@ -19,7 +19,6 @@ sources:
   - {name: "CNN (en KVIA) — El Dow cae casi 1.600 puntos: la realidad de las tasas choca con las dudas sobre la IA", url: "https://kvia.com/news/top-stories/2026/12/10/dow-tumbles-almost-1600-points-as-rate-hike-reality-collides-with-ai-worries/"}
   - {name: "Reuters (en Star-Advertiser) — Wall Street cae por el informe tardío de Nvidia y las apuestas de tasas", url: "https://www.staradvertiser.com/2026/12/10/breaking-news/dow-plunges-870-points-today-as-tech-industrials-slide/"}
   - {name: "The Hill — Las acciones se desploman tras la subida de tasas de la Reserva Federal", url: "https://thehill.com/business/6273145-stocks-nosedive-inflation-ai-debt/"}
-  - {name: "Charles Schwab — Temores por la IA y las tasas enfrían a Wall Street en diciembre", url: "https://www.schwab.com/learn/story/market-volatility"}
   - {name: "Finect — Reunión de la Fed de diciembre: el mercado esperaba una subida al 4 %-4,25 %", url: "https://www.finect.com/usuario/davidcarmona/articulos/reunion-fed-diciembre-2026-tipos-de-interes"}
   - {name: "Forbes Argentina — La Fed se prepara para volver a subir las tasas (8 de diciembre de 2026)", url: "https://www.forbesargentina.com/money/la-fed-prepara-volver-subir-tasas-interes-espera-wall-street-preocupa-inversores-n104141"}
   - {name: "Bloomberg Línea — El S&P 500 cae por Nvidia y el fracaso de la fusión Tesla-SpaceX (7 de diciembre de 2026)", url: "https://www.bloomberglinea.com/mercados/sp-500-cae-presionado-por-nvidia-el-fracaso-de-la-fusion-tesla-spacex-y-con-la-fed-en-la-mira/"}
