@@ -4,8 +4,10 @@ slug: el-nino-mas-fuerte-desde-1950-colombia-embalses
 section: ciencia
 also: [colombia, mundo]
 kicker: "Clima"
+temas: [energia]
 seo_title: "El Niño más fuerte desde 1950: qué le espera a Colombia"
 date: 2026-12-03T07:20:00-05:00
+updated: 2026-12-12T07:06:00-05:00
 dek: "La Organización Meteorológica Mundial dice que el Pacífico está hasta 3,8 grados más caliente de lo normal, muy por encima del récord anterior. En noviembre a las represas de Colombia les llegó menos de la mitad del agua de siempre y los próximos cinco meses serán los más difíciles."
 description: "La OMM confirma que El Niño 2026-2027 es el más intenso desde 1950 y seguirá al menos hasta marzo. En Colombia los embalses están en 74,7 %, por debajo de la meta de 80 %, y XM advierte riesgo para la energía. Qué significa y qué se puede hacer."
 cover: {number: "3,8 °C", unit: "más caliente de lo normal estaría el Pacífico en el pico de este El Niño (OMM)", tone: gold}
@@ -79,6 +81,8 @@ La ministra de Minas, María Nohemí Arboleda, lo resumió así: «Este noviembr
 - **2024-2025:** tras El Niño de 2023-2024, **Bogotá** y municipios vecinos tuvieron **racionamiento de agua** por turnos. Duró **un año**: de abril de 2024 al 12 de abril de 2025.
 
 Hoy el respaldo son las plantas térmicas. Pero entre el 7 de septiembre y el 26 de noviembre solo cumplieron la producción mínima exigida en **17 de 81 días**, según El Colombiano. Y XM advierte que hace falta asegurarles el gas.
+
+**Lo nuevo (11 y 12 de diciembre).** Las represas estaban en **74,69 %** el 9 de diciembre (XM, vía [Infobae](https://www.infobae.com/colombia/2026/12/10/embalses-de-colombia-estan-al-7469-y-deberan-resistir-hasta-mayo-de-2027-el-gobierno-de-la-espriella-pide-mantener-el-ahorro-de-agua-y-energia/)), y la ministra dice que deben durar hasta mayo de 2027. El 11 de diciembre, el Ministerio de Minas pidió a los alcaldes encender las luces de Navidad solo de 7 a 11 de la noche y dejar tres días a la semana sin ellas. Lo contamos aquí: [Luces de Navidad, solo 4 horas al día y 3 días apagadas](/economia/luces-de-navidad-horario-7-a-11-ahorro-energia-el-nino-racionamiento/).
 
 ## Qué se puede hacer
 

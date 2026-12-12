@@ -5,7 +5,7 @@ slug: de-quien-es-el-negocio-de-la-luz-en-colombia-publico-o-privado
 section: economia
 also: [colombia]
 kicker: "Investigación"
-temas: [presupuesto]
+temas: [presupuesto, energia]
 imperdible: true
 imperdible_g: bolsillo
 imperdible_t: "¿De quién es el negocio de la luz? Seis empresas tienen el 72 %"

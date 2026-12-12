@@ -4,7 +4,7 @@ slug: energia-eolica-la-guajira-colectora-parques-factura-luz
 section: economia
 also: [colombia]
 kicker: "Tu bolsillo"
-temas: [bolsillo, soluciones]
+temas: [bolsillo, soluciones, energia]
 seo_title: "Energía eólica en La Guajira: la línea Colectora y la factura de la luz"
 saber: servicios
 saber_t: "El viento de La Guajira que aún no llega a tu recibo"

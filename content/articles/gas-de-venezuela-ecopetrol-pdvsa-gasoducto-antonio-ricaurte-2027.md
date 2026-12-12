@@ -4,7 +4,7 @@ slug: gas-de-venezuela-ecopetrol-pdvsa-gasoducto-antonio-ricaurte-2027
 section: economia
 also: [colombia]
 kicker: "Gas"
-temas: [bolsillo, america-latina]
+temas: [bolsillo, america-latina, energia]
 seo_title: "Gas de Venezuela: Ecopetrol y Pdvsa firman para traerlo en 2027"
 date: 2026-12-12T06:38:00-05:00
 dek: "El memorando firmado el viernes en Caracas apunta a recibir 50 GBTU al día desde mediados de 2027 y 100 a finales de ese año. Hoy entran 529 por Cartagena. Faltan el precio, la licencia de Estados Unidos y arreglar 5 kilómetros de tubo."

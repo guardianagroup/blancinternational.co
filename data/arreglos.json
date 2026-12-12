@@ -1170,6 +1170,65 @@
         "Colombia ya importa el 45 % de su gas y lo paga a US$31,57: Ecopetrol firma con Pdvsa para traerlo por tubo desde Venezuela en 2027",
         "/economia/gas-de-venezuela-ecopetrol-pdvsa-gasoducto-antonio-ricaurte-2027/"
       ]
+    },
+    {
+      "id": "premio-por-ahorrar-luz",
+      "cat": "economia",
+      "titulo": "Premiar a quien ahorra luz y contar cada mes cuánto se ahorró",
+      "cifra": {
+        "n": "74,69 %",
+        "l": "estaban llenas las represas el 9 de diciembre de 2026; la meta era 80 % y deben durar hasta mayo de 2027 (XM y Ministerio de Minas, vía Infobae)"
+      },
+      "problema": "Con El Niño más fuerte en décadas, las represas que dan buena parte de la luz no se llenaron y el consumo crece más de 5 % al año. Si el agua no alcanza hasta mayo, llega el racionamiento, como en 1992: unos 11 meses de cortes, de hasta nueve horas al día en Bogotá.",
+      "modelos": [
+        {
+          "lugar": "Brasil (2001-2002)",
+          "que": "En una sequía, a cada hogar le pusieron una cuota: el 80 % de lo que gastaba el año anterior. Quien se pasaba pagaba más por cada kilovatio de más; quien gastaba menos recibía un premio, asegurado para los hogares que gastaban menos de 100 kilovatios hora al mes.",
+          "resultado": "En nueve meses, los hogares gastaron en promedio 23 % menos luz. Doce años después seguían gastando cerca de 12 % menos que antes (Costa y Gerard, NBER, 2018)."
+        },
+        {
+          "lugar": "Colombia (2016)",
+          "que": "Durante El Niño de 2015-2016, la campaña «Apagar paga» premió en la tarifa a quien ahorraba y cobró más a quien gastaba de más.",
+          "resultado": "La meta era ahorrar 400 gigavatios hora en seis semanas. Hasta el 17 de abril de 2016 se ahorraron 1.179, casi el triple, y el racionamiento se evitó (Portafolio)."
+        }
+      ],
+      "colombia": "Desde el 1 de septiembre de 2026 rige un programa de la CREG (Resolución 101 120 de 2026): cada usuario tiene una meta de consumo; quien gasta más de 10 % por encima paga un recargo sobre lo que se pasa, y quien gasta más de 10 % por debajo puede recibir un saldo a favor al final. El 11 de diciembre, el Ministerio de Minas pidió a las alcaldías encender las luces de Navidad solo de 7 a 11 de la noche y dejar tres días a la semana sin ellas.",
+      "ojo": "El premio del programa actual no está garantizado: sale de lo que se recoja con los recargos (Bloomberg Línea), y no se ha publicado cuánto se ha ahorrado desde septiembre. Castigar puede golpear a hogares que ya gastan poco; por eso la meta no puede quedar por debajo del consumo mínimo de subsistencia. En Brasil, el premio de la mayoría dependía de lo que se recogiera en multas, y las empresas tuvieron poca capacidad para cortar la luz a quienes incumplían una y otra vez (NBER).",
+      "cambio": "Que la CREG y XM publiquen cada mes cuánta energía se ha ahorrado con el programa y cuántos usuarios pagan recargo, y que el premio sea seguro para los hogares que menos consumen, como hizo Brasil.",
+      "fuentes": [
+        [
+          "Infobae: las represas al 74,69 % el 9 de diciembre de 2026",
+          "https://www.infobae.com/colombia/2026/12/10/embalses-de-colombia-estan-al-7469-y-deberan-resistir-hasta-mayo-de-2027-el-gobierno-de-la-espriella-pide-mantener-el-ahorro-de-agua-y-energia/"
+        ],
+        [
+          "El Tiempo: la circular de los alumbrados y el consumo de noviembre",
+          "https://www.eltiempo.com/economia/sectores/es-urgente-ahorrar-mas-energia-piden-encender-alumbrados-navidenos-solo-cuatro-horas-al-dia-para-evitar-racionamiento-3608782"
+        ],
+        [
+          "Valora Analitik: el apagón de 1992",
+          "https://www.valoraanalitik.com/2023/03/21/30-anos-del-apagon-en-colombia-y-la-hora-gaviria/"
+        ],
+        [
+          "NBER: Costa y Gerard, el programa de ahorro de Brasil (2018)",
+          "https://www.nber.org/papers/w24608.pdf"
+        ],
+        [
+          "Portafolio (2016): el balance de «Apagar paga»",
+          "https://www.portafolio.co/economia/gobierno/finaliza-campana-apagar-paga-494701"
+        ],
+        [
+          "Bloomberg Línea: así funciona el programa de la CREG",
+          "https://www.bloomberglinea.com/latinoamerica/colombia/recargo-en-la-factura-de-energia-en-colombia-desde-septiembre-asi-funciona-el-nuevo-plan-de-ahorro-de-la-creg/"
+        ],
+        [
+          "CREG: Resolución 101 120 de 2026",
+          "https://gestornormativo.creg.gov.co/gestor/entorno/docs/resolucion_creg_101-120_2026.htm"
+        ]
+      ],
+      "nota_blanc": [
+        "Luces de Navidad, solo 4 horas al día y 3 días apagadas: el Gobierno pide ahorrar con las represas al 74,7 %",
+        "/economia/luces-de-navidad-horario-7-a-11-ahorro-energia-el-nino-racionamiento/"
+      ]
     }
   ],
   "camino": {

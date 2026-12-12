@@ -76,6 +76,14 @@
     "america-latina": {
       "name": "América Latina",
       "desc": "Venezuela, Cuba, México y los vecinos: lo que pasa en la región, con las cifras de todas las partes y lo que cambia para Colombia."
+    },
+    "energia": {
+      "name": "Luz, gas y energía",
+      "desc": "Lo que pagas de luz y de gas, las represas, El Niño, el riesgo de racionamiento y quién es dueño del negocio, con cifras oficiales y lo que funcionó en otros países."
+    },
+    "europa": {
+      "name": "Europa",
+      "desc": "Lo que pasa en Europa, de la economía a los accidentes y la política, explicado con cifras y comparado con Colombia."
     }
   }
 }

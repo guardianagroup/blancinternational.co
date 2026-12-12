@@ -4,7 +4,7 @@ slug: recibo-de-luz-colombia-que-pagas-cables-cobre-aluminio
 section: economia
 also: [colombia]
 kicker: "Tu bolsillo"
-temas: [bolsillo, soluciones]
+temas: [bolsillo, soluciones, energia]
 seo_title: "Recibo de luz en Colombia: qué pagas y por qué es tan caro"
 saber: servicios
 saber_t: "Tu recibo de luz, peso por peso"
