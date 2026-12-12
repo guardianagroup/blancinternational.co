@@ -10,6 +10,7 @@ imperdible: true
 imperdible_g: sueldos
 imperdible_t: "Lo que gana el Gobierno: del presidente al viceministro"
 date: 2026-12-11T06:54:00-05:00
+updated: 2026-12-12T12:20:00-05:00
 dek: "El presidente recibe unos $52 millones al mes: casi 30 salarios mínimos. El vicepresidente, $41,3 millones. Un ministro, $30,8 millones: un congresista gana casi el doble."
 description: "Cuánto gana el presidente de Colombia en 2026: unos $52 millones al mes. El vicepresidente gana $41,3 millones, un ministro $30,8 millones y un viceministro $17,1 millones, según los decretos de sueldos de 2026."
 cover: {number: "$52 millones", unit: "al mes recibe el presidente: casi 30 salarios mínimos", tone: blue}
@@ -23,7 +24,10 @@ sources:
   - {name: "RCN Radio — Cuánto ganarán el nuevo presidente y el vicepresidente", url: "https://newsroom.rcnradio.com/colombia/cuanto-ganaran-el-nuevo-presidente-y-vicepresidente-de-colombia-esto-se-sabe"}
   - {name: "El Tiempo — El Gobierno subió 7 % el sueldo de los servidores públicos", url: "https://www.eltiempo.com/amp/politica/gobierno/gobierno-de-gustavo-petro-aumento-el-salario-de-los-servidores-publicos-en-7-por-ciento-3543162"}
   - {name: "Infobae — El sueldo de los ministros en 2026, por decreto", url: "https://www.infobae.com/colombia/2026/03/31/este-sera-el-salario-de-los-ministros-del-gobierno-petro-en-2026-fue-definido-por-un-decreto-presidencial/"}
-reply: "En campaña, el presidente Abelardo de la Espriella dijo que no aceptaría el sueldo, según Infobae. No encontramos un documento oficial que diga qué pasó después. Si la Presidencia quiere precisarlo, lo publicamos: redaccion@blancinternational.co."
+  - {name: "Semana — El presidente dona su salario y su prima de diciembre a una niña afectada por el terremoto (12 dic.)", url: "https://www.semana.com/politica/articulo/presidente-abelardo-de-la-espriella-dona-su-salario-y-prima-de-diciembre-a-nina-afectada-por-el-terremoto/202626/"}
+  - {name: "El Heraldo — El presidente donó su salario de noviembre y la prima de diciembre (12 dic.)", url: "https://www.elheraldo.co/colombia/2026/12/12/presidente-de-la-espriella-dono-su-salario-de-noviembre-y-la-prima-de-diciembre-a-nina-con-discapacidad-afectada-por-el-terremoto/"}
+  - {name: "Portafolio — De la Espriella dona su tercer sueldo como presidente a fundaciones del Amazonas", url: "https://www.portafolio.co/economia/gobierno/abelardo-de-la-espriella-dona-su-tercer-sueldo-como-presidente-a-fundaciones-del-amazonas-505817"}
+reply: "En campaña, el presidente Abelardo de la Espriella dijo que no aceptaría el sueldo, según Infobae. Desde septiembre anuncia en X que lo dona: el primero, a dos hogares de ancianos de Quimbaya (Quindío); el segundo, a estudiantes y a mujeres con cáncer de mama en Montería; el tercero, a fundaciones del Amazonas; y el 12 de diciembre, el de noviembre y la prima de diciembre, a una familia damnificada por el terremoto (Semana, El Heraldo, Portafolio). No dijo los montos y no encontramos un documento oficial con ellos. Si la Presidencia quiere precisarlo, lo publicamos: redaccion@blancinternational.co."
 simple:
   - "El presidente recibe unos $52 millones al mes. El vicepresidente, $41,3 millones."
   - "Un ministro gana $30,8 millones al mes y un viceministro, $17,1 millones."
@@ -82,6 +86,7 @@ Para comparar usamos el **salario mínimo** de 2026: $1.750.905 al mes.
 - **Al mes:** unos **$52 millones**. Son casi 30 salarios mínimos.
 - **Cómo se arma:** un sueldo básico de unos $12 millones, igual al de un congresista. Más de $22 millones de gastos de representación. Y una prima de cerca de $16,9 millones.
 - **Ojo:** es una cuenta de los medios, no una cifra exacta. No encontramos el decreto con el total.
+- **Lo que dice que hace con él (actualizado el 12 de diciembre):** el presidente anuncia en X que dona su sueldo. El 12 de diciembre dijo que el de noviembre y la prima de diciembre son para la familia de una niña con parálisis cerebral afectada por el terremoto: para adaptar la casa, una silla de ruedas y una cama especial. No dijo el monto ([Semana](https://www.semana.com/politica/articulo/presidente-abelardo-de-la-espriella-dona-su-salario-y-prima-de-diciembre-a-nina-afectada-por-el-terremoto/202626/), [El Heraldo](https://www.elheraldo.co/colombia/2026/12/12/presidente-de-la-espriella-dono-su-salario-de-noviembre-y-la-prima-de-diciembre-a-nina-con-discapacidad-afectada-por-el-terremoto/)). Antes anunció que donó sus tres primeros sueldos ([Portafolio](https://www.portafolio.co/economia/gobierno/abelardo-de-la-espriella-dona-su-tercer-sueldo-como-presidente-a-fundaciones-del-amazonas-505817)). Es lo que dice él: no hay un documento público con las cifras.
 
 ### El vicepresidente
 

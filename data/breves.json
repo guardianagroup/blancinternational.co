@@ -2,6 +2,65 @@
   "_nota": "«Al minuto»: noticias cortas propias de la redacción Blanc (pedido del dueño, 11 dic. 2026: «noticias minuto a minuto, propias nuestras»). Reglas en CLAUDE.md, sección «Al minuto». Cada breve: id (único, sin espacios), hora (de publicación, hora de Bogotá), ed (co o int), titular, texto (de 2 a 4 frases propias, máximo unas 80 palabras), fuentes (mínimo dos medios serios o una fuente oficial) y nota (opcional: [título, enlace] a una noticia del diario). La más nueva va primero, pero el orden lo pone build.py.",
   "items": [
     {
+      "id": "de-la-espriella-dona-sueldo-noviembre-prima-terremoto",
+      "hora": "2026-12-12T12:20:00-05:00",
+      "ed": "co",
+      "titular": "El presidente dice que dona su sueldo de noviembre y su prima de diciembre a una familia damnificada por el terremoto",
+      "texto": "Abelardo de la Espriella anunció en X que entregó esa plata a la familia de una niña con parálisis cerebral afectada por el terremoto del 10 de agosto. Según él, servirá para adaptar la casa y comprar una silla de ruedas y una cama especial. No dijo el monto. Su sueldo es de unos $52 millones al mes, casi 30 salarios mínimos, según las cuentas de los medios. Dice que ya donó sus tres sueldos anteriores.",
+      "fuentes": [
+        [
+          "Semana: el anuncio del presidente y para qué será la plata",
+          "https://www.semana.com/politica/articulo/presidente-abelardo-de-la-espriella-dona-su-salario-y-prima-de-diciembre-a-nina-afectada-por-el-terremoto/202626/"
+        ],
+        [
+          "El Heraldo: la donación y las de septiembre y octubre",
+          "https://www.elheraldo.co/colombia/2026/12/12/presidente-de-la-espriella-dono-su-salario-de-noviembre-y-la-prima-de-diciembre-a-nina-con-discapacidad-afectada-por-el-terremoto/"
+        ],
+        [
+          "Portafolio: su tercer sueldo, a fundaciones del Amazonas",
+          "https://www.portafolio.co/economia/gobierno/abelardo-de-la-espriella-dona-su-tercer-sueldo-como-presidente-a-fundaciones-del-amazonas-505817"
+        ]
+      ],
+      "nota": [
+        "Cuánto ganan el presidente y los ministros",
+        "/colombia/cuanto-gana-el-presidente-de-colombia-y-los-ministros/"
+      ]
+    },
+    {
+      "id": "yemen-saada-carcel-57-muertos",
+      "hora": "2026-12-12T12:20:00-05:00",
+      "ed": "int",
+      "titular": "Yemen: los hutíes dicen que un bombardeo contra una cárcel en Saada dejó 57 muertos y culpan a Arabia Saudí",
+      "texto": "El ataque aéreo fue el viernes contra un centro de detención de los hutíes en Saada, su principal bastión, en el norte de Yemen. Sus autoridades de salud cuentan 57 muertos y más de 20 heridos; al principio hablaban de 32. Nadie ha podido comprobar las cifras por fuera, y Arabia Saudí no ha respondido. En 2022, otro ataque contra una cárcel de Saada, atribuido a la misma coalición, mató al menos a 87 presos.",
+      "fuentes": [
+        [
+          "AP: la cifra de 57 muertos y el silencio de Arabia Saudí",
+          "https://www.whec.com/ap-top-news/death-toll-from-strike-on-houthi-run-prison-climbs-to-57-and-more-mideast-news/"
+        ],
+        [
+          "EFE, vía Infobae: el centro de detención y el ataque de 2022",
+          "https://www.infobae.com/america/agencias/2026/12/12/suben-a-57-los-muertos-por-ataque-atribuido-a-riad-contra-un-centro-de-detencion-en-yemen/"
+        ]
+      ]
+    },
+    {
+      "id": "reino-unido-agencia-atomica-ciberataque",
+      "hora": "2026-12-12T12:20:00-05:00",
+      "ed": "int",
+      "titular": "Un ciberataque obliga a la agencia británica de energía atómica a apagar su correo y frenar parte de su trabajo",
+      "texto": "La Autoridad de Energía Atómica del Reino Unido, que investiga la fusión nuclear (una forma de producir energía que aún se estudia), confirmó un ataque informático que empezó el miércoles. Como precaución apagó el correo y Teams, de Microsoft, y suspendió parte de sus operaciones. Dice que sus instalaciones siguen seguras y que no hay pruebas de que detrás esté otro país o una banda criminal.",
+      "fuentes": [
+        [
+          "AOL (Reino Unido): la confirmación de la agencia y lo que dice sobre su seguridad",
+          "https://www.aol.co.uk/articles/uk-nuclear-agency-forced-suspend-162955000.html"
+        ],
+        [
+          "The News International: los servicios apagados y el reactor que no se vio afectado",
+          "https://www.thenews.com.pk/latest/1427397-uk-nuclear-agency-hit-by-cyber-breach-operations-suspended"
+        ]
+      ]
+    },
+    {
       "id": "gobierno-critica-jep-arresto-ministra-minas",
       "hora": "2026-12-12T11:15:00-05:00",
       "ed": "co",
