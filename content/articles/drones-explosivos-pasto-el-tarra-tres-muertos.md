@@ -7,7 +7,7 @@ kicker: "Orden público"
 temas: [seguridad]
 seo_title: "Atentado con dron en Pasto y El Tarra: qué se sabe y qué no"
 date: 2026-12-10T10:08:00-05:00
-updated: 2026-12-11T16:16:00-05:00
+updated: 2026-12-12T06:19:00-05:00
 dek: "El miércoles 9 de diciembre un explosivo mató a una modista en Pasto, cerca de donde aterrizaba el presidente; su padre murió el viernes 11. Horas después, siete explosiones mataron a un niño de 14 años y a un hombre en El Tarra. En 2026 hubo un ataque con dron cada 20 horas."
 description: "Qué se sabe del atentado con explosivos en Pasto durante la visita del presidente De la Espriella y del ataque con drones en El Tarra: 4 civiles muertos, entre 16 y 20 heridos, quiénes son los presuntos responsables y por qué Colombia no tiene escudo antidrones."
 cover: {number: "1 cada 20 horas", unit: "un ataque con dron en Colombia en 2026 (Fundación Ideas para la Paz)", tone: red}
@@ -46,6 +46,8 @@ sources:
   - {name: "Infobae — Ya van 107 menores muertos en operaciones militares en los últimos tres gobiernos", url: "https://www.infobae.com/colombia/2026/09/01/con-3-menores-muertos-en-operacion-militar-del-27-de-agosto-en-el-retorno-guaviare-ya-van-107-en-los-ultimos-tres-gobiernos/"}
   - {name: "Minuto60 — Menores muertos en operaciones militares: la cifra de Medicina Legal", url: "https://www.minuto60.com/colombia/menores-muertos-bombardeos-espriella-cifra-medicina-legal/17992"}
   - {name: "Fundación Ideas para la Paz — Cada 20 horas se registra un ataque con drones en Colombia", url: "https://ideaspaz.org/publicaciones/noticias/2026-10/cada-20-horas-se-registra-un-ataque-con-drones-en-colombia-como-responder-a-esta-amenaza"}
+  - {name: "El Tiempo — Colombia pide ante el Consejo de Seguridad de la ONU regular el uso de drones (11 dic.)", url: "https://www.eltiempo.com/politica/gobierno/colombia-pide-ante-el-consejo-de-seguridad-de-la-onu-regular-el-uso-indiscriminado-de-drones-tras-el-atentado-contra-el-presidente-de-la-espriella-3608732"}
+  - {name: "Infobae — Colombia lleva a la ONU una propuesta contra los ataques con drones: 729 incidentes desde 2024 (12 dic.)", url: "https://www.infobae.com/colombia/2026/12/12/colombia-lleva-a-la-onu-propuesta-para-limitar-ataques-con-drones-tras-729-incidentes-desde-2024/"}
   - {name: "El Heraldo — MinDefensa explicó el plan del Escudo Nacional Antidrones por $6,2 billones", url: "https://www.elheraldo.co/colombia/2026/01/26/mindefensa-explico-el-plan-para-el-escudo-nacional-antidrones-por-62-billones/"}
   - {name: "La FM — Escudo Nacional Antidrones: la disputa entre Petro y De la Espriella", url: "https://www.lafm.com.co/orden-publico/escudo-nacional-antidrones-disputa-gustavo-petro-abelardo-de-la-espriella-colombia-416599"}
   - {name: "IFM Noticias — El Gobierno anunció inversión en drones y sistemas antidrones", url: "https://ifmnoticias.com/colombia/gobierno-de-la-espriella-anuncio-gran-inversion-tecnologica-en-drones-y-sistemas-anti-drones/"}
@@ -144,6 +146,8 @@ La Fundación Ideas para la Paz lleva la cuenta de los ataques con drones:
 - **2026:** 318 hasta el 1 de octubre.
 
 Desde 2024 dejaron **31 muertos y 456 heridos**. La mayoría son militares y policías. Entre los civiles hubo 6 muertos y 55 heridos hasta el 1 de octubre.
+
+**Actualización, 12 de diciembre: la cuenta de las Fuerzas Armadas es más alta.** La citó el embajador de Colombia ante la ONU, Mauricio Gaona, en el Consejo de Seguridad: **729 incidentes con drones** desde abril de 2024, **61 muertos** y cerca de **620 heridos**, y 76 % más ataques en 2026 que en 2025 (El Tiempo e Infobae). Las dos cuentas no son iguales: la Fundación cuenta hasta el 1 de octubre y con su propio método. Gaona pidió una regla mundial contra el uso de drones sobre civiles. Dijo que no busca prohibir los drones.
 
 > [!dato] **Para dimensionarlo.** En 2024 hubo un ataque con dron cada 3 días. En 2026, uno cada 20 horas. El equipo antidrones que tramita la Alcaldía de Pasto cuesta unos **$30 millones**. Un congresista gana **$55,1 millones** al mes. Es decir: el aparato cuesta poco más de medio sueldo mensual de un congresista. Y la ciudad no tenía ninguno. Es un cálculo nuestro.
 

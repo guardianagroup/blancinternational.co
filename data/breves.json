@@ -2,6 +2,82 @@
   "_nota": "«Al minuto»: noticias cortas propias de la redacción Blanc (pedido del dueño, 11 dic. 2026: «noticias minuto a minuto, propias nuestras»). Reglas en CLAUDE.md, sección «Al minuto». Cada breve: id (único, sin espacios), hora (de publicación, hora de Bogotá), ed (co o int), titular, texto (de 2 a 4 frases propias, máximo unas 80 palabras), fuentes (mínimo dos medios serios o una fuente oficial) y nota (opcional: [título, enlace] a una noticia del diario). La más nueva va primero, pero el orden lo pone build.py.",
   "items": [
     {
+      "id": "onu-drones-colombia-729-incidentes",
+      "hora": "2026-12-12T06:19:00-05:00",
+      "ed": "co",
+      "titular": "Colombia pide en la ONU una regla mundial contra los drones con explosivos: 729 ataques desde 2024",
+      "texto": "El embajador de Colombia, Mauricio Gaona, pidió al Consejo de Seguridad de la ONU regular el uso de drones contra civiles. Dijo que no busca prohibir los drones. Citó cifras de las Fuerzas Armadas: 729 incidentes desde abril de 2024, 61 muertos y cerca de 620 heridos, con 76 % más ataques en 2026 que en 2025. La Fundación Ideas para la Paz, que cuenta a su manera y hasta el 1 de octubre, sumaba 31 muertos.",
+      "fuentes": [
+        [
+          "El Tiempo: Colombia pide ante el Consejo de Seguridad regular el uso de drones",
+          "https://www.eltiempo.com/politica/gobierno/colombia-pide-ante-el-consejo-de-seguridad-de-la-onu-regular-el-uso-indiscriminado-de-drones-tras-el-atentado-contra-el-presidente-de-la-espriella-3608732"
+        ],
+        [
+          "Infobae: la propuesta en la ONU y los 729 incidentes desde 2024",
+          "https://www.infobae.com/colombia/2026/12/12/colombia-lleva-a-la-onu-propuesta-para-limitar-ataques-con-drones-tras-729-incidentes-desde-2024/"
+        ],
+        [
+          "Fundación Ideas para la Paz: cada 20 horas, un ataque con drones",
+          "https://ideaspaz.org/publicaciones/noticias/2026-10/cada-20-horas-se-registra-un-ataque-con-drones-en-colombia-como-responder-a-esta-amenaza"
+        ]
+      ],
+      "nota": [
+        "Drones con explosivos en Pasto y El Tarra: lo que se sabe",
+        "/colombia/drones-explosivos-pasto-el-tarra-tres-muertos/"
+      ]
+    },
+    {
+      "id": "bogota-jornada-vacunacion-12-diciembre",
+      "hora": "2026-12-12T06:19:00-05:00",
+      "ed": "co",
+      "titular": "Bogotá vacuna gratis este sábado en más de 200 puntos: la meta son 28.625 niños menores de cinco años",
+      "texto": "Hoy es la última gran jornada de vacunación del año en Bogotá, con más de 200 puntos y más de 100 equipos que recorren las localidades. Es gratis para todos, sin importar la nacionalidad ni la EPS. Pueden ir niños, adolescentes de 9 a 17 años, gestantes, mayores de 60 y quien tenga dosis pendientes de sarampión o fiebre amarilla. Los puntos se consultan en saludcapital.gov.co.",
+      "fuentes": [
+        [
+          "Alcaldía de Bogotá: jornada de vacunación del 12 de diciembre",
+          "https://bogota.gov.co/mi-ciudad/salud/2026-12/vacunacion-en-bogota-jornada-para-ninos-y-ninas-este-12-de-diciembre"
+        ],
+        [
+          "El Tiempo: quiénes pueden vacunarse y qué vacunas hay",
+          "https://www.eltiempo.com/bogota/jornada-de-vacunacion-masiva-en-bogota-este-12-de-diciembre-conozca-quienes-pueden-acceder-y-que-vacunas-estaran-disponibles-en-mas-de-200-puntos-3608755"
+        ]
+      ]
+    },
+    {
+      "id": "puigdemont-vuelve-barcelona-nueve-anos",
+      "hora": "2026-12-12T06:19:00-05:00",
+      "ed": "int",
+      "titular": "Puigdemont vuelve a España nueve años después: aterrizó en Barcelona ya amnistiado",
+      "texto": "El expresidente catalán Carles Puigdemont aterrizó en Barcelona a las 10:04, hora de España (4:04 en Colombia), en un vuelo chárter desde Bruselas. Salió de España en 2017, tras el referendo de independencia que el Tribunal Constitucional había suspendido. Vuelve amnistiado: a finales de noviembre, el Tribunal Supremo le aplicó la ley de amnistía y cerró la causa. Hoy lo recibe el presidente del Parlamento de Cataluña.",
+      "fuentes": [
+        [
+          "Telecinco: el regreso de Puigdemont, en directo",
+          "https://www.telecinco.es/noticias/espana/20261212/ultima-hora-regreso-carles-puigdemont-nueve-anos-despues-1-o_19_020948708.html"
+        ],
+        [
+          "infoLibre: Puigdemont aterriza en Barcelona",
+          "https://infolibre.es/politica/puigdemont-aterriza-barcelona-volvemos-convicciones-intactas-ganas-continuar_1_2242435.html"
+        ]
+      ]
+    },
+    {
+      "id": "ortega-nicaragua-salud-sin-parte-oficial",
+      "hora": "2026-12-12T06:19:00-05:00",
+      "ed": "int",
+      "titular": "Daniel Ortega lleva 33 días sin aparecer en público; medios independientes dicen que está grave en un hospital",
+      "texto": "Daniel Ortega, de 81 años, gobierna Nicaragua junto a su esposa, Rosario Murillo. No se le ve en público desde el 9 de noviembre. Medios independientes nicaragüenses, como Divergentes y Nicaragua Investiga, dicen que está internado y grave en el Hospital Militar de Managua. El Gobierno no ha dado ningún parte médico: ni lo confirma ni lo desmiente. Entre septiembre y noviembre ya había pasado 68 días sin actos públicos.",
+      "fuentes": [
+        [
+          "El Tiempo: Ortega estaría hospitalizado y lleva más de 30 días sin aparecer",
+          "https://www.eltiempo.com/mundo/latinoamerica/daniel-ortega-lider-del-regimen-de-nicaragua-estaria-hospitalizado-en-grave-estado-de-salud-lleva-mas-de-30-dias-sin-apariciones-publicas-3608863"
+        ],
+        [
+          "Infobae: lo que dicen los medios independientes y el silencio oficial",
+          "https://www.infobae.com/nicaragua/2026/12/11/el-dictador-daniel-ortega-estaria-grave-en-un-hospital-de-managua-bajo-estricto-hermetismo-oficial/"
+        ]
+      ]
+    },
+    {
       "id": "el-paujil-heridos-suben-a-28",
       "hora": "2026-12-11T22:16:00-05:00",
       "ed": "co",
