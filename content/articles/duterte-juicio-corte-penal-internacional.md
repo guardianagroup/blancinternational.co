@@ -1,5 +1,5 @@
 ---
-title: "Duterte se declara no culpable en La Haya: lo juzgan por 84 asesinatos de su «guerra contra las drogas»"
+title: "Duterte se declara no culpable en La Haya: lo juzgan por 84 presuntos asesinatos de su «guerra contra las drogas»"
 slug: duterte-juicio-corte-penal-internacional
 section: mundo
 kicker: "Justicia internacional"

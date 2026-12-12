@@ -14,7 +14,7 @@ seccion: true
 seccion_t: "Presidentes"
 seccion_d: "Los siete desde 1994, uno por uno y con la misma vara. Toca un nombre para leer su ficha."
 date: '2026-12-11T07:57:00-05:00'
-updated: '2026-12-11T18:17:00-05:00'
+updated: '2026-12-12T07:28:00-05:00'
 dek: 'Todos juntos en una sola página y con la misma ficha: las cifras al llegar y al irse, cuatro promesas con punto verde, amarillo o rojo, y sus casos ante la justicia. Toca un nombre y lee el que quieras. Ya están los siete, de Samper a De la Espriella.'
 description: 'Los presidentes de Colombia desde 1994, uno por uno y con la misma ficha: cifras al llegar y al irse, qué prometieron, qué cumplieron y sus casos ante la justicia. Los siete: Samper, Pastrana, Uribe, Santos, Duque, Petro y De la Espriella (desde 2026). Con fuentes.'
 cover:
@@ -209,6 +209,12 @@ sources:
   url: https://llyc.global/wp-content/uploads/2023/10/161003_DI_plebiscito_Colombia_FARC_ESP.pdf
 - name: 'El Tiempo — Odebrecht: los pagos a las campañas, según la Fiscalía'
   url: https://www.eltiempo.com/justicia/investigacion/odebrecht-asi-se-hicieron-los-pagos-a-campanas-de-santos-y-zuluaga-segun-fiscalia-797700
+- name: 'El Espectador — Roberto Prieto, condenado a cinco años por la Ruta del Sol 3 (2019)'
+  url: https://www.elespectador.com/judicial/roberto-prieto-condenado-a-cinco-anos-de-prision-por-irregularidades-en-ruta-del-sol-3-article-861882/
+- name: 'Blu Radio — La condena de Roberto Prieto no fue por la plata de Odebrecht en la campaña'
+  url: https://www.bluradio.com/nacion/condena-a-roberto-prieto-no-fue-por-dineros-odebrecht-en-campana-santos
+- name: 'Asuntos Legales — Roberto Prieto no aceptó los cargos por la campaña de 2014 (11 nov. 2026)'
+  url: https://www.asuntoslegales.com.co/actualidad/roberto-prieto-no-acepto-los-cargos-por-financiacion-irregular-de-campana-de-santos-4522552
 - name: 'Semana — El CNE archiva la investigación a la campaña Santos 2010 (2017)'
   url: https://www.semana.com/nacion/articulo/cne-no-abrira-investigacion-contra-la-campana-santos-2010/534757
 - name: 'Vanguardia — El CNE pide al Congreso investigar a Santos por Odebrecht (2018)'
@@ -301,6 +307,10 @@ sources:
   url: https://www.infobae.com/colombia/2026/11/17/caso-ungrd-cinco-funcionarios-del-gobierno-petro-siguen-sin-responder-en-juicio-tras-mas-de-dos-anos-del-escandalo-de-corrupcion/
 - name: 'Zona Cero — Olmedo López se declaró culpable (20 may. 2026)'
   url: https://zonacero.com/judiciales/olmedo-lopez-se-declaro-culpable-por-escandalo-en-la-ungrd
+- name: 'El Colombiano — La sentencia de Olmedo López se leerá el 14 de diciembre de 2026'
+  url: https://www.elcolombiano.com/colombia/olmedo-lopez-trasladado-clinica-presentar-cual-es-estado-de-salud-CF41553652
+- name: 'El Espectador — Sneyder Pinilla, condenado a 5 años y 8 meses (abril de 2025)'
+  url: https://www.elespectador.com/judicial/urgente-caso-ungrd-condenan-a-sneyder-pinilla-a-5-anos-y-8-meses-de-prision-por-corrupcion-noticias-hoy/
 - name: 'Radio Hoy — La Corte Suprema aplaza a febrero de 2027 la audiencia de Bonilla y Velasco'
   url: https://www.radiohoy.com/2026/11/04/escandalo-ungrd-corte-suprema-aplazo-hasta-febrero-de-2027-audiencia-contra-bonilla-y-velasco/830623/
 - name: 'El Colombiano — Petro y la lista de la OFAC: una sanción, no un proceso penal'
@@ -734,8 +744,9 @@ El caso que lo tocó fue el de Odebrecht:
 
 - **2017.** Su gerente de campaña, Roberto Prieto, admite que Odebrecht pagó unos afiches de la campaña de 2010. Valían unos 400.000 dólares.
 - **2017 y 2018.** El Consejo Nacional Electoral archiva las investigaciones a sus campañas de 2010 y de 2014. La razón: se venció el plazo.
+- **2019.** Roberto Prieto es condenado a cinco años de prisión, tras un preacuerdo con la Fiscalía, por tráfico de influencias, interés indebido en contratos y falsedad. Fue por otro caso, ligado a la Ruta del Sol 3, no por la plata de la campaña. Cumplió la pena.
 - **Agosto de 2021.** La Comisión de Acusación de la Cámara archiva el último proceso contra él. Antes había dicho que no había indicios directos en su contra.
-- **Roberto Prieto sí fue condenado.**
+- **Noviembre de 2026.** La Fiscalía imputa a Roberto Prieto por un presunto aporte de un millón de dólares de Odebrecht a la campaña de 2014. Él no aceptó los cargos y se declaró inocente. No hay condena por esos hechos.
 
 **Ojo.** Cerrar un caso porque se venció el plazo no es lo mismo que declarar inocente a alguien. Nadie decidió de fondo si esa plata influyó en algo.
 
@@ -747,7 +758,6 @@ El caso que lo tocó fue el de Odebrecht:
 - **Los homicidios año por año.**
 - **Los cultivos de coca** al llegar y al irse.
 - **Cómo va hoy el acuerdo de paz:** qué se cumplió y qué no.
-- **Por qué delito exacto y a cuántos años** fue condenado Roberto Prieto.
 - **El salario mínimo** de 2010 y de 2018.
 
 Cuando las tengamos, las añadimos aquí.
@@ -894,7 +904,7 @@ Lo que se investiga:
 
 Funcionarios de su gobierno:
 
-- **El caso de la UNGRD.** La Fiscalía dice que se usaron contratos de esa entidad para ganar votos en el Congreso. El exdirector Olmedo López se declaró culpable en mayo de 2026. Dos exministros, Ricardo Bonilla y Luis Fernando Velasco, están acusados ante la Corte Suprema. Sus defensas rechazan la acusación. La próxima audiencia es el 2 de febrero de 2027. Petro no está acusado en ese caso.
+- **El caso de la UNGRD.** La Fiscalía dice que se usaron contratos de esa entidad para ganar votos en el Congreso. El exsubdirector Sneyder Pinilla fue condenado en 2025 a 5 años y 8 meses, tras un preacuerdo. El exdirector Olmedo López aceptó los cargos en 2026; un juez lo avaló y leerá su sentencia el 14 de diciembre. Dos exministros, Ricardo Bonilla y Luis Fernando Velasco, están acusados ante la Corte Suprema. Sus defensas rechazan la acusación. La próxima audiencia es el 2 de febrero de 2027. Petro no está acusado en ese caso.
 
 Fuera de Colombia:
 
@@ -907,7 +917,7 @@ Fuera de Colombia:
 - **La cifra final de homicidios de 2025 del Ministerio de Defensa.** Hay cortes de 13.726 y de 14.038.
 - **La cifra final de secuestros de 2025.** Las cuentas que circulan van de 559 a 701.
 - **Cuánto crecieron los grupos armados.** Un académico calcula que pasaron de 15.120 a 28.802 integrantes. No encontramos la cifra oficial.
-- **La pena de Olmedo López** y la condena exacta del exsubdirector Sneyder Pinilla.
+- **La pena de Olmedo López.** Se conocerá el 14 de diciembre.
 - **El salario mínimo** al llegar y al irse, descontando la inflación.
 - **Los cultivos de coca** al llegar y al irse.
 

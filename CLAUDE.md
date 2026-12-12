@@ -344,6 +344,15 @@ El diario y la página del movimiento comparten la misma mano (pedido del dueño
 - **Tarjetas sin foto** (11 dic. 2026): cuando una tarjeta no tiene foto, sale la cifra de la noticia. Si la cifra pasa de 9 letras, se hace más pequeña (`cn-l`) y el texto de debajo se corta en dos líneas con «…». Así no se pisa con la etiqueta.
 - Antes de publicar un cambio de diseño, comprobar en móvil (320, 360 y 390 px), en tableta y en computador que no se corta nada, en modo día y en modo noche.
 
+## Revisión legal: todo bien atado (12 dic. 2026)
+
+Pedido del dueño (12 dic. 2026, 07:12: «verifica toda la web, que no haya información errónea y que me puedan demandar»; «todo bien atado y sin info falsa, todo contrastado»). Se revisaron, con fuentes del mismo día: las 88 frases con una persona con nombre y una palabra de delito, la Memoria del saqueo, las fichas de Presidentes, la página del movimiento, las noticias cortas, las citas largas, los datos personales y las peticiones de voto.
+
+- **Lo que estaba mal y se corrigió:** Samuel Moreno murió en 2023 (no «acumula» penas; la más alta fue de 39 años y 8 meses, en 2019); Francisco Ricaurte quedó en 16 años y 5 meses en firme (Corte Suprema, 6 mar. 2025), no 19; Olmedo López aceptó los cargos pero **aún no tiene sentencia**, así que salió de la lista de «los condenados» del movimiento; Sneyder Pinilla, 5 años y 8 meses (abril de 2025); Emilio Tapia fue condenado otra vez en dic. 2024 por Centros Poblados (6 años y 4 meses); Roberto Prieto fue condenado en 2019 por otro caso (Ruta del Sol 3) y cumplió, y en nov. 2026 lo imputaron por la plata de Odebrecht en 2014 (no aceptó los cargos); Óscar Iván Zuluaga fue llamado a juicio; en Operación Grecia, «el ingeniero capturado», no «el hacker»; en Duterte, «84 presuntos asesinatos»; la fuente del carrusel en `casos.json` era de otro caso. En el movimiento, también Singapur, Guatemala y Georgia dichos con exactitud (paso 9u de `to_diario.py`).
+- **Reglas:** (1) un estado judicial se comprueba el mismo día, porque cambia: rebajas en segunda instancia, casaciones, muertes, nuevas condenas; (2) «condenado» solo con sentencia: aceptar los cargos no es condena hasta que el juez la dicta; (3) una lista que dice «son sentencias» solo lleva sentencias; (4) nunca se usa la palabra de la acusación como si fuera un hecho («hacker», «ladrón», «corrupto»): se dice el cargo y en qué va; (5) cada persona señalada, con lo que dice ella o su defensa.
+- **Pendiente con fecha:** el **14 dic. 2026** se lee la sentencia de Olmedo López (Juzgado 4 Penal del Circuito Especializado de Bogotá). Ese día, con su fuente: ponerla en `casos.json` (caso `ungrd`), en la ficha de Petro en Presidentes y, si es condena, volver a ponerlo en la lista del movimiento (`to_diario.py`, línea `li` de Sneyder Pinilla).
+- **Lo que decide el dueño:** la página del movimiento presenta una «Candidata a la Presidencia» para 2030. No pide el voto, pero la Ley 1475 de 2011 (art. 35) solo permite propaganda electoral en los tres meses antes de la elección: que la revise el abogado electoral.
+
 ## Revisión como lector (obligatoria antes de dar algo por bueno)
 
 Pedido del dueño (11 dic. 2026, 11:13: «revisa que todo esté bien, que no haya fallos… ni de estructura, ni de texto, ni de orden, que no haya apiñamientos… que no haya botones sin enlaces o enlace perdido… que no quede nada pisado… modo día, modo noche»). Tres programas en `/home/claude/tools/aud/` (con el sitio generado y `python3 -m http.server 8765 -d _site`):
@@ -415,7 +424,7 @@ Cuerpo en Markdown. Usa subtítulos ##, tablas y cajas:
 
 ## Datos y especiales
 
-- `data/casos.json`: memoria del saqueo (`/colombia/memoria/`). Añadir casos con fuentes y su estado real. La calculadora abre con **«Todos los casos juntos»** (pedido del dueño, 11 dic. 2026): suma sola los montos de los casos y avisa de que no toda es plata perdida ni está probada ante un juez.
+- `data/casos.json`: memoria del saqueo (`/colombia/memoria/`). Añadir casos con fuentes y su estado real, comprobado el mismo día (ver «Revisión legal», arriba). La calculadora abre con **«Todos los casos juntos»** (pedido del dueño, 11 dic. 2026): suma sola los montos de los casos y avisa de que no toda es plata perdida ni está probada ante un juez.
 - `data/arreglos.json`: fichas de «¿Cómo se arregla?» (`/colombia/como-se-arregla/`). Ver las reglas arriba.
 - `data/sabias.json`: tarjetas «¿Sabías que…?». Cada una con fuente y URL. El texto continúa la pregunta: «…?».
 - `data/feeds.json`: **vacío desde el 11 dic. 2026** (sin noticias de otros medios; la lista anterior está en el historial de git). No volver a llenarlo sin una orden nueva del dueño.

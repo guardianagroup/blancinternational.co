@@ -5,13 +5,14 @@ section: colombia
 also: [politica]
 kicker: "Inteligencia y elecciones"
 temas: [justicia, elecciones]
+updated: '2026-12-12T07:28:00-05:00'
 date: 2026-11-30T13:00:00-05:00
 dek: "Según El Tiempo, papeles internos de la DNI del gobierno Petro describen un plan para desacreditar las elecciones de 2026. El exdirector Jorge Lemus admite que la operación existió, pero dice que era de rutina y niega el espionaje."
 description: "Documentos de la DNI revelados por El Tiempo describen la Operación Grecia: un presunto plan para desacreditar las elecciones y presionar la renuncia del registrador. Lo que dicen los papeles, lo que responden Lemus y Guarín y en qué va la justicia."
 cover: {number: "1 mes", unit: "antes de votar debía renunciar el registrador, según el plan", tone: red}
 facts:
   - {n: "4", u: "frentes", l: "tenía la Operación Grecia: Hermes, Atenea, Ares y Hefestos (El Tiempo)"}
-  - {n: "$9", u: "millones al mes", l: "cobraba como asesor de la DNI el hacker capturado el 6 de noviembre (El Tiempo)"}
+  - {n: "$9", u: "millones al mes", l: "cobraba como asesor de la DNI el ingeniero capturado el 6 de noviembre, según El Tiempo; no está imputado por la Operación Grecia"}
   - {n: "14", u: "años de cárcel", l: "recibió la exdirectora del DAS por las chuzadas de 2007 y 2008 (Corte Suprema)"}
 sources:
   - {name: "El Tiempo — Aparece evidencia en la DNI del plan, en la era Petro, para incidir en las elecciones", url: "https://www.eltiempo.com/unidad-investigativa/aparece-evidencia-en-la-dni-del-plan-en-la-era-petro-para-incidir-en-las-elecciones-presidenciales-buscaban-prolongar-el-periodo-del-exmandatario-3605147"}
