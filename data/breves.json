@@ -2,6 +2,65 @@
   "_nota": "«Al minuto»: noticias cortas propias de la redacción Blanc (pedido del dueño, 11 dic. 2026: «noticias minuto a minuto, propias nuestras»). Reglas en CLAUDE.md, sección «Al minuto». Cada breve: id (único, sin espacios), hora (de publicación, hora de Bogotá), ed (co o int), titular, texto (de 2 a 4 frases propias, máximo unas 80 palabras), fuentes (mínimo dos medios serios o una fuente oficial) y nota (opcional: [título, enlace] a una noticia del diario). La más nueva va primero, pero el orden lo pone build.py.",
   "items": [
     {
+      "id": "belgica-de-wever-dimite-rey-acepta",
+      "hora": "2026-12-12T14:21:00-05:00",
+      "ed": "int",
+      "titular": "Bélgica se queda con un Gobierno en funciones: el rey acepta la dimisión de De Wever por el presupuesto",
+      "texto": "El rey Felipe de Bélgica aceptó este sábado la dimisión del primer ministro, Bart De Wever, y le pidió seguir mientras se forma otro Gobierno. Su coalición no logró acordar cómo recortar 10.000 millones de euros del déficit (lo que el Estado gasta de más). La deuda belga llegaría este año al 110 % de lo que el país produce en un año, según la Comisión Europea; la de Colombia era del 60,6 % en agosto.",
+      "fuentes": [
+        [
+          "EFE, vía Infobae: el rey de Bélgica acepta la dimisión del Gobierno",
+          "https://www.infobae.com/america/agencias/2026/12/12/el-rey-de-belgica-acepta-la-dimision-del-gobierno-tras-el-fracaso-de-las-negociaciones-presupuestarias/"
+        ],
+        [
+          "Euronews: De Wever dimite y el rey pide un Gobierno en funciones; la deuda, al 110 %",
+          "https://es.euronews.com/2026/12/12/bart-de-wever-dimite-y-el-rey-felipe-de-belgica-encarga-un-gobierno-en-funciones"
+        ],
+        [
+          "La República: la deuda de Colombia, 60,6 % del PIB en agosto (Hacienda)",
+          "https://www.larepublica.co/economia/con-corte-a-agosto-la-deuda-publica-alcanzo-1-169-billones-equivale-a-60-6-del-pib-4501969"
+        ]
+      ]
+    },
+    {
+      "id": "medellin-la-terraza-cinco-capturados-extorsion",
+      "hora": "2026-12-12T14:21:00-05:00",
+      "ed": "co",
+      "titular": "Capturan en Medellín y Sabaneta a cinco señalados de La Terraza: uno manejaría la plata del grupo",
+      "texto": "La Policía capturó en Medellín y Sabaneta a cinco presuntos integrantes de La Terraza, entre ellos dos señalados cabecillas. Uno manejaría la plata del grupo y otro, la venta de droga y la extorsión en las comunas 3 y 4. Están señalados de tráfico de drogas y concierto para delinquir. En Medellín van 960 casos de extorsión hasta el 11 de diciembre, frente a 851 en las mismas fechas de 2025.",
+      "fuentes": [
+        [
+          "El Colombiano: los cinco capturados y lo que se les señala",
+          "https://www.elcolombiano.com/medellin/captura-loma-de-los-bernal-medellin-presunto-cabecilla-de-la-banda-la-terraza-GC44751531"
+        ],
+        [
+          "Infobae: la operación de la Policía y las cifras de extorsión de Medellín (Sistema de Información para la Seguridad y la Convivencia)",
+          "https://www.infobae.com/colombia/2026/12/12/capturan-en-megaoperativo-a-presuntos-integrantes-de-la-terraza-que-se-dedicaban-a-la-extorsion-en-medellin-uno-seria-la-mano-derecha-de-alias-douglas/"
+        ]
+      ]
+    },
+    {
+      "id": "presidente-senado-suplantacion-voz-falsos-empleos",
+      "hora": "2026-12-12T14:21:00-05:00",
+      "ed": "co",
+      "titular": "El presidente del Senado alerta: usan su nombre, su imagen y una imitación de su voz para ofrecer falsos empleos",
+      "texto": "Honorio Henríquez, presidente del Senado, dice que delincuentes usan su nombre, su imagen y una imitación de su voz para estafar. Ofrecen falsos empleos en el Estado y contratos, y usan los nombres del presidente De la Espriella y de Álvaro Uribe para parecer creíbles. Pidió a las autoridades actuar rápido y a la gente, no entregar plata ni datos personales. Ya había alertado en octubre; otros dos senadores han denunciado casos parecidos.",
+      "fuentes": [
+        [
+          "Semana: la denuncia del presidente del Senado",
+          "https://www.semana.com/confidenciales/articulo/presidente-del-senado-denuncio-suplantaciones-con-su-voz-e-imagen-y-el-uso-de-nombres-de-abelardo-de-la-espriella-y-alvaro-uribe/202653/"
+        ],
+        [
+          "El Espectador: ofrecen cargos con los nombres de Uribe y De la Espriella; otros senadores ya denunciaron",
+          "https://www.elespectador.com/politica/presidente-del-senado-denuncia-suplantacion-de-uribe-y-de-la-espriella-para-ofrecer-cargos/"
+        ],
+        [
+          "El País Cali: la primera alerta, en octubre",
+          "https://www.elpais.com.co/politica/alertan-por-suplantacion-de-identidad-del-presidente-del-senado-honorio-henriquez-con-inteligencia-artificial-2448.html"
+        ]
+      ]
+    },
+    {
       "id": "defensoria-el-nino-luz-agua-sin-cortes",
       "hora": "2026-12-12T13:23:00-05:00",
       "ed": "co",
