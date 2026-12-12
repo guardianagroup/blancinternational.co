@@ -128,7 +128,7 @@ Los $2,7 billones los aprobó el Congreso el 24 y el 25 de noviembre. No salen d
 
 Una veeduría de Armenia y del Quindío tuvo que poner una tutela para que el Ministerio de Hacienda le respondiera. Esta es la respuesta, con corte al **20 de noviembre** ([La Silla Vacía](https://www.lasillavacia.com/?p=470138)):
 
-<figure class="barras v-ancha">
+<figure class="barras v-ancha v-larga">
 <figcaption>Los $624.656 millones del Fondo Milagro, al 20 de noviembre</figcaption>
 <p class="b-sub">Plata del préstamo del Banco Mundial. De cada $100.</p>
 <ol>
