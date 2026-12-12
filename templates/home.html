@@ -43,6 +43,7 @@
       <p class="almin-sub">Lo último, contado por la redacción de Blanc. Toca una noticia para leerla con sus fuentes.</p>
       <ol class="almin-list almin-corta">{% for b in brs[:5] %}<li><a class="amc" href="{{ brpag }}#{{ b.id }}"><time datetime="{{ b.hora_iso }}">{{ b.cuando }}</time><b>{{ b.titular }}</b></a></li>{% endfor %}</ol>
       <p class="almin-mas"><a class="btn ghost" href="{{ brpag }}">Ver todas las noticias de «Al minuto» →</a></p>
+      <p class="almin-bol"><a href="/boletin/"><b>El boletín de esta mañana</b><span>Lo más importante de las últimas 24 horas, para leer y mandar por WhatsApp · Leer →</span></a></p>
     </section>
     {% endif %}
   </div>

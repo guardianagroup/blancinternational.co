@@ -128,6 +128,86 @@ def bolsa_pagina(markets, now, ms):
     return {"grupos": grupos, "hay_bolsas": bool(franja), "upd": upd, "finde": now.astimezone(BOG).weekday() >= 5}
 
 
+# ── El boletín de la mañana (/boletin/) ──────────────────────────────────────────────────────────────────────────
+# Pedido del dueño (12 dic. 2026, 09:57: «Falta un boletín»; eligió «Boletín del día en la web» y «Cada mañana, 6:30»).
+# Lo más importante de las últimas 24 horas, de 6:30 a 6:30, en pocos minutos. Sale solo: cada día, a las 6:30, empieza
+# el boletín nuevo con las noticias propias y las de «Al minuto» de esa ventana. Si la pasada de las 6:00 de «Al minuto»
+# deja data/boletin/AAAA-MM-DD.json (el día de hoy), se suman el saludo y «Lo que pasa hoy». No pide datos a nadie.
+BOLETIN_HORA = (6, 30)
+
+
+def boletin_fecha(now):
+    """Fecha del boletín vigente: el de hoy desde las 6:30; antes, el de ayer."""
+    n = now.astimezone(BOG)
+    d = n.date()
+    if (n.hour, n.minute) < BOLETIN_HORA:
+        d -= timedelta(days=1)
+    return d
+
+
+def boletin_ventana(d):
+    fin = datetime(d.year, d.month, d.day, BOLETIN_HORA[0], BOLETIN_HORA[1], tzinfo=BOG)
+    return fin - timedelta(days=1), fin
+
+
+def boletin_datos(d, arts_co, arts_int, breves, sabias_items, extra, clima, markets, ms, actual):
+    ini, fin = boletin_ventana(d)
+    en = lambda t: ini < t.astimezone(BOG) <= fin   # lo publicado a las 6:30 en punto ya entra en el boletín de ese día
+    co = [a for a in arts_co if en(a["date"])]
+    mu = [a for a in arts_int if en(a["date"]) and a not in co]
+    primero = (next((a for a in co if a.get("featured")), None) or next((a for a in co if a.get("segunda")), None)
+               or next((a for a in co if a.get("imperdible")), None)
+               or (co[0] if co else (mu[0] if mu else None)))
+    co = [a for a in co if a is not primero][:6]
+    mu = [a for a in mu if a is not primero][:6]
+    brs = [b for b in breves if en(b["_h"])][:8]
+    # La hora corta del boletín («Ayer · 21:05» o «Hoy · 06:19»), contada desde el día del boletín, no desde hoy
+    brs = [dict(b, cuando_b=(("Hoy" if b["_h"].date() == d else "Ayer") + f" · {b['_h']:%H:%M}")) for b in brs]
+    ex = extra if isinstance(extra, dict) and extra.get("fecha") == d.isoformat() else {}
+    agenda = []
+    for h in (ex.get("hoy") or [])[:6]:
+        if not isinstance(h, dict) or not str(h.get("texto") or "").strip():
+            continue
+        f = h.get("fuente")
+        f = [str(f[0]), str(f[1])] if isinstance(f, (list, tuple)) and len(f) == 2 and str(f[1]).startswith("http") else None
+        agenda.append({"hora": str(h.get("hora") or "").strip(), "texto": str(h["texto"]).strip(), "fuente": f})
+    saludo = str(ex.get("saludo") or "").strip()
+    sab = None
+    if sabias_items:
+        sab = sabias_items[d.toordinal() % len(sabias_items)]
+    tiempo, dinero = [], []
+    if actual:
+        if clima and clima.get("portada"):
+            tiempo = clima["portada"][:5]
+        m = markets or {}
+        if (m.get("trm") or {}).get("value"):
+            s = (ms or {}).get("trm") or {}
+            dinero.append({"k": "Dólar (TRM)", "v": "$" + miles(m["trm"]["value"], 2), "fuente": s.get("fuente", "Superintendencia Financiera"), "url": s.get("url", "")})
+            usd = ((m.get("ecb") or {}).get("rates") or {}).get("USD")
+            if usd:
+                s = (ms or {}).get("euro") or {}
+                dinero.append({"k": "Euro", "v": "$" + miles(m["trm"]["value"] * usd, 0), "fuente": s.get("fuente", "Banco Central Europeo"), "url": s.get("url", "")})
+    secs = []
+    if primero: secs.append(("lo-primero", "Lo primero"))
+    if co: secs.append(("colombia", "Colombia"))
+    if mu: secs.append(("mundo", "El mundo"))
+    if brs: secs.append(("al-minuto", "Al minuto: lo más reciente"))
+    if tiempo or dinero or agenda: secs.append(("para-hoy", "Para hoy"))
+    if sab: secs.append(("sabias", "¿Sabías que…?"))
+    num = {k: i + 1 for i, (k, _) in enumerate(secs)}
+    # Minutos de lectura: lo que se ve en la página, a unas 180 palabras por minuto
+    txt = " ".join([saludo] + [a.get("title", "") + " " + " ".join(a.get("simple") or []) for a in ([primero] if primero else [])]
+                   + [a.get("title", "") + " " + ((a.get("simple") or [""])[0]) for a in co + mu]
+                   + [b.get("titular", "") for b in brs] + [h.get("texto", "") for h in agenda] + [(sab or {}).get("text", "")])
+    mins = max(3, min(8, round(len(txt.split()) / 180) + 2))
+    f_txt = f"{DIAS[d.weekday()]} {d.day} de {MESES[d.month-1]} de {d.year}"
+    return {"fecha": d, "fecha_iso": d.isoformat(), "fecha_txt": f_txt, "actual": actual, "primero": primero, "co": co, "mu": mu,
+            "breves": brs, "agenda": agenda, "saludo": saludo, "sab": sab, "tiempo": tiempo, "dinero": dinero,
+            "secs": secs, "num": num, "min": mins, "hay": bool(primero or brs),
+            "url": f"/boletin/{d.isoformat()}/", "ini": ini, "fin": fin,
+            "ventana_txt": f"desde las 6:30 del {DIAS[ini.weekday()]} {ini.day} hasta las 6:30 del {DIAS[fin.weekday()]} {fin.day} de {MESES[fin.month-1]}"}
+
+
 MD = markdown.Markdown(extensions=["extra", "sane_lists", "smarty"], extension_configs={"smarty": {"substitutions": {"left-double-quote": "«", "right-double-quote": "»"}}})
 
 
@@ -776,6 +856,27 @@ def main():
                       "el oro, el dólar y las grandes empresas, explicado fácil y con la fuente oficial de cada dato.")
     redirige("/mercados/", "/bolsa/")
     redirige("/trading/", "/bolsa/")
+    # El boletín de la mañana: /boletin/ es el vigente; cada día tiene su página para compartirlo (/boletin/AAAA-MM-DD/)
+    _bd = boletin_fecha(now)
+    _bsab = (sabias or {}).get("items", []) if isinstance(sabias, dict) else (sabias or [])
+    _bms = load_json("indicadores.json", {}).get("mercados", {})
+    _bols = []
+    for _k in range(0, 8):
+        _dk = _bd - timedelta(days=_k)
+        _bx = load_json(f"boletin/{_dk.isoformat()}.json", {})
+        _b = boletin_datos(_dk, arts_co, arts_int, breves, _bsab, _bx, clima, markets, _bms, actual=(_k == 0))
+        if _k == 0 or _b["hay"]:
+            _bols.append(_b)
+    _anteriores = [{"url": b["url"], "txt": b["fecha_txt"]} for b in _bols[1:]]
+    for _i, _b in enumerate(_bols):
+        _tit = f"El boletín del {_b['fecha_txt']}" + " · Blanc International"
+        write(_b["url"], "boletin.html", bol=_b, anteriores=_anteriores, robots="noindex, follow", title=_tit,
+              description="Lo más importante de Colombia y del mundo en las últimas 24 horas, contado por la redacción de Blanc. Sale cada mañana a las 6:30.")
+    write("/boletin/", "boletin.html", bol=_bols[0], anteriores=_anteriores,
+          title="El boletín de hoy: lo más importante de Colombia y del mundo · Blanc International",
+          description="Cada mañana a las 6:30, lo más importante de las últimas 24 horas en Colombia y en el mundo, en pocos minutos y en lenguaje sencillo. Gratis y para compartir por WhatsApp.")
+    redirige("/boletines/", "/boletin/")
+    redirige("/newsletter/", "/boletin/")
     redirige("/clima/", "/el-tiempo/")
     redirige("/tiempo/", "/el-tiempo/")
     redirige("/ultima-hora/", "/")  # El minuto a minuto se quitó a pedido del dueño (11 dic. 2026): sin noticias de otros medios
@@ -817,7 +918,7 @@ def main():
     make_og({"title": cfg["tagline"]}, fonts_dir, os.path.join(OUT, "og", f"blanc-v{OG_V}.png"), generic=True)
 
     # Sitemaps
-    urls = [("/", now), ("/colombia/", now), ("/la-gran-colombia/", now), ("/la-gran-colombia/proyecto/", now), ("/ayudas-y-convocatorias/", now), ("/el-tiempo/", now), ("/bolsa/", now)] + [(f"/{slug}/", now) for slug in secciones_co]
+    urls = [("/", now), ("/colombia/", now), ("/la-gran-colombia/", now), ("/la-gran-colombia/proyecto/", now), ("/ayudas-y-convocatorias/", now), ("/el-tiempo/", now), ("/bolsa/", now), ("/boletin/", now)] + [(f"/{slug}/", now) for slug in secciones_co]
     urls += [(u, now) for u in extra_urls]
     urls += [(f"/tema/{t}/", max(a["updated"] for a in arts)) for t, arts in by_tema.items()]
     urls += [(a["url"], a["updated"]) for a in articles] + [(p["url"], None) for p in pages]

@@ -1,0 +1,107 @@
+{% extends "base.html" %}
+{% from "_macros.html" import share, share_item %}
+{#- El boletín de la mañana (pedido del dueño, 12 dic. 2026, 09:57: «Falta un boletín»; eligió «Boletín del día en la
+    web» y «Cada mañana, 6:30»). Lo más importante de las últimas 24 horas, de 6:30 a 6:30, en pocos minutos.
+    Se lee de arriba abajo, por orden y con números. Los datos salen de boletin_datos() en build.py. -#}
+{% block main %}
+{% set ab = base ~ bol.url %}
+{% set tshare = 'El boletín de Blanc del ' ~ bol.fecha_txt ~ ': lo más importante en ' ~ bol.min ~ ' minutos' %}
+<div class="wrap bo" style="max-width:780px">
+  <header class="sec-hero bo-hero">
+    <span class="kicker">El boletín de Blanc</span>
+    <h1>{% if bol.actual %}Lo que tienes que saber hoy{% else %}El boletín del {{ bol.fecha_txt }}{% endif %}</h1>
+    <p class="bo-meta">{{ bol.fecha_txt|capitalize }} · Se lee en {{ bol.min }} minutos · Sale cada mañana a las 6:30</p>
+    {{ share(ab, tshare, top=True) }}
+  </header>
+
+  <p class="bo-saludo">{% if bol.saludo %}{{ bol.saludo }}{% else %}Buenos días. Esto es lo más importante de las últimas 24 horas en Colombia y en el mundo, contado por la redacción de Blanc y con sus fuentes.{% endif %}</p>
+  <p class="bo-nota">Este boletín cubre {{ bol.ventana_txt }}.{% if bol.actual %} Lo que pasó después está en la <a href="/">portada</a> y en <a href="/al-minuto/">Al minuto</a>.{% endif %}</p>
+
+  {% if not bol.hay %}
+  <p class="bo-vacio">En estas horas no publicamos noticias nuevas. Lo más reciente está en la <a href="/">portada</a>.</p>
+  {% endif %}
+
+  {% if bol.secs|length > 1 %}
+  <nav class="tp-elige bo-ind" aria-label="En este boletín">
+    <h2 id="indice">En este boletín</h2>
+    <ol>{% for k, t in bol.secs %}<li><a href="#{{ k }}"><span class="n">{{ loop.index }}. {{ t }}</span><span class="t">Ir →</span></a></li>{% endfor %}</ol>
+  </nav>
+  {% endif %}
+
+  {% if bol.primero %}{% set a = bol.primero %}
+  <section class="bo-s" id="lo-primero">
+    <h2 class="bo-h"><span class="bo-n" aria-hidden="true">{{ bol.num['lo-primero'] }}</span>Lo primero</h2>
+    <article class="bo-prim">
+      {% if a.kicker %}<span class="bo-k">{{ a.kicker }}</span>{% endif %}
+      <h3><a href="{{ a.url }}">{{ a.title }}</a></h3>
+      {% if a.cover and a.cover.number %}<p class="bo-cifra tone-{{ a.cover.tone or 'red' }}"><b>{{ a.cover.number }}</b>{% if a.cover.unit %} <span>{{ a.cover.unit }}</span>{% endif %}</p>{% endif %}
+      {% if a.simple %}<ul class="bo-simple">{% for s in a.simple %}<li>{{ s }}</li>{% endfor %}</ul>{% endif %}
+      <div class="bo-acc"><a class="bo-btn" href="{{ a.url }}">Leer la noticia →</a>{{ share_item(base ~ a.url, a.title) }}</div>
+    </article>
+  </section>
+  {% endif %}
+
+  {% for key, lista, titulo in [('colombia', bol.co, 'Colombia'), ('mundo', bol.mu, 'El mundo')] %}{% if lista %}
+  <section class="bo-s" id="{{ key }}">
+    <h2 class="bo-h"><span class="bo-n" aria-hidden="true">{{ bol.num[key] }}</span>{{ titulo }}</h2>
+    <ol class="bo-l">{% for a in lista %}<li><a class="bo-i" href="{{ a.url }}">{% if a.kicker %}<span class="bo-k">{{ a.kicker }}</span>{% endif %}<b>{{ a.title }}</b>{% if a.simple %}<span class="bo-r">{{ a.simple[0] }}</span>{% endif %}<span class="bo-leer">Leer la noticia →</span></a></li>{% endfor %}</ol>
+  </section>
+  {% endif %}{% endfor %}
+
+  {% if bol.breves %}
+  <section class="bo-s" id="al-minuto">
+    <h2 class="bo-h"><span class="bo-n" aria-hidden="true">{{ bol.num['al-minuto'] }}</span>Al minuto: lo más reciente</h2>
+    <p class="bo-sub">Noticias cortas de la redacción. Toca una para leerla con sus fuentes.</p>
+    <ol class="bo-am">{% for b in bol.breves %}<li><a href="{{ '/internacional/al-minuto/' if b.ed == 'int' else '/al-minuto/' }}#{{ b.id }}"><span class="bo-am-m"><time datetime="{{ b.hora_iso }}">{{ b.cuando_b }}</time> · {{ 'Mundo' if b.ed == 'int' else 'Colombia' }}</span><b>{{ b.titular }}</b></a></li>{% endfor %}</ol>
+  </section>
+  {% endif %}
+
+  {% if bol.tiempo or bol.dinero or bol.agenda %}
+  <section class="bo-s" id="para-hoy">
+    <h2 class="bo-h"><span class="bo-n" aria-hidden="true">{{ bol.num['para-hoy'] }}</span>Para hoy</h2>
+    {% if bol.agenda %}
+    <h3 class="bo-h3">Lo que pasa hoy</h3>
+    <ul class="bo-ag">{% for h in bol.agenda %}<li>{% if h.hora %}<b>{{ h.hora }}.</b> {% endif %}{{ h.texto }}{% if h.fuente %} <span class="bo-src">(<a href="{{ h.fuente[1] }}" target="_blank" rel="noopener">{{ h.fuente[0] }}</a>)</span>{% endif %}</li>{% endfor %}</ul>
+    {% endif %}
+    {% if bol.tiempo %}
+    <h3 class="bo-h3">El tiempo</h3>
+    <ul class="bo-wx">{% for c in bol.tiempo %}<li><a href="/el-tiempo/#{{ c.slug }}"><b>{{ c.nombre }}</b><span><span aria-hidden="true">{{ c.hoy.ico }}</span> {{ c.hoy.max }}° / {{ c.hoy.min }}°</span>{% if c.hoy.txt %}<small>{{ c.hoy.txt }}</small>{% endif %}{% if c.hoy.lluvia is not none %}<small>Lluvia: {{ c.hoy.lluvia }}&nbsp;de&nbsp;cada&nbsp;100</small>{% endif %}</a></li>{% endfor %}</ul>
+    <p class="bo-mas"><a href="/el-tiempo/">El tiempo en 20 ciudades →</a><br>Pronóstico de <a href="https://open-meteo.com/" target="_blank" rel="noopener">Open-Meteo.com</a> (licencia CC BY 4.0). No es el oficial: el oficial es el del <a href="https://www.ideam.gov.co/" target="_blank" rel="noopener">IDEAM</a>.</p>
+    {% endif %}
+    {% if bol.dinero %}
+    <h3 class="bo-h3">Tu bolsillo</h3>
+    <ul class="bo-din">{% for x in bol.dinero %}<li><span>{{ x.k }}</span><b>{{ x.v }}</b>{% if x.url %}<a href="{{ x.url }}" target="_blank" rel="noopener">Comprobar en {{ x.fuente }} →</a>{% endif %}</li>{% endfor %}</ul>
+    <p class="bo-mas"><a href="/bolsa/">Bolsas, petróleo, café y oro: Bolsa y mercados →</a></p>
+    {% endif %}
+  </section>
+  {% endif %}
+
+  {% if bol.sab %}{% set s = bol.sab %}
+  <section class="bo-s" id="sabias">
+    <h2 class="bo-h"><span class="bo-n" aria-hidden="true">{{ bol.num['sabias'] }}</span>¿Sabías que…?</h2>
+    <div class="bo-sab">
+      {% if s.n %}<span class="bo-sab-n">{{ s.n }}</span>{% endif %}
+      <p>¿Sabías que {{ s.text }}</p>
+      <p class="bo-src">Fuente: {% if s.url %}<a href="{{ s.url }}" target="_blank" rel="noopener">{{ s.src }}</a>{% else %}{{ s.src }}{% endif %}</p>
+      {{ share_item(base ~ '/colombia/sabias-que/#' ~ s.id, ('¿Sabías que ' ~ s.text)|truncate(230)) }}
+    </div>
+  </section>
+  {% endif %}
+
+  <section class="bo-fin">
+    {% if bol.actual %}
+    <h2>Mañana, a las 6:30, otro boletín</h2>
+    <p>Si te sirvió, mándalo a tu familia o a tu grupo de WhatsApp. Es gratis, sin registro y sin publicidad.</p>
+    {% else %}
+    <h2>Este es un boletín de otro día</h2>
+    <p><a class="bo-btn" href="/boletin/">Leer el boletín de hoy →</a></p>
+    {% endif %}
+    {{ share(ab, tshare) }}
+    {% set otros = anteriores|rejectattr('url', 'equalto', bol.url)|list %}
+    {% if otros %}
+    <h3 class="bo-h3">Boletines anteriores</h3>
+    <ul class="bo-ant">{% for x in otros %}<li><a href="{{ x.url }}">{{ x.txt|capitalize }} →</a></li>{% endfor %}</ul>
+    {% endif %}
+  </section>
+</div>
+{% endblock %}

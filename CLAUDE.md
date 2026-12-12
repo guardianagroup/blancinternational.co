@@ -274,8 +274,20 @@ Pedido del dueño (11 dic. 2026, 11:28: «tener noticias propias… con la redac
   5. **La hora es la de publicación**, en hora de Bogotá: mirar el reloj (`TZ=America/Bogota date`) antes de escribirla. Nunca una hora futura.
   6. Si la noticia corta toca una noticia del diario, se enlaza con `nota` y **la noticia se pone al día** (`updated:` y el dato nuevo).
   7. **X y las redes sirven de alarma, no de fuente.** Nada se publica solo porque salió en X. Las otras IA (ChatGPT, Gemini, Grok) pueden ayudar a encontrar noticias; cada dato se comprueba en su fuente.
+  8. **La primera pasada del día** (la que corre entre las 6:00 y las 6:59, hora de Bogotá) escribe también el archivo del boletín de hoy: ver «El boletín de la mañana», abajo.
 - **Cada hora, sola** (dueño, 11 dic. 2026, 12:33: «cada hora… actualizar»): la tarea programada «Blanc International: «Al minuto», cada hora (6:00 a 22:00)» busca, comprueba y publica las noticias cortas con estas reglas, sin esperar visto bueno y sin avisos al teléfono. Primera pasada: 11 dic. 2026, 13:07.
 - **Primeras noticias** (11 dic. 2026, 12:20-12:22): capturas por el ataque de Pasto, el bombardeo «Dunkerque» en Antioquia, la mesa del salario mínimo, el nuevo primer ministro de Israel, el G20 de Miami y los impuestos al tabaco en la Unión Europea.
+
+## El boletín de la mañana (`/boletin/`)
+
+Pedido del dueño (12 dic. 2026, 09:57: «Falta un boletín»; eligió «Boletín del día en la web» y «Cada mañana, 6:30»).
+
+- **Qué es:** lo más importante de las últimas 24 horas, de 6:30 a 6:30, para leer en pocos minutos y mandar por WhatsApp. `/boletin/` es el de hoy: el nuevo empieza solo a las 6:30. Cada día tiene su página para compartirla (`/boletin/AAAA-MM-DD/`, sin indexar), y abajo salen los de los últimos 7 días que tuvieron noticias. `/boletines/` y `/newsletter/` llevan solas a `/boletin/`.
+- **Sale solo:** `build.py` (`boletin_datos`) toma las noticias propias y las de «Al minuto» publicadas en esa ventana. Partes: «Lo primero» (la principal; si no, la segunda; si no, una investigación; si no, la más nueva) con sus tres frases de «Lo más importante»; Colombia (hasta 6); El mundo (hasta 6); «Al minuto» (hasta 8); «Para hoy» (lo que pasa hoy, el tiempo de 5 ciudades y el dólar y el euro, estos dos solo en el de hoy); y un «¿Sabías que…?» distinto cada día. El tiempo de lectura se calcula solo: no escribir «en 5 minutos».
+- **El saludo y «Lo que pasa hoy»:** los escribe la primera pasada del día de «Al minuto», en `data/boletin/AAAA-MM-DD.json` (un archivo por día, con la fecha de hoy; los de días anteriores no se tocan): `{"fecha": "2026-12-12", "saludo": "…", "hoy": [{"hora": "…", "texto": "…", "fuente": ["nombre", "enlace"]}]}`. El saludo: una o dos frases propias que abren con lo más importante. «Hoy»: de 2 a 5 cosas confirmadas que pasan ese día (un partido, una votación, una jornada, un plazo que vence), cada una con su fuente y con las reglas de «Al minuto». Si el archivo falta, el boletín sale igual, con el saludo de siempre.
+- **Dónde se entra:** en la portada, debajo de «Al minuto» («El boletín de esta mañana»), y en el pie («El boletín de hoy»). No tiene entrada en el menú (regla: no añadir entradas sin quitar otra).
+- **No es un correo:** no pide correos ni ningún dato. Mandarlo por correo o por un canal de WhatsApp necesita el visto bueno del dueño (y, para correos, una política de datos).
+- **Código:** `boletin_*` en `build.py`, `templates/boletin.html` y estilos `.bo-*` al final de `style.css`. Para mirar el tiempo y el dólar en local hacen falta `data/clima_live.json` y `data/markets.json` de prueba: **nunca subir `data/markets.json` a git**.
 
 ## El tiempo (`/el-tiempo/`)
 
