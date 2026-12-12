@@ -11,6 +11,7 @@ imperdible_g: terremoto
 imperdible_t: "El terremoto, cuatro meses después"
 featured: true
 date: 2026-12-11T15:27:00-05:00
+updated: 2026-12-11T21:18:00-05:00
 dek: "El Fondo Milagro prometió 2.700 casas para diciembre; el 10 de diciembre entregó 13 en Cali. Al 20 de noviembre había pagado $141 millones de los $624.656 millones que tenía. Y por cada peso que hay para reconstruir, faltan tres. En 1999, en tres años y medio, 130.000 familias tuvieron su casa arreglada o nueva."
 description: "Terremoto del 10 de agosto, cuatro meses después: 52.000 casas destruidas, la promesa de 2.700 viviendas en diciembre, cuánto ha pagado el Fondo Milagro, los US$96 millones donados por otros países, el arriendo que no llega y cómo se reconstruyó el Eje Cafetero en 1999."
 cover: {number: "13", unit: "casas entregó el Fondo Milagro en Cali el 10 de diciembre. Prometió 2.700 para este mes", tone: red}
@@ -44,6 +45,9 @@ sources:
   - {name: "BID — Así se reconstruyó el Eje Cafetero después de 1999", url: "https://www.iadb.org/es/noticias/reconstruccion-de-la-region-cafetalera-de-colombia"}
   - {name: "Vanguardia — Lo que recomienda Luis Carlos Villegas, que dirigió el Forec (18 ago. 2026)", url: "https://www.vanguardia.com/colombia/2026/08/18/plan-de-reconstruccion-del-terremoto-tres-definiciones-aun-pendientes/"}
   - {name: "El Tiempo (archivo) — Órdenes de detención contra tres miembros de la junta del Forec (26 ene. 2001)", url: "https://www.eltiempo.com/archivo/documento/mam-625107"}
+  - {name: "El Tiempo — La Corte avala por unanimidad, con condiciones, las obras de un municipio en otro (11 dic. 2026)", url: "https://www.eltiempo.com/justicia/municipios-podran-financiar-la-reconstruccion-de-otros-territorios-tras-el-terremoto-estas-son-las-condiciones-de-la-corte-3608625"}
+  - {name: "La Silla Vacía — La Corte avala cinco decretos de la emergencia por el terremoto (11 dic. 2026)", url: "https://www.lasillavacia.com/en-vivo/corte-constitucional-avala-cinco-decretos-de-emergencia-por-terremoto/"}
+  - {name: "Infobae — De la Espriella agradece a la Corte: «Nos permite seguir» (11 dic. 2026)", url: "https://www.infobae.com/colombia/2026/12/12/de-la-espriella-agradecio-a-la-corte-constitucional-por-declarar-exequibles-cinco-decretos-relacionados-con-la-emergencia-economica-nos-permite-seguir/"}
 simple:
   - "El terremoto del 10 de agosto destruyó unas 52.000 casas. Cuatro meses después no hay una cifra oficial de cuántas se han entregado."
   - "El Fondo Milagro prometió 2.700 casas para diciembre. El día 10 entregó 13 en Cali y dice que vendrán por centenares."
@@ -113,6 +117,8 @@ Cuando explicó de dónde salen, nombró estas partidas ([Valora Analitik](https
 Esas partidas suman **unos $9,3 billones**. No explicó de dónde sale el resto hasta $15,3 billones. Habló de regalías y de las cajas de compensación, sin cifras.
 
 Los $2,7 billones los aprobó el Congreso el 24 y el 25 de noviembre. No salen de un impuesto nuevo ([Cambio](https://cambiocolombia.com/economia/articulo/2026/11/adicion-presupuesto-2026-fondo-milagro-colombia-mayor-air-e)): vienen del recaudo ligado a los alivios de impuestos del Decreto 1419, dictado en la emergencia ([Portafolio](https://www.portafolio.co/economia/congreso-aprueba-adicion-presupuestal-de-3-8-billones-para-reconstruccion-por-el-sismo-y-colombia-mayor-507110)). La Cámara votó 93 a favor y 9 en contra ([Blu Radio](https://www.bluradio.com/economia/a-sancion-presidencial-la-adicion-presupuestal-de-3-8-billones-para-2026-rg10)).
+
+**Lo nuevo (11 de diciembre).** La Corte Constitucional aprobó por unanimidad cinco decretos de la emergencia, con condiciones. Uno deja que un municipio o un departamento pague obras en otro afectado por el sismo, pero solo para rehabilitar y si explica por qué no le alcanza la plata de siempre ([El Tiempo](https://www.eltiempo.com/justicia/municipios-podran-financiar-la-reconstruccion-de-otros-territorios-tras-el-terremoto-estas-son-las-condiciones-de-la-corte-3608625)). Los otros cuatro tratan de salud, clases en otros lugares, matrículas y datos del DANE ([La Silla Vacía](https://www.lasillavacia.com/en-vivo/corte-constitucional-avala-cinco-decretos-de-emergencia-por-terremoto/)). El presidente De la Espriella dijo que la decisión «nos permite seguir» ([Infobae](https://www.infobae.com/colombia/2026/12/12/de-la-espriella-agradecio-a-la-corte-constitucional-por-declarar-exequibles-cinco-decretos-relacionados-con-la-emergencia-economica-nos-permite-seguir/)).
 
 > [!dato] **Otra forma de verlo.** Lo que recogió el 4×1000 en 2025, $16,2 billones, es más que todo lo que el Fondo Milagro dice tener. Lee [a dónde va el 4×1000](/economia/4x1000-cuanto-recoge-cuanto-pagas-por-que-no-se-acaba/).
 
