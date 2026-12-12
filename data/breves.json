@@ -2,6 +2,85 @@
   "_nota": "«Al minuto»: noticias cortas propias de la redacción Blanc (pedido del dueño, 11 dic. 2026: «noticias minuto a minuto, propias nuestras»). Reglas en CLAUDE.md, sección «Al minuto». Cada breve: id (único, sin espacios), hora (de publicación, hora de Bogotá), ed (co o int), titular, texto (de 2 a 4 frases propias, máximo unas 80 palabras), fuentes (mínimo dos medios serios o una fuente oficial) y nota (opcional: [título, enlace] a una noticia del diario). La más nueva va primero, pero el orden lo pone build.py.",
   "items": [
     {
+      "id": "los-patios-policia-asesinado-estacion-de-servicio",
+      "hora": "2026-12-11T20:21:00-05:00",
+      "ed": "co",
+      "titular": "Asesinan a un policía en Los Patios, Norte de Santander, mientras le echaban gasolina a su patrulla",
+      "texto": "Hombres armados dispararon este viernes contra una patrulla en una estación de servicio del sector Chaparral. Un policía murió y al menos otro quedó herido; la Policía Metropolitana de Cúcuta confirmó el ataque. Aún no se sabe quién disparó. Es el segundo policía asesinado hoy: en la tarde mataron a un patrullero en González (Cesar). Del 7 de agosto al 5 de noviembre fueron asesinados 16 policías, los mismos que en esas fechas de 2022 (Ministerio de Defensa).",
+      "fuentes": [
+        [
+          "El Tiempo",
+          "https://www.eltiempo.com/colombia/otras-ciudades/un-policia-fue-asesinado-y-otros-dos-resultaron-heridos-en-un-ataque-armado-en-una-estacion-de-servicio-de-los-patios-norte-de-santander-3608839"
+        ],
+        [
+          "Noticias RCN",
+          "https://www.noticiasrcn.com/colombia/un-uniformado-asesinado-deja-ataque-contra-una-patrulla-de-policia-en-los-patios-1091069"
+        ],
+        [
+          "La Opinión",
+          "https://laopinion.co/judicial/ataque-armado-contra-la-policia-en-los-patios-dejo-un-uniformado-muerto-y-otro-herido"
+        ],
+        [
+          "Infobae: el patrullero asesinado en González, Cesar",
+          "https://www.infobae.com/colombia/2026/12/11/la-violencia-en-el-catatumbo-se-recrudece-fue-asesinado-por-un-francotirador-el-patrullero-de-la-policia-pedro-madariaga/"
+        ],
+        [
+          "Cambio, con cifras del Ministerio de Defensa: policías asesinados en 2026 y en 2022",
+          "https://cambiocolombia.com/conflicto-armado-en-colombia/articulo/2026/11/mas-militares-heridos-ninos-reclutados-extorsion-y-secuestros-mindefensa-revela-como-va-la-seguridad-en-el-gobierno-de-la-espriella"
+        ]
+      ]
+    },
+    {
+      "id": "jep-arresto-ministra-de-minas-arboleda",
+      "hora": "2026-12-11T20:21:00-05:00",
+      "ed": "co",
+      "titular": "La JEP ordena un día de arresto a la ministra de Minas por faltar a una audiencia sobre desaparecidos",
+      "texto": "La JEP (el tribunal creado con el acuerdo de paz) castigó a la ministra María Nohemí Arboleda por no ir, el 30 de noviembre y el 1 de diciembre, a una audiencia sobre desaparición forzada a la que debía asistir en persona. El Ministerio pidió excusas y dijo que fue un error interno al leer un cambio de fecha. Es la sanción más baja: la ley permite hasta cinco días. No tiene recurso, solo se puede pedir que la reconsideren.",
+      "fuentes": [
+        [
+          "El Tiempo",
+          "https://www.eltiempo.com/justicia/jep-colombia/jep-impuso-un-dia-de-arresto-a-la-ministra-de-minas-maria-noemi-arboleda-por-incumplir-la-orden-de-asistir-personalmente-a-una-audiencia-3608816"
+        ],
+        [
+          "El Espectador",
+          "https://www.elespectador.com/judicial/jep-ordena-un-dia-de-arresto-contra-la-ministra-de-minas-por-no-asistir-a-audiencia/"
+        ],
+        [
+          "El Colombiano",
+          "https://www.elcolombiano.com/colombia/jep-ordena-un-dia-arresto-minminas-maria-noemi-arboleda-faltar-audiencia-desaparicion-forzada-ID44741191"
+        ],
+        [
+          "Infobae",
+          "https://www.infobae.com/colombia/2026/12/12/la-jep-ordeno-24-horas-de-arresto-para-la-ministra-de-minas-maria-noemi-arboleda-esta-es-la-razon/"
+        ]
+      ]
+    },
+    {
+      "id": "ethel-caterham-muere-117-anos",
+      "hora": "2026-12-11T20:21:00-05:00",
+      "ed": "int",
+      "titular": "Muere a los 117 años la británica Ethel Caterham, la persona de más edad del mundo",
+      "texto": "Ethel Caterham murió el jueves, mientras dormía, en una residencia de ancianos de Surrey, Inglaterra. Tenía 117 años y 111 días: nació el 21 de agosto de 1909, cinco años antes de la Primera Guerra Mundial. Lo confirmaron LongeviQuest y el Grupo de Investigación Gerontológica, que comprueban las edades de las personas más viejas. Para dimensionarlo: vivió unos 40 años más de lo que se vive en promedio en Colombia, 77,5 años (OCDE).",
+      "fuentes": [
+        [
+          "BBC (en inglés)",
+          "https://www.yahoo.com/news/world/articles/worlds-oldest-person-dies-aged-193949717.html"
+        ],
+        [
+          "AFP, vía El Colombiano",
+          "https://elcolombiano.com/internacional/muerte-ethel-caterham-117-anos-persona-mas-longeva-mundo-EE44735742"
+        ],
+        [
+          "Noticias RCN",
+          "https://www.noticiasrcn.com/internacional/murio-la-persona-mas-longeva-del-mundo-1091015"
+        ],
+        [
+          "El Tiempo, con el informe de la OCDE: Colombia vive en promedio 77,5 años",
+          "https://www.eltiempo.com/mundo/latinoamerica/informe-revela-que-colombia-tiene-una-esperanza-de-vida-de-77-5-anos-entre-los-mas-bajos-de-40-paises-de-la-ocde-casi-4-anos-por-debajo-del-promedio-3508537"
+        ]
+      ]
+    },
+    {
       "id": "arauca-exgobernadora-destituida-topografo-muerto",
       "hora": "2026-12-11T19:26:00-05:00",
       "ed": "co",
