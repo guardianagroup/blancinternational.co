@@ -3,6 +3,7 @@ title: "Santa Fe y Bucaramanga repiten la final de 2024: un goleador de 41 años
 slug: final-liga-betplay-2026-santa-fe-bucaramanga-fechas
 section: deportes
 also: [colombia]
+temas: [futbol]
 kicker: "Fútbol colombiano"
 seo_title: "Final Liga BetPlay 2026-II: Santa Fe vs. Bucaramanga, fechas y horas"
 date: 2026-12-10T09:58:00-05:00

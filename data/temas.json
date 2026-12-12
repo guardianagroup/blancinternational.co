@@ -68,6 +68,10 @@
     "guerras": {
       "name": "Guerras en el mundo",
       "desc": "Ucrania, Gaza e Irán: lo que pasa en las guerras que mueven el mundo, con las cifras de todas las partes y lo que se negocia para pararlas."
+    },
+    "futbol": {
+      "name": "Fútbol",
+      "desc": "Las selecciones de Colombia, la de mujeres y la de hombres, y la liga: fechas, resultados y rivales, con cifras."
     }
   }
 }

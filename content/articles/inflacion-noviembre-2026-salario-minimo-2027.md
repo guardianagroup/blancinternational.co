@@ -7,7 +7,7 @@ kicker: "Tu bolsillo"
 temas: [bolsillo]
 seo_title: "Inflación de noviembre 2026: 6,62 % y salario mínimo 2027"
 date: 2026-12-10T10:03:00-05:00
-updated: 2026-12-11T17:16:00-05:00
+updated: 2026-12-11T18:58:00-05:00
 dek: "Los precios subieron 6,62 % en un año, el dato más alto desde julio de 2024. La papa subió 102 %. Las centrales obreras piden un aumento de 16 % y los empresarios ofrecen 6,77 %. La diferencia es de $161.609 al mes."
 description: "La inflación de Colombia llegó a 6,62 % anual en noviembre de 2026 (DANE), la más alta desde julio de 2024. Qué subió más, en qué ciudades y cuánto quedaría el salario mínimo de 2027 según cada propuesta: de $1.869.441 (empresarios, 6,77 %) a $2.031.050 (centrales obreras, 16 %)."
 cover: {number: "6,62 %", unit: "subieron los precios en un año (DANE, noviembre de 2026)", tone: gold}
@@ -43,6 +43,7 @@ sources:
   - {name: "Radio Santa Fe — Reuniones por separado con empresarios y trabajadores (11 dic.)", url: "https://www.radiosantafe.com/2026/12/11/gobierno-adelantara-reuniones-bilaterales-con-empresarios-y-trabajadores-para-acercar-posiciones-sobre-el-salario-minimo-de-2027/"}
   - {name: "El Espectador — Hay acuerdo para el incremento del salario mínimo 2027 (11 dic.)", url: "https://www.elespectador.com/economia/hay-acuerdo-para-el-incremento-del-salario-minimo-2027-mintrabajo/"}
   - {name: "Noticias RCN — Acuerdo para subir el salario mínimo de 2027 (11 dic.)", url: "https://www.noticiasrcn.com/economia/acuerdo-para-subir-el-salario-minimo-2027-1090974"}
+  - {name: "El Tiempo — Mintrabajo: hay disposición para definir el salario mínimo de 2027, pero aún no hay cifra (11 dic.)", url: "https://www.eltiempo.com/economia/sectores/mintrabajo-anuncia-un-acuerdo-para-definir-el-salario-minimo-de-2027-pero-aun-no-revela-la-cifra-3608771"}
   - {name: "Cambio — Hubo acuerdo: el salario mínimo subirá 16 % para 2023 (dic. 2022)", url: "https://cambiocolombia.com/economia/articulo/2022/12/hubo-acuerdo-salario-minimo-subira-16-por-ciento-para-2023"}
 reply: "La ministra de Trabajo, Natalia López Fuentes, hace de mediadora y no ha propuesto una cifra. Ha dicho que quiere que este año el salario mínimo salga de un acuerdo y no de un decreto. El Ministerio de Hacienda calcula que cada punto de aumento por encima de la inflación le cuesta al Estado $1,1 billones en 2027. No encontramos una declaración del Gobierno sobre el dato de inflación de noviembre. Si el Gobierno, los sindicatos o los gremios quieren precisar algo, escríbanos a redaccion@blancinternational.co."
 simple:
@@ -127,6 +128,8 @@ Desde 2022 no hay acuerdo y el aumento ha salido por decreto (IFM Noticias).
 
 **Actualización, 11 de diciembre, 5:16 p. m.** Hay acuerdo, pero todavía no hay cifra. El Ministerio del Trabajo anunció este viernes que las centrales obreras y los empresarios pactaron el aumento de 2027, con la Procuraduría como acompañante. No dijo cuánto será: la cifra se conocerá en los próximos días (El Espectador y Noticias RCN). Es el primer acuerdo desde diciembre de 2022, cuando el mínimo de 2023 subió 16 % (Cambio). Los aumentos de 2024, 2025 y 2026 salieron por decreto.
 
+**Precisión, 11 de diciembre, 6:58 p. m.** Todavía no hay acuerdo sobre el aumento. Al cerrar la jornada, la ministra del Trabajo, Natalia López Fuentes, lo dijo así: «No hay un acuerdo aún porque no hay una cifra definida». Agregó que las partes tienen toda la disposición de concertar ([El Tiempo](https://www.eltiempo.com/economia/sectores/mintrabajo-anuncia-un-acuerdo-para-definir-el-salario-minimo-de-2027-pero-aun-no-revela-la-cifra-3608771)). Lo pactado fue seguir negociando: la mesa vuelve a reunirse el lunes 14 de diciembre a las 9 de la mañana, y el primer plazo vence el 15. En la actualización de las 5:16 p. m. dijimos que ya había acuerdo: no era así.
+
 ## Cuánto quedaría, según cada propuesta
 
 | Quién | Aumento | Nuevo salario | Pesos de más al mes |
@@ -158,6 +161,6 @@ Hay otro costo. El Ministerio de Hacienda calcula que cada punto de aumento por 
 
 **Lee también:** [Cuánto cobran los bancos por prestar plata](/economia/bancos-usura-y-margenes/), [El Niño más fuerte desde 1950](/ciencia/el-nino-mas-fuerte-desde-1950-colombia-embalses/) y [la Ley de Rescate, aprobada en primer debate](/economia/ley-de-rescate-aprobada-primer-debate-remesas-cerveza/).
 
-> [!pregunta] Ya hay acuerdo: ¿qué cifra pactaron y en qué punto entre 6,77 % y 16 % quedó? ¿Subirá el Banco de la República su tasa el 18 de diciembre?
+> [!pregunta] ¿Habrá acuerdo el lunes 14 y en qué punto entre 6,77 % y 16 % quedará? ¿Subirá el Banco de la República su tasa el 18 de diciembre?
 
 **¿Cuánto debería subir el salario mínimo de 2027? ¿Qué es lo que más te ha subido a ti este año? Cuéntanos en los comentarios.**

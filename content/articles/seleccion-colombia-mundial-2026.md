@@ -4,6 +4,8 @@ slug: seleccion-colombia-mundial-2026
 section: deportes
 also:
 - colombia
+temas:
+- futbol
 kicker: Fútbol colombiano
 date: 2026-11-30 09:15:00-05:00
 dek: Ganó 3 partidos, empató 2 y cayó en octavos ante Suiza por penales (0-0 y 4-3). Néstor Lorenzo sigue como técnico. Y la Liga colombiana entra en su recta final.

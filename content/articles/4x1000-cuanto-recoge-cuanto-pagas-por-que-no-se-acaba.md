@@ -12,7 +12,6 @@ imperdible_t: "El 4×1000: iba a durar un año y lleva 28"
 saber: bolsillo
 saber_t: "El 4×1000: cuánto pagas y por qué no se acaba"
 saber_orden: 3
-segunda: true
 date: 2026-12-11T14:44:00-05:00
 updated: 2026-12-11T15:13:00-05:00
 dek: "Se creó en 1998 como un cobro de 2 pesos por cada 1.000, por un año. Tres leyes prometieron quitarlo y ninguna lo cumplió. En 2025 recogió $16,2 billones. La Ley de Rescate, que el Congreso vota desde el lunes, solo alivia a las empresas."

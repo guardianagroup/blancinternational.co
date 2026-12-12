@@ -101,9 +101,13 @@
       "id": "salario-minimo-2027-hay-acuerdo",
       "hora": "2026-12-11T17:16:00-05:00",
       "ed": "co",
-      "titular": "Hay acuerdo para el salario mínimo de 2027, el primero desde 2022, pero todavía no se sabe la cifra",
-      "texto": "El Ministerio del Trabajo anunció este viernes que las centrales obreras y los empresarios se pusieron de acuerdo sobre el aumento, pero no dijo cuánto será. Partían de 16 % (centrales) y 6,77 % (empresarios). La cifra se conocerá en los próximos días; el plazo para pactarla vence el 15 de diciembre. Para comparar: la última vez que hubo acuerdo, en diciembre de 2022, el mínimo subió 16 %; los tres aumentos siguientes salieron por decreto.",
+      "titular": "Salario mínimo de 2027: todavía no hay acuerdo ni cifra; la negociación sigue el lunes 14",
+      "texto": "Al cerrar la jornada de este viernes, la ministra del Trabajo dijo que aún no hay acuerdo porque no hay una cifra, pero que las partes quieren concertar. La mesa vuelve a reunirse el lunes 14 a las 9 de la mañana; el primer plazo vence el 15. Las centrales obreras piden 16 % y los empresarios ofrecen 6,77 %. Para comparar: el último acuerdo fue en diciembre de 2022 (16 %); los tres aumentos siguientes salieron por decreto. Corrección: antes dijimos que ya había acuerdo.",
       "fuentes": [
+        [
+          "El Tiempo",
+          "https://www.eltiempo.com/economia/sectores/mintrabajo-anuncia-un-acuerdo-para-definir-el-salario-minimo-de-2027-pero-aun-no-revela-la-cifra-3608771"
+        ],
         [
           "El Espectador",
           "https://www.elespectador.com/economia/hay-acuerdo-para-el-incremento-del-salario-minimo-2027-mintrabajo/"
