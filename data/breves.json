@@ -2,6 +2,82 @@
   "_nota": "«Al minuto»: noticias cortas propias de la redacción Blanc (pedido del dueño, 11 dic. 2026: «noticias minuto a minuto, propias nuestras»). Reglas en CLAUDE.md, sección «Al minuto». Cada breve: id (único, sin espacios), hora (de publicación, hora de Bogotá), ed (co o int), titular, texto (de 2 a 4 frases propias, máximo unas 80 palabras), fuentes (mínimo dos medios serios o una fuente oficial) y nota (opcional: [título, enlace] a una noticia del diario). La más nueva va primero, pero el orden lo pone build.py.",
   "items": [
     {
+      "id": "defensoria-el-nino-luz-agua-sin-cortes",
+      "hora": "2026-12-12T13:23:00-05:00",
+      "ed": "co",
+      "titular": "La Defensoría pide que no falten la luz ni el agua por El Niño, que seguiría fuerte hasta marzo",
+      "texto": "La Defensoría del Pueblo pidió a autoridades, empresas de servicios y ciudadanos que la luz llegue sin cortes y a un precio que la gente pueda pagar mientras dure El Niño, que el Gobierno ve fuerte hasta marzo de 2027. Advierte que en los municipios cálidos la temperatura podría subir de 2 a 5 grados y pide no cortar servicios de forma arbitraria. Las represas estaban al 74,69 % el 9 de diciembre; la meta era 80 %.",
+      "fuentes": [
+        [
+          "Semana: lo que pide la Defensoría y el calor que advierte",
+          "https://www.semana.com/nacion/articulo/alerta-por-fenomeno-de-el-nino-defensoria-del-pueblo-advierte-riesgos-en-el-suministro-de-energia-y-agua-potable-hasta-2027/202623/"
+        ],
+        [
+          "EFE, vía Infobae: El Niño, fuerte hasta el primer trimestre de 2027",
+          "https://www.infobae.com/america/agencias/2026/12/12/defensoria-pide-que-colombia-garantice-acceso-a-la-energia-y-el-agua-frente-a-el-nino/"
+        ],
+        [
+          "Infobae: las represas al 74,69 % el 9 de diciembre (datos de XM)",
+          "https://www.infobae.com/colombia/2026/12/10/embalses-de-colombia-estan-al-7469-y-deberan-resistir-hasta-mayo-de-2027-el-gobierno-de-la-espriella-pide-mantener-el-ahorro-de-agua-y-energia/"
+        ]
+      ],
+      "nota": [
+        "Luces de Navidad, solo 4 horas al día: por qué el Gobierno pide ahorrar",
+        "/economia/luces-de-navidad-horario-7-a-11-ahorro-energia-el-nino-racionamiento/"
+      ]
+    },
+    {
+      "id": "galeras-ungrd-levantar-declaratoria-desastre-2005",
+      "hora": "2026-12-12T13:23:00-05:00",
+      "ed": "co",
+      "titular": "Volcán Galeras: el Gobierno retoma el trámite para quitar la declaratoria de desastre que rige desde 2005",
+      "texto": "El director de la Unidad de Gestión del Riesgo, David Santiago Tamayo, anunció este sábado que convocará al consejo nacional del ramo para levantar la declaratoria de desastre por el volcán Galeras. Rige desde noviembre de 2005: son 21 años de límites para construir casas, vías y negocios en partes de Pasto, La Florida y el municipio de Nariño. Falta un decreto del presidente. Quitarla no quita el peligro del volcán.",
+      "fuentes": [
+        [
+          "Vanguardia: el anuncio de la Unidad de Gestión del Riesgo",
+          "https://www.vanguardia.com/colombia/2026/12/12/ungrd-levantara-declaratoria-de-desastre-en-municipios-de-zona-del-galeras/"
+        ],
+        [
+          "Hoy Diario del Magdalena: el decreto de 2005 y lo que falta",
+          "https://hoydiariodelmagdalena.com.co/archivos/1316790/la-ungrd-levantara-declaratoria-de-desastre-en-municipios-de-zona-del-galeras/"
+        ]
+      ]
+    },
+    {
+      "id": "serbia-explosion-1770-heridos-luto",
+      "hora": "2026-12-12T13:23:00-05:00",
+      "ed": "int",
+      "titular": "Explosión en Serbia: ya son más de 1.770 heridos, 41 de ellos niños, y el país tendrá tres días de luto",
+      "texto": "Los heridos por las explosiones en la fábrica de explosivos de Baric, cerca de Belgrado, pasan de 1.770; en la mañana eran 1.642. Hay 41 niños, uno en cuidados intensivos, y los muertos siguen siendo 11. La Fiscalía contra el crimen organizado investiga y el ministro de Defensa no descarta un sabotaje. El agua de la zona está contaminada y no se puede beber. El luto nacional empieza el domingo.",
+      "fuentes": [
+        [
+          "AP: los heridos, los niños, el agua y el luto desde el domingo",
+          "https://www.whec.com/ap-top-news/huge-blast-levels-serbian-explosives-factory-killing-at-least-11-and-injuring-more-than-1770/"
+        ],
+        [
+          "Bloomberg, vía La República: la investigación de la Fiscalía",
+          "https://www.larepublica.co/globoeconomia/sube-el-numero-de-muertos-mientras-serbia-investiga-causa-de-la-explosion-en-baric-4545679"
+        ]
+      ]
+    },
+    {
+      "id": "francia-pide-zelenski-g20-miami",
+      "hora": "2026-12-12T13:23:00-05:00",
+      "ed": "int",
+      "titular": "Francia pide que inviten a Zelenski a la cumbre del G20 en Miami, que empieza el lunes",
+      "texto": "Un asesor de Emmanuel Macron dijo que es «difícil de entender y aceptar» que Ucrania no esté invitada a la cumbre del G20, el 14 y el 15 de diciembre en Miami. Según París, Zelenski ayudaría a dejar firmes las treguas de fin de año. Trump invitó a Putin, que no irá: Rusia mandará a su canciller, Serguéi Lavrov. Ucrania no es miembro del G20, pero el anfitrión puede invitar a otros países.",
+      "fuentes": [
+        [
+          "Kyiv Independent: el pedido de Francia y quién va por Rusia",
+          "https://kyivindependent.com/macron-calls-for-zelensky-to-be-invited-to-g20-summit-in-miami/"
+        ],
+        [
+          "Kyiv Post: lo que dijo el asesor de Macron, según Le Figaro",
+          "https://www.kyivpost.com/post/92786"
+        ]
+      ]
+    },
+    {
       "id": "de-la-espriella-dona-sueldo-noviembre-prima-terremoto",
       "hora": "2026-12-12T12:20:00-05:00",
       "ed": "co",

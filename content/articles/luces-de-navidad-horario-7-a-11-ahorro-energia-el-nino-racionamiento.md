@@ -7,6 +7,7 @@ kicker: "Energía"
 temas: [energia, bolsillo, soluciones]
 seo_title: "Luces de Navidad de 7 a 11 p. m.: el Gobierno pide ahorrar luz por El Niño"
 date: 2026-12-12T07:06:00-05:00
+updated: 2026-12-12T13:20:00-05:00
 dek: "Una circular del Ministerio de Minas pide a los alcaldes encender los alumbrados solo de 7 a 11 de la noche, dejar tres días a la semana sin ellos y desmontarlos antes del 12 de enero. Es un pedido, no una orden. En 2016, una campaña de ahorro con premio y castigo ahorró casi el triple de su meta y evitó el racionamiento."
 description: "El Ministerio de Minas y Energía pidió el 11 de diciembre de 2026 que los alumbrados navideños se enciendan solo de 7 a 11 de la noche y tres días a la semana estén apagados. Las represas estaban en 74,69 % el 9 de diciembre y el consumo de luz creció 5,54 % en noviembre. Qué se pide, qué pasó en 1992 y 2016 y qué funciona."
 cover: {number: "4 horas", unit: "al día, de 7 a 11 de la noche: el horario que pide el Gobierno para las luces de Navidad", tone: gold}
@@ -16,6 +17,8 @@ facts:
   - {n: "105 a 110", u: "gigavatios hora al día", l: "piden hoy a las plantas térmicas; en noviembre fueron 95,1 en promedio (XM, vía El País)"}
   - {n: "1.179", u: "gigavatios hora", l: "ahorró el país en 2016 con «Apagar paga», casi el triple de la meta (Portafolio)"}
 sources:
+  - {name: "Semana — Alerta por El Niño: la Defensoría del Pueblo advierte riesgos en el suministro de energía y agua hasta 2027 (12 dic.)", url: "https://www.semana.com/nacion/articulo/alerta-por-fenomeno-de-el-nino-defensoria-del-pueblo-advierte-riesgos-en-el-suministro-de-energia-y-agua-potable-hasta-2027/202623/"}
+  - {name: "EFE, vía Infobae — Defensoría pide que Colombia garantice acceso a la energía y el agua frente a El Niño (12 dic.)", url: "https://www.infobae.com/america/agencias/2026/12/12/defensoria-pide-que-colombia-garantice-acceso-a-la-energia-y-el-agua-frente-a-el-nino/"}
   - {name: "Semana — ¿Hasta qué hora se podrán prender las luces de Navidad? MinEnergía fija horarios y pide tres días sin alumbrados", url: "https://www.semana.com/economia/macroeconomia/articulo/hasta-que-hora-se-podran-prender-las-luces-de-navidad-minenergia-fija-horarios-y-pide-tres-dias-sin-alumbrados/202641/"}
   - {name: "El Tiempo — Piden encender alumbrados navideños solo cuatro horas al día para evitar racionamiento", url: "https://www.eltiempo.com/economia/sectores/es-urgente-ahorrar-mas-energia-piden-encender-alumbrados-navidenos-solo-cuatro-horas-al-dia-para-evitar-racionamiento-3608782"}
   - {name: "Portafolio — ¿Se apagarán los alumbrados navideños? Gobierno pide reducir horarios", url: "https://www.portafolio.co/economia/regiones/se-apagaran-los-alumbrados-navidenos-gobierno-pide-reducir-horarios-para-evitar-racionamiento-de-energia-508152"}
@@ -61,6 +64,8 @@ El jueves 11 de diciembre, el Ministerio de Minas y Energía mandó una **circul
 También pide bombillos LED, menos figuras con motor, concentrar las luces en plazas y que los montajes grandes funcionen con paneles solares y baterías, sin conectarse a la red. Invita a centros comerciales, conjuntos y familias a seguir el mismo horario (El Tiempo).
 
 **Es un pedido, no una orden.** El Ministerio dice que sus lineamientos «respetan la autonomía territorial»: cada alcalde decide (Diario La Libertad). La circular no habla de multas.
+
+> [!dato] **Actualización, sábado 12 de diciembre, 1:20 de la tarde.** La Defensoría del Pueblo pidió a autoridades, empresas de servicios y ciudadanos que la luz llegue sin cortes y a un precio que la gente pueda pagar mientras dure El Niño. Pide a las empresas no suspender servicios de forma arbitraria y dar datos claros y frecuentes sobre las represas. Advierte que en los municipios de clima cálido la temperatura podría subir de 2 a 5 grados ([Semana](https://www.semana.com/nacion/articulo/alerta-por-fenomeno-de-el-nino-defensoria-del-pueblo-advierte-riesgos-en-el-suministro-de-energia-y-agua-potable-hasta-2027/202623/), [EFE, vía Infobae](https://www.infobae.com/america/agencias/2026/12/12/defensoria-pide-que-colombia-garantice-acceso-a-la-energia-y-el-agua-frente-a-el-nino/)).
 
 ## Por qué ahora
 
