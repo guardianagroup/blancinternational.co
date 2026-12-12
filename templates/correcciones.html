@@ -1,0 +1,65 @@
+{% extends "base.html" %}
+{% from "_macros.html" import share, share_item %}
+{#- Correcciones a la vista (pedido del dueño, 12 dic. 2026: eligió «Correcciones a la vista» entre lo que tienen los
+    grandes diarios y Blanc no tenía). Cada error corregido, con lo que decía, lo que dice ahora, la fecha y la fuente.
+    Datos: data/correcciones.json. Cada corrección sale también al final de la noticia o del caso corregido. -#}
+{% block main %}
+<div class="wrap" style="max-width:860px">
+  <header class="sec-hero"><span class="kicker">Transparencia</span><h1>Correcciones</h1>
+  <p>Cuando nos equivocamos, lo corregimos a la vista. Aquí está cada error: qué decía, qué dice ahora, cuándo lo cambiamos y con qué fuente.</p>
+  {{ share(canonical, 'Correcciones de Blanc International: cuando nos equivocamos, lo decimos', top=True) }}</header>
+
+  <section class="tp-leer" aria-label="Cómo leer esta página">
+    <h2>Antes de empezar: cómo leer esta página</h2>
+    <ul>
+      <li><b>Corrección:</b> había un dato equivocado. Por ejemplo, una pena, una cifra o una fecha que no era la correcta.</li>
+      <li><b>Aclaración:</b> el dato no era falso, pero se podía entender mal o faltaba algo importante. Por ejemplo, llamar «hacker» a alguien a quien ningún juez ha condenado por eso.</li>
+      <li><b>Decía y ahora dice:</b> lo que publicamos antes y lo que publicamos después de comprobarlo.</li>
+      <li><b>Actualizado:</b> cuando una noticia suma un dato nuevo, como una sentencia o una cifra más reciente, lleva la palabra «Actualizado» y la fecha. Eso no es una corrección: el dato de antes no estaba mal.</li>
+      <li><b>Dónde:</b> cada corrección dice en qué página estaba el error y lleva a ella. También salen aquí las de la página del movimiento La Gran Colombia, que está dentro de este mismo sitio.</li>
+    </ul>
+  </section>
+
+  <p class="cx-cuenta">{% if cx %}<b>{{ cx|length }}</b> {{ 'cambio' if cx|length == 1 else 'cambios' }}: {{ n_cor }} {{ 'corrección' if n_cor == 1 else 'correcciones' }} y {{ n_acl }} {{ 'aclaración' if n_acl == 1 else 'aclaraciones' }}, del más nuevo al más antiguo. {% endif %}Empezamos esta lista el 12 de diciembre de 2026, el día de la revisión completa del diario.</p>
+
+  {% if cx %}
+  <ol class="cx-list">
+    {% for x in cx %}
+    <li class="cx-it" id="{{ x.id }}">
+      <p class="cx-meta"><span class="cx-t cx-{{ x.tipo }}">{{ x.tipo_txt }}</span><time datetime="{{ x.fecha.isoformat() }}">{{ x.fecha_txt }}</time></p>
+      <h2 class="cx-h">{{ x.titulo }}</h2>
+      {% if x.donde %}<p class="cx-donde"><b>Dónde:</b> {% for w in x.donde %}<a href="{{ w.url }}">{{ w.txt }}</a>{{ ' · ' if not loop.last }}{% endfor %}</p>{% endif %}
+      <div class="cx-dd">
+        <p class="cx-decia"><b>Decía</b>{{ x.decia }}</p>
+        <p class="cx-dice"><b>Ahora dice</b>{{ x.dice }}</p>
+      </div>
+      {% if x.fuentes %}<p class="cx-src">Fuentes: {% for f in x.fuentes %}<a href="{{ f[1] }}"{% if f[1].startswith('http') %} target="_blank" rel="noopener"{% endif %}>{{ f[0] }}</a>{{ ' · ' if not loop.last }}{% endfor %}</p>{% endif %}
+      {{ share_item(base ~ '/correcciones/#' ~ x.id, 'Corrección de Blanc International: ' ~ x.titulo) }}
+    </li>
+    {% endfor %}
+  </ol>
+  {% else %}
+  <p class="cx-vacio">Todavía no hay correcciones.</p>
+  {% endif %}
+
+  <section class="cx-pide" id="pedir" aria-labelledby="cx-pide-h">
+    <h2 id="cx-pide-h">¿Viste un error? Avísanos</h2>
+    <ol>
+      <li>Escríbenos a <b>redaccion@blancinternational.co</b>.</li>
+      <li>Pon el enlace de la noticia y qué está mal.</li>
+      <li>Si la tienes, manda la prueba: un documento o una fuente.</li>
+    </ol>
+    <p>Lo revisamos. Si nos equivocamos, lo corregimos en la noticia, con la fecha, y lo contamos aquí. Si la noticia habla de ti, también puedes mandarnos tu versión y la sumamos a la noticia (derecho de respuesta).</p>
+    <a class="cx-btn" href="mailto:redaccion@blancinternational.co?subject={{ 'Corrección' | urlencode }}">Escribir a la redacción →</a>
+  </section>
+
+  <section class="cx-ley" aria-labelledby="cx-ley-h">
+    <h2 id="cx-ley-h">Lo que dice la ley</h2>
+    <p>La Constitución de Colombia, en su artículo 20, garantiza el derecho a la rectificación «en condiciones de equidad». La Corte Constitucional lo ha explicado así: la corrección tiene que verse tanto como la noticia que tenía el error y hay que hacerla en un tiempo razonable. Por eso no borramos los errores en silencio.</p>
+    <p class="cx-src">Fuentes: <a href="https://www.corteconstitucional.gov.co/relatoria/2015/T-688-15.htm" target="_blank" rel="noopener">Corte Constitucional, sentencia T-688 de 2015 (cita el artículo 20)</a> · <a href="https://www.corteconstitucional.gov.co/relatoria/2017/T-022-17.htm" target="_blank" rel="noopener">Corte Constitucional, sentencia T-022 de 2017</a></p>
+    <p>Más sobre cómo trabajamos: <a href="/principios-editoriales/#rectificaciones">Principios editoriales</a> · <a href="/terminos/">Términos y condiciones</a></p>
+  </section>
+
+  {{ share(canonical, 'Correcciones de Blanc International: cuando nos equivocamos, lo decimos') }}
+</div>
+{% endblock %}

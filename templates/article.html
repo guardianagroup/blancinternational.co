@@ -15,7 +15,7 @@
   {% if a.uh_until %}<span class="uh-badge" data-until="{{ a.uh_until }}">Última hora</span>{% endif %}{% if not a.seccion %}<span class="kicker">{{ a.kicker or 'Blanc' }}</span>{% endif %}{% if a.saber_info %}<a class="saber-tag" href="/investigaciones/#guia-{{ a.saber_info.id }}">Lo que hay que saber · {{ a.saber_info.name }}</a>{% endif %}
   <h1{% if a.seccion %} class="h1-sec"{% endif %}>{{ a.seccion_t or a.title }}</h1>
   {% if a.seccion_d or a.dek %}<p class="dek">{{ a.seccion_d or a.dek }}</p>{% endif %}
-  {% if not a.seccion %}<div class="byline"><b>{{ a.author }}</b><span>{{ a.date|fecha_larga }}, {{ a.date|hora }}</span>{% if a.updated > a.date %}<span>Actualizado {{ a.updated|fecha_corta }}</span>{% endif %}<span>{{ a.read_min }} min de lectura</span>{% if a.sources %}<span class="verified">✓ {{ a.sources|length }} {{ 'fuente verificada' if a.sources|length == 1 else 'fuentes verificadas' }}</span>{% endif %}<a href="#comentarios">Comentar</a></div>{% endif %}
+  {% if not a.seccion %}<div class="byline"><b>{{ a.author }}</b><span>{{ a.date|fecha_larga }}, {{ a.date|hora }}</span>{% if a.updated > a.date %}<span>Actualizado {{ a.updated|fecha_corta }}</span>{% endif %}{% if a.correcciones %}<a class="cx-by" href="#correcciones">{{ 'Corregida' if a.correcciones|selectattr('tipo', 'equalto', 'correccion')|list else 'Con aclaración' }} · {{ a.correcciones[0].fecha_c }}</a>{% endif %}<span>{{ a.read_min }} min de lectura</span>{% if a.sources %}<span class="verified">✓ {{ a.sources|length }} {{ 'fuente verificada' if a.sources|length == 1 else 'fuentes verificadas' }}</span>{% endif %}<a href="#comentarios">Comentar</a></div>{% endif %}
   {% if not a.seccion %}{{ share(a.abs_url, a.title, top=True) }}{% endif %}
   {# Resumen arriba (pedido del dueño, 10 dic. 2026): quien no quiera leerla toda lee lo más importante #}
   {% if a.simple and not a.seccion %}<section class="simple" aria-label="Lo más importante"><h2 class="simple-h"><span>Lo más importante</span><small>Si solo tienes 30 segundos</small></h2><ol>{% for t in a.simple %}<li>{{ t }}</li>{% endfor %}</ol></section>{% endif %}
@@ -26,6 +26,16 @@
   {% block before_body %}{% endblock %}
   <div class="body">{{ a.body|safe }}</div>
   {% block after_body %}{% endblock %}
+  {# Correcciones a la vista (12 dic. 2026): lo que decía y lo que dice ahora, con la fecha. Datos: data/correcciones.json #}
+  {% if a.correcciones %}<section class="cx-box" id="correcciones" aria-labelledby="cx-box-h">
+    <h2 id="cx-box-h">Lo que corregimos aquí</h2>
+    {% for x in a.correcciones %}<div class="cx-bi">
+      <p class="cx-meta"><span class="cx-t cx-{{ x.tipo }}">{{ x.tipo_txt }}</span><time datetime="{{ x.fecha.isoformat() }}">{{ x.fecha_txt }}</time></p>
+      <p class="cx-bt">{{ x.titulo }}</p>
+      <div class="cx-dd"><p class="cx-decia"><b>Decía</b>{{ x.decia }}</p><p class="cx-dice"><b>Ahora dice</b>{{ x.dice }}</p></div>
+    </div>{% endfor %}
+    <p class="cx-all"><a href="/correcciones/">Todas las correcciones del diario →</a></p>
+  </section>{% endif %}
   {% if a.adivina %}{% set q = a.adivina %}<section class="quiz" data-quiz data-ok="{{ q.correcta }}" aria-label="Pon a prueba lo que leíste">
     <h2 class="quiz-h">¿Te quedó claro? <span>Pon a prueba lo que leíste y reta a un amigo</span></h2>
     <p class="quiz-q">{{ q.pregunta }}</p>
@@ -40,7 +50,7 @@
   {{ share(a.abs_url, a.title) }}
   {% if a.sources %}
   <section class="sources"><h2>Fuentes</h2><ol>{% for s in a.sources %}<li>{% if s.url %}<a href="{{ s.url }}" target="_blank" rel="noopener">{{ s.name }}</a>{% else %}{{ s.name }}{% endif %}{% if s.note %} — {{ s.note }}{% endif %}</li>{% endfor %}</ol>
-  <p class="meta" style="margin-top:10px">¿Ves un error? Escríbenos a <a href="mailto:{{ cfg.publisher.email }}?subject=Rectificación: {{ a.title|urlencode }}">{{ cfg.publisher.email }}</a>. Rectificamos a la vista, con fecha. <a href="/principios-editoriales/">Nuestros principios</a>.</p></section>
+  <p class="meta" style="margin-top:10px">¿Ves un error? Escríbenos a <a href="mailto:{{ cfg.publisher.email }}?subject=Rectificación: {{ a.title|urlencode }}">{{ cfg.publisher.email }}</a>. Rectificamos a la vista, con fecha. <a href="/correcciones/">Ver las correcciones</a> · <a href="/principios-editoriales/">Nuestros principios</a>.</p></section>
   {% endif %}
 </article>
 <div class="art art-end"><a class="back-btn big" href="/" data-back><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg><span>Volver</span></a><a class="home-link" href="/">Ir a la portada</a></div>

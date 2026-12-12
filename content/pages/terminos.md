@@ -33,7 +33,7 @@ Los textos, los datos ordenados, los gráficos y el diseño son de GUARDIANA GRO
 
 ## 5. Rectificaciones y derecho de respuesta
 
-Si una información es inexacta o te afecta, escríbenos con el enlace a la nota y lo que pides. La revisamos y, si hay un error, la corregimos a la vista y con la fecha. Así respetamos el derecho a la rectificación de la Constitución (artículo 20).
+Si una información es inexacta o te afecta, escríbenos con el enlace a la nota y lo que pides. La revisamos y, si hay un error, la corregimos a la vista y con la fecha. Así respetamos el derecho a la rectificación de la Constitución (artículo 20). Todas las correcciones están en [Correcciones](/correcciones/).
 
 ## 6. Comentarios y apoyos
 

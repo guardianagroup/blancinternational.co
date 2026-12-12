@@ -37,7 +37,7 @@ Lo distinto es cómo lo hacemos:
 3. **La misma vara para todos.** Para todos los partidos y todos los gobiernos: este, el anterior y los de antes. Si una noticia golpea a un bando, buscamos también los casos del otro.
 4. **Presunción de inocencia.** No llamamos culpable a nadie sin una condena en firme. Distinguimos siempre condena, juicio, investigación y denuncia.
 5. **Derecho de respuesta.** Si hablamos de alguien, buscamos su versión y la publicamos.
-6. **Errores a la vista.** Si nos equivocamos, lo corregimos y lo decimos, con fecha.
+6. **Errores a la vista.** Si nos equivocamos, lo corregimos y lo decimos, con fecha. Están todas en [Correcciones](/correcciones/), también las de la página del movimiento.
 7. **Sin publicidad y sin patrocinadores.** Todo sale del bolsillo de quienes lo hacemos. Nadie nos paga por lo que publicamos.
 8. **Tus datos no se tocan.** Para apoyar una idea o comprometerte con el movimiento no te pedimos nombre, celular ni cédula.
 9. **La ley, al pie de la letra.** Uno de nosotros no es colombiano. La ley no le permite inscribir candidatos, firmar por ellos ni financiar campañas, y lo respetamos.

@@ -29,7 +29,7 @@ Cualquier persona o entidad mencionada puede enviarnos su versión a [redaccion@
 
 ## 6. Rectificaciones {#rectificaciones}
 
-Si cometemos un error, lo corregimos en el mismo artículo, indicando qué cambió y cuándo. No borramos errores en silencio.
+Si cometemos un error, lo corregimos en el mismo artículo, indicando qué cambió y cuándo. No borramos errores en silencio. Cada corrección queda, además, en [Correcciones](/correcciones/), con lo que decía, lo que dice ahora y su fuente.
 
 ## 7. Solo noticias nuestras
 

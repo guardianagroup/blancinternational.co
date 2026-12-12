@@ -29,6 +29,7 @@
     <div class="status">{% for s in c.estado %}<span class="tag {{ s[1] }}">{{ s[0] }}</span>{% endfor %}</div>
     <p>{{ c.texto }}</p>
     <div class="srcs">Fuentes: {% for f in c.fuentes %}<a href="{{ f[1] }}" target="_blank" rel="noopener">{{ f[0] }}</a>{{ ', ' if not loop.last }}{% endfor %}</div>
+    {% for x in c.correcciones %}<p class="cx-mini"><span class="cx-t cx-{{ x.tipo }}">{{ x.tipo_txt }}</span> {{ x.fecha_c }}: {{ x.titulo }}. <a href="/correcciones/#{{ x.id }}">Qué cambió →</a></p>{% endfor %}
     {{ share_item(base ~ '/colombia/memoria/#' ~ c.id, 'Memoria del saqueo: ' ~ c.nombre ~ (' · ' ~ c.monto_txt if c.monto_txt else '')) }}
   </li>
   {% endfor %}

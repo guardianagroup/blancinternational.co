@@ -1,0 +1,276 @@
+{
+ "items": [
+  {
+   "id": "samuel-moreno",
+   "fecha": "2026-12-12T07:32:00-05:00",
+   "tipo": "correccion",
+   "titulo": "Las condenas de Samuel Moreno",
+   "donde": [
+    [
+     "Memoria del saqueo: el carrusel de la contratación",
+     "/colombia/memoria/#carrusel"
+    ],
+    [
+     "La Gran Colombia: «Los condenados» y «El carrusel»",
+     "/la-gran-colombia/"
+    ]
+   ],
+   "decia": "«El exalcalde Samuel Moreno acumula penas que superan los 39 años.» En la página del movimiento: «Penas que suman más de 39 años».",
+   "dice": "Samuel Moreno murió en 2023, cuando pagaba su pena. Recibió tres condenas; la más alta, de 39 años y 8 meses, en 2019. Además, una de las fuentes de ese caso hablaba de otro proceso: la cambiamos por las correctas.",
+   "fuentes": [
+    [
+     "Noticias RCN: condena de 39 años y 8 meses",
+     "https://www.noticiasrcn.com/nacional-justicia/condenan-samuel-moreno-39-anos-y-8-meses-carcel"
+    ],
+    [
+     "El Tiempo: murió en 2023",
+     "https://www.eltiempo.com/politica/atencion-murio-samuel-moreno-exalcalde-de-bogota-741178"
+    ]
+   ]
+  },
+  {
+   "id": "francisco-ricaurte",
+   "fecha": "2026-12-12T07:32:00-05:00",
+   "tipo": "correccion",
+   "titulo": "La pena de Francisco Ricaurte",
+   "donde": [
+    [
+     "La Gran Colombia: «Los condenados»",
+     "/la-gran-colombia/"
+    ]
+   ],
+   "decia": "Que Francisco Ricaurte, expresidente de la Corte Suprema, fue condenado a 19 años.",
+   "dice": "Esa fue la pena de primera instancia, en 2021. El Tribunal Superior de Bogotá la rebajó, y la Corte Suprema dejó en firme 16 años y 5 meses el 6 de marzo de 2025.",
+   "fuentes": [
+    [
+     "Corte Suprema: confirma las condenas del cartel de la toga",
+     "https://cortesuprema.gov.co/sala-penal-confirmo-condenas-contra-los-exmagistrados-francisco-ricaurte-gomez-y-gustavo-malo-fernandez/"
+    ],
+    [
+     "El Heraldo: en firme, 16 años y 5 meses",
+     "https://www.elheraldo.co/colombia/2025/03/06/cartel-de-la-toga-confirman-condenas-de-gustavo-malo-y-francisco-ricaurte/"
+    ]
+   ]
+  },
+  {
+   "id": "olmedo-lopez",
+   "fecha": "2026-12-12T07:32:00-05:00",
+   "tipo": "correccion",
+   "titulo": "Olmedo López todavía no tiene sentencia",
+   "donde": [
+    [
+     "La Gran Colombia: «Los condenados»",
+     "/la-gran-colombia/"
+    ]
+   ],
+   "decia": "Olmedo López, exdirector de la UNGRD, salía en la lista «Los condenados», que dice «Son sentencias de los jueces», junto a Sneyder Pinilla: «Pinilla, condenado. López aceptó los cargos».",
+   "dice": "Olmedo López aceptó los cargos y un juez avaló el acuerdo, pero todavía no tiene sentencia: se leerá el 14 de diciembre de 2026. Por eso salió de esa lista. Sneyder Pinilla sí fue condenado: 5 años y 8 meses, en 2025.",
+   "fuentes": [
+    [
+     "El Colombiano: la sentencia se lee el 14 de diciembre",
+     "https://www.elcolombiano.com/colombia/olmedo-lopez-trasladado-clinica-presentar-cual-es-estado-de-salud-CF41553652"
+    ],
+    [
+     "El Espectador: condena de Sneyder Pinilla",
+     "https://www.elespectador.com/judicial/urgente-caso-ungrd-condenan-a-sneyder-pinilla-a-5-anos-y-8-meses-de-prision-por-corrupcion-noticias-hoy/"
+    ]
+   ]
+  },
+  {
+   "id": "roberto-prieto",
+   "fecha": "2026-12-12T07:32:00-05:00",
+   "tipo": "aclaracion",
+   "titulo": "Por qué fue condenado Roberto Prieto",
+   "donde": [
+    [
+     "Presidentes: la ficha de Juan Manuel Santos",
+     "/politica/presidentes-de-colombia-desde-1994-lo-que-prometieron-y-lo-que-cumplieron/#santos"
+    ]
+   ],
+   "decia": "En la parte sobre Odebrecht y las campañas de Santos: «Roberto Prieto sí fue condenado.» Así parecía que la condena era por esa plata.",
+   "dice": "Fue condenado en 2019 a cinco años, tras un preacuerdo, por otro caso (la Ruta del Sol 3), no por la plata de la campaña, y cumplió la pena. En noviembre de 2026 la Fiscalía lo imputó por un presunto aporte de Odebrecht a la campaña de 2014. No aceptó los cargos y no hay condena por eso.",
+   "fuentes": [
+    [
+     "El Espectador: la condena de 2019",
+     "https://www.elespectador.com/judicial/roberto-prieto-condenado-a-cinco-anos-de-prision-por-irregularidades-en-ruta-del-sol-3-article-861882/"
+    ],
+    [
+     "Blu Radio: no fue por la plata de la campaña",
+     "https://www.bluradio.com/nacion/condena-a-roberto-prieto-no-fue-por-dineros-odebrecht-en-campana-santos"
+    ],
+    [
+     "Asuntos Legales: no aceptó los cargos (2026)",
+     "https://www.asuntoslegales.com.co/actualidad/roberto-prieto-no-acepto-los-cargos-por-financiacion-irregular-de-campana-de-santos-4522552"
+    ]
+   ]
+  },
+  {
+   "id": "zuluaga-juicio",
+   "fecha": "2026-12-12T07:32:00-05:00",
+   "tipo": "aclaracion",
+   "titulo": "En qué va el caso de Óscar Iván Zuluaga",
+   "donde": [
+    [
+     "Memoria del saqueo: Odebrecht",
+     "/colombia/memoria/#odebrecht"
+    ]
+   ],
+   "decia": "«Óscar Iván Zuluaga está en juicio.»",
+   "dice": "Fue llamado a juicio: no aceptó los cargos y el proceso sigue. No tiene condena por el dinero de Odebrecht en la campaña de 2014.",
+   "fuentes": [
+    [
+     "Portafolio: no aceptó los cargos e irá a juicio",
+     "https://www.portafolio.co/economia/regiones/oscar-ivan-zuluaga-y-su-hijo-no-aceptaron-cargos-e-iran-a-juicio-por-caso-odebrecht-591336"
+    ]
+   ]
+  },
+  {
+   "id": "operacion-grecia",
+   "fecha": "2026-12-12T07:32:00-05:00",
+   "tipo": "aclaracion",
+   "titulo": "No es un «hacker» probado",
+   "donde": [
+    [
+     "Operación Grecia: la DNI y las elecciones",
+     "/colombia/operacion-grecia-dni-elecciones/"
+    ]
+   ],
+   "decia": "En las cifras de la noticia: «cobraba como asesor de la DNI el hacker capturado el 6 de noviembre».",
+   "dice": "«Hacker» es la palabra de la acusación, no un hecho probado. Ahora dice «el ingeniero capturado el 6 de noviembre, según El Tiempo», y que no está imputado por la Operación Grecia.",
+   "fuentes": [
+    [
+     "El Tiempo: la evidencia en la DNI",
+     "https://www.eltiempo.com/unidad-investigativa/aparece-evidencia-en-la-dni-del-plan-en-la-era-petro-para-incidir-en-las-elecciones-presidenciales-buscaban-prolongar-el-periodo-del-exmandatario-3605147"
+    ]
+   ]
+  },
+  {
+   "id": "duterte",
+   "fecha": "2026-12-12T07:32:00-05:00",
+   "tipo": "aclaracion",
+   "titulo": "Duterte: asesinatos «presuntos»",
+   "donde": [
+    [
+     "El juicio a Duterte en La Haya",
+     "/mundo/duterte-juicio-corte-penal-internacional/"
+    ]
+   ],
+   "decia": "El titular: «lo juzgan por 84 asesinatos de su guerra contra las drogas».",
+   "dice": "El juicio acaba de empezar y Duterte se declaró no culpable. Por eso el titular dice ahora «84 presuntos asesinatos».",
+   "fuentes": [
+    [
+     "Infobae (Reuters y AP): se declaró no culpable",
+     "https://www.infobae.com/america/mundo/2026/11/30/el-primer-ex-presidente-filipino-rodrigo-duterte-comparece-ante-la-corte-penal-internacional-por-crimenes-de-lesa-humanidad/"
+    ]
+   ]
+  },
+  {
+   "id": "catorce-anos",
+   "fecha": "2026-12-12T07:32:00-05:00",
+   "tipo": "correccion",
+   "titulo": "Catorce años, no trece",
+   "donde": [
+    [
+     "La Gran Colombia: «Catorce años para nada»",
+     "/la-gran-colombia/"
+    ]
+   ],
+   "decia": "«Trece años para nada»: el tiempo que lleva el proceso contra el expresidente Álvaro Uribe, que nació de una denuncia de 2012.",
+   "dice": "De 2012 a 2026 van catorce años. Ahora dice «catorce años», como la ficha de Uribe en «Presidentes».",
+   "fuentes": [
+    [
+     "Blanc: la ficha de Álvaro Uribe en «Presidentes»",
+     "/politica/presidentes-de-colombia-desde-1994-lo-que-prometieron-y-lo-que-cumplieron/#uribe"
+    ]
+   ]
+  },
+  {
+   "id": "guatemala",
+   "fecha": "2026-12-12T07:32:00-05:00",
+   "tipo": "aclaracion",
+   "titulo": "Guatemala: cómo cayó el presidente",
+   "donde": [
+    [
+     "La Gran Colombia: la comisión internacional y «Dónde ya funcionó»",
+     "/la-gran-colombia/"
+    ]
+   ],
+   "decia": "Que la comisión CICIG, con respaldo de la ONU, «llevó a la cárcel a un presidente en ejercicio» en 2015.",
+   "dice": "El presidente no fue a la cárcel mientras gobernaba: renunció en 2015 y enseguida quedó preso. En 2022 lo condenaron a 16 años.",
+   "fuentes": [
+    [
+     "NBC News (AP): renunció en 2015 y quedó detenido",
+     "https://www.nbcnews.com/news/latino/guatemalan-former-president-president-convicted-fraud-conspiracy-rcna60750"
+    ],
+    [
+     "Al Jazeera: condenado a 16 años en 2022",
+     "https://www.aljazeera.com/news/2022/12/8/guatemala-former-president-gets-16-years-for-fraud-conspiracy"
+    ]
+   ]
+  },
+  {
+   "id": "singapur",
+   "fecha": "2026-12-12T07:32:00-05:00",
+   "tipo": "aclaracion",
+   "titulo": "Singapur: por qué quedó preso el ministro",
+   "donde": [
+    [
+     "La Gran Colombia: «Dónde ya funcionó»",
+     "/la-gran-colombia/"
+    ]
+   ],
+   "decia": "«Un ministro de Transporte fue acusado de corrupción en enero de 2024. En octubre del mismo año ya estaba en prisión.»",
+   "dice": "Lo condenaron a 12 meses por recibir regalos como funcionario y por obstruir la justicia. Los cargos de corrupción del principio no siguieron adelante.",
+   "fuentes": [
+    [
+     "Oficina del primer ministro de Singapur: la condena",
+     "https://www.pmo.gov.sg/Newsroom/Statement-by-PM-Lawrence-Wong-on-the-Sentencing-of-Mr-S-Iswaran"
+    ],
+    [
+     "Dawn (AFP): solo siguieron cinco cargos menores",
+     "https://dawn.com/news/1862960"
+    ]
+   ]
+  },
+  {
+   "id": "georgia",
+   "fecha": "2026-12-12T07:32:00-05:00",
+   "tipo": "aclaracion",
+   "titulo": "Georgia: la policía de tránsito",
+   "donde": [
+    [
+     "La Gran Colombia: «Dónde ya funcionó»",
+     "/la-gran-colombia/"
+    ]
+   ],
+   "decia": "«Despidió en un solo día a toda su policía de tránsito corrupta en 2004.»",
+   "dice": "Despidió en un día a toda la policía de tránsito, que era famosa por pedir sobornos. Decir que cada agente era corrupto es una generalización que no podemos probar.",
+   "fuentes": [
+    [
+     "Centre for Public Impact: la reforma de la policía de Georgia",
+     "https://www.centreforpublicimpact.org/case-study/siezing-moment-rebuilding-georgias-police/"
+    ]
+   ]
+  },
+  {
+   "id": "recibo-de-luz-aluminio",
+   "fecha": "2026-12-12T07:37:00-05:00",
+   "tipo": "correccion",
+   "titulo": "Dónde se usa el aluminio en los cables",
+   "donde": [
+    [
+     "El recibo de luz, por partes",
+     "/economia/recibo-de-luz-colombia-que-pagas-cables-cobre-aluminio/"
+    ]
+   ],
+   "decia": "Que en el catálogo de Procables el aluminio solo aparece en las acometidas (los cables que llegan al edificio) y que dentro de la casa solo hay cobre.",
+   "dice": "El aluminio también aparece en los alimentadores, los cables que van hasta cada tablero. Solo hay cobre en los circuitos que llegan a los enchufes y a las lámparas.",
+   "fuentes": [
+    [
+     "Procables (Prysmian): catálogo de cables para construcción",
+     "https://co.prysmian.com/sites/co.prysmian.com/files/media/documents/brochure-cables-para-construccion-prysmian-procables.pdf"
+    ]
+   ]
+  }
+ ]
+}

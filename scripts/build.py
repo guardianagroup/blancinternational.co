@@ -877,6 +877,48 @@ def main():
           description="Cada mañana a las 6:30, lo más importante de las últimas 24 horas en Colombia y en el mundo, en pocos minutos y en lenguaje sencillo. Gratis y para compartir por WhatsApp.")
     redirige("/boletines/", "/boletin/")
     redirige("/newsletter/", "/boletin/")
+    # Correcciones a la vista (/correcciones/). Pedido del dueño (12 dic. 2026, al ver lo que tienen los grandes diarios
+    # y eligió «Correcciones a la vista»): cada error corregido, con lo que decía, lo que dice ahora, la fecha y la fuente.
+    # Sale también al final de la noticia corregida y en el caso de la memoria del saqueo. Datos: data/correcciones.json.
+    _cx = []
+    for _x in (load_json("correcciones.json", {}).get("items") or []):
+        if not isinstance(_x, dict) or not _x.get("id") or not _x.get("decia") or not _x.get("dice") or not _x.get("fecha"):
+            print("Aviso: corrección incompleta en data/correcciones.json:", _x.get("id") if isinstance(_x, dict) else _x, file=sys.stderr)
+            continue
+        _f = to_dt(_x["fecha"]).astimezone(BOG)
+        _acl = _x.get("tipo") == "aclaracion"
+        # Una cifra no se separa de la palabra que la sigue («5 años», «14 de diciembre»): espacio que no se corta
+        _x = dict(_x, **{k: re.sub(r"(\d) (?=\w)", "\\1\u00a0", str(_x[k])) for k in ("titulo", "decia", "dice") if _x.get(k)})
+        _cx.append(dict(_x, fecha=_f, fecha_txt=f"{_f.day} de {MESES[_f.month-1]} de {_f.year}, {_f:%H:%M}",
+                        fecha_c=f"{_f.day} {MESES[_f.month-1][:3]}. {_f.year}",
+                        tipo="aclaracion" if _acl else "correccion", tipo_txt="Aclaración" if _acl else "Corrección",
+                        donde=[{"txt": str(w[0]), "url": str(w[1])} for w in (_x.get("donde") or [])
+                               if isinstance(w, (list, tuple)) and len(w) == 2],
+                        fuentes=[[str(s[0]), str(s[1])] for s in (_x.get("fuentes") or [])
+                                 if isinstance(s, (list, tuple)) and len(s) == 2]))
+    _cx.sort(key=lambda x: x["fecha"], reverse=True)
+    _cx_ids = [x["id"] for x in _cx]
+    if len(_cx_ids) != len(set(_cx_ids)):
+        sys.exit("ERROR: hay dos correcciones con el mismo id en data/correcciones.json")
+    _cx_ruta = {}
+    for _x in _cx:
+        for _w in _x["donde"]:
+            _ruta, _, _anc = _w["url"].partition("#")
+            _cx_ruta.setdefault(_ruta, []).append((_x, _anc))
+    for _a in articles:
+        _a["correcciones"] = []
+        for _x, _anc in _cx_ruta.get(_a["url"], []):
+            if all(_y["id"] != _x["id"] for _y in _a["correcciones"]):
+                _a["correcciones"].append(_x)
+    for _c in (casos.get("casos") or []):
+        _c["correcciones"] = [_x for _x, _anc in _cx_ruta.get("/colombia/memoria/", []) if _anc == _c.get("id")]
+    write("/correcciones/", "correcciones.html", cx=_cx,
+          n_cor=sum(1 for x in _cx if x["tipo"] == "correccion"), n_acl=sum(1 for x in _cx if x["tipo"] == "aclaracion"),
+          title="Correcciones: cuando nos equivocamos, lo decimos · Blanc International",
+          description="Cada error que corrige Blanc International, a la vista: qué decía, qué dice ahora, cuándo lo cambiamos y con qué fuente. Y cómo pedirnos una corrección.")
+    redirige("/fe-de-erratas/", "/correcciones/")
+    redirige("/erratas/", "/correcciones/")
+    redirige("/rectificaciones/", "/correcciones/")
     redirige("/clima/", "/el-tiempo/")
     redirige("/tiempo/", "/el-tiempo/")
     redirige("/ultima-hora/", "/")  # El minuto a minuto se quitó a pedido del dueño (11 dic. 2026): sin noticias de otros medios
@@ -918,7 +960,7 @@ def main():
     make_og({"title": cfg["tagline"]}, fonts_dir, os.path.join(OUT, "og", f"blanc-v{OG_V}.png"), generic=True)
 
     # Sitemaps
-    urls = [("/", now), ("/colombia/", now), ("/la-gran-colombia/", now), ("/la-gran-colombia/proyecto/", now), ("/ayudas-y-convocatorias/", now), ("/el-tiempo/", now), ("/bolsa/", now), ("/boletin/", now)] + [(f"/{slug}/", now) for slug in secciones_co]
+    urls = [("/", now), ("/colombia/", now), ("/la-gran-colombia/", now), ("/la-gran-colombia/proyecto/", now), ("/ayudas-y-convocatorias/", now), ("/el-tiempo/", now), ("/bolsa/", now), ("/boletin/", now), ("/correcciones/", now)] + [(f"/{slug}/", now) for slug in secciones_co]
     urls += [(u, now) for u in extra_urls]
     urls += [(f"/tema/{t}/", max(a["updated"] for a in arts)) for t, arts in by_tema.items()]
     urls += [(a["url"], a["updated"]) for a in articles] + [(p["url"], None) for p in pages]

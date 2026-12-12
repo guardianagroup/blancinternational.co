@@ -1644,3 +1644,45 @@ html[data-theme="dark"] .bo-cifra.tone-blue b{color:#8fb0ff}
 .almin-bol b{font-family:var(--serif);font-size:19px;line-height:1.25}
 .almin-bol span{font-size:15px;color:var(--ink2);line-height:1.4}
 @media (max-width:640px){.bo-saludo{font-size:19px}.bo-prim h3{font-size:22px}.bo-i b{font-size:18.5px}.bo-h{font-size:23px}}
+
+/* Correcciones a la vista (12 dic. 2026, elegido por el dueño): página /correcciones/, caja al final de la noticia
+   corregida, marca en la línea de la fecha y en el caso de la memoria. Rojo: corrección; azul: aclaración. */
+.cx-cuenta{font-size:16px;line-height:1.55;color:var(--ink2);margin:18px 0 0}
+.cx-cuenta b{color:var(--ink)}
+.cx-list{list-style:none;margin:10px 0 0;padding:0}
+.cx-it{padding:22px 0 16px;border-top:1px solid var(--rule);scroll-margin-top:90px}
+.cx-it:target{box-shadow:inset 4px 0 0 var(--gold);padding-left:14px}
+.cx-meta{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 12px;margin:0 0 6px;font-size:15px;color:var(--ink2)}
+.cx-t{display:inline-block;font-size:14.5px;font-weight:800;letter-spacing:.03em;text-transform:uppercase}
+.cx-correccion{color:var(--red)}
+.cx-aclaracion{color:var(--blue)}
+html[data-theme="dark"] .cx-aclaracion{color:#8fb0ff}
+.cx-h{font-family:var(--serif);font-size:23px;line-height:1.25;margin:0 0 8px}
+.cx-donde{font-size:16px;line-height:1.5;margin:0 0 12px;color:var(--ink2)}
+.cx-donde a,.cx-src a,.cx-all a,.cx-mini a,.cx-ley a,.cx-cuenta a{color:var(--ink);font-weight:700;text-decoration:underline;text-underline-offset:3px}
+.cx-dd{display:grid;gap:10px;margin:0 0 10px}
+.cx-decia,.cx-dice{margin:0;font-size:17px;line-height:1.55;padding-left:14px;border-left:3px solid var(--rule)}
+.cx-decia{color:var(--ink2)}
+.cx-dice{border-left-color:var(--green);color:var(--ink)}
+.cx-decia b,.cx-dice b{display:block;font-size:14.5px;font-weight:800;letter-spacing:.03em;text-transform:uppercase;margin:0 0 2px}
+.cx-decia b{color:var(--muted)}
+.cx-dice b{color:var(--green)}
+.cx-src{font-size:15px;line-height:1.55;color:var(--ink2);margin:0 0 8px}
+.cx-vacio{font-size:17px;margin:16px 0 0}
+.cx-pide,.cx-ley{margin:34px 0 0;padding-top:18px;border-top:3px solid var(--ink)}
+.cx-pide h2,.cx-ley h2{font-family:var(--serif);font-size:24px;line-height:1.25;margin:0 0 10px}
+.cx-pide ol{margin:0 0 10px;padding-left:22px}
+.cx-pide li,.cx-pide p,.cx-ley p{font-size:17px;line-height:1.55;margin:0 0 8px}
+.cx-ley .cx-src{font-size:15px}
+.cx-btn{display:inline-flex;align-items:center;min-height:56px;padding:0 22px;border:1.5px solid var(--ink);border-radius:12px;background:var(--ink);color:var(--paper);font-weight:700;font-size:17px;text-decoration:none;margin:6px 0 4px}
+.cx-btn:hover{opacity:.9}
+.cx-box{margin:28px 0 0;padding:16px 0 4px;border-top:3px solid var(--red);scroll-margin-top:90px}
+.cx-box h2{font-family:var(--serif);font-size:22px;line-height:1.25;margin:0 0 10px}
+.cx-bi{padding:0 0 12px}
+.cx-bi+.cx-bi{border-top:1px solid var(--rule);padding-top:12px}
+.cx-bt{font-weight:800;font-size:17px;line-height:1.4;margin:0 0 8px;color:var(--ink)}
+.cx-all{font-size:15.5px;margin:4px 0 0}
+.byline .cx-by{color:var(--red);font-weight:700}
+.cx-mini{font-size:15px;line-height:1.5;margin:8px 0 0;color:var(--ink2)}
+.cx-mini .cx-t{font-size:13.5px;margin-right:4px}
+.case .cx-mini{font-family:var(--sans);font-size:15px;line-height:1.5;margin:10px 0 0;color:var(--ink2)}
