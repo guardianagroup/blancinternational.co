@@ -1,5 +1,5 @@
 ---
-title: "Moto bomba en El Paujil: 14 heridos en un país con 4 veces más actos de terrorismo que en 2022"
+title: "Moto bomba en El Paujil: 28 heridos en un país con 4 veces más actos de terrorismo que en 2022"
 slug: atentado-moto-bomba-el-paujil-caqueta
 section: colombia
 also: [politica]
@@ -7,15 +7,18 @@ kicker: "Orden público"
 temas: [seguridad]
 seo_title: "Moto bomba en El Paujil, Caquetá: heridos y lo que se sabe"
 date: 2026-12-11T14:23:00-05:00
-dek: "Una moto con explosivos estalló este viernes junto a la estación de Policía y el Concejo. Hay 14 heridos: dos graves y un menor de edad. Entre agosto y noviembre hubo 339 actos de terrorismo; en las mismas fechas de 2022, 84."
-description: "Qué se sabe del atentado con moto bomba en El Paujil (Caquetá): 14 heridos, dos graves y un menor. Y cómo va la seguridad: 339 actos de terrorismo entre agosto y noviembre de 2026, frente a 84 en las mismas fechas de 2022."
+updated: 2026-12-11T22:15:00-05:00
+dek: "Una moto con explosivos estalló este viernes junto a la estación de Policía y el Concejo. Ya son 28 heridos, según la alcaldesa: cuatro niños y un policía están en estado delicado. Entre agosto y noviembre hubo 339 actos de terrorismo; en las mismas fechas de 2022, 84."
+description: "Qué se sabe del atentado con moto bomba en El Paujil (Caquetá): 28 heridos, cuatro niños y un policía en estado delicado. Y cómo va la seguridad: 339 actos de terrorismo entre agosto y noviembre de 2026, frente a 84 en las mismas fechas de 2022."
 cover: {number: "4 veces", unit: "más actos de terrorismo que en las mismas fechas de 2022: 339 frente a 84 (Ministerio de Defensa)", tone: red}
 facts:
-  - {n: "14", u: "heridos", l: "dos graves y un menor de edad, según el hospital de El Paujil (Gobernación del Caquetá)"}
+  - {n: "28", u: "heridos", l: "cuatro niños y un policía en estado delicado, según la alcaldesa de El Paujil (Noticias RCN, 11 dic., 20:09); el primer parte era de 14"}
   - {n: "339", u: "actos de terrorismo", l: "del 7 de agosto al 5 de noviembre de 2026; en las mismas fechas de 2022 fueron 84 (Ministerio de Defensa)"}
   - {n: "35", u: "policías y militares asesinados", l: "en esos tres meses; 24 en las mismas fechas de 2022 (Ministerio de Defensa)"}
   - {n: "3.151", u: "homicidios", l: "en esos tres meses: un 5 % menos que los 3.303 de 2022 (Ministerio de Defensa)"}
 sources:
+  - {name: "Noticias RCN — Quiénes estuvieron detrás del ataque en El Paujil que dejó 28 heridos (11 dic.)", url: "https://www.noticiasrcn.com/colombia/quienes-estuvieron-detras-del-ataque-en-el-paujil-que-dejo-28-heridos-1091079"}
+  - {name: "El Nuevo Siglo — Ofrecen $200 millones por responsables de atentado en El Paujil (11 dic.)", url: "https://www.elnuevosiglo.com.co/nacion/ofrecen-200-millones-por-responsables-de-atentado-en-el-paujil"}
   - {name: "Semana — Atentado terrorista en El Paujil: al menos 12 heridos y daños en la Alcaldía y la estación de Policía (11 dic.)", url: "https://www.semana.com/nacion/articulo/ataque-terrorista-en-el-paujil-en-caqueta-hay-heridos-y-destrozos-en-la-alcaldia-y-estacion-de-policia/202619/"}
   - {name: "Vanguardia — Atentado con motobomba contra estación de Policía en El Paujil (11 dic.)", url: "https://www.vanguardia.com/colombia/2026/12/11/atentado-con-motobomba-contra-estacion-de-policia-en-el-paujil-caqueta/"}
   - {name: "Cambio — Atentado con motobomba cerca a la alcaldía de El Paujil deja más de 12 heridos (11 dic.)", url: "https://cambiocolombia.com/conflicto-armado-en-colombia/articulo/2026/12/atentado-con-motobomba-cerca-a-la-alcaldia-de-el-paujil-caqueta-deja-mas-de-12-heridos"}
@@ -26,8 +29,8 @@ sources:
   - {name: "Fundación Ideas para la Paz — Cada 20 horas se registra un ataque con drones en Colombia", url: "https://ideaspaz.org/publicaciones/noticias/2026-10/cada-20-horas-se-registra-un-ataque-con-drones-en-colombia-como-responder-a-esta-amenaza"}
   - {name: "Revisión Campbell sobre la disuasión focalizada (24 evaluaciones)", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC8356499"}
 simple:
-  - "Una moto con explosivos estalló este viernes junto a la estación de Policía de El Paujil (Caquetá) y dejó 14 heridos, dos de ellos graves."
-  - "El gobernador culpa a las disidencias de las FARC. Hasta el cierre de esta nota no se conocían capturas."
+  - "Una moto con explosivos estalló este viernes junto a la estación de Policía de El Paujil (Caquetá). Ya son 28 heridos; cuatro niños y un policía están en estado delicado."
+  - "El gobernador culpa a una estructura de las disidencias de las FARC y ofrece recompensa. Todavía no hay capturas."
   - "En los tres primeros meses de este Gobierno hubo cuatro veces más actos de terrorismo que en las mismas fechas de 2022, aunque los homicidios en total bajaron un poco."
 adivina:
   pregunta: "Del 7 de agosto al 5 de noviembre de 2026, ¿cuántos actos de terrorismo contó el Ministerio de Defensa en Colombia?"
@@ -45,10 +48,12 @@ Una moto cargada de explosivos estalló este viernes 11 de diciembre, poco antes
 
 ## Lo que se sabe
 
-- **Heridos:** 14, según el primer parte del hospital del pueblo, la ESE Sor Teresa Adele. Lo dio a conocer la Gobernación del Caquetá ([Vanguardia](https://www.vanguardia.com/colombia/2026/12/11/atentado-con-motobomba-contra-estacion-de-policia-en-el-paujil-caqueta/)). El presidente habló de 12.
-- **Cómo están:** dos están graves. Uno fue llevado a Florencia, la capital del departamento. Los otros 12 están estables. Entre los heridos hay un menor de edad y un policía ([Semana](https://www.semana.com/nacion/articulo/ataque-terrorista-en-el-paujil-en-caqueta-hay-heridos-y-destrozos-en-la-alcaldia-y-estacion-de-policia/202619/)).
+> [!dato] **Actualización, 10:15 de la noche.** Los heridos ya son **28**, el doble del primer parte, según la alcaldesa de El Paujil. Cuatro niños (dos niños y dos niñas) y un patrullero están en estado delicado. Unos diez fueron llevados a hospitales más grandes, entre ellos el de Florencia ([Noticias RCN](https://www.noticiasrcn.com/colombia/quienes-estuvieron-detras-del-ataque-en-el-paujil-que-dejo-28-heridos-1091079)). La Gobernación habla de 30 y el gobernador ofreció hasta **$200 millones** por el presunto cabecilla, hasta $50 millones por los autores materiales y hasta $30 millones por quienes manejan los drones del grupo ([El Nuevo Siglo](https://www.elnuevosiglo.com.co/nacion/ofrecen-200-millones-por-responsables-de-atentado-en-el-paujil)). El gobernador atribuye el ataque a la estructura Rodrigo Cadete, de las disidencias de las FARC: por ahora es la versión de las autoridades. No hay capturas.
+
+- **Heridos (primer parte):** 14, según el primer parte del hospital del pueblo, la ESE Sor Teresa Adele. Lo dio a conocer la Gobernación del Caquetá ([Vanguardia](https://www.vanguardia.com/colombia/2026/12/11/atentado-con-motobomba-contra-estacion-de-policia-en-el-paujil-caqueta/)). El presidente habló de 12.
+- **Cómo estaban al mediodía:** dos graves. Uno fue llevado a Florencia, la capital del departamento. Los otros 12 están estables. Entre los heridos hay un menor de edad y un policía ([Semana](https://www.semana.com/nacion/articulo/ataque-terrorista-en-el-paujil-en-caqueta-hay-heridos-y-destrozos-en-la-alcaldia-y-estacion-de-policia/202619/)).
 - **Daños:** la explosión golpeó la estación, la Alcaldía y la sede del Concejo. También casas, locales, motos y carros ([Cambio](https://cambiocolombia.com/conflicto-armado-en-colombia/articulo/2026/12/atentado-con-motobomba-cerca-a-la-alcaldia-de-el-paujil-caqueta-deja-mas-de-12-heridos)).
-- **Quién fue:** el gobernador del Caquetá, Luis Francisco Ruiz Aguilar, culpa a las disidencias de las FARC. Las autoridades todavía no han dicho qué estructura lo hizo. Hasta el cierre de esta nota no se conocían capturas.
+- **Quién fue:** el gobernador del Caquetá, Luis Francisco Ruiz Aguilar, culpa a la estructura Rodrigo Cadete, de las disidencias de las FARC ([Noticias RCN](https://www.noticiasrcn.com/colombia/quienes-estuvieron-detras-del-ataque-en-el-paujil-que-dejo-28-heridos-1091079)). Es la versión de las autoridades. Hasta la última actualización de esta nota no se conocían capturas.
 
 Es la segunda moto bomba en el Caquetá este mes. La anterior estalló a comienzos de diciembre en San Vicente del Caguán, al paso de dos patrullas. También dejó policías y civiles heridos ([Noticias RCN](https://www.noticiasrcn.com/colombia/atentado-con-moto-bomba-en-san-vicente-del-caguan-deja-cuatro-policias-y-tres-civiles-heridos-1088384)).
 

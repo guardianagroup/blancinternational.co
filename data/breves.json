@@ -2,6 +2,69 @@
   "_nota": "«Al minuto»: noticias cortas propias de la redacción Blanc (pedido del dueño, 11 dic. 2026: «noticias minuto a minuto, propias nuestras»). Reglas en CLAUDE.md, sección «Al minuto». Cada breve: id (único, sin espacios), hora (de publicación, hora de Bogotá), ed (co o int), titular, texto (de 2 a 4 frases propias, máximo unas 80 palabras), fuentes (mínimo dos medios serios o una fuente oficial) y nota (opcional: [título, enlace] a una noticia del diario). La más nueva va primero, pero el orden lo pone build.py.",
   "items": [
     {
+      "id": "el-paujil-heridos-suben-a-28",
+      "hora": "2026-12-11T22:16:00-05:00",
+      "ed": "co",
+      "titular": "El Paujil: los heridos por la moto bomba ya son 28, el doble del primer parte",
+      "texto": "La alcaldesa de El Paujil (Caquetá) cuenta 28 heridos por la moto bomba de este viernes; al mediodía eran 14. Cuatro niños y un patrullero están en estado delicado, y unos diez fueron llevados a hospitales más grandes, como el de Florencia. El gobernador culpa a la estructura Rodrigo Cadete, de las disidencias de las FARC, y ofreció hasta $200 millones por el presunto cabecilla. Por ahora es la versión de las autoridades. No hay capturas.",
+      "fuentes": [
+        [
+          "Noticias RCN: los 28 heridos, según la alcaldesa, y a quién culpa el gobernador",
+          "https://www.noticiasrcn.com/colombia/quienes-estuvieron-detras-del-ataque-en-el-paujil-que-dejo-28-heridos-1091079"
+        ],
+        [
+          "El Nuevo Siglo: las recompensas del gobernador",
+          "https://www.elnuevosiglo.com.co/nacion/ofrecen-200-millones-por-responsables-de-atentado-en-el-paujil"
+        ]
+      ],
+      "nota": [
+        "Moto bomba en El Paujil: lo que se sabe y cómo va la seguridad",
+        "/colombia/atentado-moto-bomba-el-paujil-caqueta/"
+      ]
+    },
+    {
+      "id": "ungrd-giros-apoyo-terremoto-343515-millones",
+      "hora": "2026-12-11T22:16:00-05:00",
+      "ed": "co",
+      "titular": "Terremoto: la Unidad de Gestión del Riesgo dice que ya giró los $343.515 millones del apoyo a las familias",
+      "texto": "Es la plata de los tres meses de apoyo económico para los hogares inscritos en el registro de damnificados. El último giro fue de $219.389 millones. Risaralda recibió la mayor parte, $108.888 millones; Cali, $65.302 millones. La plata ya está en fondos de cada territorio: ahora alcaldías y gobernaciones deben pagarle a cada familia. En Cali había familias con un solo pago de los tres. Para dimensionarlo: son unos 196.000 salarios mínimos.",
+      "fuentes": [
+        [
+          "La FM: el total, el último giro y el reparto",
+          "https://www.lafm.com.co/sociedad/ungrd-giros-millones-damnificados-sismo-419918"
+        ],
+        [
+          "El Universal",
+          "https://www.eluniversal.com.co/colombia/2026/12/11/damnificados-por-terremoto-ungrd-completo-giros-de-ayuda-economica/"
+        ],
+        [
+          "Occidente: familias de Cali con un solo pago (10 dic.)",
+          "https://occidente.co/cali/subsidio-de-arriendo-en-cali-retrasos-terremoto-ungrd-2026/"
+        ]
+      ],
+      "nota": [
+        "Cuatro meses del terremoto: casas, plata y lo que falta",
+        "/colombia/terremoto-cuatro-meses-despues-casas-plata-fondo-milagro/"
+      ]
+    },
+    {
+      "id": "cuba-niega-exilio-turquia-nyt",
+      "hora": "2026-12-11T22:16:00-05:00",
+      "ed": "int",
+      "titular": "Cuba niega que Estados Unidos haya ofrecido a sus dirigentes irse a Turquía, como publicó The New York Times",
+      "texto": "Según The New York Times, el Gobierno de Trump propuso a entre tres y seis dirigentes cubanos, entre ellos Miguel Díaz-Canel y Raúl Castro, exiliarse en Turquía. Les habría advertido de una operación militar como la que capturó a Nicolás Maduro. La Casa Blanca no lo ha confirmado. El viceministro cubano de Exteriores, Carlos Fernández de Cossío, lo llamó «fábulas». Por ahora es un informe con fuentes anónimas, no un anuncio oficial.",
+      "fuentes": [
+        [
+          "Univision",
+          "https://www.univision.com/local/miami-wltv/eeuu-ofrece-exilio-turquia-dirigentes-cubanos-nyt"
+        ],
+        [
+          "France 24, vía Yahoo Noticias: la respuesta de Cuba",
+          "https://es-us.noticias.yahoo.com/trump-habr%C3%ADa-ofrecido-l%C3%ADderes-cubanos-181006795.html"
+        ]
+      ]
+    },
+    {
       "id": "ecopetrol-pdvsa-gas-gasoducto-antonio-ricaurte",
       "hora": "2026-12-11T21:18:00-05:00",
       "ed": "co",

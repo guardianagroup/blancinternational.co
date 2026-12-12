@@ -11,7 +11,7 @@ imperdible_g: terremoto
 imperdible_t: "El terremoto, cuatro meses después"
 featured: true
 date: 2026-12-11T15:27:00-05:00
-updated: 2026-12-11T21:18:00-05:00
+updated: 2026-12-11T22:15:00-05:00
 dek: "El Fondo Milagro prometió 2.700 casas para diciembre; el 10 de diciembre entregó 13 en Cali. Al 20 de noviembre había pagado $141 millones de los $624.656 millones que tenía. Y por cada peso que hay para reconstruir, faltan tres. En 1999, en tres años y medio, 130.000 familias tuvieron su casa arreglada o nueva."
 description: "Terremoto del 10 de agosto, cuatro meses después: 52.000 casas destruidas, la promesa de 2.700 viviendas en diciembre, cuánto ha pagado el Fondo Milagro, los US$96 millones donados por otros países, el arriendo que no llega y cómo se reconstruyó el Eje Cafetero en 1999."
 cover: {number: "13", unit: "casas entregó el Fondo Milagro en Cali el 10 de diciembre. Prometió 2.700 para este mes", tone: red}
@@ -35,6 +35,8 @@ sources:
   - {name: "Semana — 13 casas entregadas en Cali el 10 de diciembre", url: "https://www.semana.com/nacion/cali/articulo/luis-felipe-henao-dio-resultados-del-fondo-milagro-y-llamo-la-atencion-al-recordar-a-german-vargas-lleras/202609/"}
   - {name: "Blu Radio — El sector privado ofreció 1.119 casas y había entregado 21 (viceministro de Vivienda)", url: "https://www.bluradio.com/nacion/gobierno-proyecta-adquirir-4-699-viviendas-para-familias-damnificadas-por-el-terremoto-rg10"}
   - {name: "Ministerio de Vivienda — Convocatoria de casas terminadas, abierta hasta el 10 de diciembre", url: "https://minvivienda.gov.co/sala-de-prensa/minvivienda-abre-convocatoria-para-postular-viviendas-terminadas-destinadas-la-reconstruccion"}
+  - {name: "La FM — La Unidad de Gestión del Riesgo dice que completó los giros de $343.515 millones (11 dic. 2026)", url: "https://www.lafm.com.co/sociedad/ungrd-giros-millones-damnificados-sismo-419918"}
+  - {name: "El Universal — Damnificados por el terremoto: la UNGRD completó los giros de la ayuda económica (11 dic. 2026)", url: "https://www.eluniversal.com.co/colombia/2026/12/11/damnificados-por-terremoto-ungrd-completo-giros-de-ayuda-economica/"}
   - {name: "Occidente — En Cali, familias con un solo pago del arriendo; la Alcaldía espera la plata de la Nación (act. 10 dic. 2026)", url: "https://occidente.co/cali/subsidio-de-arriendo-en-cali-retrasos-terremoto-ungrd-2026/"}
   - {name: "Occidente — Familias en carpas en Altos de Santa Elena, Cali (4 dic. 2026)", url: "https://occidente.co/cali/altos-de-santa-elena-en-cali-drama-damnificados-sismo/"}
   - {name: "RTVC — 640 toneladas de ayuda y unos US$96 millones donados por 20 países (Cancillería y DIAN, sep. 2026)", url: "https://www.rtvcnoticias.com/actualidad/colombia-recibio-640-toneladas-de-ayuda-humanitaria-internacional-para-atender-el"}
@@ -153,7 +155,7 @@ Ojo con esta cifra: es solo la plata de ese préstamo que manejaba el Fondo. Las
 
 ## Las familias: arriendo y carpas
 
-- **El arriendo.** El Gobierno ofreció a las familias con la casa destruida o inhabitable tres pagos de un apoyo para vivienda. En Cali y Buenaventura son **$1.050.543 al mes**. Hay familias que solo han recibido el primero de los tres. La Alcaldía de Cali dice que no puede programar el segundo porque el Gobierno nacional no ha girado la plata ([Occidente](https://occidente.co/cali/subsidio-de-arriendo-en-cali-retrasos-terremoto-ungrd-2026/)).
+- **El arriendo.** El Gobierno ofreció a las familias con la casa destruida o inhabitable tres pagos de un apoyo para vivienda. En Cali y Buenaventura son **$1.050.543 al mes**. Hay familias que solo han recibido el primero de los tres. La Alcaldía de Cali dice que no puede programar el segundo porque el Gobierno nacional no ha girado la plata ([Occidente](https://occidente.co/cali/subsidio-de-arriendo-en-cali-retrasos-terremoto-ungrd-2026/)). **Lo último (11 de diciembre):** la Unidad de Gestión del Riesgo dice que ya giró toda la plata de los tres meses: **$343.515 millones**, de ellos $65.302 millones para Cali. El último giro fue de $219.389 millones. Ahora les toca a alcaldías y gobernaciones pagarle a cada familia; la plata que no se entregue vuelve al fondo nacional de desastres ([La FM](https://www.lafm.com.co/sociedad/ungrd-giros-millones-damnificados-sismo-419918), [El Universal](https://www.eluniversal.com.co/colombia/2026/12/11/damnificados-por-terremoto-ungrd-completo-giros-de-ayuda-economica/)).
 - **Las carpas.** Henao prometió que el 31 de diciembre nadie seguirá en campamentos ([Infobae](https://www.infobae.com/colombia/2026/11/24/gerente-del-fondo-milagro-hizo-importante-aviso-para-las-familias-afectadas-por-el-terremoto-el-compromiso-es-antes-del-31-de-diciembre/)). Quedan 20 días. En Altos de Santa Elena, en Cali, una vecina calcula que **entre 50 y 60 familias** siguen allí, algunas en albergues ([Occidente](https://occidente.co/cali/altos-de-santa-elena-en-cali-drama-damnificados-sismo/)).
 
 Nadie ha publicado cuántas familias viven hoy en carpas o albergues en todo el país.
