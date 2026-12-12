@@ -6,7 +6,7 @@ kicker: "Pólvora"
 temas: [soluciones]
 seo_title: "Pólvora en Colombia: 471 heridos en 11 días y 158 son niños"
 date: 2026-12-12T06:30:00-05:00
-featured: true
+segunda: true
 dek: "Del 1 al 11 de diciembre hubo 471 heridos, un 6,5 % menos que hace un año. Pero en Bogotá suben 63 %, y la temporada pasada cerró con 1.691 heridos, la peor de las últimas cuatro."
 description: "Del 1 al 11 de diciembre de 2026, 471 personas resultaron heridas por pólvora en Colombia, 158 de ellas menores, según el Instituto Nacional de Salud. Uno de cada tres solo miraba. Chile prohibió la pólvora de uso en casa en el año 2000 y las quemaduras de niños bajaron 90 %."
 cover: {number: "471", unit: "heridos por pólvora en los primeros 11 días de diciembre", tone: red}
