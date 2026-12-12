@@ -2,6 +2,60 @@
   "_nota": "«Al minuto»: noticias cortas propias de la redacción Blanc (pedido del dueño, 11 dic. 2026: «noticias minuto a minuto, propias nuestras»). Reglas en CLAUDE.md, sección «Al minuto». Cada breve: id (único, sin espacios), hora (de publicación, hora de Bogotá), ed (co o int), titular, texto (de 2 a 4 frases propias, máximo unas 80 palabras), fuentes (mínimo dos medios serios o una fuente oficial) y nota (opcional: [título, enlace] a una noticia del diario). La más nueva va primero, pero el orden lo pone build.py.",
   "items": [
     {
+      "id": "arauca-exgobernadora-destituida-topografo-muerto",
+      "hora": "2026-12-11T19:26:00-05:00",
+      "ed": "co",
+      "titular": "La Procuraduría destituye a una exgobernadora de Arauca: el estudio de una obra de $32.283 millones lo firmaba un topógrafo muerto",
+      "texto": "La Procuraduría destituyó e inhabilitó por 16 años a Indira Barrios, exgobernadora designada de Arauca, y a su secretaria de Planeación. Según el fallo, la obra se aprobó en 2022 con regalías (la plata del petróleo y las minas) y con un estudio firmado por un topógrafo muerto en 2020. Es de primera instancia: pueden apelar. Su defensa alegó buena fe. Por otras obras tiene además un proceso penal, sin condena. Para dimensionarlo: esa plata paga unas 200 viviendas de interés prioritario.",
+      "fuentes": [
+        [
+          "Infobae",
+          "https://www.infobae.com/colombia/2026/12/11/procuraduria-destituyo-a-exgobernadora-de-arauca-por-estudio-firmado-por-un-topografo-que-llevaba-dos-anos-muerto/"
+        ],
+        [
+          "Minuto30",
+          "https://www.minuto30.com/indira-barrios-inhabilidad-16-anos-arauca/1740190/"
+        ],
+        [
+          "Procuraduría: los cargos de 2024 por el mismo estudio",
+          "https://www.procuraduria.gov.co/Pages/procuraduria-cargos-exgobernadora-arauca-presuntas-irregularidades-proyecto.aspx"
+        ],
+        [
+          "Blu Radio: el tope de la vivienda de interés prioritario en 2026 ($157.581.450)",
+          "https://www.bluradio.com/economia/finanzas-personales/vivienda-vis-y-vip-en-2026-este-es-el-nuevo-valor-con-el-aumento-del-salario-minimo-so35"
+        ]
+      ]
+    },
+    {
+      "id": "venezuela-bid-confirmado-prestamo-puente",
+      "hora": "2026-12-11T19:26:00-05:00",
+      "ed": "int",
+      "titular": "El BID confirma que Venezuela saldó su deuda con un préstamo de Estados Unidos y le gira un crédito de 2.870 millones de dólares",
+      "texto": "El BID confirmó este viernes que Venezuela se puso al día y le giró de una vez un crédito de 2.870 millones de dólares. Según Reuters, la deuda se pagó primero con un préstamo de horas de un fondo del Tesoro de Estados Unidos, que Venezuela devolvió el mismo día con la plata del BID. Para dimensionarlo: son unos $10 billones de pesos, más de la mitad de lo que recogió el 4×1000 en Colombia en 2025.",
+      "fuentes": [
+        [
+          "Reuters, vía El Nuevo Herald",
+          "https://es-us.noticias.yahoo.com/venezuela-salda-atrasos-bid-pr%C3%A9stamo-224602070.html"
+        ],
+        [
+          "EFE, vía Infobae: lo que dice el BID",
+          "https://www.infobae.com/america/agencias/2026/12/11/venezuela-pone-fin-a-sus-atrasos-con-el-bid-con-una-operacion-de-2870-millones/"
+        ],
+        [
+          "Reuters, vía Investing.com (en inglés)",
+          "https://www.investing.com/news/economy-news/venezuela-clears-idb-arrears-with-us-treasury-bridge-loan-5082868"
+        ],
+        [
+          "Infobae: el dólar cerró a $3.483 el 11 de diciembre",
+          "https://www.infobae.com/colombia/2026/12/11/dolar-hoy-en-colombia-cotizacion-de-cierre-del-11-de-diciembre/"
+        ],
+        [
+          "Portafolio, con cifras de la DIAN: el 4×1000 recogió $16,2 billones en 2025",
+          "https://www.portafolio.co/economia/finanzas/desmontar-el-4x1000-sin-afectar-las-finanzas-publicas-las-alternativas-que-se-discuten-en-colombia-506779"
+        ]
+      ]
+    },
+    {
       "id": "uribe-indagatoria-siete-horas",
       "hora": "2026-12-11T18:17:00-05:00",
       "ed": "co",
@@ -81,7 +135,7 @@
       "hora": "2026-12-11T18:17:00-05:00",
       "ed": "int",
       "titular": "Venezuela dice que se puso al día con el BID y podrá volver a pedirle préstamos, algo que no hacía desde 2018",
-      "texto": "El Gobierno de Delcy Rodríguez anunció que pagó 2.870 millones de dólares al Banco Interamericano de Desarrollo (BID): unos $10 billones de pesos al cambio de hoy. Según Bloomberg, con fuentes sin nombre, la plata salió de un préstamo corto del Tesoro de Estados Unidos; ni el BID ni el Tesoro lo han confirmado. Venezuela no recibía créditos del BID desde mayo de 2018. El Gobierno dice que los usará en luz, agua y la reconstrucción tras los sismos de junio.",
+      "texto": "El Gobierno de Delcy Rodríguez anunció que pagó 2.870 millones de dólares al Banco Interamericano de Desarrollo (BID): unos $10 billones de pesos al cambio de hoy. Según Bloomberg, con fuentes sin nombre, la plata salió de un préstamo corto del Tesoro de Estados Unidos; a esa hora ni el BID ni el Tesoro lo habían confirmado (después lo confirmaron). Venezuela no recibía créditos del BID desde mayo de 2018. El Gobierno dice que los usará en luz, agua y la reconstrucción tras los sismos de junio.",
       "fuentes": [
         [
           "AFP, vía Unitel",
