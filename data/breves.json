@@ -2,6 +2,57 @@
   "_nota": "«Al minuto»: noticias cortas propias de la redacción Blanc (pedido del dueño, 11 dic. 2026: «noticias minuto a minuto, propias nuestras»). Reglas en CLAUDE.md, sección «Al minuto». Cada breve: id (único, sin espacios), hora (de publicación, hora de Bogotá), ed (co o int), titular, texto (de 2 a 4 frases propias, máximo unas 80 palabras), fuentes (mínimo dos medios serios o una fuente oficial) y nota (opcional: [título, enlace] a una noticia del diario). La más nueva va primero, pero el orden lo pone build.py.",
   "items": [
     {
+      "id": "gobierno-critica-jep-arresto-ministra-minas",
+      "hora": "2026-12-12T11:15:00-05:00",
+      "ed": "co",
+      "titular": "El Gobierno critica a la JEP por ordenar un día de arresto a la ministra de Minas y le pide reconsiderarlo",
+      "texto": "El vicepresidente, José Manuel Restrepo, dijo que la JEP prefiere «medidas abiertamente desproporcionadas». El ministro de Justicia, Iván Cancino, pidió a los magistrados reconsiderar la orden y dijo que el Gobierno «no reclama privilegios». La JEP (el tribunal del acuerdo de paz) castigó a la ministra María Nohemí Arboleda con 24 horas de arresto porque no fue en persona a una audiencia sobre desaparición forzada. Para el tribunal, la excusa del Ministerio, un error interno, no basta.",
+      "fuentes": [
+        [
+          "El Espectador: lo que dijeron el vicepresidente, el ministro de Justicia y otros funcionarios",
+          "https://www.elespectador.com/politica/abiertamente-desproporcionada-gobierno-cuestiona-a-la-jep-por-orden-de-arresto-a-minminas/"
+        ],
+        [
+          "El Heraldo: el ministro de Justicia pide reconsiderar la medida; lo que ordenó la JEP",
+          "https://www.elheraldo.co/colombia/2026/12/12/vicepresidente-y-minjusticia-cuestionan-orden-de-arresto-de-la-jep-contra-la-ministra-de-minas-maria-nohemi-arboleda/"
+        ]
+      ]
+    },
+    {
+      "id": "cocaina-electroimanes-europa-cuatro-imputados",
+      "hora": "2026-12-12T11:15:00-05:00",
+      "ed": "co",
+      "titular": "Imputan a cuatro personas señaladas de mandar cocaína a Europa escondida en electroimanes: 3.180 kilos incautados",
+      "texto": "La Fiscalía imputó cargos a cuatro personas capturadas en Ibagué y Cali. Las señala de ser parte de una red que desde 2023 escondía cocaína en electroimanes grandes, hechos por una empresa legal de maquinaria. Según la Fiscalía, la droga salía por El Dorado y por el puerto de Cartagena hacia Francia, Alemania e Italia. En Colombia, Francia y Bélgica se incautaron 3.180 kilos. Los cuatro no aceptaron los cargos.",
+      "fuentes": [
+        [
+          "El Espectador: las capturas, los cargamentos y los delitos imputados, según la Fiscalía",
+          "https://www.elespectador.com/judicial/cuatro-personas-imputadas-por-enviar-cocaina-camuflada-en-electroimanes-a-europa/"
+        ],
+        [
+          "Publimetro: 3.180 kilos incautados entre Colombia y Europa",
+          "https://www.publimetro.co/noticias/2026/12/12/ni-en-maletas-ni-en-frutas-descubren-insolita-modalidad-para-enviar-cocaina-desde-colombia-a-europa/"
+        ]
+      ]
+    },
+    {
+      "id": "puigdemont-discurso-parlamento-via-independentista",
+      "hora": "2026-12-12T11:15:00-05:00",
+      "ed": "int",
+      "titular": "Puigdemont, en su primer discurso en el Parlamento catalán: defiende el referendo de 2017 y pide reactivar el camino a la independencia",
+      "texto": "Horas después de aterrizar en Barcelona, el expresidente catalán Carles Puigdemont habló en un auditorio del Parlamento de Cataluña. Defendió la «legalidad» y la «legitimidad» del referendo de 2017 y de la declaración de independencia de ese año. Pidió poner al día y «mejorar» la hoja de ruta independentista, sin dar fechas. Pasó nueve años en Bélgica, huido de la justicia española, hasta que se le aplicó la amnistía.",
+      "fuentes": [
+        [
+          "Segre, con ACN: su primera intervención en el Parlament",
+          "https://www.segre.com/es/nacional-internacional/261212/puigdemont-reivindica-legalidad-1-cabeza-alta-primera-intervencion-parlament_1427565.html"
+        ],
+        [
+          "EFE, vía Infobae: pide reactivar la vía independentista",
+          "https://www.infobae.com/america/agencias/2026/12/12/puigdemont-reivindica-la-legalidad-del-referendum-y-pide-reactivar-via-independentista/"
+        ]
+      ]
+    },
+    {
       "id": "tridente-cafetero-31-capturados-eje-cafetero",
       "hora": "2026-12-12T10:16:00-05:00",
       "ed": "co",
