@@ -9,7 +9,7 @@ seo_title: "Terremoto en Colombia, cuatro meses después: casas, plata y lo que 
 imperdible: true
 imperdible_g: terremoto
 imperdible_t: "El terremoto, cuatro meses después"
-featured: true
+segunda: true
 date: 2026-12-11T15:27:00-05:00
 updated: 2026-12-11T22:15:00-05:00
 dek: "El Fondo Milagro prometió 2.700 casas para diciembre; el 10 de diciembre entregó 13 en Cali. Al 20 de noviembre había pagado $141 millones de los $624.656 millones que tenía. Y por cada peso que hay para reconstruir, faltan tres. En 1999, en tres años y medio, 130.000 familias tuvieron su casa arreglada o nueva."

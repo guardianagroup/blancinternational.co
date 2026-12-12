@@ -72,6 +72,10 @@
     "futbol": {
       "name": "Fútbol",
       "desc": "Las selecciones de Colombia, la de mujeres y la de hombres, y la liga: fechas, resultados y rivales, con cifras."
+    },
+    "america-latina": {
+      "name": "América Latina",
+      "desc": "Venezuela, Cuba, México y los vecinos: lo que pasa en la región, con las cifras de todas las partes y lo que cambia para Colombia."
     }
   }
 }

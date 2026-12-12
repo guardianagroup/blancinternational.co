@@ -4,7 +4,6 @@ slug: procuraduria-findeter-regalias-contratos-directos-34790-millones
 section: colombia
 also: [politica]
 kicker: "Plata pública"
-segunda: true
 temas: [presupuesto, soluciones]
 seo_title: "Procuraduría y Findeter: $34.790 millones de regalías en contratos directos"
 date: 2026-12-11T18:58:00-05:00

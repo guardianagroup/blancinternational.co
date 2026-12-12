@@ -2,6 +2,7 @@
 title: "México cumple 20 años de guerra contra el narco: los homicidios se triplicaron y apenas empiezan a bajar"
 slug: mexico-20-anos-guerra-contra-el-narco-homicidios-se-triplicaron
 section: mundo
+temas: [america-latina]
 kicker: "México"
 seo_title: "20 años de guerra contra el narco en México: homicidios, en cifras"
 date: 2026-12-11T18:50:00-05:00

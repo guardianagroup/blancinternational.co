@@ -33,6 +33,10 @@
     {
       "id": "justicia",
       "name": "Justicia"
+    },
+    {
+      "id": "salud",
+      "name": "Salud"
     }
   ],
   "items": [
@@ -1041,6 +1045,72 @@
       "nota_blanc": [
         "Peajes en Colombia: $5,75 billones en un año y casetas a 4,8 kilómetros una de otra",
         "/colombia/peajes-en-colombia-cuanto-pagamos-frente-a-otros-paises/"
+      ]
+    },
+    {
+      "id": "polvora-solo-con-expertos",
+      "cat": "salud",
+      "titulo": "Pólvora solo en espectáculos con expertos, no en las casas",
+      "cifra": {
+        "n": "1.691",
+        "l": "personas heridas por pólvora en la temporada 2025-2026; 507 eran menores (INS, vía Publimetro)"
+      },
+      "problema": "Cada diciembre, la pólvora deja cientos de heridos. La temporada 2025-2026 cerró con 1.691, la peor de las últimas cuatro, y 507 eran niños y adolescentes. En cuatro temporadas, el Ministerio de Salud cuenta 5.564 heridos y cerca de 470 amputaciones. Uno de cada tres heridos ni siquiera la manipulaba: estaba mirando.",
+      "modelos": [
+        {
+          "lugar": "Chile",
+          "que": "En mayo del año 2000, la Ley 19.680 prohibió fabricar, vender y usar pólvora de uso doméstico. Solo quedaron los espectáculos masivos, con expertos y permiso.",
+          "resultado": "Las quemaduras por pólvora en menores de 15 años bajaron 90 %, según Coaniquem, la fundación que atiende a niños quemados. Durante 20 años contaron entre 5 y 8 casos por temporada."
+        }
+      ],
+      "colombia": "La Ley 670 de 2001 ya prohíbe vender pólvora a menores y a personas borrachas, y obliga a los adultos a proteger a los niños de ella. Para venderla o usarla hace falta permiso del alcalde (Decreto 4481 de 2006), y quien la use sin cumplir los requisitos se arriesga a una multa de $933.816 en 2026 (Código de Policía, artículo 30).",
+      "ojo": "Prohibir no basta: en Chile, los carabineros incautaron más de un millón de artefactos en cuatro años, y en el fin de año de 2019 hubo más niños quemados que en cualquier año desde 2007. Sin control a la venta ilegal, la pólvora vuelve. Las cifras de Chile y de Colombia no se miden igual: Chile cuenta menores de 15 que llegan a sus centros; Colombia, a todos los menores de 18. Y una prohibición golpea a quienes viven de fabricarla y venderla.",
+      "cambio": "Que la pólvora de uso doméstico deje de venderse al público, que solo haya espectáculos con expertos y permiso, y que se persiga de verdad la venta ilegal.",
+      "fuentes": [
+        [
+          "INS, vía La FM: 471 heridos del 1 al 11 de diciembre de 2026",
+          "https://www.lafm.com.co/sociedad/quemados-polvora-colombia-ins-471-lesionados-419968"
+        ],
+        [
+          "INS, vía Publimetro: temporada 2025-2026",
+          "https://www.publimetro.co/noticias/2026/12/01/primer-balance-de-polvora-en-colombia-deja-26-quemados-11-son-menores-y-casi-todos-eran-espectadores/"
+        ],
+        [
+          "Cambio: cifras de cuatro temporadas del Ministerio de Salud",
+          "https://cambiocolombia.com/pais/articulo/2026/11/con-la-polvora-que-no-se-te-vaya-la-mano-la-campana-del-gobierno-para-evitar-quemados-en-navidad"
+        ],
+        [
+          "T13: Coaniquem y la baja de 90 % en Chile",
+          "https://www.t13.cl/noticia/nacional/coaniquem-comienza-campana-no-mas-fuegos-artificiales-para-prevenir-quemaduras-9-12-2026"
+        ],
+        [
+          "CNN Chile: entre 5 y 8 casos al año desde la ley",
+          "https://www.cnnchile.com/lodijeronencnn/coaniquem-11-danados-fuegos-artificiales-diciembre_20210102/"
+        ],
+        [
+          "CNN Chile: la cifra de niños quemados más alta desde 2007",
+          "https://www.cnnchile.com/pais/coaniquem-cifra-ninos-quemados-mas-alta-desde-2007_20200102/"
+        ],
+        [
+          "La Tercera: incautaciones de Carabineros",
+          "https://www.latercera.com/nacional/noticia/coaniquem-hace-positivo-balance-tras-ano-nuevo-solo-siete-menores-con-quemaduras-y-los-casos-bajan-un-90-desde-el-2000/"
+        ],
+        [
+          "Biblioteca del Congreso de Chile: Ley 19.680",
+          "https://www.bcn.cl/nc/historia-de-la-ley/vista-expandida/6525/"
+        ],
+        [
+          "Función Pública: Ley 670 de 2001",
+          "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=4160"
+        ],
+        [
+          "Portafolio: la multa por quemar pólvora en 2026",
+          "https://www.portafolio.co/economia/regiones/cuales-son-las-multas-por-quemar-polvora-en-las-fiestas-de-diciembre-507591"
+        ]
+      ],
+      "nota_blanc": [
+        "471 heridos por pólvora en 11 días: 158 son niños y uno de cada tres solo estaba mirando",
+        "/colombia/quemados-por-polvora-colombia-diciembre-2026-ninos/"
       ]
     }
   ],
