@@ -1,20 +1,23 @@
 ---
-title: "Dos ataques rusos contra buses matan a 25 personas en Zaporiyia, horas antes de que Putin propusiera dos treguas por las fiestas"
+title: "Dos ataques rusos contra buses matan a 27 personas en Zaporiyia, horas antes de que Putin propusiera dos treguas por las fiestas"
 slug: zaporiyia-ataques-buses-25-muertos-treguas-putin-trump
 section: mundo
 kicker: "Guerra en Ucrania"
 temas: [guerras]
-seo_title: "Zaporiyia: 25 muertos en dos buses y Putin propone dos treguas"
+seo_title: "Zaporiyia: 27 muertos en dos buses y Putin propone dos treguas"
 date: 2026-12-11T18:05:00-05:00
+updated: 2026-12-12T07:21:00-05:00
 dek: "Primero, un dron golpeó un minibús; después, otro ataque alcanzó un bus municipal. Horas más tarde, el Kremlin propuso dos altos el fuego, por Año Nuevo y por la Navidad ortodoxa, y Trump anunció un canje de 3.404 prisioneros."
-description: "Rusia atacó dos buses en Zaporiyia, Ucrania, el 11 de diciembre de 2026: 25 muertos, según las autoridades ucranianas. Horas después, Putin propuso dos treguas por las fiestas y Trump anunció un canje de 3.404 prisioneros. En Kiev, un coche bomba mató a cuatro personas."
-cover: {number: "25", unit: "muertos en dos buses de Zaporiyia en un solo día", tone: red}
+description: "Rusia atacó dos buses en Zaporiyia, Ucrania, el 11 de diciembre de 2026: 27 muertos y 50 heridos, según las autoridades ucranianas. Horas después, Putin propuso dos treguas por las fiestas y Trump anunció un canje de 3.404 prisioneros. En Kiev, un coche bomba mató a cuatro personas."
+cover: {number: "27", unit: "muertos en dos buses de Zaporiyia en un solo día", tone: red}
 facts:
-  - {n: "25", u: "muertos", l: "en dos ataques contra buses en Zaporiyia, según el jefe de la administración militar de la región (Kyiv Independent)"}
+  - {n: "27", u: "muertos", l: "en dos ataques contra buses en Zaporiyia, entre ellos un niño; hay 50 heridos, según las autoridades ucranianas (The Defense Post, 12 dic.)"}
   - {n: "33", u: "muertos", l: "dejó en octubre un ataque contra dos minibuses en Kramatorsk (Kyiv Independent)"}
   - {n: "3.404", u: "prisioneros", l: "en el canje que anunció Trump: 1.702 por cada lado (Infobae)"}
   - {n: "1.396", u: "civiles muertos", l: "en Ucrania en el primer semestre de 2026, 37 % más que un año antes (ONU, vía Al Jazeera)"}
 sources:
+  - {name: "The Defense Post — Ukraine says Russian drone strikes on buses killed 27 in Zaporizhzhia (12 dic.)", url: "https://thedefensepost.com/2026/12/12/ukraine-says-russian-drone-strikes-on-buses-killed-27-in-zaporizhzhia/"}
+  - {name: "Kyiv Independent, vía Yahoo — Russian attacks kill 31, injure 92 across Ukraine over past day (151 drones en la noche del 11 al 12)", url: "https://www.yahoo.com/news/world/articles/russian-attacks-kill-31-injure-090400301.html"}
   - {name: "Kyiv Independent — Russian strikes on Zaporizhzhia buses kill at least 25, injure 16", url: "https://kyivindependent.com/russian-attack-on-public-minibus-in-zaporizhzhia-kills-5-injures-7/"}
   - {name: "dpa, vía Yahoo — Twenty-five dead in bus attacks in Ukraine's Zaporizhzhya", url: "https://www.yahoo.com/news/world/articles/twenty-five-dead-bus-attacks-161824625.html"}
   - {name: "TRT World — Deadly Russian strikes target public buses in Zaporizhzhia", url: "https://www.trtworld.com/article/e75a433f3924"}
@@ -28,7 +31,7 @@ sources:
   - {name: "Euronews — La UE aprueba nuevas sanciones a Rusia con vetos a bancos, soldados y deportistas", url: "https://es.euronews.com/2026/12/11/la-ue-aprueba-nuevas-sanciones-a-rusia-con-vetos-a-bancos-soldados-y-deportistas"}
 reply: "Rusia no se había pronunciado sobre los ataques contra los buses al cierre de esta nota, y las cifras son las de las autoridades ucranianas (EFE, vía Infobae). Tampoco había respondido por el coche bomba de Kiev, del que Ucrania la culpa (The Moscow Times). El Kremlin dijo que Putin propuso las dos treguas, y Ucrania no había dicho si las acepta (Infobae)."
 simple:
-  - "Dos ataques rusos contra buses mataron a 25 personas en la ciudad ucraniana de Zaporiyia, según las autoridades de Ucrania."
+  - "Dos ataques rusos contra buses mataron a 27 personas en la ciudad ucraniana de Zaporiyia, según las autoridades de Ucrania."
   - "Horas después, el Kremlin dijo que Putin propone dos treguas por las fiestas, y Trump anunció un canje de 3.404 prisioneros."
   - "Ucrania aún no había respondido a las treguas, y en Kiev un coche bomba mató a cuatro personas, entre ellas un general."
 adivina:
@@ -45,14 +48,18 @@ glosario:
   - {t: "Sanciones", d: "Castigos económicos de un país o de un grupo de países a otro."}
 ---
 
-El viernes, dos ataques rusos contra el transporte público mataron a **25 personas** en Zaporiyia, en el sureste de Ucrania. Lo informó Mykhailo Semikin, jefe de la administración militar de la región (Kyiv Independent).
+El viernes, dos ataques rusos contra el transporte público mataron a **27 personas** en Zaporiyia, en el sureste de Ucrania, entre ellas un niño. Hay **50 heridos**, cinco de ellos niños. Es el balance de las autoridades ucranianas del sábado 12, y la región declaró ese día jornada de luto (The Defense Post).
+
+Los primeros partes, del viernes, los dio Mykhailo Semikin, jefe de la administración militar de la región (Kyiv Independent):
 
 - **Primero**, un dron golpeó un minibús: **5 muertos y 7 heridos** (dpa; TRT World).
 - **Después**, otro ataque alcanzó un bus municipal: **20 muertos y 11 heridos**, entre ellos un niño (dpa; ABC News).
 
 Más tarde, los heridos llegaron a 16 (Kyiv Independent). Zelenski llamó «salvaje» al ataque y pidió a sus aliados que no demoren la ayuda a Ucrania (EFE, vía Infobae). Por ahora, las cifras son solo las de las autoridades ucranianas.
 
-> [!dato] **Para dimensionarlo.** En el primer semestre de 2026 murieron en Ucrania **1.396 civiles**, 37 % más que un año antes, según la misión de derechos humanos de la ONU (Al Jazeera). Son unos 8 al día. En estos dos buses murieron, en un solo día, tantos como en tres días normales de este año. *(Cuenta de Blanc.)*
+En la noche del viernes al sábado, Rusia lanzó otros **151 drones** contra Ucrania. La Fuerza Aérea ucraniana dice que derribó o neutralizó 134 (Kyiv Independent, vía Yahoo).
+
+> [!dato] **Para dimensionarlo.** En el primer semestre de 2026 murieron en Ucrania **1.396 civiles**, 37 % más que un año antes, según la misión de derechos humanos de la ONU (Al Jazeera). Son unos 8 al día. En estos dos buses murieron, en un solo día, más que en tres días normales de este año. *(Cuenta de Blanc.)*
 
 No es el peor ataque de este tipo. En octubre, una bomba contra dos minibuses en Kramatorsk mató a **33 personas** (Kyiv Independent).
 

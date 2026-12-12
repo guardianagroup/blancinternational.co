@@ -2,6 +2,61 @@
   "_nota": "«Al minuto»: noticias cortas propias de la redacción Blanc (pedido del dueño, 11 dic. 2026: «noticias minuto a minuto, propias nuestras»). Reglas en CLAUDE.md, sección «Al minuto». Cada breve: id (único, sin espacios), hora (de publicación, hora de Bogotá), ed (co o int), titular, texto (de 2 a 4 frases propias, máximo unas 80 palabras), fuentes (mínimo dos medios serios o una fuente oficial) y nota (opcional: [título, enlace] a una noticia del diario). La más nueva va primero, pero el orden lo pone build.py.",
   "items": [
     {
+      "id": "serbia-explosion-fabrica-baric-700-heridos",
+      "hora": "2026-12-12T07:21:00-05:00",
+      "ed": "int",
+      "titular": "Explota una fábrica de explosivos cerca de Belgrado, Serbia: un bombero muerto y unos 700 heridos",
+      "texto": "Una cadena de explosiones golpeó esta madrugada la fábrica Prva Iskra, en Barič, a unos 30 kilómetros de Belgrado. Murió al menos un bombero y hay unos 700 heridos, 60 de ellos niños, según el jefe de emergencias de Serbia. El Gobierno evacuó todo el pueblo, de unos 6.600 habitantes: los heridos equivalen a uno de cada diez vecinos. La causa no se conoce y la Fiscalía investigará cuando el lugar sea seguro.",
+      "fuentes": [
+        [
+          "Gobierno de Serbia: fuerte explosión en la planta Prva Iskra de Barič",
+          "https://www.srbija.gov.rs/vest/en/291720/powerful-explosion-at-defence-manufacturing-plant-prva-iskra-in-baric.php"
+        ],
+        [
+          "ABC News (Australia): al menos un muerto y unos 700 heridos",
+          "https://www.abc.net.au/news/2026-12-12/serbia-belgrade-explosives-factory-huge-blast/107493070"
+        ],
+        [
+          "AP, vía KSAT: la explosión en la fábrica serbia",
+          "https://www.ksat.com/news/2026/12/12/a-huge-blast-at-a-serbian-explosives-factory-injures-many-forcing-evacuations/"
+        ]
+      ]
+    },
+    {
+      "id": "zaporiyia-muertos-suben-a-27-luto",
+      "hora": "2026-12-12T07:21:00-05:00",
+      "ed": "int",
+      "titular": "Zaporiyia: los muertos por los ataques rusos contra dos buses suben a 27 y la región está de luto",
+      "texto": "Los muertos por los ataques rusos del viernes contra un minibús y un bus municipal en Zaporiyia, Ucrania, ya son 27, entre ellos un niño. Hay 50 heridos, cinco de ellos niños, según las autoridades ucranianas, que declararon este sábado día de luto. En octubre, un ataque contra dos minibuses en Kramatorsk mató a 33. Rusia no se ha pronunciado; esta madrugada lanzó otros 151 drones contra Ucrania.",
+      "fuentes": [
+        [
+          "The Defense Post: Ucrania dice que los ataques contra buses mataron a 27",
+          "https://thedefensepost.com/2026/12/12/ukraine-says-russian-drone-strikes-on-buses-killed-27-in-zaporizhzhia/"
+        ],
+        [
+          "Kyiv Independent, vía Yahoo: balance del día y los 151 drones de la noche",
+          "https://www.yahoo.com/news/world/articles/russian-attacks-kill-31-injure-090400301.html"
+        ]
+      ],
+      "nota": [
+        "Dos ataques rusos contra buses en Zaporiyia y las treguas de Putin",
+        "/mundo/zaporiyia-ataques-buses-25-muertos-treguas-putin-trump/"
+      ]
+    },
+    {
+      "id": "arauca-reclutamiento-ninos-desde-11-anos",
+      "hora": "2026-12-12T07:21:00-05:00",
+      "ed": "co",
+      "titular": "En Arauca, los grupos armados ya ven a niños de 11 y 12 años como posibles reclutas, advierte un estudio",
+      "texto": "Un estudio de Save the Children, la Agencia Vasca y la Fundación Corocoras dice que los grupos armados de Arauca se fijan en niños desde los 11 o 12 años. Más de 78 de cada 100 personas consultadas vieron o sufrieron hechos violentos. El desempleo del departamento llegó a 25 % el año pasado, el doble del promedio del país, según el estudio. Pide refugios en Arauca y reforzar la comida del colegio.",
+      "fuentes": [
+        [
+          "Infobae, con información de Blu Radio: niños desde los 11 años, en riesgo de reclutamiento en Arauca",
+          "https://www.infobae.com/colombia/2026/12/12/ninos-desde-los-11-anos-enfrentan-riesgo-de-reclutamiento-en-arauca-advierte-estudio/"
+        ]
+      ]
+    },
+    {
       "id": "onu-drones-colombia-729-incidentes",
       "hora": "2026-12-12T06:19:00-05:00",
       "ed": "co",
