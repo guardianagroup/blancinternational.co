@@ -7,7 +7,7 @@ kicker: "Impuestos"
 temas: [presupuesto, congreso]
 seo_title: "Ley de Rescate: plenarias del 14 al 16 de diciembre y la alerta de Fitch"
 date: 2026-12-12T13:06:00-05:00
-updated: 2026-12-17T09:14:00-05:00
+updated: 2026-12-17T15:20:00-05:00
 segunda: true
 dek: "El Gobierno pide aprobarla en las plenarias del 14 al 16 de diciembre. Fitch dejó la nota de Colombia en BB, pero calcula que la deuda subirá de 58,6 % a 64,9 % del PIB en 2028. La mitad de los países con su misma nota debe menos de 53 %."
 description: "La Ley de Rescate se vota en las plenarias de Cámara y Senado del 14 al 16 de diciembre de 2026. Fitch mantuvo a Colombia en BB y calcula que, sin ajuste, el déficit de 2027 sería de 9,4 % del PIB y la deuda llegaría a 64,9 % en 2028. Qué se vota, qué dicen el Gobierno y la oposición, y qué hizo Jamaica."
@@ -21,6 +21,7 @@ sources:
   - {name: "El Heraldo — Cámara elimina el artículo del SOAT y le da facultades extraordinarias al presidente (17 dic. 2026)", url: "https://www.elheraldo.co/politica/2026/12/17/camara-elimina-aumento-del-soat-y-le-da-facultades-extraordinarias-al-presidente-abelardo-de-la-espriella/"}
   - {name: "Infobae — Así va la Ley de Rescate: Senado aprueba 33 artículos y Cámara suma 18; el debate sigue este jueves (17 dic. 2026)", url: "https://www.infobae.com/colombia/2026/12/17/asi-va-la-ley-de-rescate-economico-senado-aprueba-33-articulos-y-camara-suma-18-el-debate-sigue-este-jueves/"}
   - {name: "El Tiempo — Ley de rescate fiscal: el Senado sigue la votación este jueves (17 dic. 2026)", url: "https://www.eltiempo.com/politica/congreso/ley-de-rescate-fiscal-y-reforma-tributaria-ultimas-noticias-reacciones-y-decisiones-en-medio-del-debate-en-el-congreso-3609956"}
+  - {name: "IFM Noticias — Senado aprueba un bloque de 47 artículos de la Ley de Rescate (17 dic. 2026)", url: "https://ifmnoticias.com/economicas/avanza-el-debate-de-la-ley-de-rescate-economico-senado-aprueba-bloque-de-47-articulos/"}
   - {name: "Infobae — Por el informe de Fitch, el Gobierno pidió al Congreso aprobar la ley de rescate fiscal (12 dic. 2026)", url: "https://www.infobae.com/colombia/2026/12/12/por-informe-de-fitch-ratings-gobierno-de-la-espriella-pidio-al-congreso-aprobar-la-ley-de-rescate-fiscal-para-dar-tranquilidad-a-los-mercados-financieros/"}
   - {name: "La República — Fitch mantuvo la calificación de Colombia en BB, pero advierte por déficit fiscal y deuda (10 dic. 2026)", url: "https://www.larepublica.co/economia/fitch-mantuvo-la-calificacion-de-colombia-en-bb-pero-advierte-por-deficit-fiscal-y-deuda-4544107"}
   - {name: "Bloomberg Línea — Fitch mantiene la calificación crediticia de Colombia, pero advierte sobre el desequilibrio fiscal (10 dic. 2026)", url: "https://www.bloomberglinea.com/mercados/fitch-mantiene-calificacion-crediticia-de-colombia-pero-advierte-sobre-desequilibrio-fiscal-historico/"}
@@ -62,6 +63,7 @@ Las plenarias siguen votando este jueves 17, desde las 9:00 de la mañana. La se
 - **Poderes al presidente:** la Cámara le dio **seis meses** para suprimir, fusionar o dividir ministerios y entidades, también la DIAN. Con plantas de personal más pequeñas, la meta es un ahorro que, sumado, llegue al menos al **2 % del PIB** en 2030. Votación: **105 a favor y 52 en contra** (El Heraldo e Infobae).
 - **Recortes aprobados en la Cámara:** **20 %** menos en gastos de personal desde 2028 (sin Fuerza Pública, Rama Judicial, Fiscalía ni DIAN) y la **mitad** de los contratos de prestación de servicios en 2027 (El Heraldo).
 - **Senado:** aprobó **33 artículos** en bloque (58 votos contra 32) y quitó **13** (Infobae y El Tiempo).
+- **Senado, jueves 17:** hacia las 2:00 de la tarde aprobó otro bloque de **47 artículos**, con **56 votos a favor** de 103 senadores (El Tiempo e IFM Noticias). Según IFM Noticias, incluye la nueva regla fiscal, que pone tope a la deuda, y un piso de plata para el SENA y el ICBF desde 2027. Los artículos de impuestos quedaron para después.
 - **Lo que quitaron las dos cámaras:** el artículo que prohibía pagar con plata pública descuentos del SOAT. Habría puesto en riesgo el descuento de 50 % para motos pequeñas (El Heraldo e Infobae).
 - **Hasta cuándo:** el Gobierno convocó sesiones extra hasta el **21 de diciembre** (Infobae).
 

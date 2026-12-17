@@ -2,6 +2,81 @@
   "_nota": "«Al minuto»: noticias cortas propias de la redacción Blanc (pedido del dueño, 11 dic. 2026: «noticias minuto a minuto, propias nuestras»). Reglas en CLAUDE.md, sección «Al minuto». Cada breve: id (único, sin espacios), hora (de publicación, hora de Bogotá), ed (co o int), titular, texto (de 2 a 4 frases propias, máximo unas 80 palabras), fuentes (mínimo dos medios serios o una fuente oficial) y nota (opcional: [título, enlace] a una noticia del diario). La más nueva va primero, pero el orden lo pone build.py.",
   "items": [
     {
+      "id": "angelica-monsalve-detencion-extradicion-venezuela-90-dias",
+      "hora": "2026-12-17T15:20:00-05:00",
+      "ed": "co",
+      "titular": "Angélica Monsalve: la Fiscalía ordena su detención con fines de extradición, y Venezuela tiene 90 días para pedirla",
+      "texto": "La exfiscal que propuso crear la revocatoria del presidente fue capturada el 9 de diciembre por una circular roja que pidió Venezuela. Allá la acusan de presunta estafa y hurto; no tiene condena. La Fiscalía dice que solo revisó los requisitos del acuerdo de extradición, sin juzgar el fondo. Ahora Venezuela tiene 90 días para formalizar el pedido; luego opina la Corte Suprema y decide el Gobierno. Ella dice que es persecución.",
+      "fuentes": [
+        [
+          "El Heraldo: Venezuela tiene 90 días para formalizar la solicitud",
+          "https://www.elheraldo.co/colombia/2026/12/17/fiscalia-ordeno-la-detencion-preventiva-con-fines-de-extradicion-para-la-exfiscal-angelica-monsalve-gobierno-nacional-adoptara-la-decision-definitiva/"
+        ],
+        [
+          "El Tiempo: la Fiscalía emitió la orden de detención con fines de extradición",
+          "https://www.eltiempo.com/justicia/delitos/fiscalia-emitio-la-orden-de-detencion-contra-angelica-monsalve-con-fines-de-extradicion-a-venezuela-que-se-sabe-del-proceso-3610143"
+        ],
+        [
+          "El Colombiano: Venezuela la requiere por estafa y hurto calificado",
+          "https://www.elcolombiano.com/colombia/angelica-monsalve-seguira-detenida-por-la-fiscalia-JA44997349"
+        ]
+      ],
+      "nota": [
+        "¿Se puede sacar a un presidente en Colombia? La revocatoria no existe, y la propuesta para crearla necesita 2 millones de firmas",
+        "/politica/se-puede-sacar-a-un-presidente-en-colombia/"
+      ]
+    },
+    {
+      "id": "ley-de-rescate-senado-bloque-47-articulos-56-votos",
+      "hora": "2026-12-17T15:20:00-05:00",
+      "ed": "co",
+      "titular": "Ley de Rescate: el Senado aprueba otro bloque de 47 artículos, con 56 votos a favor",
+      "texto": "Fue hacia las 2:00 de la tarde, en la primera votación del día: 56 de los 103 senadores votaron sí. El miércoles ya había aprobado 33 artículos y quitado 13, como los del SOAT y el precio de la gasolina. Según IFM Noticias, el bloque de hoy trae la nueva regla fiscal, que pone tope a la deuda, y un piso de plata para el SENA y el ICBF desde 2027. Los impuestos se votan después.",
+      "fuentes": [
+        [
+          "El Tiempo: el Senado aprueba más de 47 artículos en un solo bloque, con 56 votos a favor",
+          "https://www.eltiempo.com/politica/congreso/ley-de-rescate-fiscal-y-reforma-tributaria-ultimas-noticias-reacciones-y-decisiones-en-medio-del-debate-en-el-congreso-3609956"
+        ],
+        [
+          "IFM Noticias: el Senado aprueba un bloque de 47 artículos",
+          "https://ifmnoticias.com/economicas/avanza-el-debate-de-la-ley-de-rescate-economico-senado-aprueba-bloque-de-47-articulos/"
+        ],
+        [
+          "Semana: el miércoles, 33 artículos aprobados y 13 quitados",
+          "https://www.semana.com/confidenciales/articulo/senado-aprueba-el-primer-bloque-de-articulos-de-la-ley-de-rescate/202610/"
+        ]
+      ],
+      "nota": [
+        "Ley de Rescate llega a su votación final: sin ajuste, el hueco de 2027 sería de 9,4 % del PIB, según Fitch",
+        "/economia/ley-de-rescate-plenarias-14-diciembre-fitch-deficit-2027/"
+      ]
+    },
+    {
+      "id": "senado-eeuu-anula-veto-trump-epstein-98-1-ley",
+      "hora": "2026-12-17T15:20:00-05:00",
+      "ed": "int",
+      "titular": "Archivos de Epstein: el Senado de Estados Unidos también anula el veto de Trump, por 98 votos contra 1, y la ley sale adelante",
+      "texto": "El Senado se sumó hoy a la Cámara, que lo había anulado por 415 votos contra 5. Solo el republicano Tommy Tuberville votó con Trump, que llama a la ley inconstitucional. La ley deja a las víctimas y a los fiscales de los estados demandar al Departamento de Justicia por los archivos que aún retiene; ya publicó unos 3,5 millones de páginas. Es la segunda vez que el Congreso le anula un veto a Trump: la primera, en enero de 2021.",
+      "fuentes": [
+        [
+          "Infobae: el Congreso anuló el veto de Trump por 98 a 1 en el Senado",
+          "https://www.infobae.com/estados-unidos/2026/12/17/el-congreso-de-estados-unidos-anulo-el-veto-de-donald-trump-y-ratifico-la-ley-que-obliga-a-difundir-los-archivos-de-epstein/"
+        ],
+        [
+          "TheWrap: Tuberville, el único voto en contra en el Senado",
+          "https://www.thewrap.com/media-platforms/politics/senate-overrides-trump-veto-epstein-files-bill/"
+        ],
+        [
+          "Forbes: la ley de los archivos de Epstein será ley",
+          "https://www.forbes.com/sites/alisondurkee/2026/12/17/epstein-files-bill-will-become-law-as-senate-overrides-trumps-veto/"
+        ],
+        [
+          "CBS News: el último veto anulado fue a inicios de 2021",
+          "https://www.cbsnews.com/news/epstein-bill-house-overrides-trump-veto/"
+        ]
+      ]
+    },
+    {
       "id": "unal-rector-pena-hasta-2029-consejo-superior",
       "hora": "2026-12-17T14:19:00-05:00",
       "ed": "co",
@@ -1699,81 +1774,6 @@
         [
           "France 24",
           "https://www.france24.com/es/francia/20261211-marine-le-pen-se-convierte-en-el-salvavidas-de-lecornu-para-superar-dos-mociones-de-censura-en-francia"
-        ]
-      ]
-    },
-    {
-      "id": "pasto-muere-segunda-victima",
-      "hora": "2026-12-11T15:19:00-05:00",
-      "ed": "co",
-      "titular": "Muere el padre de la mujer que perdió la vida en el ataque con dron en Pasto: ya son dos los muertos",
-      "texto": "Murió este viernes, hacia las 9:30 de la mañana, el hombre de más de 80 años herido en el ataque con explosivo del miércoles en Pasto. Estaba en cuidados intensivos del Hospital San Pedro, según fuentes del hospital citadas por La FM. Era el padre de la modista que murió en el lugar. Corrección: a las 12:20 escribimos que, según el hospital, seguía vivo; ese parte médico era del jueves.",
-      "fuentes": [
-        [
-          "La FM, con fuentes del Hospital San Pedro",
-          "https://www.lafm.com.co/orden-publico/atentado-contra-de-la-espriella-fallecio-hugo-riascos-419914"
-        ],
-        [
-          "Semana",
-          "https://www.semana.com/nacion/articulo/confirman-muerte-de-hugo-francisco-riascos-segunda-victima-del-atentado-durante-visita-de-abelardo-de-la-espriella-en-pasto/202600/"
-        ],
-        [
-          "El Heraldo",
-          "https://www.elheraldo.co/colombia/2026/12/11/muere-hugo-francisco-riascos-segunda-victima-del-atentado-contra-el-presidente-de-la-espriella-en-pasto/"
-        ]
-      ],
-      "nota": [
-        "Lo que se sabe del ataque en Pasto y de los drones en El Tarra",
-        "/colombia/drones-explosivos-pasto-el-tarra-tres-muertos/"
-      ]
-    },
-    {
-      "id": "salario-minimo-2027-16-y-6-77",
-      "hora": "2026-12-11T15:19:00-05:00",
-      "ed": "co",
-      "titular": "Salario mínimo de 2027: las centrales obreras piden 16 % y los empresarios ofrecen 6,77 %",
-      "texto": "Son las propuestas oficiales que llevaron el jueves a la mesa de concertación. Con 16 %, el mínimo pasaría de $1.750.905 a $2.031.050; con 6,77 %, a $1.869.441: hay $161.609 al mes de diferencia. Los empresarios suman la inflación de noviembre (6,62 %) y la productividad. Para este viernes, el Ministerio del Trabajo citó a cada parte por separado; el plazo para un acuerdo es el 15 de diciembre.",
-      "fuentes": [
-        [
-          "El Tiempo",
-          "https://www.eltiempo.com/economia/salario-minimo-2027-centrales-piden-16-y-gremios-ofrecen-6-77-asi-cambiaria-el-sueldo-con-cada-propuesta-3608468"
-        ],
-        [
-          "Radio Santa Fe",
-          "https://www.radiosantafe.com/2026/12/11/gobierno-adelantara-reuniones-bilaterales-con-empresarios-y-trabajadores-para-acercar-posiciones-sobre-el-salario-minimo-de-2027/"
-        ],
-        [
-          "El Colombiano",
-          "https://www.elcolombiano.com/negocios/salario-minimo-2027-aumento-6-77-por-ciento-gremios-empresarios-IO44681238"
-        ]
-      ],
-      "nota": [
-        "La inflación sube a 6,62 % y así arranca la pelea por el salario mínimo de 2027",
-        "/economia/inflacion-noviembre-2026-salario-minimo-2027/"
-      ]
-    },
-    {
-      "id": "fitch-colombia-bb-deuda",
-      "hora": "2026-12-11T15:19:00-05:00",
-      "ed": "co",
-      "titular": "Fitch deja a Colombia en BB y prevé que la deuda llegue a 64,9 % del PIB en 2028",
-      "texto": "La calificadora Fitch, que mide el riesgo de prestarle plata a un país, dejó el jueves a Colombia en BB: dos escalones debajo del grado de inversión, que el país perdió en 2021. Prevé que la deuda del Estado llegue en 2028 a 64,9 % de todo lo que produce el país en un año; en los países con su misma nota, lo típico es 53 %. Hacienda pidió aprobar la Ley de Rescate, que las plenarias votarían entre el 14 y el 16 de diciembre.",
-      "nota": [
-        "Ley de Rescate llega a su votación final: sin ajuste, el hueco de 2027 sería de 9,4 % del PIB, según Fitch",
-        "/economia/ley-de-rescate-plenarias-14-diciembre-fitch-deficit-2027/"
-      ],
-      "fuentes": [
-        [
-          "El Espectador",
-          "https://www.elespectador.com/economia/macroeconomia/fitch-mantiene-la-nota-de-colombia-en-bb-y-alerta-por-el-deficit-fiscal/"
-        ],
-        [
-          "Infobae",
-          "https://www.infobae.com/colombia/2026/12/11/fitch-ratings-mantuvo-la-calificacion-de-colombia-en-bb-pero-advirtio-riesgos-para-recuperar-el-grado-de-inversion/"
-        ],
-        [
-          "El Tiempo",
-          "https://www.eltiempo.com/economia/sectores/fitch-mantiene-nota-de-colombia-en-bb-pero-advierte-limites-por-deficit-fiscal-alta-inflacion-y-gobernanza-debil-3608436"
         ]
       ]
     }

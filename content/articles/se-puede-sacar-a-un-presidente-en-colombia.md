@@ -10,6 +10,7 @@ saber_t: "¿Se puede sacar a un presidente? Lo que dice la ley"
 saber_orden: 1
 seo_title: "Revocatoria del presidente en Colombia: ¿se puede? Qué dice la ley"
 date: 2026-12-10T20:01:00-05:00
+updated: 2026-12-17T15:20:00-05:00
 dek: "La revocatoria del mandato solo existe para alcaldes y gobernadores. Una exfiscal propuso crearla también para el presidente: haría falta reunir unos 2 millones de firmas y que el Congreso apruebe la reforma. El 9 de diciembre la capturaron por una orden de Venezuela; ella dice que es persecución."
 description: "En Colombia no se puede revocar al presidente: la revocatoria solo aplica a alcaldes y gobernadores. Qué caminos existen (renuncia, juicio en el Congreso, elecciones), en qué va la propuesta de Angélica Monsalve para crear la revocatoria presidencial y qué pasó en México, Venezuela y Bolivia."
 cover: {number: "No existe", unit: "la revocatoria del presidente en Colombia", tone: blue}
@@ -27,6 +28,8 @@ sources:
   - {name: "Infobae — Reacciones a la captura de la exfiscal Angélica Monsalve (9 de diciembre de 2026)", url: "https://www.infobae.com/colombia/2026/12/09/captura-de-la-exfiscal-angelica-monsalve-desato-reacciones-politicas-divididas-petro-denuncio-persecucion-mientras-otros-respaldaron-el-procedimiento/"}
   - {name: "Noticias RCN — Por qué hay una orden de captura de Venezuela contra Angélica Monsalve (2023)", url: "https://www.noticiasrcn.com/colombia/orden-de-captura-contra-angelica-monsalve-en-venezuela-452808"}
   - {name: "El Tiempo — Venezuela confirma una orden de aprehensión contra Angélica Monsalve (2023)", url: "https://www.eltiempo.com/unidad-investigativa/angelica-monsalve-venezuela-confirma-orden-de-aprehension-en-su-contra-800829"}
+  - {name: "El Heraldo — La Fiscalía ordena la detención con fines de extradición de Angélica Monsalve; Venezuela tiene 90 días (17 dic. 2026)", url: "https://www.elheraldo.co/colombia/2026/12/17/fiscalia-ordeno-la-detencion-preventiva-con-fines-de-extradicion-para-la-exfiscal-angelica-monsalve-gobierno-nacional-adoptara-la-decision-definitiva/"}
+  - {name: "El Tiempo — Fiscalía emitió la orden de detención contra Angélica Monsalve con fines de extradición (17 dic. 2026)", url: "https://www.eltiempo.com/justicia/delitos/fiscalia-emitio-la-orden-de-detencion-contra-angelica-monsalve-con-fines-de-extradicion-a-venezuela-que-se-sabe-del-proceso-3610143"}
   - {name: "Senado de México — Países que tienen revocación de mandato (Venezuela, Bolivia, Ecuador y México)", url: "https://comisiones.senado.gob.mx/justicia/docs/MMOJ/TLAXCALA/13/3.pdf"}
   - {name: "Dialnet — Las tres revocatorias presidenciales votadas: en todas siguió el presidente", url: "https://dialnet.unirioja.es/descarga/articulo/9203772.pdf"}
   - {name: "La Silla Vacía — El video que invitaba a revocar a Petro", url: "https://www.lasillavacia.com/?p=216377"}
@@ -101,6 +104,7 @@ El **9 de diciembre**, la Dijín y la Interpol capturaron a Monsalve en Bogotá.
 
 - Venezuela la acusa de los presuntos delitos de **hurto calificado y estafa**, tras la denuncia de un empresario (Noticias RCN, 2023). En 2023, ese país confirmó que tenía una orden de aprehensión contra ella desde 2014 (El Tiempo).
 - **No tiene condena** en ningún país.
+- **17 de diciembre:** la Fiscalía ordenó su **detención preventiva con fines de extradición**. Dice que solo verificó los requisitos del acuerdo de extradición con Venezuela y que no juzga el fondo de la acusación. Venezuela tiene **90 días** para formalizar el pedido; después, la Corte Suprema da su concepto y el Gobierno decide (El Heraldo y El Tiempo).
 
 > [!respuesta] **Lo que dice cada parte.** Monsalve dice que la capturaron como retaliación por la revocatoria y que la orden de Venezuela es un montaje. Su abogado pide su libertad, que no la extraditen, y dice que es una disputa de plata que debe ir a un juez civil. El expresidente Gustavo Petro habló de persecución política, y la senadora Isabel Zuleta (Pacto Histórico) le expresó su apoyo. La representante Catherine Juvinao (Alianza Verde) y el senador Germán Rodríguez (Centro Democrático) dijeron que debe responder ante la justicia. No encontramos una respuesta del Gobierno.
 
