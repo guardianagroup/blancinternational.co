@@ -7,7 +7,8 @@ kicker: "La plata de tu ciudad"
 temas: [corrupcion, justicia]
 seo_title: "Alcalde de Sincelejo, Yahir Acuña, capturado: los $6.146 millones de los bomberos"
 date: 2026-12-17T13:04:00-05:00
-dek: "La Fiscalía dice que dos convenios de 2024 y 2025, pagados con la plata que se cobra para los bomberos, sirvieron para saltarse las reglas de contratación. Con el alcalde Yahir Acuña capturaron a cuatro funcionarios o exfuncionarios. Su abogado dice que él no firmó ni manejó esos convenios. Hoy un juez revisa la captura."
+updated: 2026-12-17T16:22:00-05:00
+dek: "La Fiscalía dice que dos convenios de 2024 y 2025, pagados con la plata que se cobra para los bomberos, sirvieron para saltarse las reglas de contratación. Con el alcalde Yahir Acuña capturaron a cuatro funcionarios o exfuncionarios. Su abogado dice que él no firmó ni manejó esos convenios. Hoy un juez revisa la captura, con Acuña conectado por video desde una clínica."
 description: "La Fiscalía capturó el 16 de diciembre de 2026 al alcalde de Sincelejo, Yahir Acuña, y a cuatro funcionarios o exfuncionarios por dos convenios de $6.146 millones con los Bomberos Voluntarios, pagados con la sobretasa bomberil. Qué dice la Fiscalía, qué responde su defensa, qué otros procesos tiene y cómo se vigila mejor a las alcaldías."
 cover: {number: "$6.146 millones", unit: "suman los dos convenios con los bomberos que investiga la Fiscalía", tone: red}
 facts:
@@ -16,6 +17,9 @@ facts:
   - {n: "Unos 3.500", u: "salarios mínimos", l: "es lo que suman los dos convenios: $6.146 millones entre $1.750.905 (cuenta de Blanc)"}
   - {n: "4", u: "investigaciones más", l: "de la Fiscalía contra el alcalde pasaron en octubre a la Dirección contra la Corrupción (Semana)"}
 sources:
+  - {name: "Minuto30 — ¡Del calabozo a la clínica! Yahir Acuña terminó en urgencias y asiste a la audiencia de forma virtual (17 dic. 2026)", url: "https://www.minuto30.com/yahir-acuna-clinica-urgencias-audiencia-captura/2464913/"}
+  - {name: "Infobae — Yahir Acuña fue trasladado a una clínica: su abogado habla de una falla en la pila del marcapasos (17 dic. 2026)", url: "https://www.infobae.com/colombia/2026/12/17/yahir-acuna-el-alcalde-de-sincelejo-capturado-por-las-autoridades-fue-trasladado-a-una-clinica-sera-sometido-a-una-intervencion/"}
+  - {name: "Focus Noticias — Inicia la audiencia de legalización de captura del alcalde de Sincelejo (17 dic. 2026)", url: "https://focusnoticias.com/inicia-audiencia-de-legalizacion-de-captura-del-alcalde-de-sincelejo-yahir-acuna-tras-ser-trasladado-a-una-clinica-por-una-descompensacion/"}
   - {name: "El Tiempo — Alcalde de Sincelejo irá esta tarde a audiencia de legalización de captura por los convenios con Bomberos (17 dic. 2026)", url: "https://www.eltiempo.com/colombia/otras-ciudades/alcalde-de-sincelejo-yahir-acuna-ira-esta-tarde-a-audiencia-de-legalizacion-de-captura-por-el-caso-de-los-convenios-con-bomberos-3610009"}
   - {name: "Cambio — Capturan a Yahir Acuña, alcalde de Sincelejo, por orden de la Fiscalía (16 dic. 2026)", url: "https://cambiocolombia.com/poder/articulo/2026/12/capturan-al-alcalde-de-sincelejo-yahir-acuna-por-orden-de-la-fiscalia"}
   - {name: "Publimetro — Fiscalía reveló por qué capturaron a Yahir Acuña, alcalde de Sincelejo (16 dic. 2026)", url: "https://www.publimetro.co/noticias/2026/12/16/fiscalia-revelo-la-millonada-por-la-que-capturaron-al-alcalde-de-sincelejo-que-encaro-a-de-la-espriella/"}
@@ -49,6 +53,8 @@ La Fiscalía capturó al alcalde de Sincelejo, **Yahir Acuña**. Fue el **miérc
 Con él capturaron a **cuatro funcionarios o exfuncionarios** de su alcaldía: la secretaria de Hacienda, el director de Gestión del Riesgo y dos asesores de su despacho (El Tiempo y Cambio).
 
 Este jueves por la tarde, un juez revisa si la captura fue legal. Después, la Fiscalía le diría de qué delitos lo acusa (Cambio). **Nadie ha sido condenado.**
+
+**Al día (jueves 17, 4:22 de la tarde).** Hacia las 12:30, la Policía llevó a Acuña a una clínica de Sincelejo por dolor en el pecho (Minuto30). Su abogado dice que falla la pila del marcapasos que tiene desde 2012 (Infobae); según la Dijín, está estable (Focus Noticias). Desde la clínica se conectó por video a la audiencia de legalización de la captura. Hasta esta hora, el juez no ha decidido.
 
 ## Lo que dice la Fiscalía
 

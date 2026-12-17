@@ -2,6 +2,90 @@
   "_nota": "«Al minuto»: noticias cortas propias de la redacción Blanc (pedido del dueño, 11 dic. 2026: «noticias minuto a minuto, propias nuestras»). Reglas en CLAUDE.md, sección «Al minuto». Cada breve: id (único, sin espacios), hora (de publicación, hora de Bogotá), ed (co o int), titular, texto (de 2 a 4 frases propias, máximo unas 80 palabras), fuentes (mínimo dos medios serios o una fuente oficial) y nota (opcional: [título, enlace] a una noticia del diario). La más nueva va primero, pero el orden lo pone build.py.",
   "items": [
     {
+      "id": "yahir-acuna-clinica-audiencia-legalizacion-captura-video",
+      "hora": "2026-12-17T16:22:00-05:00",
+      "ed": "co",
+      "titular": "Yahir Acuña, en una clínica: la audiencia que revisa su captura empezó con él conectado por video",
+      "texto": "Hacia las 12:30 de la tarde, la Policía llevó al alcalde de Sincelejo a una clínica por dolor en el pecho. Su abogado dice que falla la pila del marcapasos que tiene desde 2012; según la Dijín, está estable. Desde allí se conectó a la audiencia en la que un juez revisa si su captura fue legal, y hasta esta hora no hay decisión. Después vendría la imputación por los dos convenios de $6.146 millones con los bomberos.",
+      "fuentes": [
+        [
+          "Minuto30: del calabozo a la clínica, Acuña asiste a la audiencia de forma virtual",
+          "https://www.minuto30.com/yahir-acuna-clinica-urgencias-audiencia-captura/2464913/"
+        ],
+        [
+          "Infobae: su abogado habla de una falla en la pila del marcapasos",
+          "https://www.infobae.com/colombia/2026/12/17/yahir-acuna-el-alcalde-de-sincelejo-capturado-por-las-autoridades-fue-trasladado-a-una-clinica-sera-sometido-a-una-intervencion/"
+        ],
+        [
+          "Focus Noticias: inicia la audiencia de legalización de captura",
+          "https://focusnoticias.com/inicia-audiencia-de-legalizacion-de-captura-del-alcalde-de-sincelejo-yahir-acuna-tras-ser-trasladado-a-una-clinica-por-una-descompensacion/"
+        ]
+      ],
+      "nota": [
+        "Capturan al alcalde de Sincelejo: la Fiscalía lo señala por dos convenios de $6.146 millones con los bomberos",
+        "/colombia/alcalde-sincelejo-yahir-acuna-capturado-convenios-bomberos-6146-millones/"
+      ]
+    },
+    {
+      "id": "dolar-baja-3459-promedio-400-menos-que-hace-un-ano",
+      "hora": "2026-12-17T16:22:00-05:00",
+      "ed": "co",
+      "titular": "El dólar baja a $3.459 en promedio: unos $400 menos que hace un año",
+      "texto": "En la Bolsa de Valores de Colombia, el dólar cerró hoy con un precio promedio de $3.459, unos $17 por debajo del precio oficial del día ($3.476,11). El 17 de diciembre de 2025, el promedio fue de $3.867: hoy cuesta cerca de 10 % menos. Eso abarata lo que se compra afuera, pero quien recibe remesas en dólares recibe menos pesos. Semana lo relaciona con el acuerdo comercial con Estados Unidos y con la espera de la junta del Banco de la República, que decide mañana.",
+      "fuentes": [
+        [
+          "Semana: el dólar cierra más barato este jueves",
+          "https://www.semana.com/economia/macroeconomia/articulo/precio-del-dolar-se-desploma-la-moneda-cierra-mas-barata-la-jornada-del-jueves/202650/"
+        ],
+        [
+          "Noticias RCN: así cerró el dólar hoy, 17 de diciembre",
+          "https://www.noticiasrcn.com/economia/precio-del-dolar-hoy-17-de-diciembre-1092888"
+        ],
+        [
+          "Noticias RCN: el dólar el 17 de diciembre de 2025 (promedio de $3.866,73)",
+          "https://www.noticiasrcn.com/economia/precio-del-dolar-en-colombia-en-el-cierre-de-hoy-17-de-diciembre-de-2025-972351"
+        ]
+      ]
+    },
+    {
+      "id": "wall-street-sp500-sube-3-2-nvidia-11-rebote-chips",
+      "hora": "2026-12-17T16:22:00-05:00",
+      "ed": "int",
+      "titular": "Wall Street tiene uno de sus mejores días del año: el S&P 500 sube 3,2 % y Nvidia, más de 11 %",
+      "texto": "Las acciones de chips y de inteligencia artificial, que venían de dos meses de caídas, se recuperaron hoy. El Nasdaq ganó 4,1 % y el Dow Jones, más de 1.000 puntos, según AP. El S&P 500 subió más de lo que perdió el 10 de diciembre (2,9 %) y queda a menos de 8 % de su máximo histórico. Nvidia, en cambio, sigue muy por debajo de su precio de octubre.",
+      "fuentes": [
+        [
+          "AP (en Local10): el S&P 500 sube 3,2 % y el Dow, más de 1.000 puntos",
+          "https://www.local10.com/news/2026/12/17/sp-500-leaps-3-toward-one-of-wall-streets-best-days-of-the-year-as-nvidia-other-ai-stocks-jump/"
+        ],
+        [
+          "Forbes México: el Nasdaq sube casi 4 % y Nvidia, más de 11 %",
+          "https://forbes.com.mx/nasdaq-sube-casi-4-a-medida-que-se-intensifica-el-repunte-tecnologico/"
+        ]
+      ],
+      "nota": [
+        "Wall Street pierde US$1,9 billones en un día: el Dow Jones cae 1.587 puntos tras la subida de tasas",
+        "/economia/wall-street-cae-hoy-dow-jones-nvidia-fed-tasas/"
+      ]
+    },
+    {
+      "id": "micron-ventas-63610-millones-4-7-veces-memorias-ia",
+      "hora": "2026-12-17T16:22:00-05:00",
+      "ed": "int",
+      "titular": "Micron, que fabrica memorias para la inteligencia artificial, vende 4,7 veces más que hace un año",
+      "texto": "La empresa estadounidense hace memorias, las piezas donde los computadores guardan datos, muy pedidas por los centros de inteligencia artificial. Al cierre de la bolsa informó ventas de 63.610 millones de dólares en los tres meses hasta el 3 de diciembre; un año antes fueron 13.640 millones. Su ganancia pasó de 5.240 a 47.210 millones: unas nueve veces más. Para los próximos tres meses espera vender unos 68.000 millones.",
+      "fuentes": [
+        [
+          "Micron: informe de resultados del primer trimestre de 2027, ante la SEC (fuente oficial)",
+          "https://www.sec.gov/Archives/edgar/data/0000723125/000072312526000042/a2027q1ex991-pressrelease.htm"
+        ],
+        [
+          "Stock Titan: Micron informa ventas récord de 63.610 millones de dólares",
+          "https://www.stocktitan.net/news/MU/micron-technology-inc-reports-record-results-for-the-first-quarter-qjlfmydl3gzl.html"
+        ]
+      ]
+    },
+    {
       "id": "angelica-monsalve-detencion-extradicion-venezuela-90-dias",
       "hora": "2026-12-17T15:20:00-05:00",
       "ed": "co",
@@ -1686,94 +1770,6 @@
         [
           "La República: la Reserva Federal sube la tasa",
           "https://www.larepublica.co/globoeconomia/fed-ajusta-la-tasa-de-interes-en-25-pbs-y-cerrara-2026-en-rango-4-4-25-4543383"
-        ]
-      ]
-    },
-    {
-      "id": "eeuu-equipos-antidrones-colombia",
-      "hora": "2026-12-11T16:16:00-05:00",
-      "ed": "co",
-      "titular": "Estados Unidos dice que dará a Colombia equipos contra drones, sin decir cuáles ni cuándo",
-      "texto": "Lo anunció este viernes el Departamento de Guerra (antes, de Defensa) de Estados Unidos, tras reunirse en Washington con el ministro de Defensa, Jorge Mora. Dijo que trabaja para entregar esos equipos «rápidamente» a los países de su coalición contra los carteles, pero no dio detalles. Para dimensionarlo: hasta el 1 de octubre hubo 318 ataques con drones en Colombia, más que en todo 2025 (277), según la Fundación Ideas para la Paz.",
-      "fuentes": [
-        [
-          "El País (Cali)",
-          "https://www.elpais.com.co/politica/estados-unidos-enviara-tecnologia-antidrones-a-colombia-tras-intento-de-atentado-contra-el-presidente-de-la-espriella-1157.html"
-        ],
-        [
-          "Infobae",
-          "https://www.infobae.com/colombia/2026/12/11/especialistas-estadounidenses-en-operaciones-contra-drones-se-reuniran-con-el-ministro-de-defensa-colombiano-van-358-ataques-en-lo-corrido-del-ano/"
-        ],
-        [
-          "Fundación Ideas para la Paz",
-          "https://ideaspaz.org/publicaciones/noticias/2026-10/cada-20-horas-se-registra-un-ataque-con-drones-en-colombia-como-responder-a-esta-amenaza"
-        ]
-      ],
-      "nota": [
-        "Lo que se sabe del ataque en Pasto y de los drones en El Tarra",
-        "/colombia/drones-explosivos-pasto-el-tarra-tres-muertos/"
-      ]
-    },
-    {
-      "id": "de-la-espriella-jueces-sin-represalias",
-      "hora": "2026-12-11T16:16:00-05:00",
-      "ed": "co",
-      "titular": "De la Espriella a los jueces: ninguno debe temer represalias por fallar contra el Gobierno",
-      "texto": "Lo dijo este viernes en Bogotá, al entregar la condecoración José Ignacio de Márquez al mérito judicial a jueces y a los presidentes de las altas cortes. Prometió no usar su poder para «someter y constreñir» a las otras ramas y acatar los fallos en su contra. El mismo día, la bancada del Pacto Histórico anunció una queja ante la Comisión Interamericana de Derechos Humanos por lo que llama persecución política del Gobierno; el Gobierno no ha respondido a esa queja.",
-      "fuentes": [
-        [
-          "El Espectador",
-          "https://www.elespectador.com/politica/no-utilizare-facultades-presidenciales-para-someter-a-las-ramas-del-poder-de-la-espriella/"
-        ],
-        [
-          "Semana",
-          "https://www.semana.com/politica/articulo/de-la-espriella-les-dijo-a-los-jueces-que-no-deben-temer-por-emitir-fallos-contrarios-a-los-intereses-del-gobierno/202629/"
-        ],
-        [
-          "Infobae (queja del Pacto Histórico)",
-          "https://www.infobae.com/colombia/2026/12/11/el-pacto-historico-denuncio-ante-la-cidh-supuesta-persecucion-politica-por-parte-del-gobierno-de-abelardo-de-la-espriella-uso-de-la-fiscalia-como-arma-politica/"
-        ]
-      ]
-    },
-    {
-      "id": "gaza-diez-muertos-primer-dia-eisenkot",
-      "hora": "2026-12-11T16:16:00-05:00",
-      "ed": "int",
-      "titular": "Ataques israelíes matan al menos a diez personas en Gaza en el primer día completo de Eisenkot",
-      "texto": "Entre los muertos hay una niña de seis años, según la Defensa Civil de Gaza, que depende de Hamás, y dos hospitales. El Ejército israelí reconoce tres ataques contra milicianos y dice que revisa los demás casos. Para dimensionarlo: desde el alto el fuego de octubre de 2025 han muerto más de 1.720 palestinos, según el Ministerio de Salud de Gaza; Israel cuenta en ese tiempo siete soldados y un contratista civil muertos.",
-      "fuentes": [
-        [
-          "Middle East Eye, con AFP",
-          "https://www.middleeasteye.net/live-blog/live-blog-update/friday-death-toll-israeli-strikes-gaza-raises-nine"
-        ],
-        [
-          "Arab News, con AFP",
-          "https://www.arabnews.com/middle-east/israeli-strikes-kill-10-in-gaza-hours-after-new-government-takes-office-3016123"
-        ],
-        [
-          "Infobae",
-          "https://www.infobae.com/america/mundo/2026/12/11/bombardeos-israelies-matan-a-al-menos-nueve-personas-en-gaza/"
-        ]
-      ]
-    },
-    {
-      "id": "francia-lecornu-supera-censuras",
-      "hora": "2026-12-11T16:16:00-05:00",
-      "ed": "int",
-      "titular": "El primer ministro de Francia se salva de dos mociones de censura gracias a la ultraderecha",
-      "texto": "La izquierda quería tumbar a Sébastien Lecornu por aprobar sin votación, con un artículo de la Constitución, una parte del presupuesto de la seguridad social de 2027. Sus dos mociones sacaron 125 y 172 votos; hacían falta 288. El partido de Marine Le Pen no las apoyó, después de negociar que las pensiones suban al ritmo de la inflación. En diciembre de 2024 hizo lo contrario: votó con la izquierda y tumbó al primer ministro Michel Barnier.",
-      "fuentes": [
-        [
-          "Infobae",
-          "https://www.infobae.com/america/mundo/2026/12/11/el-primer-ministro-de-francia-supera-dos-mociones-de-censura-con-el-respaldo-de-la-ultraderecha/"
-        ],
-        [
-          "El Argentino Diario, con Xinhua",
-          "https://elargentinodiario.com.ar/mundo/11/12/2026/francia-lecornu-supero-dos-mociones-de-censura-por-el-presupuesto-social/"
-        ],
-        [
-          "France 24",
-          "https://www.france24.com/es/francia/20261211-marine-le-pen-se-convierte-en-el-salvavidas-de-lecornu-para-superar-dos-mociones-de-censura-en-francia"
         ]
       ]
     }

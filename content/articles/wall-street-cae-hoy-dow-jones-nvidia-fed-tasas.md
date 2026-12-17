@@ -6,6 +6,7 @@ kicker: "Bolsa"
 temas: [mercados, ia]
 seo_title: "Wall Street se desploma: el Dow cae 1.587 puntos y Nvidia 5,5 %"
 date: 2026-12-10T18:54:00-05:00
+updated: 2026-12-17T16:22:00-05:00
 dek: "El Dow Jones perdió 3,1 %, su peor día desde noviembre, un día después de que la Reserva Federal subiera las tasas. Nvidia cayó 5,5 % mientras su director declaraba a puerta cerrada ante el Congreso."
 description: "¿Por qué cayó hoy Wall Street? El Dow Jones perdió 1.587 puntos (3,1 %) y el S&P 500, 2,9 %: la Fed subió las tasas, la inflación no baja y crecen las dudas sobre la inteligencia artificial. Se esfumaron unos US$1,9 billones."
 cover: {number: "US$1,9 billones", unit: "de valor perdidos en un día", tone: red}
@@ -14,6 +15,8 @@ facts:
   - {n: "−2,9 %", u: "S&P 500", l: "cerró en 7.046 puntos, su peor día desde el 20 de noviembre (Yahoo Finanzas)"}
   - {n: "−5,5 %", u: "Nvidia", l: "borró todo lo que había subido desde que su director volvió al cargo (CNN)"}
 sources:
+  - {name: "AP (en Local10) — El S&P 500 sube 3,2 % y el Dow, más de 1.000 puntos, con el rebote de la IA (17 de diciembre de 2026)", url: "https://www.local10.com/news/2026/12/17/sp-500-leaps-3-toward-one-of-wall-streets-best-days-of-the-year-as-nvidia-other-ai-stocks-jump/"}
+  - {name: "Forbes México — El Nasdaq sube casi 4 % y Nvidia, más de 11 % (17 de diciembre de 2026)", url: "https://forbes.com.mx/nasdaq-sube-casi-4-a-medida-que-se-intensifica-el-repunte-tecnologico/"}
   - {name: "CNBC — El Dow cae 1.586 puntos, su peor día desde comienzos de noviembre (10 de diciembre de 2026)", url: "https://www.cnbc.com/2026/12/09/stock-market-today-live-updates.html"}
   - {name: "Yahoo Finanzas — Nvidia encabeza la venta de acciones que borra US$1,9 billones de Wall Street", url: "https://finance.yahoo.com/markets/article/stock-market-sell-off-wipes-1-trillion-off-wall-street-as-nvidia-slides-and-anthropic-jumps-175229173.html"}
   - {name: "CNN (en KVIA) — El Dow cae casi 1.600 puntos: la realidad de las tasas choca con las dudas sobre la IA", url: "https://kvia.com/news/top-stories/2026/12/10/dow-tumbles-almost-1600-points-as-rate-hike-reality-collides-with-ai-worries/"}
@@ -45,6 +48,8 @@ glosario:
 El jueves 10 de diciembre, la bolsa de Nueva York vendió casi todo. **El Dow Jones cayó 1.586,58 puntos, un 3,13 %,** y cerró en 49.148,59. Fue su peor día desde el 5 de noviembre, según CNBC.
 
 El **S&P 500** perdió 2,9 % y el **Nasdaq**, 3 %. Para los dos fue el peor día desde el 20 de noviembre. En total se esfumaron unos **US$1,9 billones** de valor, calcula Yahoo Finanzas.
+
+**Al día (17 de diciembre).** Una semana después llegó el rebote. El **S&P 500 subió 3,2 %**, más de lo que había perdido el 10 de diciembre; el Nasdaq ganó 4,1 % y el Dow Jones, más de 1.000 puntos (AP). **Nvidia subió más de 11 %**, pero sigue muy por debajo de su precio de octubre (Forbes México).
 
 > [!dato] **Para dimensionarlo.** US$1,9 billones son 1,9 millones de millones de dólares. Es más de **cuatro veces todo lo que produce Colombia en un año**: unos US$458.000 millones (8.644 dólares por persona, según el FMI, por 53 millones de personas). Es un cálculo de Blanc.
 
