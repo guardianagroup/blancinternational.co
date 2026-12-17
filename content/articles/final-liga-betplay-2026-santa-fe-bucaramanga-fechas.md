@@ -7,15 +7,18 @@ temas: [futbol]
 kicker: "Fútbol colombiano"
 seo_title: "Final Liga BetPlay 2026-II: Santa Fe vs. Bucaramanga, fechas y horas"
 date: 2026-12-10T09:58:00-05:00
-dek: "La final se juega el domingo 13 de diciembre en Bogotá y el miércoles 16 en Bucaramanga. Es la revancha de 2024, que Bucaramanga ganó por penales. El técnico que perdió aquella final con Santa Fe ahora dirige a Bucaramanga."
+updated: 2026-12-17T09:14:00-05:00
+dek: "Santa Fe es campeón: perdió 2-0 en Bogotá, ganó 3-1 en Bucaramanga y se llevó los penales 4-3. Es su estrella número 11 y la revancha de 2024, que Bucaramanga había ganado por penales."
 description: "Final de la Liga BetPlay 2026-II: Santa Fe vs. Bucaramanga. Ida el domingo 13 de diciembre a las 6:30 p. m. en El Campín y vuelta el miércoles 16 a las 7:30 p. m. en el Américo Montanini. Cómo llegaron, qué pasó en 2024 y cuánto gana el campeón."
-cover: {number: "13 y 16 dic.", unit: "ida en Bogotá y vuelta en Bucaramanga", tone: green}
+cover: {number: "4-3", unit: "ganó Santa Fe en los penales: es su estrella número 11", tone: green}
 facts:
   - {n: "13 dic.", u: "6:30 p. m.", l: "partido de ida en El Campín, Bogotá (Dimayor, citada por El Tiempo)"}
   - {n: "16 dic.", u: "7:30 p. m.", l: "partido de vuelta en el estadio Américo Montanini, Bucaramanga"}
   - {n: "41 años", u: "", l: "tiene Hugo Rodallega, que metió el gol que clasificó a Santa Fe (Infobae)"}
   - {n: "500.000 dólares", u: "", l: "gana el campeón: unos $1.745 millones (Noticias RCN; conversión de Blanc International)"}
 sources:
+  - {name: "Cambio — Santa Fe venció a Bucaramanga y es el campeón de la Liga BetPlay (16 dic. 2026)", url: "https://cambiocolombia.com/deportes/articulo/2026/12/remontada-historica-santa-fe-vencio-a-bucaramanga-y-es-el-campeon-de-la-liga-betplay"}
+  - {name: "La Opinión — Santa Fe remontó ante Bucaramanga y conquistó la Liga BetPlay 2026-II (16 dic. 2026)", url: "https://laopinion.co/deportes/santa-fe-es-campeon-el-leon-remonto-ante-bucaramanga-y-conquisto-la-liga-betplay-2026-ii"}
   - {name: "El Tiempo — Santa Fe vs. Bucaramanga: la final ya tiene fechas y horarios", url: "https://www.eltiempo.com/deportes/futbol-colombiano/santa-fe-vs-bucaramanga-la-final-de-la-liga-betplay-ya-tiene-fechas-y-horarios-definidos-tras-confirmacion-de-la-dimayor-3608342"}
   - {name: "Noticias RCN — Programación oficial de la gran final", url: "https://www.noticiasrcn.com/deportes/santa-fe-vs-bucaramanga-programacion-oficial-de-la-final-1090338"}
   - {name: "Infobae — Dimayor confirmó la programación de las finales de la Liga y la Copa", url: "https://www.infobae.com/colombia/deportes/2026/12/10/dimayor-confirmo-las-programacion-para-las-finales-de-la-liga-y-la-copa-betplay-entre-america-de-cali-y-once-caldas-y-bucaramanga-y-santa-fe-cuando-se-jugaran-los-partidos/"}
@@ -40,7 +43,7 @@ sources:
   - {name: "Infobae — Los partidos en los que Santa Fe fue castigado por los disturbios de sus hinchas", url: "https://www.infobae.com/colombia/deportes/2026/08/29/estos-son-los-partidos-en-los-que-santa-fe-sera-castigado-por-los-disturbios-protagonizados-por-sus-hinchas-en-el-campin-de-bogota/"}
 reply: "Tulio Gómez, mayor accionista del América de Cali, dijo que a su equipo le «metieron la mano» en el partido que clasificó a Bucaramanga. La Comisión Arbitral publicó los audios del VAR y calificó la decisión de acertada. Si los clubes, la Dimayor o los árbitros quieren precisar algo, escríbanos a redaccion@blancinternational.co."
 simple:
-  - "Santa Fe y Bucaramanga juegan la final del fútbol colombiano el domingo 13 y el miércoles 16 de diciembre."
+  - "Santa Fe le ganó la final a Bucaramanga por penales, 4-3, después de un 3-3 en los dos partidos: es su estrella número 11."
   - "Es la misma final de 2024, que Bucaramanga ganó por penales para lograr su primer título."
   - "El campeón gana 500.000 dólares y va directo a la Copa Libertadores de 2027."
 adivina:
@@ -56,6 +59,19 @@ glosario:
   - {t: "VAR", d: "Árbitros que revisan las jugadas dudosas en video y avisan al árbitro de la cancha."}
   - {t: "Copa Libertadores", d: "El torneo más importante de clubes de Suramérica."}
 ---
+
+## Así terminó: Santa Fe, campeón (actualizado el 17 de diciembre)
+
+**Independiente Santa Fe** ganó la Liga BetPlay 2026-II y suma su **estrella número 11** (Cambio y La Opinión):
+
+- **Ida, domingo 13, en El Campín:** Bucaramanga ganó 2-0, con goles de Fabry Castro y Emerson Batalla.
+- **Vuelta, miércoles 16, en Bucaramanga:** Santa Fe ganó 3-1. Fabry Castro marcó para Bucaramanga al minuto 44. Después, Santa Fe marcó tres veces: Nahuel Bustos (48), Franco Fagúndez (73) y **Hugo Rodallega**, de 41 años (79).
+- **Marcador total:** 3-3. Se fueron a penales.
+- **Penales:** Santa Fe ganó 4-3.
+
+Es la misma historia de 2024, pero al revés. Aquella final también quedó 3-3 y se definió por penales. La ganó Bucaramanga.
+
+Lo que sigue es la nota que publicamos antes de la final.
 
 El fútbol colombiano tiene final, y es una revancha. **Independiente Santa Fe** y **Atlético Bucaramanga** se juegan el título de la Liga BetPlay 2026-II. Son los mismos que jugaron la final de junio de 2024.
 
@@ -118,4 +134,4 @@ Santa Fe tiene **10 estrellas**. La última fue en el primer semestre de 2025 (W
 
 > [!pregunta] ¿Habrá hinchas visitantes? ¿Abrirán todas las tribunas de El Campín? ¿Cuánto costarán las boletas? Los clubes no las habían anunciado al cierre de esta nota.
 
-**¿Quién gana la final: los Leones o los Leopardos? ¿Peirano se toma la revancha o Rodallega vuelve a marcar? Cuéntanos en los comentarios.**
+**Santa Fe remontó un 0-3 en el marcador total. ¿Es la mejor final que has visto en el fútbol colombiano? Cuéntanos en los comentarios.**

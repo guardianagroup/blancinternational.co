@@ -2,6 +2,115 @@
   "_nota": "«Al minuto»: noticias cortas propias de la redacción Blanc (pedido del dueño, 11 dic. 2026: «noticias minuto a minuto, propias nuestras»). Reglas en CLAUDE.md, sección «Al minuto». Cada breve: id (único, sin espacios), hora (de publicación, hora de Bogotá), ed (co o int), titular, texto (de 2 a 4 frases propias, máximo unas 80 palabras), fuentes (mínimo dos medios serios o una fuente oficial) y nota (opcional: [título, enlace] a una noticia del diario). La más nueva va primero, pero el orden lo pone build.py.",
   "items": [
     {
+      "id": "ley-de-rescate-camara-poderes-presidente-faltan-articulos",
+      "hora": "2026-12-17T09:16:00-05:00",
+      "ed": "co",
+      "titular": "Ley de Rescate: la Cámara da al presidente seis meses de poderes para fusionar entidades y aún le faltan unos 130 artículos",
+      "texto": "Las plenarias de la Cámara y del Senado siguen votando hoy la Ley de Rescate, desde las 9:00 de la mañana. La Cámara lleva unos 30 de sus 161 artículos: aprobó seis meses de poderes al presidente para fusionar o suprimir entidades (105 votos contra 52). El Senado aprobó 33 y quitó 13. Las dos quitaron el artículo que ponía en riesgo el descuento del SOAT para motos pequeñas. Hay sesiones extra hasta el 21 de diciembre.",
+      "fuentes": [
+        [
+          "El Heraldo: la Cámara elimina el artículo del SOAT y da facultades extraordinarias al presidente",
+          "https://www.elheraldo.co/politica/2026/12/17/camara-elimina-aumento-del-soat-y-le-da-facultades-extraordinarias-al-presidente-abelardo-de-la-espriella/"
+        ],
+        [
+          "Infobae: así va la Ley de Rescate, el Senado aprueba 33 artículos",
+          "https://www.infobae.com/colombia/2026/12/17/asi-va-la-ley-de-rescate-economico-senado-aprueba-33-articulos-y-camara-suma-18-el-debate-sigue-este-jueves/"
+        ],
+        [
+          "El Tiempo: la votación sigue este jueves",
+          "https://www.eltiempo.com/politica/congreso/ley-de-rescate-fiscal-y-reforma-tributaria-ultimas-noticias-reacciones-y-decisiones-en-medio-del-debate-en-el-congreso-3609956"
+        ]
+      ],
+      "nota": [
+        "Ley de Rescate llega a su votación final: sin ajuste, el hueco de 2027 sería de 9,4 % del PIB, según Fitch",
+        "/economia/ley-de-rescate-plenarias-14-diciembre-fitch-deficit-2027/"
+      ]
+    },
+    {
+      "id": "yahir-acuna-alcalde-sincelejo-capturado-bomberos",
+      "hora": "2026-12-17T09:16:00-05:00",
+      "ed": "co",
+      "titular": "Capturan al alcalde de Sincelejo, Yahir Acuña: la Fiscalía lo señala por dos convenios de $6.146 millones con los bomberos",
+      "texto": "La Fiscalía capturó el miércoles al alcalde de Sincelejo, Yahir Acuña, y a cuatro funcionarios o exfuncionarios de su alcaldía. Los señala de presunto peculado y de firmar sin los requisitos de ley dos convenios con los bomberos por $6.146 millones, unos 3.500 salarios mínimos. Esta tarde sería la audiencia para legalizar la captura e imputar cargos. Su abogado dice que Acuña había delegado la contratación y que los bomberos recibieron toda la dotación.",
+      "fuentes": [
+        [
+          "El Tiempo: Yahir Acuña irá esta tarde a audiencia de legalización de captura",
+          "https://www.eltiempo.com/colombia/otras-ciudades/alcalde-de-sincelejo-yahir-acuna-ira-esta-tarde-a-audiencia-de-legalizacion-de-captura-por-el-caso-de-los-convenios-con-bomberos-3610009"
+        ],
+        [
+          "El Heraldo: el alcalde de Sincelejo pasó su primera noche detenido",
+          "https://www.elheraldo.co/colombia/2026/12/17/alcalde-de-sincelejo-paso-su-primera-noche-detenido-en-el-comando-de-la-policia/"
+        ],
+        [
+          "Cambio: capturan a Yahir Acuña por orden de la Fiscalía",
+          "https://cambiocolombia.com/poder/articulo/2026/12/capturan-al-alcalde-de-sincelejo-yahir-acuna-por-orden-de-la-fiscalia"
+        ]
+      ]
+    },
+    {
+      "id": "santa-fe-campeon-liga-betplay-2026-ii-estrella-11",
+      "hora": "2026-12-17T09:16:00-05:00",
+      "ed": "co",
+      "titular": "Santa Fe es campeón: perdió 2-0 en Bogotá, ganó 3-1 en Bucaramanga y se llevó los penales",
+      "texto": "Santa Fe ganó anoche la final de la Liga BetPlay 2026-II y suma su estrella número 11. Había perdido 2-0 en El Campín, pero ganó 3-1 en Bucaramanga, con goles de Nahuel Bustos, Franco Fagúndez y Hugo Rodallega, de 41 años. En los penales ganó 4-3. Fue la revancha de 2024: aquella final también quedó 3-3, pero los penales los ganó Bucaramanga.",
+      "fuentes": [
+        [
+          "Cambio: Santa Fe venció a Bucaramanga y es el campeón",
+          "https://cambiocolombia.com/deportes/articulo/2026/12/remontada-historica-santa-fe-vencio-a-bucaramanga-y-es-el-campeon-de-la-liga-betplay"
+        ],
+        [
+          "La Opinión: Santa Fe remontó ante Bucaramanga y conquistó la Liga BetPlay 2026-II",
+          "https://laopinion.co/deportes/santa-fe-es-campeon-el-leon-remonto-ante-bucaramanga-y-conquisto-la-liga-betplay-2026-ii"
+        ]
+      ],
+      "nota": [
+        "Santa Fe y Bucaramanga repiten la final de 2024: un goleador de 41 años, un técnico que cambió de bando y 500.000 dólares de premio",
+        "/deportes/final-liga-betplay-2026-santa-fe-bucaramanga-fechas/"
+      ]
+    },
+    {
+      "id": "bce-sube-tasa-2-75-tercera-subida-2026",
+      "hora": "2026-12-17T09:16:00-05:00",
+      "ed": "int",
+      "titular": "El Banco Central Europeo sube su tasa al 2,75 %: es la tercera subida del año por la energía cara",
+      "texto": "El Banco Central Europeo subió hoy su tasa de depósito de 2,50 % a 2,75 %. Es la tercera subida de 2026: empezó el año en 2 %. La inflación de la zona euro fue de 3,7 % en noviembre, empujada por la energía tras la guerra con Irán; el banco calcula que no bajará al 2 % hasta 2029. En Colombia, la tasa del Banco de la República es 12,25 % y su junta se reúne este viernes.",
+      "fuentes": [
+        [
+          "Euronews: el BCE sube las tasas por tercera vez en 2026",
+          "https://www.euronews.com/2026/12/17/ecb-raises-interest-rates-for-third-time-in-2026-as-energy-shock-keeps-inflation-high"
+        ],
+        [
+          "Vozpópuli: el BCE sube los tipos al 2,75 %",
+          "https://www.vozpopuli.com/economia/banca/el-bce-sube-los-tipos-al-275-y-los-situa-en-el-nivel-mas-alto-en-casi-dos-anos.html"
+        ],
+        [
+          "Libre Mercado: el BCE prevé que la inflación no vuelva al 2 % hasta 2029",
+          "https://www.libertaddigital.com/libremercado/2026-12-17/el-bce-sube-los-tipos-al-2-75-por-ciento-y-preve-que-la-inflacion-no-vuelva-al-2-por-ciento-hasta-2029-7506924/"
+        ],
+        [
+          "Banco de la República: junta directiva de octubre de 2026",
+          "https://www.banrep.gov.co/es/noticias/junta-directiva/junta-directiva-octubre-2026"
+        ]
+      ]
+    },
+    {
+      "id": "cpi-ordenes-arresto-militares-venezuela-dgcim",
+      "hora": "2026-12-17T09:16:00-05:00",
+      "ed": "int",
+      "titular": "La Corte Penal Internacional ordena arrestar a dos jefes militares venezolanos por presuntas torturas a opositores",
+      "texto": "La Corte Penal Internacional hizo públicas hoy sus primeras órdenes de arresto en la investigación sobre Venezuela, abierta en 2021. Son contra Iván Hernández Dala, que dirigía la contrainteligencia militar, y Alexander Granko Arteaga, jefe de una de sus unidades. Los señala de presuntos crímenes de lesa humanidad, como tortura y persecución, entre 2017 y 2020. Venezuela anunció que se va de la Corte, pero eso rige desde julio de 2027 y no frena este caso.",
+      "fuentes": [
+        [
+          "Corte Penal Internacional: los jueces hacen públicas las órdenes de arresto contra Granko Arteaga y Hernández Dala",
+          "https://www.icc-cpi.int/news/situation-venezuela-i-icc-judges-unseal-arrest-warrants-against-alexander-enrique-granko"
+        ],
+        [
+          "EFE, vía Swissinfo: la CPI emitió dos órdenes de arresto contra mandos militares por crímenes en Venezuela",
+          "https://www.swissinfo.ch/spa/la-cpi-emiti%C3%B3-dos-ordenes-de-arresto-contra-mandos-militares-por-cr%C3%ADmenes-en-venezuela/92559697"
+        ]
+      ]
+    },
+    {
       "id": "belgica-de-wever-dimite-rey-acepta",
       "hora": "2026-12-12T14:21:00-05:00",
       "ed": "int",
