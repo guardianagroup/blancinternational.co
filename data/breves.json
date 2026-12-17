@@ -2,6 +2,78 @@
   "_nota": "«Al minuto»: noticias cortas propias de la redacción Blanc (pedido del dueño, 11 dic. 2026: «noticias minuto a minuto, propias nuestras»). Reglas en CLAUDE.md, sección «Al minuto». Cada breve: id (único, sin espacios), hora (de publicación, hora de Bogotá), ed (co o int), titular, texto (de 2 a 4 frases propias, máximo unas 80 palabras), fuentes (mínimo dos medios serios o una fuente oficial) y nota (opcional: [título, enlace] a una noticia del diario). La más nueva va primero, pero el orden lo pone build.py.",
   "items": [
     {
+      "id": "mindefensa-ofensiva-nacional-suroccidente-2000-policias-judiciales",
+      "hora": "2026-12-17T18:17:00-05:00",
+      "ed": "co",
+      "titular": "El Ministerio de Defensa anuncia una ofensiva en todo el país contra los grupos armados: el suroccidente va primero",
+      "texto": "El ministro de Defensa, Jorge Eduardo Mora, presentó el plan a los gobernadores. El mayor esfuerzo irá a Cauca, Nariño, Valle del Cauca y parte del Chocó. Habrá campañas militares y policiales en 4 zonas, operaciones según cada caso en otras 9 y un plan en 13 zonas de ciudades. Se suman más de 2.000 policías investigadores para apoyar a la Fiscalía. Por ahora es el anuncio del Gobierno: los resultados se podrán medir en los próximos meses.",
+      "fuentes": [
+        [
+          "El Tiempo: Mindefensa anunció ofensiva contra estructuras criminales y priorizó el suroccidente",
+          "https://www.eltiempo.com/justicia/conflicto-y-narcotrafico/mindefensa-anuncio-ofensiva-contra-estructuras-criminales-y-priorizo-el-suroccidente-del-pais-3610186"
+        ],
+        [
+          "Cambio: Gobierno anuncia ofensiva contra grupos criminales y refuerza la seguridad en las regiones",
+          "https://cambiocolombia.com/conflicto-armado-en-colombia/articulo/2026/12/gobierno-anuncia-ofensiva-contra-estructuras-criminales-y-nuevas-medidas-de-seguridad-en-las-regiones"
+        ],
+        [
+          "Infobae: así será la ofensiva nacional contra estructuras criminales",
+          "https://www.infobae.com/colombia/2026/12/17/gobierno-anuncio-una-ofensiva-nacional-contra-estructuras-criminales-con-operaciones-militares-policiales-y-apoyo-judicial-asi-sera-la-estrategia/"
+        ]
+      ]
+    },
+    {
+      "id": "papa-pitufo-fiscalia-extincion-de-dominio-cinco-municipios",
+      "hora": "2026-12-17T18:17:00-05:00",
+      "ed": "co",
+      "titular": "La Fiscalía va por los bienes de alias Papá Pitufo, señalado de dirigir una red de contrabando",
+      "texto": "Agentes de la Fiscalía hacen diligencias en cinco municipios para congelar bienes ligados a alias Papá Pitufo. Si un juez lo decide, esos bienes pasarían al Estado: eso es la extinción de dominio. La Fiscalía lo señala de dirigir una red que metía ropa y cigarrillos de contrabando con ayuda de policías de aduanas; su proceso sigue abierto. Está en Portugal y Colombia pidió su extradición. Aún no se sabe cuántos bienes son ni cuánto valen.",
+      "fuentes": [
+        [
+          "El Tiempo: Fiscalía adelanta diligencias en bienes ligados a Papá Pitufo",
+          "https://www.eltiempo.com/justicia/delitos/fiscalia-adelanta-diligencias-en-bienes-ligados-a-papa-pitufo-por-proceso-de-extincion-de-dominio-3610183"
+        ],
+        [
+          "Semana: extinción de dominio a bienes de alias Papá Pitufo",
+          "https://www.semana.com/nacion/articulo/extincion-de-dominio-a-bienes-de-alias-papa-pitufo-el-llamado-zar-del-contrabando/202637/"
+        ]
+      ]
+    },
+    {
+      "id": "eeuu-retira-sanciones-daniella-cabello-ofac",
+      "hora": "2026-12-17T18:17:00-05:00",
+      "ed": "int",
+      "titular": "Estados Unidos quita las sanciones a Daniella Cabello, ministra de Turismo de Venezuela e hija de Diosdado Cabello",
+      "texto": "El Departamento del Tesoro la sacó de su lista de personas sancionadas, que congela bienes y prohíbe negocios en Estados Unidos. La había sancionado en noviembre de 2024 junto con otros funcionarios del Gobierno de Maduro, señalados de reprimir a opositores tras las elecciones. Washington no explicó el cambio. Este año ya había quitado las sanciones a Delcy Rodríguez (abril) y a Jorge Rodríguez (octubre). Diosdado Cabello sigue en la lista.",
+      "fuentes": [
+        [
+          "El Universo (EFE): EE. UU. levanta las sanciones a Daniella Cabello",
+          "https://eluniverso.com/internacional/latinoamerica/ee-uu-levanta-las-sanciones-a-daniella-cabello-la-hija-de-diosdado-cabello-y-ministra-de-turismo-nota"
+        ],
+        [
+          "El Estímulo: OFAC retira las sanciones a la ministra de Turismo Daniella Cabello",
+          "https://elestimulo.com/venezuela/2026-12-17/ofac-sanciones-daniella-cabello/"
+        ]
+      ]
+    },
+    {
+      "id": "nueva-york-ley-reparto-amazon-41-votos-contra-8",
+      "hora": "2026-12-17T18:17:00-05:00",
+      "ed": "int",
+      "titular": "Nueva York aprueba, por 41 votos contra 8, una ley que cambia el reparto de paquetes de Amazon",
+      "texto": "El Concejo de Nueva York obliga a las grandes empresas de reparto a tener licencia y cumplir normas de seguridad. Si usan contratistas, no podrán fijar rutas ni metas a esos conductores; para tener ese control, tendrán que contratarlos directamente. El alcalde, Zohran Mamdani, la apoyó. Amazon dice que cada pedido podría costar hasta 5 dólares más (unos $17.300) y que respaldará las demandas contra la ley. Casi todas sus reglas empiezan dentro de un año.",
+      "fuentes": [
+        [
+          "City & State New York: el Concejo votó cambiar el reparto de Amazon, ¿y ahora qué?",
+          "https://www.cityandstateny.com/policy/2026/12/nyc-council-voted-overhaul-amazon-deliveries-whats-next/417876/"
+        ],
+        [
+          "Fox Business: el Concejo de Nueva York aprueba la ley de reparto que apunta a Amazon",
+          "https://www.foxbusiness.com/politics/nyc-council-passes-delivery-bill-targeting-amazon-warnings-extra-fees-job-losses"
+        ]
+      ]
+    },
+    {
       "id": "mercaderes-cauca-drones-estacion-policia-hospital",
       "hora": "2026-12-17T17:16:00-05:00",
       "ed": "co",
@@ -1650,106 +1722,6 @@
         [
           "Portafolio, con cifras de la DIAN: el 4×1000 recogió $16,2 billones en 2025",
           "https://www.portafolio.co/economia/finanzas/desmontar-el-4x1000-sin-afectar-las-finanzas-publicas-las-alternativas-que-se-discuten-en-colombia-506779"
-        ]
-      ]
-    },
-    {
-      "id": "uribe-indagatoria-siete-horas",
-      "hora": "2026-12-11T18:17:00-05:00",
-      "ed": "co",
-      "titular": "Uribe responde siete horas a la Fiscalía por las masacres de El Aro y La Granja; el caso sigue en investigación",
-      "texto": "El expresidente Álvaro Uribe terminó hacia las 4 de la tarde la segunda sesión de su indagatoria, que duró unas siete horas. Su abogado dijo que respondió todas las preguntas y entregó pruebas. La fiscal del caso citará a otras personas el próximo año y después definirá su situación jurídica, un paso antes de decidir si lo acusa o no. La primera sesión fue el 4 de septiembre. Uribe niega cualquier vínculo y no tiene condena por estos hechos.",
-      "fuentes": [
-        [
-          "El Tiempo",
-          "https://www.eltiempo.com/justicia/delitos/alvaro-uribe-rindio-indagatoria-durante-siete-horas-en-la-fiscalia-por-las-masacres-de-el-aro-y-la-granja-3608781"
-        ],
-        [
-          "Semana",
-          "https://www.semana.com/nacion/articulo/expresidente-alvaro-uribe-velez-rindio-indagatoria-ante-la-fiscalia-por-las-masacres-de-el-aro-y-la-granja/202650/"
-        ],
-        [
-          "KienyKe",
-          "https://www.kienyke.com/colombia/alvaro-uribe-nego-cargos-por-masacres-de-el-aro-y-la-granja"
-        ]
-      ],
-      "nota": [
-        "Los presidentes desde 1994: la ficha de Álvaro Uribe",
-        "/politica/presidentes-de-colombia-desde-1994-lo-que-prometieron-y-lo-que-cumplieron/#uribe"
-      ]
-    },
-    {
-      "id": "mundial-femenino-2027-grupo-b-colombia",
-      "hora": "2026-12-11T18:17:00-05:00",
-      "ed": "co",
-      "titular": "Mundial Femenino 2027: Colombia jugará contra Dinamarca, Inglaterra y Marruecos en el grupo B",
-      "texto": "Así quedó tras el sorteo de este viernes en Río de Janeiro. Colombia debuta el 25 de junio contra Dinamarca; el 30 juega con Inglaterra y el 5 de julio con Marruecos. La FIFA todavía tiene que confirmar estadios y horas. Son 32 selecciones, del 24 de junio al 25 de julio. Dos rivales ya se conocen: en 2023, su mejor Mundial, Colombia perdió 1-0 con Marruecos en la primera fase y 2-1 con Inglaterra en cuartos de final.",
-      "fuentes": [
-        [
-          "Radio Nacional de Colombia",
-          "https://www.radionacional.co/noticias/deportes/colombia-mundial-femenino"
-        ],
-        [
-          "El Colombiano",
-          "https://www.elcolombiano.com/deportes/futbol/seleccion-colombia-femenina-buscara-revancha-ante-inglaterra-y-marruecos-en-mundial-de-brasil-2027-KE44732796"
-        ],
-        [
-          "Deportes RCN: fechas y estadios",
-          "https://www.deportesrcn.com/futbol/seleccion-colombia/seleccion-colombia-femenina-fixture-definido-en-el-mundial-de-brasil-2027-160606"
-        ]
-      ],
-      "nota": [
-        "Mundial Femenino 2027: Colombia, contra Inglaterra por tercera vez",
-        "/deportes/mundial-femenino-2027-colombia-grupo-b-inglaterra-dinamarca-marruecos/"
-      ]
-    },
-    {
-      "id": "milwaukee-ataque-centro-islamico",
-      "hora": "2026-12-11T18:17:00-05:00",
-      "ed": "int",
-      "titular": "Ataque armado en un centro islámico de Milwaukee, Estados Unidos: mueren una persona y el atacante",
-      "texto": "Un hombre armado atacó este viernes el Centro Islámico Dawa, en Milwaukee, poco después de la oración del mediodía. Murió una persona y otra quedó herida. Un guardia le disparó al atacante, que murió en el hospital. Según el jefe de la Policía, lo primero que se sabe indica que el ataque iba contra la comunidad musulmana; el FBI ayuda a investigar. Para comparar: en 2012, cerca de allí, un hombre mató a seis personas en un templo sij de Oak Creek.",
-      "fuentes": [
-        [
-          "Infobae",
-          "https://www.infobae.com/estados-unidos/2026/12/11/tiroteo-en-milwaukee-dos-muertos-y-un-herido-en-el-centro-islamico-dawa-uno-de-ellos-el-atacante/"
-        ],
-        [
-          "Quartz en español, con datos de AP",
-          "https://es.qz.com/milwaukee-islamic-center-shooting-two-dead-121126"
-        ],
-        [
-          "PBS (en inglés)",
-          "https://www.pbs.org/newshour/nation/police-respond-to-shooting-at-milwaukee-islamic-center-with-possibly-multiple-victims"
-        ],
-        [
-          "NBC News (en inglés): el ataque de Oak Creek, 2012",
-          "https://www.nbcnews.com/news/us-news/gunman-opens-fire-sikh-temple-wisconsin-7-dead-flna924697"
-        ]
-      ]
-    },
-    {
-      "id": "venezuela-bid-pago-2870-millones",
-      "hora": "2026-12-11T18:17:00-05:00",
-      "ed": "int",
-      "titular": "Venezuela dice que se puso al día con el BID y podrá volver a pedirle préstamos, algo que no hacía desde 2018",
-      "texto": "El Gobierno de Delcy Rodríguez anunció que pagó 2.870 millones de dólares al Banco Interamericano de Desarrollo (BID): unos $10 billones de pesos al cambio de hoy. Según Bloomberg, con fuentes sin nombre, la plata salió de un préstamo corto del Tesoro de Estados Unidos; a esa hora ni el BID ni el Tesoro lo habían confirmado (después lo confirmaron). Venezuela no recibía créditos del BID desde mayo de 2018. El Gobierno dice que los usará en luz, agua y la reconstrucción tras los sismos de junio.",
-      "fuentes": [
-        [
-          "AFP, vía Unitel",
-          "https://unitel.bo/noticias/agencias/venezuela-recupera-acceso-a-financiamiento-del-bid-tras-pagar-usd-2870-millones-PF25467383"
-        ],
-        [
-          "El Diario (Venezuela)",
-          "https://eldiario.com/2026/12/11/venezuela-salda-deuda-bid/"
-        ],
-        [
-          "Finanzas Digital, con el dato de Bloomberg",
-          "https://finanzasdigital.com/venezuela-anuncia-que-esta-al-dia-con-el-bid/"
-        ],
-        [
-          "Infobae: el dólar cerró a $3.483 el 11 de diciembre",
-          "https://www.infobae.com/colombia/2026/12/11/dolar-hoy-en-colombia-cotizacion-de-cierre-del-11-de-diciembre/"
         ]
       ]
     }
