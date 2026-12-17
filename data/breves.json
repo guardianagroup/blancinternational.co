@@ -2,6 +2,94 @@
   "_nota": "«Al minuto»: noticias cortas propias de la redacción Blanc (pedido del dueño, 11 dic. 2026: «noticias minuto a minuto, propias nuestras»). Reglas en CLAUDE.md, sección «Al minuto». Cada breve: id (único, sin espacios), hora (de publicación, hora de Bogotá), ed (co o int), titular, texto (de 2 a 4 frases propias, máximo unas 80 palabras), fuentes (mínimo dos medios serios o una fuente oficial) y nota (opcional: [título, enlace] a una noticia del diario). La más nueva va primero, pero el orden lo pone build.py.",
   "items": [
     {
+      "id": "jep-imputa-pablo-catatumbo-pacifico-medio-caso-09",
+      "hora": "2026-12-17T13:20:00-05:00",
+      "ed": "co",
+      "titular": "La JEP imputa a Pablo Catatumbo y a otros cinco exjefes de las Farc crímenes contra comunidades del Pacífico",
+      "texto": "La JEP les atribuye asesinatos, desapariciones, torturas y desplazamientos entre 1996 y 2016 en Buenaventura, Dagua, Guapi, Timbiquí y López de Micay. Las víctimas son 22 comunidades afro y 10 pueblos indígenas: unas 61.000 personas. Ahora deben aceptar o rechazar su responsabilidad; todavía no se conoce su respuesta. No es la primera vez: en octubre, la JEP ya le había imputado a Catatumbo 468 hechos en Tolima, Huila y Quindío.",
+      "fuentes": [
+        [
+          "El Tiempo: la JEP imputa a seis exintegrantes de las Farc crímenes de guerra y de lesa humanidad en el Pacífico",
+          "https://www.eltiempo.com/justicia/jep-colombia/jep-imputo-a-seis-exintegrantes-de-las-farc-por-crimenes-de-guerra-y-de-lesa-humanidad-en-el-pacifico-3610105"
+        ],
+        [
+          "El Espectador: Pablo Catatumbo y otros cinco exfarc, imputados por crímenes de guerra",
+          "https://www.elespectador.com/judicial/pablo-catatumbo-y-otros-cinco-exfarc-fueron-imputados-por-crimenes-de-guerra/"
+        ],
+        [
+          "Vanguardia: en octubre, la JEP imputó a nueve exjefes de las Farc 468 hechos en Tolima, Huila y Quindío",
+          "https://www.vanguardia.com/colombia/2026/10/29/jep-imputo-crimenes-de-guerra-y-lesa-humanidad-a-nueve-exjefes-de-las-farc/"
+        ]
+      ]
+    },
+    {
+      "id": "onu-derechos-humanos-explosivos-drones-crimenes-de-guerra",
+      "hora": "2026-12-17T13:20:00-05:00",
+      "ed": "co",
+      "titular": "La ONU advierte que los ataques con explosivos y drones podrían ser crímenes de guerra: al menos 18 muertos en los últimos meses",
+      "texto": "Lo dijo hoy la oficina de Derechos Humanos de la ONU en Colombia. Cuenta al menos 18 muertos y más de 65 heridos, entre ellos niños, en Cauca, Norte de Santander, Chocó, Nariño, Valle, Tolima y Meta. Pide a los grupos armados respetar a los civiles y no reclutar menores, y al Estado, proteger a las comunidades. Las Fuerzas Armadas, con otra cuenta (solo drones y desde abril de 2024), suman 61 muertos.",
+      "fuentes": [
+        [
+          "El Tiempo: la alerta de Naciones Unidas por los drones, los explosivos y los menores heridos",
+          "https://www.eltiempo.com/justicia/paz-y-derechos-humanos/drones-explosivos-y-menores-heridos-la-grave-alerta-de-naciones-unidas-por-la-violencia-armada-en-colombia-3609985"
+        ],
+        [
+          "Infobae: la ONU advierte sobre la ola de ataques con explosivos y llama a los grupos armados",
+          "https://www.infobae.com/colombia/2026/12/17/onu-advierte-sobre-ola-de-ataques-con-explosivos-en-colombia-y-envio-llamado-a-los-grupos-armados-son-crimenes-de-guerra/"
+        ],
+        [
+          "Infobae: Colombia lleva a la ONU 729 incidentes con drones desde 2024",
+          "https://www.infobae.com/colombia/2026/12/12/colombia-lleva-a-la-onu-propuesta-para-limitar-ataques-con-drones-tras-729-incidentes-desde-2024/"
+        ]
+      ]
+    },
+    {
+      "id": "maduro-audiencia-inmunidad-jueza-torres-sin-decision",
+      "hora": "2026-12-17T13:20:00-05:00",
+      "ed": "int",
+      "titular": "Maduro pide en Nueva York anular su caso por haber sido jefe de Estado; la jueza todavía no decide",
+      "texto": "Maduro y su esposa, Cilia Flores, acusados de narcotráfico y de tortura, piden anular el caso porque Venezuela nunca les quitó la inmunidad. La Fiscalía responde que no la tienen. Según EFE, la jueza Analisa Torres recordó que Estados Unidos no reconoció a Maduro como presidente entre 2019 y 2025, y dijo que decidirá «a su debido tiempo». En 1990, otro juez le negó esa misma defensa a Manuel Noriega por la misma razón.",
+      "fuentes": [
+        [
+          "El Tiempo: la jueza termina la audiencia sin pronunciarse sobre la inmunidad",
+          "https://www.eltiempo.com/mundo/venezuela/audiencia-de-nicolas-maduro-y-cilia-flores-en-nueva-york-nueva-jueza-concluye-la-sesion-sin-pronunciarse-sobre-la-solicitud-de-inmunidad-3610058"
+        ],
+        [
+          "Diario Libre (EFE): la jueza se muestra escéptica sobre la inmunidad de Maduro",
+          "https://www.diariolibre.com/mundo/estados-unidos/2026/12/17/jueza-caso-de-maduro-esceptica-sobre-su-inmunidad-en-eeuu/3752505"
+        ],
+        [
+          "National Constitution Center: el caso Noriega, rechazo de la inmunidad en 1990 y condena en 1992",
+          "https://constitutioncenter.org/blog/looking-back-the-noriega-case-as-legal-precedent"
+        ]
+      ]
+    },
+    {
+      "id": "sara-duterte-destituida-senado-filipinas-15-votos",
+      "hora": "2026-12-17T13:20:00-05:00",
+      "ed": "int",
+      "titular": "Filipinas: el Senado destituye a la vicepresidenta Sara Duterte y le prohíbe para siempre ocupar cargos públicos",
+      "texto": "Fue esta madrugada, hora de Colombia: 15 senadores votaron por condenarla y 4 por absolverla; hacían falta 14. El cargo era no poder explicar una fortuna de más de 817 millones de pesos filipinos, unos 12,7 millones de dólares; ella lo niega. No es una condena penal, pero la saca de la elección presidencial de 2028, en la que era favorita. En 2012, el Senado destituyó por algo parecido al presidente de la Corte Suprema: 20 votos contra 3.",
+      "fuentes": [
+        [
+          "PBS (AP): los senadores destituyen a Sara Duterte por una fortuna sin explicar",
+          "https://www.pbs.org/newshour/world/philippine-senators-remove-vice-president-sara-duterte-from-office-over-unexplained-wealth"
+        ],
+        [
+          "Philstar: 15 votos por condenarla, 4 por absolverla; hacían falta 14",
+          "https://www.philstar.com/headlines/2026/12/17/2577479/sara-duterte-convicted-barred-office-historic-impeachment-vote"
+        ],
+        [
+          "ABC News: la condena acaba con su aspiración presidencial de 2028",
+          "https://www.abc.net.au/news/2026-12-17/philippines-vice-president-sara-duterte-impeachment-vote/107509604"
+        ],
+        [
+          "Inquirer: en 2012, el Senado condenó al presidente de la Corte Suprema por 20 votos contra 3",
+          "https://newsinfo.inquirer.net/202929/senate-convicts-corona"
+        ]
+      ]
+    },
+    {
       "id": "yumbo-explosivo-patrulla-ejercito-soldado-muerto",
       "hora": "2026-12-17T12:14:00-05:00",
       "ed": "co",
@@ -1644,73 +1732,6 @@
       ]
     },
     {
-      "id": "uribe-indagatoria-el-aro-la-granja",
-      "hora": "2026-12-11T14:16:00-05:00",
-      "ed": "co",
-      "titular": "Uribe vuelve a la Fiscalía por las masacres de El Aro y La Granja, de hace casi 30 años",
-      "texto": "El expresidente Álvaro Uribe volvió este viernes a la Fiscalía para seguir su indagatoria: la diligencia en la que un investigado da su versión. Lo investigan por las masacres de La Granja (1996) y El Aro (1997), en Ituango, cuando era gobernador de Antioquia, y por el asesinato del defensor de derechos humanos Jesús María Valle (1998). La primera sesión fue el 4 de septiembre. Uribe niega cualquier vínculo y no tiene condena por estos hechos.",
-      "fuentes": [
-        [
-          "El Heraldo",
-          "https://www.elheraldo.co/colombia/2026/12/11/expresidente-alvaro-uribe-cumple-este-viernes-con-la-indagatoria-ante-la-fiscalia-por-las-masacres-de-el-aro-y-la-granja/"
-        ],
-        [
-          "Vanguardia",
-          "https://www.vanguardia.com/politica/2026/12/11/alvaro-uribe-velez-llego-a-la-fiscalia-a-indagatoria-por-las-masacres-de-el-aro-y-la-granja/"
-        ],
-        [
-          "El País (Cali)",
-          "https://www.elpais.com.co/judicial/alvaro-uribe-asiste-a-nueva-indagatoria-por-crimenes-paramilitares-en-antioquia-y-el-caso-de-jesus-maria-valle-1154.html"
-        ]
-      ],
-      "nota": [
-        "Los presidentes desde 1994: la ficha de Álvaro Uribe",
-        "/politica/presidentes-de-colombia-desde-1994-lo-que-prometieron-y-lo-que-cumplieron/#uribe"
-      ]
-    },
-    {
-      "id": "gonzalez-cesar-patrullero-asesinado",
-      "hora": "2026-12-11T14:16:00-05:00",
-      "ed": "co",
-      "titular": "Asesinan a un patrullero de la Policía en González, Cesar; las primeras versiones hablan de un francotirador",
-      "texto": "Un patrullero de 37 años, con más de 13 en la Policía, fue asesinado la mañana de este viernes mientras prestaba servicio en la estación de González, en el sur del Cesar. Según las primeras versiones, le disparó un francotirador, y después hubo hostigamientos. Todavía no se sabe quién lo hizo; el presidente De la Espriella condenó el crimen. Tres días antes, drones con explosivos hirieron a cuatro soldados en Pelaya, en la misma zona del Cesar.",
-      "fuentes": [
-        [
-          "El Espectador",
-          "https://www.elespectador.com/judicial/abelardo-de-la-espriella-confirma-la-muerte-de-patrullero-de-la-policia-en-gonzalez-cesar/"
-        ],
-        [
-          "El Tiempo",
-          "https://www.eltiempo.com/colombia/otras-ciudades/francotirador-asesina-a-patrullero-de-la-policia-en-gonzalez-cesar-autoridades-refuerzan-la-seguridad-ante-los-ataques-contra-la-fuerza-publica-3608611"
-        ],
-        [
-          "El Heraldo",
-          "https://www.elheraldo.co/colombia/2026/12/11/de-la-espriella-condena-el-asesinato-de-un-patrullero-en-gonzalez-cesar-voy-a-buscar-a-los-responsables/"
-        ]
-      ]
-    },
-    {
-      "id": "contraloria-375-cargos-regalias",
-      "hora": "2026-12-11T14:16:00-05:00",
-      "ed": "co",
-      "titular": "El Congreso aprueba mantener hasta 2028 los 375 cargos temporales de la Contraloría que vigilan las regalías",
-      "texto": "El Senado aprobó el jueves, con 57 votos contra 14, mantener dos años más los 375 cargos temporales de la Contraloría que vigilan la plata de las regalías. La Cámara ya lo había aprobado: falta la firma del presidente. Según la senadora Andrea Padilla, cuestan unos $90.000 millones al año, lo que suman 4.300 salarios mínimos durante un año. La Contraloría responde que ese equipo encontró posibles daños por $4,5 billones entre 2022 y 2026.",
-      "fuentes": [
-        [
-          "Infobae",
-          "https://www.infobae.com/colombia/2026/12/11/aprobacion-en-el-senado-de-la-prorroga-de-375-cargos-en-la-contraloria-desato-la-furia-del-centro-democratico-los-organos-de-control-son-el-botin/"
-        ],
-        [
-          "El Heraldo",
-          "https://www.elheraldo.co/politica/2026/12/11/congreso-aprueba-prorroga-de-la-planta-de-375-funcionarios-de-la-contraloria-para-vigilar-las-regalias-a-que-se-debe/"
-        ],
-        [
-          "Portafolio",
-          "https://portafolio.co/economia/gobierno/uribe-rechaza-prorroga-de-375-cargos-en-la-contraloria-costaran-90-000-millones-al-ano-en-plena-crisis-fiscal-508105"
-        ]
-      ]
-    },
-    {
       "id": "ue-sanciones-rusia-paquete-22",
       "hora": "2026-12-11T14:16:00-05:00",
       "ed": "int",
@@ -1750,31 +1771,6 @@
           "The Moscow Times",
           "https://www.themoscowtimes.com/2026/12/11/car-blast-in-kyiv-kills-ukrainian-general-a812502"
         ]
-      ]
-    },
-    {
-      "id": "el-paujil-moto-bomba",
-      "hora": "2026-12-11T13:13:00-05:00",
-      "ed": "co",
-      "titular": "Moto bomba en El Paujil, Caquetá: 14 heridos junto a la estación de Policía",
-      "texto": "Una moto cargada con explosivos estalló a media mañana de este viernes en El Paujil (Caquetá), junto a la estación de Policía y la sede del Concejo. El hospital del pueblo cuenta 14 heridos, entre ellos un policía y un menor de edad; dos están graves. El presidente habló de 12. El gobernador del Caquetá atribuye el ataque a las disidencias de las FARC. Es la segunda moto bomba en el Caquetá en menos de diez días: la anterior, el 3 de diciembre en San Vicente del Caguán, también dejó heridos.",
-      "fuentes": [
-        [
-          "EFE, vía Infobae",
-          "https://www.infobae.com/america/agencias/2026/12/11/una-motocicleta-bomba-deja-12-heridos-en-una-estacion-de-policia-en-el-sur-de-colombia/"
-        ],
-        [
-          "Cambio",
-          "https://cambiocolombia.com/conflicto-armado-en-colombia/articulo/2026/12/atentado-con-motobomba-cerca-a-la-alcaldia-de-el-paujil-caqueta-deja-mas-de-12-heridos"
-        ],
-        [
-          "Infobae",
-          "https://www.infobae.com/colombia/2026/12/11/unos-14-heridos-dejo-explosion-de-una-moto-bomba-cerca-a-la-estacion-de-policia-en-el-paujil-caqueta/"
-        ]
-      ],
-      "nota": [
-        "Moto bomba en El Paujil: lo que se sabe y cómo va la seguridad",
-        "/colombia/atentado-moto-bomba-el-paujil-caqueta/"
       ]
     }
   ]
