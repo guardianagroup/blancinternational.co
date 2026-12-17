@@ -2,6 +2,94 @@
   "_nota": "«Al minuto»: noticias cortas propias de la redacción Blanc (pedido del dueño, 11 dic. 2026: «noticias minuto a minuto, propias nuestras»). Reglas en CLAUDE.md, sección «Al minuto». Cada breve: id (único, sin espacios), hora (de publicación, hora de Bogotá), ed (co o int), titular, texto (de 2 a 4 frases propias, máximo unas 80 palabras), fuentes (mínimo dos medios serios o una fuente oficial) y nota (opcional: [título, enlace] a una noticia del diario). La más nueva va primero, pero el orden lo pone build.py.",
   "items": [
     {
+      "id": "yumbo-explosivo-patrulla-ejercito-soldado-muerto",
+      "hora": "2026-12-17T12:14:00-05:00",
+      "ed": "co",
+      "titular": "Ataque con explosivos en Yumbo: muere un soldado y otros tres militares quedan heridos cerca de la base El Trébol",
+      "texto": "La explosión fue esta mañana junto al cementerio de Yumbo (Valle), al paso de una patrulla del Ejército. El alcalde dice que era una bomba puesta para esperarla; dos de los heridos están graves y no se reportan civiles heridos de gravedad. De forma preliminar se señala al frente Jaime Martínez de las disidencias, pero ninguna autoridad lo ha confirmado. En agosto de 2025, un camión bomba frente a la base aérea de Cali dejó siete muertos.",
+      "fuentes": [
+        [
+          "El País: un soldado murió y tres militares resultaron heridos; esto dijo el alcalde",
+          "https://www.elpais.com.co/judicial/explosion-en-yumbo-habria-sido-provocada-por-una-bomba-al-paso-de-una-patrulla-militar-esto-confirmo-el-alcalde-1731.html"
+        ],
+        [
+          "Cambio: muere un soldado de la base El Trébol; la autoría no está confirmada",
+          "https://cambiocolombia.com/conflicto-armado-en-colombia/articulo/2026/12/atentado-contra-la-fuerza-publica-muere-un-soldado-de-la-base-el-trebol-en-yumbo-valle-del-cauca"
+        ],
+        [
+          "Infobae: la Secretaría de Salud de Yumbo no reporta civiles con heridas graves",
+          "https://www.infobae.com/colombia/2026/12/17/atentado-con-explosivos-cerca-a-canton-militar-en-yumbo-valle-del-cauca-dejo-un-militar-muerto-esto-se-sabe/"
+        ],
+        [
+          "El País: un año del ataque contra la Escuela Militar de Aviación en Cali, siete muertos",
+          "https://www.elpais.com.co/cali/se-cumple-un-ano-del-ataque-terrorista-a-la-escuela-militar-de-aviacion-en-cali-siete-personas-fallecieron-2126.html"
+        ]
+      ]
+    },
+    {
+      "id": "colombia-mayor-pago-doble-navidad-400000-mayores-90",
+      "hora": "2026-12-17T12:14:00-05:00",
+      "ed": "co",
+      "titular": "Colombia Mayor: el presidente anuncia un pago doble antes de Navidad para 2,8 millones de adultos mayores",
+      "texto": "El presidente lo anunció hoy en X, sin fechas: Prosperidad Social dice que pagará cuando terminen los trámites. Hoy el subsidio es de hasta $230.000 al mes, unos 13 de cada 100 pesos de un salario mínimo. Desde 2027, unos 42.800 mayores de 90 años recibirían hasta $400.000; para los demás no hay fecha ni costo. Según el presidente, la plata sale de $1,1 billones de la adición al presupuesto de 2026.",
+      "fuentes": [
+        [
+          "El Tiempo: pago doble de Colombia Mayor para 2,8 millones de adultos mayores antes de Navidad",
+          "https://www.eltiempo.com/politica/abelardo-de-la-espriella/presidente-abelardo-de-la-espriella-anuncia-pago-doble-de-colombia-mayor-para-2-8-millones-de-adultos-mayores-antes-de-navidad-3610053"
+        ],
+        [
+          "Minuto30: pago doble antes de Navidad y alza a $400.000 en 2027",
+          "https://www.minuto30.com/pago-doble-colombia-mayor-navidad-alza-400000-2027/464843/"
+        ],
+        [
+          "Ministerio del Trabajo: salario mínimo de 2026, $1.750.905 (Decreto 159)",
+          "https://normograma.mintic.gov.co/mintic/compilacion/docs/decreto_0159_2026.htm"
+        ]
+      ]
+    },
+    {
+      "id": "tiktok-multa-union-europea-1910-millones-diseno-adictivo",
+      "hora": "2026-12-17T12:14:00-05:00",
+      "ed": "int",
+      "titular": "La Unión Europea multa a TikTok con 1.910 millones de euros por su diseño adictivo",
+      "texto": "La Comisión Europea dice que TikTok no midió ni frenó el daño de deslizar sin fin, de la reproducción automática y de los vídeos hechos a la medida de cada usuario, sobre todo en menores. Le pide quitar el deslizar sin fin y poner pausas y bloqueo de noche para menores. Es la multa más alta de su ley digital: más de tres veces la de AliExpress, de 550 millones. TikTok dice que la decisión es política y que recurrirá.",
+      "fuentes": [
+        [
+          "EFE, vía Infobae: Bruselas impone a TikTok una multa récord de 1.910 millones de euros",
+          "https://www.infobae.com/america/agencias/2026/12/17/bruselas-impone-a-tiktok-multa-record-de-1910-millones-de-euros-por-su-diseno-adictivo/"
+        ],
+        [
+          "Xataka: qué funciones señala la Comisión y qué responde TikTok",
+          "https://www.xataka.com/empresas-y-economia/comision-europea-multa-a-tiktok-1-910-millones-euros-diseno-adictivo-su-app"
+        ],
+        [
+          "Euronews: la Comisión Europea multa a TikTok y le obliga a cambiar su diseño",
+          "https://es.euronews.com/2026/12/17/la-comision-europea-multa-a-tiktok-con-1910-millones-y-le-obliga-a-cambiar-su-diseno-adict"
+        ]
+      ]
+    },
+    {
+      "id": "israel-mata-cuatro-cascos-azules-nepal-siria-golan",
+      "hora": "2026-12-17T12:14:00-05:00",
+      "ed": "int",
+      "titular": "Un proyectil de artillería israelí mata a cuatro cascos azules de Nepal en el sur de Siria",
+      "texto": "Fue el miércoles, en una posición de la misión de la ONU en los Altos del Golán, entre Israel y Siria. El primer parte de la ONU hablaba de dos muertos y doce heridos; hoy los muertos son cuatro. El Ejército israelí dice que el proyectil se desvió, y el primer ministro, Gadi Eisenkot, ordenó investigar. Siria lo condena y el jefe del Gobierno de Nepal pide una investigación imparcial.",
+      "fuentes": [
+        [
+          "Euronews: Israel mata en Siria a cuatro cascos azules nepalíes",
+          "https://es.euronews.com/2026/12/17/israel-mata-en-siria-a-4-cascos-azules-nepalies"
+        ],
+        [
+          "Noticias ONU: el primer parte, dos muertos y doce heridos",
+          "https://news.un.org/es/story/2026/12/1542307"
+        ],
+        [
+          "Quartz: el primer ministro de Nepal condena el ataque",
+          "https://es.qz.com/nepal-prime-minister-condemns-israeli-strike-peacekeepers-121726"
+        ]
+      ]
+    },
+    {
       "id": "recompensa-alias-gabino-eln-4000-millones",
       "hora": "2026-12-17T11:17:00-05:00",
       "ed": "co",
@@ -1671,102 +1759,6 @@
       "nota": [
         "Moto bomba en El Paujil: lo que se sabe y cómo va la seguridad",
         "/colombia/atentado-moto-bomba-el-paujil-caqueta/"
-      ]
-    },
-    {
-      "id": "lafaurie-deja-fedegan",
-      "hora": "2026-12-11T13:13:00-05:00",
-      "ed": "co",
-      "titular": "José Félix Lafaurie deja Fedegán después de 22 años y tras chocar con el Gobierno",
-      "texto": "José Félix Lafaurie renunció este viernes a la presidencia de Fedegán, el gremio de los ganaderos, que dirigía desde hace 22 años: en ese tiempo Colombia tuvo cinco presidentes. Antes, 9 de los 13 miembros de la junta le habían pedido la renuncia. También chocó con el Gobierno De la Espriella, entre otras cosas por recibir al senador Iván Cepeda en el congreso ganadero. Lafaurie se despidió así: «Mañana volveré a levantarme siendo solamente… ganadero».",
-      "fuentes": [
-        [
-          "El Tiempo",
-          "https://www.eltiempo.com/economia/sectores/jose-felix-lafaurie-deja-la-presidencia-de-fedegan-tras-tensiones-con-el-gobierno-y-presion-de-miembros-de-la-junta-directiva-3608631"
-        ],
-        [
-          "Infobae",
-          "https://www.infobae.com/colombia/2026/12/11/jose-felix-lafaurie-renuncio-a-la-presidencia-de-fedegan-tras-su-fuerte-cruce-con-abelardo-de-la-espriella-manana-volvere-a-levantarme-siendo-solamente-ganadero/"
-        ],
-        [
-          "Publimetro",
-          "https://www.publimetro.co/bogota/2026/12/11/jose-felix-lafaurie-renuncia-a-la-presidencia-de-fedegan-despues-de-22-anos-tensiones-con-el-gobierno-marcaron-su-salida/"
-        ]
-      ]
-    },
-    {
-      "id": "ucrania-treguas-fin-de-ano",
-      "hora": "2026-12-11T13:13:00-05:00",
-      "ed": "int",
-      "titular": "Rusia propone dos treguas en Ucrania por las fiestas y Trump anuncia un canje de 3.404 prisioneros",
-      "texto": "Según el Kremlin, Putin propuso este viernes dos altos el fuego en Ucrania: del 31 de diciembre al 2 de enero y del 6 al 8 de enero. Trump, que habló con él, añadió un canje de 3.404 prisioneros, 1.702 por cada lado. Serían unos pocos días de calma en una guerra de más de 1.750 días; hasta la tarde, Ucrania no había dicho si acepta. El mismo viernes, un ataque ruso a un minibús mató a 20 personas en Zaporiyia, según el gobernador.",
-      "fuentes": [
-        [
-          "EFE, vía El Heraldo",
-          "https://www.elheraldo.co/mundo/2026/12/11/putin-accede-a-una-tregua-navidena-y-a-un-canje-de-prisioneros-con-ucrania-segun-trump/"
-        ],
-        [
-          "AFP, vía Unitel",
-          "https://unitel.bo/noticias/agencias/putin-propuso-treguas-en-ucrania-por-las-fiestas-en-respuesta-al-llamado-de-trump-afirma-consejero-del-kremlin-PG25457787"
-        ],
-        [
-          "Infobae",
-          "https://www.infobae.com/america/mundo/2026/12/11/trump-anuncio-un-acuerdo-con-putin-para-dos-treguas-navidenas-y-otro-intercambio-de-prisioneros-con-ucrania/"
-        ],
-        [
-          "EFE, vía Infobae: el ataque en Zaporiyia",
-          "https://www.infobae.com/america/agencias/2026/12/11/suben-a-20-los-muertos-en-ataque-ruso-contra-un-minibus-de-transporte-publico-en-zaporiyia/"
-        ]
-      ]
-    },
-    {
-      "id": "petroleo-brent-minimo-agosto",
-      "hora": "2026-12-11T13:13:00-05:00",
-      "ed": "int",
-      "titular": "El petróleo cae más de 5 % y vuelve a 85 dólares, su nivel más bajo desde agosto",
-      "texto": "El barril de Brent, la referencia del petróleo que vende Colombia, caía este viernes más de 5 % y bajaba a unos 85 dólares, lo más bajo desde agosto. El jueves había cerrado cerca de 90. El mercado apuesta a que se calme la guerra con Irán: la Cámara de Representantes de Estados Unidos votó para frenarla y Gadi Eisenkot reemplazó a Netanyahu en Israel. Para Colombia, un barril más barato es menos plata para Ecopetrol y para el Estado.",
-      "fuentes": [
-        [
-          "EFE, vía Yahoo Noticias",
-          "https://es-us.noticias.yahoo.com/crudo-brent-cae-5-85-170908459.html"
-        ],
-        [
-          "Portafolio",
-          "https://portafolio.co/internacional/el-brent-cae-a-us-85-por-barril-y-toca-su-nivel-mas-bajo-desde-agosto-en-medio-de-expectativas-de-paz-en-iran-508111"
-        ],
-        [
-          "La República",
-          "https://www.larepublica.co/globoeconomia/el-brent-cae-tras-votacion-en-ee-uu-para-frenar-guerra-contra-iran-y-salida-de-netanyahu-4544678"
-        ]
-      ]
-    },
-    {
-      "id": "salario-minimo-2027-cuatro-dias",
-      "hora": "2026-12-11T12:22:00-05:00",
-      "ed": "co",
-      "titular": "Salario mínimo de 2027: quedan cuatro días para un acuerdo",
-      "texto": "La mesa de concertación tiene hasta el 15 de diciembre para pactar el salario mínimo de 2027. Si no hay acuerdo, el Gobierno lo fija por decreto antes del 30 de diciembre. Hoy el mínimo es de $1.750.905. Corrección: aquí decíamos que las propuestas iban del 8 % al 38,5 %; eran cifras previas. Las oficiales, del jueves, son 16 % de las centrales obreras y 6,77 % de los empresarios.",
-      "fuentes": [
-        [
-          "Telemedellín",
-          "https://telemedellin.tv/?p=205480"
-        ],
-        [
-          "Noticias RCN",
-          "https://www.noticiasrcn.com/economia/cut-no-aceptara-propuesta-menor-a-10-para-salario-minimo-2027-1090098"
-        ],
-        [
-          "Publimetro",
-          "https://www.publimetro.co/bogota/2026/12/09/salario-minimo-en-colombia-la-cifra-que-sindicatos-y-centrales-obreras-no-estan-dispuestas-a-negociar/"
-        ],
-        [
-          "El Tiempo: las propuestas oficiales",
-          "https://www.eltiempo.com/economia/salario-minimo-2027-centrales-piden-16-y-gremios-ofrecen-6-77-asi-cambiaria-el-sueldo-con-cada-propuesta-3608468"
-        ]
-      ],
-      "nota": [
-        "Inflación de noviembre y lo que significa para el salario mínimo",
-        "/economia/inflacion-noviembre-2026-salario-minimo-2027/"
       ]
     }
   ]
