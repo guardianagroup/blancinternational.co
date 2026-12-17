@@ -2,6 +2,102 @@
   "_nota": "«Al minuto»: noticias cortas propias de la redacción Blanc (pedido del dueño, 11 dic. 2026: «noticias minuto a minuto, propias nuestras»). Reglas en CLAUDE.md, sección «Al minuto». Cada breve: id (único, sin espacios), hora (de publicación, hora de Bogotá), ed (co o int), titular, texto (de 2 a 4 frases propias, máximo unas 80 palabras), fuentes (mínimo dos medios serios o una fuente oficial) y nota (opcional: [título, enlace] a una noticia del diario). La más nueva va primero, pero el orden lo pone build.py.",
   "items": [
     {
+      "id": "recompensa-alias-gabino-eln-4000-millones",
+      "hora": "2026-12-17T11:17:00-05:00",
+      "ed": "co",
+      "titular": "Ofrecen hasta $4.000 millones por alias Gabino, exjefe del ELN que vive en Cuba",
+      "texto": "El presidente Abelardo de la Espriella anunció hoy esa recompensa por información para capturar a Nicolás Rodríguez Bautista, alias Gabino, de 76 años. Fue el jefe máximo del ELN de 1998 a 2021. El 1 de diciembre, un juzgado de Popayán lo condenó en primera instancia a 16 años por reclutar menores; la sentencia aún no está en firme. La recompensa equivale a unos 2.285 salarios mínimos; por alias Pinocho, el Gobierno ofrece $5.300 millones.",
+      "fuentes": [
+        [
+          "El Heraldo: el Gobierno ofrece $4.000 millones por alias Gabino",
+          "https://www.elheraldo.co/colombia/2026/12/17/gobierno-ofrece-recompensa-de-4000-millones-de-pesos-por-alias-gabino-cabecilla-del-eln/"
+        ],
+        [
+          "Vanguardia: hasta $4.000 millones de recompensa por alias Gabino",
+          "https://www.vanguardia.com/colombia/2026/12/17/gobierno-ofrece-hasta-4000-millones-de-pesos-de-recompensa-por-alias-gabino-del-eln/"
+        ],
+        [
+          "Blu Radio: condenan en primera instancia a 16 años a tres jefes del ELN por reclutar menores en el Cauca",
+          "https://www.bluradio.com/judicial/condenan-a-16-anos-de-carcel-a-tres-integrantes-del-eln-por-reclutar-menores-de-edad-en-cauca-rg10"
+        ],
+        [
+          "Semana: la recompensa por alias Pinocho sube a $5.300 millones",
+          "https://www.semana.com/politica/articulo/de-la-espriella-ofrece-hasta-5300-millones-por-informacion-para-capturar-a-alias-pinocho-de-las-autodefensas-de-la-sierra/202611/"
+        ],
+        [
+          "Ministerio del Trabajo: salario mínimo de 2026, $1.750.905 (Decreto 159)",
+          "https://normograma.mintic.gov.co/mintic/compilacion/docs/decreto_0159_2026.htm"
+        ]
+      ]
+    },
+    {
+      "id": "procuraduria-drones-ejercito-38695-millones-adjudicacion",
+      "hora": "2026-12-17T11:17:00-05:00",
+      "ed": "co",
+      "titular": "Drones del Ejército: la Procuraduría insiste en frenar una compra de $38.695 millones que se adjudicaría este viernes",
+      "texto": "Son cuatro drones, y la adjudicación está prevista para el viernes 18. La Procuraduría pidió otra vez al Ejército no seguir: señala presuntas fallas, como reglas cambiadas después del plazo y papeles entregados tarde que sirvieron para dar puntaje. El presupuesto empezó en $24.600 millones y en noviembre subió 57 %. El Ejército respondió el 12 de diciembre que no adjudicaría mientras revisaba; la Procuraduría dice que esa respuesta no basta.",
+      "fuentes": [
+        [
+          "Infobae: la Procuraduría dio plazo al Ejército para suspender la compra",
+          "https://www.infobae.com/colombia/2026/12/17/lupa-a-la-compra-de-drones-procuraduria-dio-plazo-al-ejercito-para-suspender-contrato-por-38695-millones/"
+        ],
+        [
+          "El Tiempo: ultimátum al Ejército por la compra de drones",
+          "https://www.eltiempo.com/unidad-investigativa/ultimatum-al-ejercito-para-que-respondan-nuevo-requerimiento-de-la-procuraduria-en-millonaria-compra-de-drones-3609892"
+        ],
+        [
+          "El Colombiano: el presupuesto pasó de $24.600 a $38.695 millones",
+          "https://www.elcolombiano.com/colombia/procuraduria-pide-suspender-licitacion-compra-drones-ejercito-por-irregularidades-BG44719392"
+        ]
+      ]
+    },
+    {
+      "id": "camara-eeuu-anula-veto-trump-archivos-epstein-415-5",
+      "hora": "2026-12-17T11:17:00-05:00",
+      "ed": "int",
+      "titular": "La Cámara de Estados Unidos anula el veto de Trump a la ley de los archivos de Epstein: 415 votos contra 5",
+      "texto": "Trump vetó la ley minutos antes de la medianoche del miércoles y dice que es inconstitucional. Esta mañana, la Cámara de Representantes anuló el veto por 415 votos contra 5. Falta el Senado, que también necesita dos tercios y antes la aprobó sin votos en contra. La ley deja a las víctimas y a los fiscales de los estados demandar al Departamento de Justicia para que publique más archivos. El Congreso no anulaba un veto desde enero de 2021.",
+      "fuentes": [
+        [
+          "Telemundo: la Cámara anula el veto de Trump, 415 votos contra 5",
+          "https://www.telemundo.com/noticias/noticias-telemundo/politica/camara-de-representantes-anula-veto-de-trump-a-proyecto-ley-epstein-rcna615166"
+        ],
+        [
+          "elDiario.es: la Cámara anula el veto; lo que dijo Trump",
+          "https://eldiario.es/internacional/camara-representantes-eeuu-reacciona-trump-anula-veto-proyecto-ley-transparencia-epstein_1_13744596.html"
+        ],
+        [
+          "Axios: qué hace la ley y la última anulación de un veto, en 2021",
+          "https://www.axios.com/2026/12/17/trump-epstein-files-bill-veto"
+        ],
+        [
+          "ABC News: el Senado también necesita dos tercios",
+          "https://abcnews.com/Politics/trump-vetoes-2nd-epstein-files-transparency-act/story?id=138991561"
+        ]
+      ]
+    },
+    {
+      "id": "serbia-explosion-14-muertos-von-der-leyen-visita",
+      "hora": "2026-12-17T11:17:00-05:00",
+      "ed": "int",
+      "titular": "Explosión en Serbia: los muertos suben a 14 y Ursula von der Leyen visita hoy a los afectados",
+      "texto": "Las explosiones del sábado en la fábrica de explosivos de Barič, cerca de Belgrado, dejan ya 14 muertos; el primer día se contaban 11. Más de 1.700 personas recibieron atención médica. Serbia declaró allí el estado de desastre y pidió ayuda a la Unión Europea, que envía expertos y laboratorios para medir la contaminación. Hoy visitan la zona la presidenta de la Comisión Europea y la comisaria Marta Kos.",
+      "fuentes": [
+        [
+          "EFE, vía Infobae: von der Leyen visitará Serbia; 14 muertos y más de 1.700 heridos",
+          "https://infobae.com/america/agencias/2026/12/15/von-der-leyen-visitara-serbia-tras-la-explosion-en-una-fabrica-que-dejo-1700-heridos"
+        ],
+        [
+          "Demócrata: von der Leyen viajará a Serbia el jueves; 14 muertos",
+          "https://www.democrata.es/en/international/von-der-leyen-will-visit-serbia-on-thursday-after-the-explosion-in-baric-with-14-dead/"
+        ]
+      ],
+      "nota": [
+        "Explota una fábrica de explosivos cerca de Belgrado: 14 muertos y más de 1.700 personas atendidas",
+        "/mundo/explosion-fabrica-explosivos-baric-serbia-mil-heridos/"
+      ]
+    },
+    {
       "id": "salario-minimo-2027-acuerdo-10-1",
       "hora": "2026-12-17T10:19:00-05:00",
       "ed": "co",
@@ -1671,98 +1767,6 @@
       "nota": [
         "Inflación de noviembre y lo que significa para el salario mínimo",
         "/economia/inflacion-noviembre-2026-salario-minimo-2027/"
-      ]
-    },
-    {
-      "id": "ue-impuestos-tabaco-vapeadores",
-      "hora": "2026-12-11T12:22:00-05:00",
-      "ed": "int",
-      "titular": "La Unión Europea sube los impuestos al tabaco y grava los cigarrillos electrónicos",
-      "texto": "Los ministros de Economía de los 27 países de la Unión Europea acordaron este viernes subir los impuestos especiales al tabaco y poner un impuesto común a los cigarrillos electrónicos, el tabaco calentado y otros productos con nicotina. La reforma salió después de que Malta levantara su veto. Los nuevos mínimos empiezan a regir en 2028.",
-      "fuentes": [
-        [
-          "EFE (vía Infobae)",
-          "https://www.infobae.com/america/agencias/2026/12/11/temas-del-dia-de-efe-internacional-del-viernes-11-de-diciembre-de-2026-1200-gmt/"
-        ],
-        [
-          "Demócrata",
-          "https://www.democrata.es/europa/ue-aprobara-viernes-nuevos-impuestos-tabaco/"
-        ],
-        [
-          "ItaliaOggi",
-          "https://www.italiaoggi.it/diritto-e-fisco/sigarette-ed-e-cig-intesa-ue-sulle-nuove-accise-tassa-minima-piu-che-raddoppiata-dal-2028-bo0gvton"
-        ]
-      ]
-    },
-    {
-      "id": "bombardeo-dunkerque-antioquia",
-      "hora": "2026-12-11T12:21:00-05:00",
-      "ed": "co",
-      "titular": "El Gobierno dice que un bombardeo en Antioquia dejó 20 muertos de la disidencia de alias Calarcá",
-      "texto": "El presidente De la Espriella informó el jueves que la operación «Dunkerque», un bombardeo en el norte de Antioquia, dejó 20 muertos de la estructura Julio César Vargas Torres, de la disidencia de alias Calarcá. El Gobierno la señala como aliada del Clan del Golfo. Dos personas fueron capturadas y dos se entregaron, y el presidente dijo que podría haber más muertos. Por ahora solo hay la versión del Gobierno.",
-      "fuentes": [
-        [
-          "France 24 (AFP)",
-          "https://www.france24.com/es/minuto-a-minuto/20261211-un-bombardeo-contra-un-campamento-de-un-grupo-armado-deja-20-muertos-en-colombia"
-        ],
-        [
-          "El Universal",
-          "https://www.eluniversal.com.co/colombia/2026/12/10/de-la-espriella-confirma-20-fallecidos-en-bombardeo-contra-disidencias-de-las-farc-en-antioquia/"
-        ],
-        [
-          "Infobae",
-          "https://www.infobae.com/america/agencias/2026/12/11/de-la-espriella-asegura-que-podria-haber-muchos-mas-de-20-muertos-en-bombardeo-contra-disidentes-de-las-farc/"
-        ]
-      ]
-    },
-    {
-      "id": "g20-miami-xi-sheinbaum",
-      "hora": "2026-12-11T12:21:00-05:00",
-      "ed": "int",
-      "titular": "El G20 se reúne en Miami: Xi Jinping y Claudia Sheinbaum confirman su viaje",
-      "texto": "La cumbre de líderes del G20 será el 14 y el 15 de diciembre en el club Trump National Doral, en Miami, con Donald Trump de anfitrión. China confirmó este viernes que irá Xi Jinping, y la presidenta de México, Claudia Sheinbaum, avisó a su Senado de que viajará. El príncipe heredero saudí, Mohamed bin Salmán, canceló su viaje.",
-      "fuentes": [
-        [
-          "EFE (vía Infobae)",
-          "https://www.infobae.com/america/agencias/2026/12/11/temas-del-dia-de-efe-internacional-del-viernes-11-de-diciembre-de-2026-1200-gmt/"
-        ],
-        [
-          "N+",
-          "https://www.nmas.com.mx/politica/sheinbaum-viajara-a-miami-del-13-al-15-de-diciembre-para-participar-en-la-cumbre-del-g20/"
-        ],
-        [
-          "EFE (vía Infobae), 08:00 GMT",
-          "https://www.infobae.com/america/agencias/2026/12/11/viernes-11-de-diciembre-de-2026-0800-gmt/"
-        ]
-      ]
-    },
-    {
-      "id": "pasto-cuatro-capturados",
-      "hora": "2026-12-11T12:20:00-05:00",
-      "ed": "co",
-      "titular": "Cuatro capturados por el ataque con dron en Pasto; el señalado de ordenarlo sigue libre",
-      "texto": "La Policía capturó el jueves a cuatro personas señaladas de participar en el ataque con dron del miércoles en Pasto, cuando llegaba el presidente De la Espriella. Según la Policía, serían de la estructura Franco Benavides, de las disidencias de alias Iván Mordisco. Alias Caregato, a quien el Gobierno señala de ordenar el ataque, no está entre ellos. El explosivo mató a una mujer; su padre murió el viernes en el hospital. Corrección: aquí decíamos que seguía en cuidados intensivos; ese parte médico era del jueves. Los capturados son señalados: ningún juez los ha condenado.",
-      "fuentes": [
-        [
-          "El Tiempo",
-          "https://www.eltiempo.com/politica/abelardo-de-la-espriella/atentado-contra-el-presidente-abelardo-de-la-espriella-en-pasto-ultimas-noticias-reacciones-y-novedades-sobre-el-caso-3608304"
-        ],
-        [
-          "Diario del Sur",
-          "https://diariodelsur.com.co/noticias/capturan-a-cuatro-presuntos-implicados-en-atentado-contra-de-la-espriella-en-pasto"
-        ],
-        [
-          "El Tiempo, parte médico del 10 de diciembre",
-          "https://www.eltiempo.com/colombia/cali/hospital-san-pedro-confirma-que-hugo-riascos-sigue-en-uci-en-condicion-critica-tras-ataque-con-dron-en-su-casa-de-pasto-este-es-el-parte-medico-3608451"
-        ],
-        [
-          "La FM: murió el viernes 11",
-          "https://www.lafm.com.co/orden-publico/atentado-contra-de-la-espriella-fallecio-hugo-riascos-419914"
-        ]
-      ],
-      "nota": [
-        "Lo que se sabe del ataque en Pasto y de los drones en El Tarra",
-        "/colombia/drones-explosivos-pasto-el-tarra-tres-muertos/"
       ]
     }
   ]
