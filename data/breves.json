@@ -2,6 +2,94 @@
   "_nota": "«Al minuto»: noticias cortas propias de la redacción Blanc (pedido del dueño, 11 dic. 2026: «noticias minuto a minuto, propias nuestras»). Reglas en CLAUDE.md, sección «Al minuto». Cada breve: id (único, sin espacios), hora (de publicación, hora de Bogotá), ed (co o int), titular, texto (de 2 a 4 frases propias, máximo unas 80 palabras), fuentes (mínimo dos medios serios o una fuente oficial) y nota (opcional: [título, enlace] a una noticia del diario). La más nueva va primero, pero el orden lo pone build.py.",
   "items": [
     {
+      "id": "unal-rector-pena-hasta-2029-consejo-superior",
+      "hora": "2026-12-17T14:19:00-05:00",
+      "ed": "co",
+      "titular": "Universidad Nacional: el Consejo Superior decide que el rector Ismael Peña siga hasta febrero de 2029",
+      "texto": "El Consejo Superior Universitario decidió hoy, por mayoría, que los tres años de José Ismael Peña cuentan desde que se posesionó, en febrero de 2026. Así seguiría hasta el 18 de febrero de 2029: casi dos años más de lo que se esperaba, que era el 30 de abril de 2027. Peña fue elegido en marzo de 2024, pero pasó 21 meses sin poder asumir. Un abogado advierte que puede haber nuevas demandas.",
+      "fuentes": [
+        [
+          "El Tiempo: el Consejo Superior decide que Peña sigue hasta febrero de 2029",
+          "https://www.eltiempo.com/vida/educacion/universidad-nacional-consejo-superior-decide-que-el-rector-jose-ismael-pena-seguira-en-el-cargo-hasta-febrero-de-3610103"
+        ],
+        [
+          "Infobae: su periodo se cuenta desde la posesión del 19 de febrero de 2026",
+          "https://www.infobae.com/colombia/2026/12/17/jose-pena-reyes-seguira-como-rector-de-la-universidad-nacional-hasta-2029-esto-decidio-el-consejo-superior-universitario/"
+        ],
+        [
+          "Semana: la Universidad Nacional decide hasta cuándo estará el rector",
+          "https://www.semana.com/educacion/articulo/universidad-nacional-tomo-decision-sobre-el-periodo-del-rector-jose-ismael-pena-hasta-cuando-estara-en-el-cargo/202626/"
+        ]
+      ]
+    },
+    {
+      "id": "cancilleria-investiga-contrato-32658-millones-centro-datos-cartagena",
+      "hora": "2026-12-17T14:19:00-05:00",
+      "ed": "co",
+      "titular": "La Cancillería abre una investigación disciplinaria por un contrato de $32.658 millones del Gobierno anterior",
+      "texto": "La oficina de control disciplinario de la Cancillería investiga un contrato de equipos de tecnología firmado en el Gobierno de Gustavo Petro. El ministerio dice que se le pagó al contratista aunque no cumplió, y que un centro de datos en Cartagena gastaría unos $216 millones de luz al año sin servir. El contrato equivale a unos 18.650 salarios mínimos. Por ahora solo hay la versión de la Cancillería, que partió de una denuncia anónima.",
+      "fuentes": [
+        [
+          "Semana: la Cancillería abrió una investigación por presuntas irregularidades en un contrato de $32.658 millones",
+          "https://www.semana.com/confidenciales/articulo/ministerio-de-relaciones-exteriores-abrio-investigacion-por-presuntas-irregularidades-en-millonario-contrato-del-gobierno-petro/202657/"
+        ],
+        [
+          "El Heraldo: el caso pasará también a la Contraloría y a la Fiscalía",
+          "https://www.elheraldo.co/colombia/2026/12/17/cancilleria-abre-investigacion-disciplinaria-por-contrato-de-32658-millones-del-gobierno-anterior/"
+        ],
+        [
+          "Ministerio del Trabajo: salario mínimo de 2026, $1.750.905 (Decreto 159)",
+          "https://normograma.mintic.gov.co/mintic/compilacion/docs/decreto_0159_2026.htm"
+        ]
+      ]
+    },
+    {
+      "id": "banxico-mantiene-tasa-6-25-votacion-4-1",
+      "hora": "2026-12-17T14:19:00-05:00",
+      "ed": "int",
+      "titular": "México deja su tasa de interés en 6,25 %, casi la mitad que la de Colombia",
+      "texto": "El Banco de México dejó hoy su tasa en 6,25 %, en su última reunión del año. Cuatro de sus cinco miembros votaron así; uno quería subirla a 6,50 %. En México los precios subieron 3,88 % en un año; en Colombia, 6,62 %. Aquí la tasa del Banco de la República está en 12,25 %, y su junta decide mañana.",
+      "fuentes": [
+        [
+          "Excélsior: Banxico mantiene la tasa en 6,25 % en votación dividida",
+          "https://www.excelsior.com.mx/finanzas/banxico-mantiene-tasa-interes-6-25-votacion-dividida-heath-voto-por-subirla"
+        ],
+        [
+          "La Razón: en su última decisión de 2026, Banxico deja la tasa en 6,25 %",
+          "https://www.razon.com.mx/negocios/2026/12/17/banxico-en-su-ultima-decision-del-2026-mantiene-en-625-tasa-de-interes/"
+        ],
+        [
+          "Banco de la República: tasa de 12,25 % (junta de octubre de 2026)",
+          "https://www.banrep.gov.co/es/noticias/junta-directiva/junta-directiva-octubre-2026"
+        ],
+        [
+          "DANE: inflación de noviembre de 2026, 6,62 %",
+          "https://www.dane.gov.co/files/operaciones/IPC/nov2026/bol-IPC-nov2026.pdf"
+        ]
+      ]
+    },
+    {
+      "id": "fiscalia-europea-registra-sede-vox-madrid-buxade",
+      "hora": "2026-12-17T14:19:00-05:00",
+      "ed": "int",
+      "titular": "La Fiscalía Europea registra la sede de Vox en Madrid por un posible fraude con fondos de la Unión Europea",
+      "texto": "Con apoyo de la Policía, la Fiscalía Europea hizo hoy diligencias en la sede de Vox, en Madrid. Investiga un posible fraude con fondos europeos en contratos de asistentes de sus eurodiputados, y pidió quitarle la inmunidad a uno de ellos, Jorge Buxadé. Vox dice que los contratos son legales y habla de persecución del Gobierno en funciones. Llega mientras Vox negocia con el PP el nuevo Gobierno de España.",
+      "fuentes": [
+        [
+          "Fiscalía Europea: diligencias en la sede de un partido en España por posible fraude al presupuesto de la Unión Europea",
+          "https://www.eppo.europa.eu/media/news/spain-investigative-actions-party-headquarters-probe-possible-fraud-against-eu-budget-2026-12-17_en"
+        ],
+        [
+          "El Cronista: la Fiscalía Europea registra la sede de Vox y pide retirar la inmunidad a Buxadé; la respuesta del partido",
+          "https://www.cronista.com/espana/politica-es/la-fiscalia-europea-registra-la-sede-de-vox-por-un-posible-fraude-con-fondos-de-la-ue-pide-retirar-la-inmunidad-al-eurodiputado-jorge-buxade/"
+        ],
+        [
+          "EFE, vía Infobae: Feijóo y Abascal siguen negociando un acuerdo",
+          "https://www.infobae.com/america/agencias/2026/12/17/temas-del-dia-de-efe-internacional-del-jueves-17-de-diciembre-de-2026-1200-gmt/"
+        ]
+      ]
+    },
+    {
       "id": "jep-imputa-pablo-catatumbo-pacifico-medio-caso-09",
       "hora": "2026-12-17T13:20:00-05:00",
       "ed": "co",
@@ -1686,90 +1774,6 @@
         [
           "El Tiempo",
           "https://www.eltiempo.com/economia/sectores/fitch-mantiene-nota-de-colombia-en-bb-pero-advierte-limites-por-deficit-fiscal-alta-inflacion-y-gobernanza-debil-3608436"
-        ]
-      ]
-    },
-    {
-      "id": "eeuu-senado-cierre-gobierno",
-      "hora": "2026-12-11T15:19:00-05:00",
-      "ed": "int",
-      "titular": "Estados Unidos, a horas de un cierre del Gobierno: el Senado da el primer paso para evitarlo",
-      "texto": "El Senado votó 85 a 14 para empezar a debatir la ley que da plata al Gobierno federal hasta el 19 de marzo de 2027. La Cámara de Representantes ya la había aprobado, 344 a 74. La votación final del Senado se esperaba para la noche; después, la ley pasa a la firma de Trump. Si no se aprueba antes de la medianoche, muchas oficinas federales cierran.",
-      "fuentes": [
-        [
-          "Government Executive (en inglés)",
-          "https://www.govexec.com/management/2026/12/stopgap-funding-bill-avert-government-shutdown-clears-early-senate-vote/417736/"
-        ],
-        [
-          "US News America (en inglés): la votación 85 a 14",
-          "https://usnewsamerica.com/senate-votes-85-14-to-advance-house-stopgap-funding-bill-through-march-19-ahead-of-midnight-deadline/"
-        ],
-        [
-          "EFE, vía Infobae",
-          "https://www.infobae.com/america/agencias/2026/12/11/el-senado-vota-in-extremis-un-proyecto-de-financiacion-para-evitar-el-cierre-de-gobierno-en-eeuu/"
-        ]
-      ]
-    },
-    {
-      "id": "brasil-inflacion-noviembre-4-82",
-      "hora": "2026-12-11T15:19:00-05:00",
-      "ed": "int",
-      "titular": "La inflación de Brasil sube a 4,82 %: menos que en Colombia, pero por encima de su tope",
-      "texto": "Los precios en Brasil subieron 4,82 % en los doce meses hasta noviembre, según el IBGE, su entidad oficial de estadística. Es el dato más alto desde septiembre de 2025 y supera por tercer mes el tope de 4,5 % de su meta. La comida subió 1,70 % solo en noviembre. En Colombia, la inflación anual de noviembre fue de 6,62 % (DANE).",
-      "fuentes": [
-        [
-          "Economic News Brasil (en portugués)",
-          "https://economicnewsbrasil.com.br/2026/12/11/ipca-de-novembro-inflacao-2026/"
-        ],
-        [
-          "América Económica",
-          "https://americaeconomica.com/noticia/economia/brasil-inflacion-noviembre-2026.html"
-        ],
-        [
-          "The Rio Times (en inglés)",
-          "https://www.riotimesonline.com/brazil-ipca-inflation-november-2026-food-prices/"
-        ]
-      ]
-    },
-    {
-      "id": "ue-sanciones-rusia-paquete-22",
-      "hora": "2026-12-11T14:16:00-05:00",
-      "ed": "int",
-      "titular": "La Unión Europea pacta su paquete de sanciones número 22 contra Rusia: veta a sus soldados y a su bandera en el deporte",
-      "texto": "Los 27 países de la Unión Europea acordaron este viernes su paquete de sanciones número 22 contra Rusia por la guerra en Ucrania. Niega la visa a los soldados rusos que combatieron allí, prohíbe a los deportistas rusos competir con su bandera en torneos de la Unión y añade bancos, criptomonedas y barcos a la lista negra. Las sanciones económicas se renovarán cada tres años, no cada seis meses como hasta ahora. Bulgaria levantó su veto.",
-      "fuentes": [
-        [
-          "Euronews",
-          "https://es.euronews.com/2026/12/11/la-ue-aprueba-nuevas-sanciones-a-rusia-con-vetos-a-bancos-soldados-y-deportistas"
-        ],
-        [
-          "DW, vía Yahoo Noticias",
-          "https://es-us.noticias.yahoo.com/ue-aprueba-paquete-sanciones-rusia-183800975.html"
-        ],
-        [
-          "Euronews (en inglés): el veto de Bulgaria",
-          "https://www.euronews.com/2026/12/11/eu-sanctions-russias-banks-soldiers-and-athletes-as-bulgaria-lifts-veto"
-        ]
-      ]
-    },
-    {
-      "id": "kiev-coche-bomba-general",
-      "hora": "2026-12-11T14:16:00-05:00",
-      "ed": "int",
-      "titular": "Un coche bomba mata a cuatro personas en el centro de Kiev, entre ellas un general ucraniano",
-      "texto": "Una explosión incendió dos carros este viernes en el centro de Kiev y mató a cuatro personas, entre ellas un general de brigada, un teniente coronel y un mayor, según fuentes policiales. La Fiscalía de Ucrania lo investiga como un ataque terrorista y el servicio de seguridad culpa a Rusia, que no ha respondido. En Zaporiyia, otro ataque ruso contra el transporte público mató a cinco personas más: ya son 25 muertos en buses ese día, según el gobernador.",
-      "fuentes": [
-        [
-          "ABC News (Australia)",
-          "https://www.abc.net.au/news/2026-12-12/russian-bus-strikes-kill-25-in-kyiv/107491690"
-        ],
-        [
-          "Meduza",
-          "https://meduza.io/en/feature/2026/12/11/car-explosion-in-kyiv-kills-four-ukrainian-servicemen-including-a-general"
-        ],
-        [
-          "The Moscow Times",
-          "https://www.themoscowtimes.com/2026/12/11/car-blast-in-kyiv-kills-ukrainian-general-a812502"
         ]
       ]
     }
