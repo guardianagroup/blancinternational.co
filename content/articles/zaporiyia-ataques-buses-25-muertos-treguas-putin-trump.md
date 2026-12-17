@@ -6,7 +6,7 @@ kicker: "Guerra en Ucrania"
 temas: [guerras]
 seo_title: "Zaporiyia: 27 muertos en dos buses y Putin propone dos treguas"
 date: 2026-12-11T18:05:00-05:00
-updated: 2026-12-12T07:21:00-05:00
+updated: 2026-12-17T17:16:00-05:00
 dek: "Primero, un dron golpeó un minibús; después, otro ataque alcanzó un bus municipal. Horas más tarde, el Kremlin propuso dos altos el fuego, por Año Nuevo y por la Navidad ortodoxa, y Trump anunció un canje de 3.404 prisioneros."
 description: "Rusia atacó dos buses en Zaporiyia, Ucrania, el 11 de diciembre de 2026: 27 muertos y 50 heridos, según las autoridades ucranianas. Horas después, Putin propuso dos treguas por las fiestas y Trump anunció un canje de 3.404 prisioneros. En Kiev, un coche bomba mató a cuatro personas."
 cover: {number: "27", unit: "muertos en dos buses de Zaporiyia en un solo día", tone: red}
@@ -28,11 +28,13 @@ sources:
   - {name: "Infobae — Trump anunció un acuerdo con Putin para dos treguas navideñas y otro intercambio de prisioneros", url: "https://www.infobae.com/america/mundo/2026/12/11/trump-anuncio-un-acuerdo-con-putin-para-dos-treguas-navidenas-y-otro-intercambio-de-prisioneros-con-ucrania/"}
   - {name: "Al Jazeera — Cifras de la misión de la ONU sobre civiles muertos en Ucrania en 2026", url: "https://www.aljazeera.com/amp/news/2026/9/16/at-least-five-killed-in-russian-drone-strike-near-ukraine-front-line"}
   - {name: "Euronews — La UE aprueba nuevas sanciones a Rusia con vetos a bancos, soldados y deportistas", url: "https://es.euronews.com/2026/12/11/la-ue-aprueba-nuevas-sanciones-a-rusia-con-vetos-a-bancos-soldados-y-deportistas"}
-reply: "Rusia no se había pronunciado sobre los ataques contra los buses al cierre de esta nota, y las cifras son las de las autoridades ucranianas (EFE, vía Infobae). Tampoco había respondido por el coche bomba de Kiev, del que Ucrania la culpa (The Moscow Times). El Kremlin dijo que Putin propuso las dos treguas, y Ucrania no había dicho si las acepta (Infobae)."
+  - {name: "Kyiv Independent — Black Sea excluded from proposed Christmas, New Year ceasefire, Kremlin claims (17 dic.)", url: "https://kyivindependent.com/black-sea-excluded-from-proposed-christmas-new-year-ceasefire-kremlin-claims/"}
+  - {name: "Reuters, vía ThePrint — Russia says holiday ceasefires with Ukraine will extend to Black Sea (17 dic.)", url: "https://theprint.in/world/russia-says-holiday-ceasefires-with-ukraine-will-extend-to-black-sea/3129855/"}
+reply: "Rusia no se había pronunciado sobre los ataques contra los buses al cierre de esta nota, y las cifras son las de las autoridades ucranianas (EFE, vía Infobae). Tampoco había respondido por el coche bomba de Kiev, del que Ucrania la culpa (The Moscow Times). El Kremlin dijo que Putin propuso las dos treguas, y Ucrania no había dicho si las acepta (Infobae). Después, Zelenski dijo que Ucrania cumplirá las tres treguas (Kyiv Independent, 17 dic.)."
 simple:
   - "Dos ataques rusos contra buses mataron a 27 personas en la ciudad ucraniana de Zaporiyia, según las autoridades de Ucrania."
   - "Horas después, el Kremlin dijo que Putin propone dos treguas por las fiestas, y Trump anunció un canje de 3.404 prisioneros."
-  - "Ucrania aún no había respondido a las treguas, y en Kiev un coche bomba mató a cuatro personas, entre ellas un general."
+  - "Ucrania aceptó después las treguas, que ya son tres; en Kiev, un coche bomba mató a cuatro personas, entre ellas un general."
 adivina:
   pregunta: "¿Cuántos prisioneros intercambiarían Rusia y Ucrania en el canje que anunció Trump?"
   opciones: ["340", "1.000", "1.702", "3.404"]
@@ -71,7 +73,9 @@ El Kremlin dijo que Putin propuso dos altos el fuego (AFP):
 
 Trump, que habló por teléfono con Putin, anunció además un canje de **3.404 prisioneros**: 1.702 por cada lado. Se pactó en negociaciones en Abu Dabi (Infobae). Trump habló de una «conversación muy productiva» y mencionó una posible tercera tregua, del 24 al 26 de diciembre, que no está confirmada.
 
-Ucrania no había dicho si acepta las treguas (Infobae).
+Ucrania no había dicho ese día si acepta las treguas (Infobae).
+
+**Actualización del 17 de diciembre.** Ya son **tres treguas de 48 horas** entre el 24 de diciembre y el 8 de enero, por las dos Navidades y el Año Nuevo (Reuters, vía ThePrint). Zelenski dijo que Ucrania las cumplirá (Kyiv Independent). El jueves 17, el portavoz del Kremlin, Dmitri Peskov, dijo primero que no incluían el mar Negro. Horas después dijo que sí, siempre que Ucrania no ataque allí (Kyiv Independent; Reuters, vía ThePrint).
 
 > [!dato] **Para dimensionarlo.** La guerra empezó el 24 de febrero de 2022 y lleva más de **1.750 días**. Las treguas propuestas suman unos pocos días. *(Cuenta de Blanc.)*
 
