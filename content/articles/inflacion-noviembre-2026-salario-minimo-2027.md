@@ -7,9 +7,9 @@ kicker: "Tu bolsillo"
 temas: [bolsillo]
 seo_title: "Inflación de noviembre 2026: 6,62 % y salario mínimo 2027"
 date: 2026-12-10T10:03:00-05:00
-updated: 2026-12-11T18:58:00-05:00
+updated: 2026-12-17T10:19:00-05:00
 dek: "Los precios subieron 6,62 % en un año, el dato más alto desde julio de 2024. La papa subió 102 %. Las centrales obreras piden un aumento de 16 % y los empresarios ofrecen 6,77 %. La diferencia es de $161.609 al mes."
-description: "La inflación de Colombia llegó a 6,62 % anual en noviembre de 2026 (DANE), la más alta desde julio de 2024. Qué subió más, en qué ciudades y cuánto quedaría el salario mínimo de 2027 según cada propuesta: de $1.869.441 (empresarios, 6,77 %) a $2.031.050 (centrales obreras, 16 %)."
+description: "La inflación de Colombia llegó a 6,62 % anual en noviembre de 2026 (DANE), la más alta desde julio de 2024. Qué subió más y en qué ciudades. El salario mínimo de 2027 quedó en $1.927.746 (10,1 % más), $2.222.000 con el auxilio de transporte, por acuerdo del 15 de diciembre."
 cover: {number: "6,62 %", unit: "subieron los precios en un año (DANE, noviembre de 2026)", tone: gold}
 facts:
   - {n: "6,62 %", u: "", l: "inflación anual de noviembre, la más alta desde julio de 2024 (DANE, citado por La República y La FM)"}
@@ -45,11 +45,15 @@ sources:
   - {name: "Noticias RCN — Acuerdo para subir el salario mínimo de 2027 (11 dic.)", url: "https://www.noticiasrcn.com/economia/acuerdo-para-subir-el-salario-minimo-2027-1090974"}
   - {name: "El Tiempo — Mintrabajo: hay disposición para definir el salario mínimo de 2027, pero aún no hay cifra (11 dic.)", url: "https://www.eltiempo.com/economia/sectores/mintrabajo-anuncia-un-acuerdo-para-definir-el-salario-minimo-de-2027-pero-aun-no-revela-la-cifra-3608771"}
   - {name: "Cambio — Hubo acuerdo: el salario mínimo subirá 16 % para 2023 (dic. 2022)", url: "https://cambiocolombia.com/economia/articulo/2022/12/hubo-acuerdo-salario-minimo-subira-16-por-ciento-para-2023"}
+  - {name: "Portafolio — El salario mínimo de 2027 quedó en $2.222.000 con auxilio de transporte (15 dic.)", url: "https://www.portafolio.co/economia/gobierno/salario-minimo-2027-quedo-en-2-222-000-con-auxilio-de-transporte-tras-aumento-de-10-508374"}
+  - {name: "El Colombiano — Hay acuerdo: el salario mínimo de 2027 sube 10,10 % y el auxilio de transporte 18,13 % (15 dic.)", url: "https://www.elcolombiano.com/negocios/acuerdo-salario-minimo-2027-gobierno-empresas-sindicatos-en-cuanto-quedo-PO44867945"}
+  - {name: "La República — La CUT y la CPC se apartan del acuerdo sobre el salario mínimo (15 dic.)", url: "https://www.larepublica.co/economia/cut-y-cpc-se-apartan-del-acuerdo-sobre-el-aumento-del-salario-minimo-4547496"}
+  - {name: "Blu Radio — El salario mínimo sube 10,1 % sin el respaldo de la CUT ni de la Confederación de Pensionados (15 dic.)", url: "https://www.bluradio.com/economia/salario-minimo-sube-10-1-sin-el-respaldo-de-la-cut-ni-de-la-confederacion-de-pensionados-rg10"}
 reply: "La ministra de Trabajo, Natalia López Fuentes, hace de mediadora y no ha propuesto una cifra. Ha dicho que quiere que este año el salario mínimo salga de un acuerdo y no de un decreto. El Ministerio de Hacienda calcula que cada punto de aumento por encima de la inflación le cuesta al Estado $1,1 billones en 2027. No encontramos una declaración del Gobierno sobre el dato de inflación de noviembre. Si el Gobierno, los sindicatos o los gremios quieren precisar algo, escríbanos a redaccion@blancinternational.co."
 simple:
   - "En noviembre, las cosas costaban 6,62 % más que un año antes. Es el dato más alto desde julio de 2024."
   - "Lo que más subió fue la papa, que cuesta el doble, y también subieron la luz, los arriendos y comer fuera de casa."
-  - "Ahora se discute el salario mínimo de 2027: las centrales obreras piden 16 % y los empresarios ofrecen 6,77 %."
+  - "El salario mínimo de 2027 ya está acordado: sube 10,1 % y queda en $1.927.746, unos 3,5 puntos más que la inflación."
 adivina:
   pregunta: "¿Cuánto subió el precio de la papa en Colombia en un año?"
   opciones: ["12 %", "35 %", "60 %", "Más de 100 %"]
@@ -130,12 +134,17 @@ Desde 2022 no hay acuerdo y el aumento ha salido por decreto (IFM Noticias).
 
 **Precisión, 11 de diciembre, 6:58 p. m.** Todavía no hay acuerdo sobre el aumento. Al cerrar la jornada, la ministra del Trabajo, Natalia López Fuentes, lo dijo así: «No hay un acuerdo aún porque no hay una cifra definida». Agregó que las partes tienen toda la disposición de concertar ([El Tiempo](https://www.eltiempo.com/economia/sectores/mintrabajo-anuncia-un-acuerdo-para-definir-el-salario-minimo-de-2027-pero-aun-no-revela-la-cifra-3608771)). Lo pactado fue seguir negociando: la mesa vuelve a reunirse el lunes 14 de diciembre a las 9 de la mañana, y el primer plazo vence el 15. En la actualización de las 5:16 p. m. dijimos que ya había acuerdo: no era así.
 
+**Actualización, 17 de diciembre: ya hay acuerdo y cifra.** El lunes 15 de diciembre, el Gobierno, los gremios y parte de las centrales acordaron que el salario mínimo de 2027 suba **10,1 %**: queda en **$1.927.746** al mes. El auxilio de transporte sube 18,13 %, a $294.254. Con los dos, quien gana el mínimo recibirá **$2.222.000** desde el 1 de enero de 2027 ([Portafolio](https://www.portafolio.co/economia/gobierno/salario-minimo-2027-quedo-en-2-222-000-con-auxilio-de-transporte-tras-aumento-de-10-508374) y [El Colombiano](https://www.elcolombiano.com/negocios/acuerdo-salario-minimo-2027-gobierno-empresas-sindicatos-en-cuanto-quedo-PO44867945)). Firmaron la CGT, la CTC y la Confederación Democrática de Pensionados. La CUT y la Confederación de Pensionados de Colombia se apartaron: dicen que el aumento no responde a lo que necesitan trabajadores y pensionados, y defendían el 16 % ([La República](https://www.larepublica.co/economia/cut-y-cpc-se-apartan-del-acuerdo-sobre-el-aumento-del-salario-minimo-4547496)). Es el primer acuerdo desde diciembre de 2022.
+
+> [!dato] **Para dimensionarlo.** El aumento (10,1 %) queda unos **3,5 puntos por encima** de la inflación de noviembre (6,62 %). Es menos de la mitad del aumento de 2026, que fue de 23 % y salió por decreto. En pesos: $176.841 más al mes de salario y $222.000 más contando el auxilio de transporte. Son cálculos nuestros con las cifras del acuerdo.
+
 ## Cuánto quedaría, según cada propuesta
 
 | Quién | Aumento | Nuevo salario | Pesos de más al mes |
 |---|---|---|---|
 | Empresarios: propuesta oficial | 6,77 % | $1.869.441 | $118.536 |
 | Centrales obreras: propuesta oficial | 16 % | $2.031.050 | $280.145 |
+| **Acuerdo del 15 de diciembre** | **10,1 %** | **$1.927.746** | **$176.841** |
 
 Son cálculos sobre el salario de hoy, sin el auxilio de transporte (El Tiempo). Antes de las propuestas oficiales, Fenalco hablaba de un tope de 9 % y la CUT de un mínimo de 10 %.
 
@@ -161,6 +170,6 @@ Hay otro costo. El Ministerio de Hacienda calcula que cada punto de aumento por 
 
 **Lee también:** [Cuánto cobran los bancos por prestar plata](/economia/bancos-usura-y-margenes/), [El Niño más fuerte desde 1950](/ciencia/el-nino-mas-fuerte-desde-1950-colombia-embalses/) y [la Ley de Rescate, aprobada en primer debate](/economia/ley-de-rescate-aprobada-primer-debate-remesas-cerveza/).
 
-> [!pregunta] ¿Habrá acuerdo el lunes 14 y en qué punto entre 6,77 % y 16 % quedará? ¿Subirá el Banco de la República su tasa el 18 de diciembre?
+> [!pregunta] El acuerdo quedó en 10,1 %, entre el 6,77 % de los empresarios y el 16 % de las centrales. ¿Alcanzará si los precios siguen subiendo en 2027? ¿Subirá el Banco de la República su tasa el 18 de diciembre?
 
-**¿Cuánto debería subir el salario mínimo de 2027? ¿Qué es lo que más te ha subido a ti este año? Cuéntanos en los comentarios.**
+**¿Te parece justo un aumento de 10,1 % para 2027? ¿Qué es lo que más te ha subido a ti este año? Cuéntanos en los comentarios.**

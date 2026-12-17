@@ -2,6 +2,90 @@
   "_nota": "«Al minuto»: noticias cortas propias de la redacción Blanc (pedido del dueño, 11 dic. 2026: «noticias minuto a minuto, propias nuestras»). Reglas en CLAUDE.md, sección «Al minuto». Cada breve: id (único, sin espacios), hora (de publicación, hora de Bogotá), ed (co o int), titular, texto (de 2 a 4 frases propias, máximo unas 80 palabras), fuentes (mínimo dos medios serios o una fuente oficial) y nota (opcional: [título, enlace] a una noticia del diario). La más nueva va primero, pero el orden lo pone build.py.",
   "items": [
     {
+      "id": "salario-minimo-2027-acuerdo-10-1",
+      "hora": "2026-12-17T10:19:00-05:00",
+      "ed": "co",
+      "titular": "Salario mínimo de 2027: sube 10,1 % y queda en $1.927.746; con el auxilio de transporte, $2.222.000",
+      "texto": "El Gobierno, los empresarios, la CGT, la CTC y una confederación de pensionados acordaron el lunes 15 un aumento de 10,1 % para 2027. El auxilio de transporte sube 18,13 %, a $294.254. Es el primer acuerdo desde 2022 y queda unos 3,5 puntos por encima de la inflación (6,62 %). La CUT y la Confederación de Pensionados de Colombia se apartaron: pedían 16 %. En 2026 el mínimo había subido 23 %, por decreto.",
+      "fuentes": [
+        [
+          "Portafolio: el salario mínimo de 2027 quedó en $2.222.000 con auxilio de transporte",
+          "https://www.portafolio.co/economia/gobierno/salario-minimo-2027-quedo-en-2-222-000-con-auxilio-de-transporte-tras-aumento-de-10-508374"
+        ],
+        [
+          "El Colombiano: hay acuerdo, el salario mínimo de 2027 sube 10,10 % y el auxilio de transporte 18,13 %",
+          "https://www.elcolombiano.com/negocios/acuerdo-salario-minimo-2027-gobierno-empresas-sindicatos-en-cuanto-quedo-PO44867945"
+        ],
+        [
+          "La República: la CUT y la CPC se apartan del acuerdo sobre el salario mínimo",
+          "https://www.larepublica.co/economia/cut-y-cpc-se-apartan-del-acuerdo-sobre-el-aumento-del-salario-minimo-4547496"
+        ],
+        [
+          "Blu Radio: el salario mínimo sube 10,1 % sin el respaldo de la CUT ni de la Confederación de Pensionados",
+          "https://www.bluradio.com/economia/salario-minimo-sube-10-1-sin-el-respaldo-de-la-cut-ni-de-la-confederacion-de-pensionados-rg10"
+        ]
+      ],
+      "nota": [
+        "La inflación sube a 6,62 % y así arranca la pelea por el salario mínimo de 2027",
+        "/economia/inflacion-noviembre-2026-salario-minimo-2027/"
+      ]
+    },
+    {
+      "id": "acuerdo-aranceles-estados-unidos-colombia-flores-cero",
+      "hora": "2026-12-17T10:19:00-05:00",
+      "ed": "co",
+      "titular": "Acuerdo con Estados Unidos: flores, confecciones y aceite de palma dejarían de pagar el arancel de 12,5 %",
+      "texto": "Colombia y Estados Unidos dicen que cerraron casi toda la negociación de un acuerdo comercial. Flores, confecciones, esmeraldas y aceite de palma, con ventas por unos 2.100 millones de dólares, pasarían de pagar 12,5 % a 0 %. Así, de cada 100 dólares que Colombia vende allá, 81 entrarían libres de ese arancel; hoy son 69. A cambio, Colombia quitaría aranceles a la comida y al etanol de Estados Unidos. Falta el texto final, y la SAC pide claridad para el campo.",
+      "fuentes": [
+        [
+          "El Colombiano: estos productos colombianos entrarían sin aranceles del 12,5 %",
+          "https://www.elcolombiano.com/negocios/colombia-acuerdo-comercial-estados-unidos-aranceles-exportaciones-productos-PN44948777"
+        ],
+        [
+          "El Heraldo: Estados Unidos revela los detalles del acuerdo comercial con Colombia",
+          "https://www.elheraldo.co/economia/2026/12/17/estados-unidos-revela-los-detalles-del-acuerdo-comercial-con-colombia-para-eliminar-aranceles-estos-son-los-compromisos-negociados/"
+        ],
+        [
+          "El Heraldo: el acuerdo regiría desde 2027, tras su trámite en el Congreso",
+          "https://www.elheraldo.co/colombia/2026/12/17/acuerdo-arancelario-entre-colombia-y-ee-uu-regira-desde-2027-tras-tramite-en-el-congreso/"
+        ]
+      ]
+    },
+    {
+      "id": "banco-inglaterra-mantiene-tasa-4-votacion-5-4",
+      "hora": "2026-12-17T10:19:00-05:00",
+      "ed": "int",
+      "titular": "El Banco de Inglaterra deja su tasa en 4 %, pero cuatro de sus nueve miembros querían subirla",
+      "texto": "El Banco de Inglaterra mantuvo hoy su tasa de interés en 4 %, en una votación de 5 contra 4. Los cuatro que perdieron pedían subirla a 4,25 %. La inflación del Reino Unido está en 3,6 % y el banco dice que podría subir la tasa en febrero. Poco después, el Banco Central Europeo subió la suya a 2,75 %. En Colombia, con una inflación de 6,62 %, la tasa está en 12,25 %.",
+      "fuentes": [
+        [
+          "Banco de Inglaterra: la tasa se mantiene en 4 % (resumen y actas de diciembre de 2026)",
+          "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026"
+        ],
+        [
+          "Financial News: el Banco de Inglaterra mantiene la tasa en 4 % en una votación de 5 contra 4",
+          "https://www.financial-news.co.uk/bank-of-england-holds-bank-rate-at-4-on-a/"
+        ]
+      ]
+    },
+    {
+      "id": "zelenski-bruselas-costa-von-der-leyen-trump-rusia",
+      "hora": "2026-12-17T10:19:00-05:00",
+      "ed": "int",
+      "titular": "Zelenski, en Bruselas con los jefes de la Unión Europea: dice que Trump «se pone del lado de Rusia»",
+      "texto": "El presidente de Ucrania se reunió hoy en Bruselas con António Costa y Ursula von der Leyen, que le dieron su respaldo en público. También verá al jefe de la OTAN, Mark Rutte, y está previsto firmar un acuerdo de cooperación en la industria de defensa. En una entrevista, Zelenski dijo que Trump «se pone del lado de Rusia». Trump había dicho en el G20 de Miami que duda que Zelenski quiera la paz y que cree que Putin sí.",
+      "fuentes": [
+        [
+          "AP, vía WSLS: los líderes de la Unión Europea respaldan a Zelenski mientras Estados Unidos se acerca a Putin",
+          "https://www.wsls.com/business/2026/12/17/european-union-leaders-rally-behind-zelenskyy-as-the-us-moves-closer-to-putin/"
+        ],
+        [
+          "LaPresse: Zelenski, en Bruselas para una reunión a tres con Costa y von der Leyen",
+          "https://uk.lapresse.it/world-en/2026/12/17/ukraine-zelensky-in-brussels-for-trilateral-meeting-with-costa-and-von-der-leyen/"
+        ]
+      ]
+    },
+    {
       "id": "ley-de-rescate-camara-poderes-presidente-faltan-articulos",
       "hora": "2026-12-17T09:16:00-05:00",
       "ed": "co",
@@ -1679,27 +1763,6 @@
       "nota": [
         "Lo que se sabe del ataque en Pasto y de los drones en El Tarra",
         "/colombia/drones-explosivos-pasto-el-tarra-tres-muertos/"
-      ]
-    },
-    {
-      "id": "israel-eisenkot-primer-ministro",
-      "hora": "2026-12-11T12:20:00-05:00",
-      "ed": "int",
-      "titular": "Gadi Eisenkot es el nuevo primer ministro de Israel y termina la era de Netanyahu",
-      "texto": "El Parlamento de Israel aprobó el Gobierno de Gadi Eisenkot, exjefe del Ejército y dirigente de centro, con 58 votos a favor y 50 en contra. Es la segunda vez desde 2009 que Israel tiene un Gobierno que no encabeza Benjamín Netanyahu. Eisenkot empezó con llamados a la unidad nacional.",
-      "fuentes": [
-        [
-          "Euronews",
-          "https://es.euronews.com/2026/12/11/euronews-hoy-las-noticias-del-viernes-11-de-diciembre-de-2026-eisenkot-acaba-con-la-era-ne"
-        ],
-        [
-          "EFE (vía Infobae)",
-          "https://www.infobae.com/america/agencias/2026/12/11/temas-del-dia-de-efe-internacional-del-viernes-11-de-diciembre-de-2026-1200-gmt/"
-        ],
-        [
-          "El País",
-          "https://elpais.com/internacional/2026-12-11/europa-celebra-la-salida-de-netanyahu-y-aspira-a-relanzar-sus-relaciones-con-israel.html"
-        ]
       ]
     }
   ]
