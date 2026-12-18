@@ -7,7 +7,7 @@ kicker: "Impuestos"
 temas: [presupuesto, congreso]
 seo_title: "Ley de Rescate: plenarias del 14 al 16 de diciembre y la alerta de Fitch"
 date: 2026-12-12T13:06:00-05:00
-updated: 2026-12-17T15:20:00-05:00
+updated: 2026-12-17T19:16:00-05:00
 dek: "El Gobierno pide aprobarla en las plenarias del 14 al 16 de diciembre. Fitch dejó la nota de Colombia en BB, pero calcula que la deuda subirá de 58,6 % a 64,9 % del PIB en 2028. La mitad de los países con su misma nota debe menos de 53 %."
 description: "La Ley de Rescate se vota en las plenarias de Cámara y Senado del 14 al 16 de diciembre de 2026. Fitch mantuvo a Colombia en BB y calcula que, sin ajuste, el déficit de 2027 sería de 9,4 % del PIB y la deuda llegaría a 64,9 % en 2028. Qué se vota, qué dicen el Gobierno y la oposición, y qué hizo Jamaica."
 cover: {number: "9,4 %", unit: "del PIB sería el hueco del Gobierno en 2027 si no se corrige nada, según Fitch", tone: red}
@@ -17,6 +17,9 @@ facts:
   - {n: "Casi 32 de cada 100", u: "pesos", l: "de lo que le entra al Gobierno se irían en intereses en 2027; en 2019 eran 17 (Corficolombiana)"}
   - {n: "21 dic.", u: "", l: "hasta ese día hay sesiones extra para terminar de votarla; el 17 de diciembre la Cámara llevaba unos 30 de 161 artículos (Infobae y El Heraldo)"}
 sources:
+  - {name: "La Silla Vacía — Senado aprueba sobretasa a grandes empresas. Cámara se atasca en impuestos (17 dic. 2026)", url: "https://www.lasillavacia.com/en-vivo/senado-aprueba-sobretasa-a-grandes-empresas-camara-se-atasca-en-impuestos/"}
+  - {name: "El Tiempo — El Senado llega a 127 artículos votados tras aprobar un bloque tributario de 32 (17 dic. 2026)", url: "https://eltiempo.com/politica/congreso/ley-de-rescate-fiscal-y-reforma-tributaria-ultimas-noticias-reacciones-y-decisiones-en-medio-del-debate-en-el-congreso-3609956"}
+  - {name: "Minuto30 — Así quedó la ley de rescate tras el primer debate: la sobretasa de renta para grandes empresas (4 dic. 2026)", url: "https://www.minuto30.com/asi-quedo-ley-de-rescate-economico/1737759/"}
   - {name: "El Heraldo — Cámara elimina el artículo del SOAT y le da facultades extraordinarias al presidente (17 dic. 2026)", url: "https://www.elheraldo.co/politica/2026/12/17/camara-elimina-aumento-del-soat-y-le-da-facultades-extraordinarias-al-presidente-abelardo-de-la-espriella/"}
   - {name: "Infobae — Así va la Ley de Rescate: Senado aprueba 33 artículos y Cámara suma 18; el debate sigue este jueves (17 dic. 2026)", url: "https://www.infobae.com/colombia/2026/12/17/asi-va-la-ley-de-rescate-economico-senado-aprueba-33-articulos-y-camara-suma-18-el-debate-sigue-este-jueves/"}
   - {name: "El Tiempo — Ley de rescate fiscal: el Senado sigue la votación este jueves (17 dic. 2026)", url: "https://www.eltiempo.com/politica/congreso/ley-de-rescate-fiscal-y-reforma-tributaria-ultimas-noticias-reacciones-y-decisiones-en-medio-del-debate-en-el-congreso-3609956"}
@@ -63,6 +66,7 @@ Las plenarias siguen votando este jueves 17, desde las 9:00 de la mañana. La se
 - **Recortes aprobados en la Cámara:** **20 %** menos en gastos de personal desde 2028 (sin Fuerza Pública, Rama Judicial, Fiscalía ni DIAN) y la **mitad** de los contratos de prestación de servicios en 2027 (El Heraldo).
 - **Senado:** aprobó **33 artículos** en bloque (58 votos contra 32) y quitó **13** (Infobae y El Tiempo).
 - **Senado, jueves 17:** hacia las 2:00 de la tarde aprobó otro bloque de **47 artículos**, con **56 votos a favor** de 103 senadores (El Tiempo e IFM Noticias). Según IFM Noticias, incluye la nueva regla fiscal, que pone tope a la deuda, y un piso de plata para el SENA y el ICBF desde 2027. Los artículos de impuestos quedaron para después.
+- **Senado, jueves 17 por la tarde:** aprobó un bloque de **32 artículos de impuestos**, con **50 votos a favor y 34 en contra**. El Pacto Histórico votó no; Centro Democrático, conservadores, La U y Cambio Radical, sí (La Silla Vacía). Incluye la sobretasa: las empresas que ganan más de unos **$2.000 millones al año** pagarían **40 %** de renta, en vez de 35 % (Minuto30). Según La Silla Vacía, recogería unos **$9,1 billones**, pero el mismo bloque deja descontar del impuesto la mitad del ICA y del 4×1000: cerca de **$4,5 billones** menos. Con eso, el Senado llega a **127 artículos votados** (El Tiempo). La Cámara todavía no vota los impuestos.
 - **Lo que quitaron las dos cámaras:** el artículo que prohibía pagar con plata pública descuentos del SOAT. Habría puesto en riesgo el descuento de 50 % para motos pequeñas (El Heraldo e Infobae).
 - **Hasta cuándo:** el Gobierno convocó sesiones extra hasta el **21 de diciembre** (Infobae).
 
