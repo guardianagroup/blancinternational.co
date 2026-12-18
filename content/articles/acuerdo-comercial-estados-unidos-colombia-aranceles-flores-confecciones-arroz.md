@@ -7,7 +7,7 @@ kicker: "Comercio con Estados Unidos"
 temas: [bolsillo, mercados]
 seo_title: "Acuerdo Colombia-Estados Unidos: flores y ropa sin arancel desde 2027"
 date: 2026-12-17T13:04:00-05:00
-featured: true
+segunda: true
 dek: "Ventas por unos 2.100 millones de dólares pasarían de pagar 12,5 % a 0 %: de cada 100 dólares que Colombia vende allá, 81 entrarían sin el recargo; hoy son 69. A cambio, Colombia quitaría aranceles a la comida de Estados Unidos. Los arroceros dicen que 500.000 familias quedan en riesgo."
 description: "Colombia y Estados Unidos cerraron el 16 de diciembre de 2026 un acuerdo comercial: flores, confecciones, aceite de palma y esmeraldas dejarían de pagar el arancel de 12,5 % (unos 2.100 millones de dólares en ventas). A cambio, Colombia quitaría aranceles y cuotas a la comida de Estados Unidos, también al arroz. Qué gana, qué cede y qué falta."
 cover: {number: "0 %", unit: "pagarían en Estados Unidos las flores y la ropa de Colombia; hoy pagan 12,5 %", tone: green}

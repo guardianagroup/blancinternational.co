@@ -8,7 +8,6 @@ temas: [presupuesto, congreso]
 seo_title: "Ley de Rescate: plenarias del 14 al 16 de diciembre y la alerta de Fitch"
 date: 2026-12-12T13:06:00-05:00
 updated: 2026-12-17T15:20:00-05:00
-segunda: true
 dek: "El Gobierno pide aprobarla en las plenarias del 14 al 16 de diciembre. Fitch dejó la nota de Colombia en BB, pero calcula que la deuda subirá de 58,6 % a 64,9 % del PIB en 2028. La mitad de los países con su misma nota debe menos de 53 %."
 description: "La Ley de Rescate se vota en las plenarias de Cámara y Senado del 14 al 16 de diciembre de 2026. Fitch mantuvo a Colombia en BB y calcula que, sin ajuste, el déficit de 2027 sería de 9,4 % del PIB y la deuda llegaría a 64,9 % en 2028. Qué se vota, qué dicen el Gobierno y la oposición, y qué hizo Jamaica."
 cover: {number: "9,4 %", unit: "del PIB sería el hueco del Gobierno en 2027 si no se corrige nada, según Fitch", tone: red}
